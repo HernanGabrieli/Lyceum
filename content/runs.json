@@ -629,5 +629,36 @@
    "m46": "https://en.wikipedia.org/wiki/The_Go-Giver"
   },
   "note": "4 Valley, 3 Ancients, 3 Masters; 3 dialogues (persuasion trio, Seneca/Carnegie, Porter/Thucydides); 10/10 verified"
+ },
+ {
+  "at": "2026-11-28T16:06:22Z",
+  "batch": "2026-11-28-01",
+  "by": "lyceum-curator",
+  "ids": [
+   "v111",
+   "v112",
+   "v113",
+   "v114",
+   "a101",
+   "a102",
+   "a103",
+   "m47",
+   "m48",
+   "m49"
+  ],
+  "verified": 10,
+  "sources": {
+   "v111": "https://www.insead.edu/faculty-research/publications/books/blue-ocean-strategy-how-create-uncontested-market-space-and",
+   "v112": "https://en.wikipedia.org/wiki/The_Goal_(novel)",
+   "v113": "https://en.wikipedia.org/wiki/John_Kotter",
+   "v114": "https://books.google.com/books/about/That_Will_Never_Work.html?id=m4aSDwAAQBAJ",
+   "a101": "https://plato.stanford.edu/entries/wang-yangming/",
+   "a102": "https://en.wikipedia.org/wiki/Two_Treatises_of_Government",
+   "a103": "https://constitutioncenter.org/the-constitution/historic-document-library/detail/thomas-paine-common-sense-1776",
+   "m47": "https://catdir.loc.gov/catdir/toc/ecip0717/2007018067.html",
+   "m48": "https://www.penguinrandomhouse.com/books/309666/the-challenger-sale-by-matthew-dixon/",
+   "m49": "https://en.wikipedia.org/wiki/Psycho-Cybernetics"
+  },
+  "note": "4 Valley, 3 Ancients, 3 Masters; trio Locke/Kotter/Maxwell on consent and buy-in, duos Randolph/Wang Yangming and Paine/Challenger; 10/10 verified"
  }
 ]

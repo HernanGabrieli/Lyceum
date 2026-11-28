@@ -8669,5 +8669,350 @@
   },
   "added": "2026-11-27T17:00:00Z",
   "batch": "2026-11-27-01"
+ },
+ {
+  "id": "v111",
+  "t": "kimmauborgne",
+  "era": "2005",
+  "src": "Blue Ocean Strategy, 2005",
+  "h": "Stop out-competing rivals; create a market where there is none.",
+  "b": "Kim and Mauborgne split the business world into red oceans, where firms fight over known demand until price war drains the margin, and blue oceans of uncontested space a company makes for itself. The winning move is not to beat rivals on shared terms but to redraw them: drop the costly features buyers shrug at, add what the industry has never offered, and new demand replaces the fight.",
+  "d": "List the factors your industry competes on. Pick one buyers do not truly value to eliminate, and one no rival offers to add; then test the shift.",
+  "tg": [
+   "strategy"
+  ],
+  "v": true,
+  "source_url": "https://www.insead.edu/faculty-research/publications/books/blue-ocean-strategy-how-create-uncontested-market-space-and",
+  "note": "",
+  "tr": {
+   "it": [
+    "Smetti di battere i rivali; crea un mercato dove non ne esiste.",
+    "Kim e Mauborgne dividono il mondo degli affari in oceani rossi, dove le imprese si contendono una domanda nota finché la guerra di prezzo prosciuga il margine, e oceani blu di spazio incontestato che un'azienda si crea da sé. La mossa vincente non è battere i rivali alle stesse condizioni, ma ridisegnarle: elimina le costose caratteristiche che i clienti non apprezzano, aggiungi ciò che il settore non ha mai offerto, e una nuova domanda sostituisce la lotta.",
+    "Elenca i fattori su cui compete il tuo settore. Scegline uno che i clienti non apprezzano davvero da eliminare e uno che nessun rivale offre da aggiungere; poi prova lo spostamento.",
+    "Strategia oceano blu, 2005"
+   ],
+   "es": [
+    "Deja de superar a tus rivales; crea un mercado donde no lo hay.",
+    "Kim y Mauborgne dividen el mundo de los negocios en océanos rojos, donde las empresas se disputan una demanda conocida hasta que la guerra de precios agota el margen, y océanos azules de espacio no disputado que una empresa crea por sí misma. La jugada ganadora no es vencer a los rivales en los mismos términos, sino rediseñarlos: elimina las costosas prestaciones que los clientes no valoran, añade lo que el sector nunca ha ofrecido, y una nueva demanda sustituye a la pelea.",
+    "Enumera los factores en los que compite tu sector. Elige uno que los clientes no valoren de verdad para eliminarlo y uno que ningún rival ofrezca para añadirlo; luego prueba el cambio.",
+    "La estrategia del océano azul, 2005"
+   ],
+   "la": [
+    "Noli cum aemulis certare; crea mercatum ubi nullus est"
+   ]
+  },
+  "added": "2026-11-28T17:00:00Z",
+  "batch": "2026-11-28-01"
+ },
+ {
+  "id": "v112",
+  "t": "goldratt",
+  "era": "1984",
+  "src": "The Goal, 1984",
+  "h": "A system moves only as fast as its one bottleneck.",
+  "b": "In a business novel, Goldratt dramatised the Theory of Constraints: every system has a single limiting step, and its throughput is set there and nowhere else. Effort spent speeding up any other station only piles inventory in front of the bottleneck. To improve the whole, find the constraint, wring everything from it, and subordinate the rest of the line to its pace.",
+  "d": "Find the one step that limits your output. Before optimising anything else, make sure that step never sits idle, and pace the rest of the work to it.",
+  "tg": [
+   "focus",
+   "strategy"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/The_Goal_(novel)",
+  "note": "",
+  "tr": {
+   "it": [
+    "Un sistema procede veloce solo quanto il suo unico collo di bottiglia.",
+    "In un romanzo d'impresa, Goldratt mette in scena la Teoria dei Vincoli: ogni sistema ha un unico passo limitante, e il suo flusso è fissato lì e in nessun altro punto. Lo sforzo speso per accelerare qualunque altra stazione non fa che accumulare scorte davanti al collo di bottiglia. Per migliorare il tutto, trova il vincolo, spremilo fino in fondo e subordina il resto della linea al suo ritmo.",
+    "Trova l'unico passo che limita la tua produzione. Prima di ottimizzare qualsiasi altra cosa, assicurati che quel passo non resti mai fermo e regola il resto del lavoro sul suo ritmo.",
+    "L'obiettivo, 1984"
+   ],
+   "es": [
+    "Un sistema avanza solo tan rápido como su único cuello de botella.",
+    "En una novela empresarial, Goldratt escenifica la Teoría de las Restricciones: todo sistema tiene un único paso limitante, y su rendimiento se fija ahí y en ningún otro punto. El esfuerzo gastado en acelerar cualquier otra estación solo amontona inventario delante del cuello de botella. Para mejorar el conjunto, halla la restricción, exprímela al máximo y subordina el resto de la línea a su ritmo.",
+    "Halla el único paso que limita tu producción. Antes de optimizar cualquier otra cosa, asegúrate de que ese paso nunca quede parado y ajusta el resto del trabajo a su ritmo.",
+    "La meta, 1984"
+   ],
+   "la": [
+    "Totum tam tardum quam unum impedimentum"
+   ]
+  },
+  "added": "2026-11-28T17:00:00Z",
+  "batch": "2026-11-28-01"
+ },
+ {
+  "id": "v113",
+  "t": "kotter",
+  "era": "1996",
+  "src": "Leading Change, 1996",
+  "h": "Change stalls without a felt sense of urgency first.",
+  "b": "Kotter studied scores of corporate transformations and found most fail at the start, not the finish. The first task is to raise urgency: people defend the comfortable status quo until they see and feel why it is more dangerous than the risk of moving. Without that shared alarm, a guiding coalition never forms and the effort dissolves into committees.",
+  "d": "Before announcing a change, gather the hard evidence that standing still is the greater danger, and put it in front of the people who must act.",
+  "tg": [
+   "leadership"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/John_Kotter",
+  "note": "",
+  "tr": {
+   "it": [
+    "Il cambiamento si arena senza un senso di urgenza che si faccia sentire.",
+    "Kotter ha studiato decine di trasformazioni aziendali e ha scoperto che quasi tutte falliscono all'inizio, non alla fine. Il primo compito è innalzare l'urgenza: le persone difendono il comodo status quo finché non vedono e sentono perché è più pericoloso del rischio di muoversi. Senza quell'allarme condiviso, non si forma mai una coalizione guida e lo sforzo si dissolve in comitati.",
+    "Prima di annunciare un cambiamento, raccogli le prove concrete che restare fermi è il pericolo maggiore, e mettile davanti alle persone che devono agire.",
+    "Leading Change, 1996"
+   ],
+   "es": [
+    "El cambio se atasca sin un sentido de urgencia que se sienta primero.",
+    "Kotter estudió decenas de transformaciones empresariales y descubrió que casi todas fracasan al principio, no al final. La primera tarea es elevar la urgencia: la gente defiende el cómodo statu quo hasta que ve y siente por qué es más peligroso que el riesgo de moverse. Sin esa alarma compartida, nunca se forma una coalición rectora y el esfuerzo se disuelve en comités.",
+    "Antes de anunciar un cambio, reúne las pruebas firmes de que quedarse quieto es el mayor peligro y ponlas delante de las personas que deben actuar.",
+    "Al frente del cambio (Leading Change), 1996"
+   ],
+   "la": [
+    "Sine urgentia percepta mutatio consistit"
+   ]
+  },
+  "added": "2026-11-28T17:00:00Z",
+  "batch": "2026-11-28-01"
+ },
+ {
+  "id": "v114",
+  "t": "randolph",
+  "era": "2019",
+  "src": "That Will Never Work, 2019",
+  "h": "No idea is any good until it is tested.",
+  "b": "Randolph, who co-founded Netflix, recalls pitching dozens of mail-order schemes on the morning commute—most of them bad. His lesson is that you cannot argue your way to which will work; conviction is cheap and misleading. Build the smallest real version, put it in front of actual customers fast, and let their behaviour, not your confidence, decide what survives.",
+  "d": "Take your most-debated idea and design the cheapest test that puts it before real customers this month. Let their response settle the argument.",
+  "tg": [
+   "building"
+  ],
+  "v": true,
+  "source_url": "https://books.google.com/books/about/That_Will_Never_Work.html?id=m4aSDwAAQBAJ",
+  "note": "",
+  "tr": {
+   "it": [
+    "Nessuna idea vale nulla finché non è messa alla prova.",
+    "Randolph, cofondatore di Netflix, ricorda di aver proposto decine di progetti di vendita per corrispondenza nel tragitto mattutino—quasi tutti pessimi. La sua lezione è che non puoi ragionare per decidere quale funzionerà; la convinzione costa poco ed è ingannevole. Costruisci la più piccola versione reale, mettila in fretta davanti a clienti veri e lascia che a decidere cosa sopravvive sia il loro comportamento, non la tua sicurezza.",
+    "Prendi l'idea su cui discuti di più e progetta il test più economico che la metta davanti a clienti veri entro questo mese. Lascia che la loro risposta chiuda la discussione.",
+    "That Will Never Work, 2019"
+   ],
+   "es": [
+    "Ninguna idea vale nada hasta que se pone a prueba.",
+    "Randolph, cofundador de Netflix, recuerda haber propuesto decenas de planes de venta por correo en el trayecto matutino—casi todos malos. Su lección es que no puedes razonar para decidir cuál funcionará; la convicción es barata y engañosa. Construye la versión real más pequeña, ponla pronto delante de clientes de verdad y deja que su comportamiento, no tu seguridad, decida qué sobrevive.",
+    "Toma la idea que más discutes y diseña la prueba más barata que la ponga ante clientes reales este mes. Deja que su respuesta zanje la discusión.",
+    "That Will Never Work, 2019"
+   ],
+   "la": [
+    "Nulla sententia proba est nisi probata"
+   ]
+  },
+  "added": "2026-11-28T17:00:00Z",
+  "batch": "2026-11-28-01"
+ },
+ {
+  "id": "a101",
+  "t": "wangyangming",
+  "era": "c. 1520",
+  "src": "Instructions for Practical Living (Chuanxilu), c. 1520",
+  "h": "Knowing and doing are one; unenacted knowledge is not yet knowledge.",
+  "b": "Wang Yangming taught the unity of knowing and acting: real knowledge issues in action by its nature, so the person who knows what is good yet does not do it does not truly know it at all. What we call hesitation or weakness of will is really a gap in understanding. To learn a virtue is to practise it; the test of the mind is the deed.",
+  "d": "Take one principle you say you believe but do not live. Treat that gap as ignorance, not weakness, and act on it once today.",
+  "tg": [
+   "character",
+   "building"
+  ],
+  "v": true,
+  "source_url": "https://plato.stanford.edu/entries/wang-yangming/",
+  "note": "",
+  "tr": {
+   "it": [
+    "Sapere e fare sono una cosa sola; un sapere non agito non è ancora sapere.",
+    "Wang Yangming insegnava l'unità del sapere e dell'agire: la vera conoscenza per sua natura si traduce in azione, cosicché chi sa ciò che è bene ma non lo compie non lo sa davvero. Ciò che chiamiamo esitazione o debolezza di volontà è in realtà una lacuna nella comprensione. Imparare una virtù è praticarla; la prova della mente è l'atto.",
+    "Prendi un principio che dici di credere ma non vivi. Tratta quella distanza come ignoranza, non come debolezza, e agisci su di essa una volta oggi.",
+    "Istruzioni per la vita pratica (Chuanxilu), c. 1520"
+   ],
+   "es": [
+    "Saber y hacer son uno; un saber no actuado no es todavía saber.",
+    "Wang Yangming enseñaba la unidad del saber y el obrar: el verdadero conocimiento, por su naturaleza, se traduce en acción, de modo que quien sabe lo que es bueno pero no lo hace no lo sabe de veras. Lo que llamamos vacilación o debilidad de la voluntad es en realidad un hueco en la comprensión. Aprender una virtud es practicarla; la prueba de la mente es el acto.",
+    "Toma un principio que dices creer pero no vives. Trata esa distancia como ignorancia, no como debilidad, y actúa sobre ella una vez hoy.",
+    "Instrucciones para la vida práctica (Chuanxilu), c. 1520"
+   ],
+   "la": [
+    "Scire et agere unum sunt"
+   ]
+  },
+  "added": "2026-11-28T17:00:00Z",
+  "batch": "2026-11-28-01"
+ },
+ {
+  "id": "a102",
+  "t": "locke",
+  "era": "1689",
+  "src": "Second Treatise of Government, 1689",
+  "h": "Legitimate authority rests on the consent of the governed.",
+  "b": "Locke argued that no one holds rightful power over a free person except by that person's consent. Government is a trust, not a possession: its authority flows upward from those it governs, and when it betrays the trust the power returns to them. Command imposed without consent is merely force, which binds the body but earns no obligation and no loyalty.",
+  "d": "Where you hold authority, ask what those under it have actually agreed to. Rebuild the consent you have lost before you issue the next order.",
+  "tg": [
+   "power",
+   "leadership"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/Two_Treatises_of_Government",
+  "note": "",
+  "tr": {
+   "it": [
+    "L'autorità legittima poggia sul consenso dei governati.",
+    "Locke sosteneva che nessuno ha un potere legittimo su una persona libera se non per il consenso di questa. Il governo è un mandato fiduciario, non un possesso: la sua autorità sale da coloro che governa, e quando tradisce la fiducia il potere torna a loro. Il comando imposto senza consenso è mera forza, che vincola il corpo ma non guadagna né obbligo né lealtà.",
+    "Dove detieni autorità, chiediti a cosa hanno davvero acconsentito coloro che vi sono soggetti. Ricostruisci il consenso che hai perduto prima di impartire il prossimo ordine.",
+    "Secondo trattato sul governo, 1689"
+   ],
+   "es": [
+    "La autoridad legítima se apoya en el consentimiento de los gobernados.",
+    "Locke sostuvo que nadie tiene un poder legítimo sobre una persona libre salvo por el consentimiento de esta. El gobierno es un encargo de confianza, no una posesión: su autoridad asciende desde aquellos a quienes gobierna, y cuando traiciona la confianza el poder vuelve a ellos. El mando impuesto sin consentimiento es mera fuerza, que ata el cuerpo pero no gana ni obligación ni lealtad.",
+    "Donde ostentes autoridad, pregúntate a qué han consentido de verdad quienes están bajo ella. Reconstruye el consentimiento que has perdido antes de dar la próxima orden.",
+    "Segundo tratado sobre el gobierno civil, 1689"
+   ],
+   "la": [
+    "Potestas legitima ex consensu regendorum oritur"
+   ]
+  },
+  "added": "2026-11-28T17:00:00Z",
+  "batch": "2026-11-28-01"
+ },
+ {
+  "id": "a103",
+  "t": "paine",
+  "era": "1776",
+  "src": "Common Sense, 1776",
+  "h": "Plain argument in common speech can move a whole people.",
+  "b": "Paine wrote his case for independence not for scholars but for the ordinary reader, in plain words and short, concrete arguments anyone could weigh. The pamphlet sold in the hundreds of thousands and shifted public opinion where learned treatises had not. His lesson for persuasion is that reach beats refinement: an argument changes minds only in the language of the people it must convince.",
+  "d": "Take your most important argument and rewrite it in the plainest words your audience actually uses. Cut every phrase that only another expert would value.",
+  "tg": [
+   "persuasion",
+   "power"
+  ],
+  "v": true,
+  "source_url": "https://constitutioncenter.org/the-constitution/historic-document-library/detail/thomas-paine-common-sense-1776",
+  "note": "",
+  "tr": {
+   "it": [
+    "Un argomento semplice, in lingua comune, può muovere un intero popolo.",
+    "Paine scrisse la sua difesa dell'indipendenza non per i dotti ma per il lettore comune, con parole piane e argomenti brevi e concreti che chiunque poteva soppesare. Il pamphlet vendette centinaia di migliaia di copie e spostò l'opinione pubblica là dove i trattati eruditi non erano riusciti. La sua lezione sulla persuasione è che la portata batte la raffinatezza: un argomento cambia le menti solo nella lingua delle persone che deve convincere.",
+    "Prendi il tuo argomento più importante e riscrivilo nelle parole più semplici che il tuo pubblico usa davvero. Taglia ogni frase che solo un altro esperto apprezzerebbe.",
+    "Senso comune (Common Sense), 1776"
+   ],
+   "es": [
+    "Un argumento sencillo, en lengua común, puede mover a todo un pueblo.",
+    "Paine escribió su defensa de la independencia no para los eruditos sino para el lector común, con palabras llanas y argumentos breves y concretos que cualquiera podía sopesar. El panfleto vendió cientos de miles de ejemplares y movió a la opinión pública donde los tratados eruditos no lo habían logrado. Su lección sobre la persuasión es que el alcance vence al refinamiento: un argumento cambia las mentes solo en la lengua de las personas a las que debe convencer.",
+    "Toma tu argumento más importante y reescríbelo con las palabras más sencillas que tu público usa de verdad. Suprime toda frase que solo otro experto valoraría.",
+    "El sentido común (Common Sense), 1776"
+   ],
+   "la": [
+    "Oratio simplex populum totum movere potest"
+   ]
+  },
+  "added": "2026-11-28T17:00:00Z",
+  "batch": "2026-11-28-01"
+ },
+ {
+  "id": "m47",
+  "t": "maxwell",
+  "era": "1998",
+  "src": "The 21 Irrefutable Laws of Leadership, 1998",
+  "h": "People buy into the leader before they buy into the vision.",
+  "b": "Maxwell's Law of Buy-In reverses the usual order: followers do not first embrace a cause and then accept whoever carries it. They judge the leader first, and only then weigh the vision. A worthy goal announced by someone they do not trust is ignored; the same goal from someone they believe in is taken up. Credibility is the gate the message passes through.",
+  "d": "Before you pitch your vision again, ask whether the room trusts you yet. If not, spend your next moves earning that trust, not polishing the slides.",
+  "tg": [
+   "leadership"
+  ],
+  "v": true,
+  "source_url": "https://catdir.loc.gov/catdir/toc/ecip0717/2007018067.html",
+  "note": "",
+  "tr": {
+   "it": [
+    "Le persone aderiscono al leader prima di aderire alla visione.",
+    "La Legge dell'Adesione di Maxwell rovescia l'ordine consueto: i seguaci non abbracciano prima una causa e poi accettano chiunque la porti. Giudicano prima il leader, e solo dopo soppesano la visione. Un obiettivo degno annunciato da qualcuno di cui non si fidano viene ignorato; lo stesso obiettivo, da qualcuno in cui credono, viene fatto proprio. La credibilità è la porta attraverso cui passa il messaggio.",
+    "Prima di riproporre la tua visione, chiediti se la sala si fida ancora di te. In caso contrario, dedica le mosse successive a guadagnare quella fiducia, non a rifinire le slide.",
+    "Le 21 leggi fondamentali del leader, 1998"
+   ],
+   "es": [
+    "La gente adhiere al líder antes de adherir a la visión.",
+    "La Ley de la Aceptación de Maxwell invierte el orden habitual: los seguidores no abrazan primero una causa y luego aceptan a quien la lleve. Juzgan primero al líder, y solo después sopesan la visión. Una meta digna anunciada por alguien en quien no confían se ignora; la misma meta, de alguien en quien creen, se hace propia. La credibilidad es la puerta por la que pasa el mensaje.",
+    "Antes de volver a presentar tu visión, pregúntate si la sala confía todavía en ti. Si no, dedica tus próximos movimientos a ganar esa confianza, no a pulir las diapositivas.",
+    "Las 21 leyes irrefutables del liderazgo, 1998"
+   ],
+   "la": [
+    "Ducem prius quam consilium homines accipiunt"
+   ]
+  },
+  "added": "2026-11-28T17:00:00Z",
+  "batch": "2026-11-28-01"
+ },
+ {
+  "id": "m48",
+  "t": "dixonadamson",
+  "era": "2011",
+  "src": "The Challenger Sale, 2011",
+  "h": "The best sellers teach the customer something they did not know.",
+  "b": "Drawing on a large study of sales reps, Dixon and Adamson found the top performers were not the warmest relationship-builders but Challengers: they teach the customer a surprising insight about their own business, tailor it to each stakeholder, and take control of the conversation, including price. Value comes less from answering stated needs than from reframing how the buyer sees the problem.",
+  "d": "Before your next sales call, prepare one insight that changes how the buyer sees their problem. Lead with it instead of asking what they need.",
+  "tg": [
+   "persuasion"
+  ],
+  "v": true,
+  "source_url": "https://www.penguinrandomhouse.com/books/309666/the-challenger-sale-by-matthew-dixon/",
+  "note": "Co-authored by Matthew Dixon and Brent Adamson.",
+  "tr": {
+   "it": [
+    "I venditori migliori insegnano al cliente qualcosa che non sapeva.",
+    "Attingendo a un ampio studio sui venditori, Dixon e Adamson scoprirono che i migliori non erano i più caldi costruttori di relazioni ma gli Sfidanti: insegnano al cliente un'intuizione sorprendente sulla sua stessa attività, la adattano a ciascun interlocutore e prendono il controllo della conversazione, prezzo compreso. Il valore nasce meno dal rispondere ai bisogni dichiarati che dal ridisegnare il modo in cui il cliente vede il problema.",
+    "Prima della prossima trattativa, prepara un'intuizione che cambi il modo in cui il cliente vede il suo problema. Aprì con quella, invece di chiedere di cosa ha bisogno.",
+    "The Challenger Sale, 2011"
+   ],
+   "es": [
+    "Los mejores vendedores enseñan al cliente algo que no sabía.",
+    "A partir de un amplio estudio sobre vendedores, Dixon y Adamson descubrieron que los mejores no eran los más cálidos constructores de relaciones sino los Retadores: enseñan al cliente una idea sorprendente sobre su propio negocio, la adaptan a cada interlocutor y toman el control de la conversación, incluido el precio. El valor nace menos de responder a las necesidades declaradas que de replantear cómo ve el cliente el problema.",
+    "Antes de tu próxima visita de venta, prepara una idea que cambie cómo ve el cliente su problema. Empieza por ella en vez de preguntar qué necesita.",
+    "The Challenger Sale, 2011"
+   ],
+   "la": [
+    "Optimus venditor emptorem novum aliquid docet"
+   ]
+  },
+  "added": "2026-11-28T17:00:00Z",
+  "batch": "2026-11-28-01"
+ },
+ {
+  "id": "m49",
+  "t": "maltz",
+  "era": "1960",
+  "src": "Psycho-Cybernetics, 1960",
+  "h": "You perform at the level of your self-image, not your goals.",
+  "b": "Maltz, a plastic surgeon, noticed that changing a patient's face often failed to change how worthless they felt. He concluded that each person carries an inner picture of what they are capable of, and behaviour, confidence and skill stay consistent with it. Raise your ambitions above that picture and you snap back; redraw the picture, and the ceiling moves with it.",
+  "d": "Notice one area where you keep hitting the same ceiling. Describe the self-image behind it in a sentence, then act once as the person without that limit.",
+  "tg": [
+   "character",
+   "focus"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/Psycho-Cybernetics",
+  "note": "",
+  "tr": {
+   "it": [
+    "Rendi al livello della tua immagine di te, non dei tuoi obiettivi.",
+    "Maltz, chirurgo plastico, notò che cambiare il volto di un paziente spesso non cambiava quanto questi si sentisse inutile. Ne concluse che ciascuno porta dentro un'immagine di ciò di cui è capace, e che comportamento, sicurezza e abilità restano coerenti con essa. Alza le ambizioni sopra quell'immagine e torni indietro di scatto; ridisegna l'immagine, e il tetto si sposta con essa.",
+    "Individua un ambito in cui urti sempre contro lo stesso tetto. Descrivi in una frase l'immagine di te che vi sta dietro, poi agisci una volta come la persona senza quel limite.",
+    "Psicocibernetica, 1960"
+   ],
+   "es": [
+    "Rindes al nivel de tu autoimagen, no de tus metas.",
+    "Maltz, cirujano plástico, notó que cambiar el rostro de un paciente a menudo no cambiaba lo inútil que se sentía. Concluyó que cada persona lleva dentro una imagen de lo que es capaz, y que la conducta, la confianza y la destreza se mantienen coherentes con ella. Eleva tus ambiciones por encima de esa imagen y vuelves de golpe atrás; rediseña la imagen, y el techo se mueve con ella.",
+    "Detecta un ámbito en el que chocas siempre contra el mismo techo. Describe en una frase la autoimagen que hay detrás, y luego actúa una vez como la persona sin ese límite.",
+    "Psico-cibernética, 1960"
+   ],
+   "la": [
+    "Imago tui, non scopus, modum ponit"
+   ]
+  },
+  "added": "2026-11-28T17:00:00Z",
+  "batch": "2026-11-28-01"
  }
 ]

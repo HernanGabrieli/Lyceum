@@ -3116,5 +3116,135 @@
    "es": "Autor y conferenciante sobre venta e influencia",
    "la": "Scriptor et orator de vendendo et suadendo"
   }
+ },
+ "kimmauborgne": {
+  "n": "W. Chan Kim & Renée Mauborgne",
+  "i": "KM",
+  "r": "Strategy professors at INSEAD",
+  "w": "v",
+  "y": "fl. 2005",
+  "names": {},
+  "roles": {
+   "it": "Professori di strategia all'INSEAD",
+   "es": "Profesores de estrategia en INSEAD",
+   "la": "Strategiae professores, INSEAD"
+  }
+ },
+ "goldratt": {
+  "n": "Eliyahu M. Goldratt",
+  "i": "EG",
+  "r": "Physicist and management theorist, father of the Theory of Constraints",
+  "w": "v",
+  "y": "1947–2011",
+  "names": {},
+  "roles": {
+   "it": "Fisico e teorico del management, padre della Teoria dei Vincoli",
+   "es": "Físico y teórico de la gestión, padre de la Teoría de las Restricciones",
+   "la": "Physicus et administrationis theoricus, parens Theoriae Impedimentorum"
+  }
+ },
+ "kotter": {
+  "n": "John P. Kotter",
+  "i": "JK",
+  "r": "Harvard Business School professor of leadership",
+  "w": "v",
+  "y": "b. 1947",
+  "names": {},
+  "roles": {
+   "it": "Professore di leadership alla Harvard Business School",
+   "es": "Profesor de liderazgo en la Harvard Business School",
+   "la": "Professor ducatus, schola Harvardiana"
+  }
+ },
+ "randolph": {
+  "n": "Marc Randolph",
+  "i": "MR",
+  "r": "Netflix co-founder and first CEO; entrepreneur",
+  "w": "v",
+  "y": "b. 1958",
+  "names": {},
+  "roles": {
+   "it": "Cofondatore e primo CEO di Netflix; imprenditore",
+   "es": "Cofundador y primer director ejecutivo de Netflix; emprendedor",
+   "la": "Conditor et primus praefectus Netflix; negotiator"
+  }
+ },
+ "wangyangming": {
+  "n": "Wang Yangming",
+  "i": "WY",
+  "r": "Ming-dynasty Neo-Confucian philosopher, statesman and general",
+  "w": "a",
+  "y": "1472–1529",
+  "names": {},
+  "roles": {
+   "it": "Filosofo neoconfuciano, statista e generale della dinastia Ming",
+   "es": "Filósofo neoconfuciano, estadista y general de la dinastía Ming",
+   "la": "Philosophus neoconfucianus, vir rei publicae et dux, Ming imperante"
+  }
+ },
+ "locke": {
+  "n": "John Locke",
+  "i": "JL",
+  "r": "English philosopher of mind and government",
+  "w": "a",
+  "y": "1632–1704",
+  "names": {},
+  "roles": {
+   "it": "Filosofo inglese della mente e del governo",
+   "es": "Filósofo inglés de la mente y del gobierno",
+   "la": "Philosophus Anglus mentis et rei publicae"
+  }
+ },
+ "paine": {
+  "n": "Thomas Paine",
+  "i": "TP",
+  "r": "English-American pamphleteer of the American Revolution",
+  "w": "a",
+  "y": "1737–1809",
+  "names": {},
+  "roles": {
+   "it": "Pamphlettista anglo-americano della Rivoluzione americana",
+   "es": "Panfletista angloamericano de la Revolución estadounidense",
+   "la": "Libellorum scriptor Anglo-Americanus revolutionis Americanae"
+  }
+ },
+ "maxwell": {
+  "n": "John C. Maxwell",
+  "i": "JM",
+  "r": "Author and speaker on leadership",
+  "w": "m",
+  "y": "b. 1947",
+  "names": {},
+  "roles": {
+   "it": "Autore e relatore sulla leadership",
+   "es": "Autor y conferenciante sobre liderazgo",
+   "la": "Scriptor et orator de ducatu"
+  }
+ },
+ "dixonadamson": {
+  "n": "Matthew Dixon & Brent Adamson",
+  "i": "DA",
+  "r": "Sales researchers, CEB",
+  "w": "m",
+  "y": "fl. 2011",
+  "names": {},
+  "roles": {
+   "it": "Ricercatori sulla vendita, CEB",
+   "es": "Investigadores de ventas, CEB",
+   "la": "Vendendi investigatores, CEB"
+  }
+ },
+ "maltz": {
+  "n": "Maxwell Maltz",
+  "i": "MM",
+  "r": "Plastic surgeon and self-image theorist",
+  "w": "m",
+  "y": "1899–1975",
+  "names": {},
+  "roles": {
+   "it": "Chirurgo plastico e teorico dell'immagine di sé",
+   "es": "Cirujano plástico y teórico de la autoimagen",
+   "la": "Chirurgus plasticus et imaginis sui theoricus"
+  }
  }
 }

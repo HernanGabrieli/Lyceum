@@ -1012,5 +1012,45 @@
    "es": "Porter lee las cinco fuerzas estructurales que fijan el destino de un sector; Tucídides lee el desplazamiento estructural—poder que asciende, miedo del rival—bajo las disputas superficiales de una guerra. Ambos piden mirar más allá del incidente, a la estructura que de verdad lo impulsa.",
    "la": "Ultra casum structuram quae regit specta."
   }
+ },
+ {
+  "ids": [
+   "v114",
+   "a101"
+  ],
+  "th": "building",
+  "br": {
+   "en": "Randolph says an idea is worth nothing until customers test it; Wang Yangming says knowledge is worth nothing until it issues in action. Five centuries apart, both deny that conviction counts as proof—only the deed, or the market, settles what you really know.",
+   "it": "Randolph dice che un'idea non vale nulla finché i clienti non la provano; Wang Yangming dice che il sapere non vale nulla finché non si traduce in azione. A cinque secoli di distanza, entrambi negano che la convinzione valga come prova: solo l'atto, o il mercato, stabilisce ciò che sai davvero.",
+   "es": "Randolph dice que una idea no vale nada hasta que los clientes la prueban; Wang Yangming dice que el saber no vale nada hasta que se traduce en acción. A cinco siglos de distancia, ambos niegan que la convicción cuente como prueba: solo el acto, o el mercado, decide lo que de verdad sabes.",
+   "la": "Non fides sed factum probat quod scis."
+  }
+ },
+ {
+  "ids": [
+   "a102",
+   "v113",
+   "m47"
+  ],
+  "th": "leadership",
+  "br": {
+   "en": "Three readings of why people follow. Locke: authority is legitimate only by the consent of the governed. Kotter: change moves only once people feel its urgency and a coalition forms. Maxwell: followers buy into the leader before the vision. Command without consent, urgency or trust is only force.",
+   "it": "Tre letture del perché si segue qualcuno. Locke: l'autorità è legittima solo per il consenso dei governati. Kotter: il cambiamento si muove solo quando le persone ne sentono l'urgenza e si forma una coalizione. Maxwell: i seguaci aderiscono al leader prima che alla visione. Il comando senza consenso, urgenza o fiducia è solo forza.",
+   "es": "Tres lecturas de por qué se sigue a alguien. Locke: la autoridad es legítima solo por el consentimiento de los gobernados. Kotter: el cambio se mueve solo cuando la gente siente su urgencia y se forma una coalición. Maxwell: los seguidores adhieren al líder antes que a la visión. El mando sin consentimiento, urgencia o confianza es solo fuerza.",
+   "la": "Sine consensu, urgentia, fide, imperium vis sola est."
+  }
+ },
+ {
+  "ids": [
+   "a103",
+   "m48"
+  ],
+  "th": "persuasion",
+  "br": {
+   "en": "Paine moved a nation by handing ordinary readers a plainer, sharper way to see their situation; Dixon and Adamson find the best sellers win not by serving stated needs but by teaching the buyer a new way to see the problem. Persuasion as reframing, not flattery.",
+   "it": "Paine mosse una nazione offrendo ai lettori comuni un modo più piano e netto di vedere la loro situazione; Dixon e Adamson scoprono che i migliori venditori vincono non assecondando i bisogni dichiarati ma insegnando al cliente un nuovo modo di vedere il problema. La persuasione come ridisegno, non come adulazione.",
+   "es": "Paine movió a una nación dando a los lectores comunes un modo más llano y nítido de ver su situación; Dixon y Adamson descubren que los mejores vendedores ganan no sirviendo a las necesidades declaradas sino enseñando al cliente un nuevo modo de ver el problema. La persuasión como replanteo, no como halago.",
+   "la": "Persuadere est aliter videre docere, non blandiri."
+  }
  }
 ]
