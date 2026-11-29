@@ -660,5 +660,36 @@
    "m49": "https://en.wikipedia.org/wiki/Psycho-Cybernetics"
   },
   "note": "4 Valley, 3 Ancients, 3 Masters; trio Locke/Kotter/Maxwell on consent and buy-in, duos Randolph/Wang Yangming and Paine/Challenger; 10/10 verified"
+ },
+ {
+  "at": "2026-11-29T16:12:17Z",
+  "batch": "2026-11-29-01",
+  "by": "lyceum-curator",
+  "ids": [
+   "v115",
+   "v116",
+   "v117",
+   "v118",
+   "a104",
+   "a105",
+   "a106",
+   "m50",
+   "m51",
+   "m52"
+  ],
+  "verified": 10,
+  "sources": {
+   "v115": "https://en.wikipedia.org/wiki/The_HP_Way",
+   "v116": "https://openlibrary.org/books/OL1012673M/Bloomberg_by_Bloomberg",
+   "v117": "https://www.goodreads.com/en/book/show/39863447-loonshots",
+   "v118": "https://en.wikipedia.org/wiki/The_Mythical_Man-Month",
+   "a104": "https://afe.easia.columbia.edu/main_pop/ps//ps_china-xunzi-human-nature.htm",
+   "a105": "https://faculty.georgetown.edu/jod/texts/gibbon.fall.html",
+   "a106": "https://iep.utm.edu/mozi/",
+   "m50": "https://en.wikipedia.org/wiki/Who_Moved_My_Cheese%3F",
+   "m51": "https://archive.org/details/pitchanythinginn0000klaf",
+   "m52": "https://www.duarte.com/resources/books/resonate/"
+  },
+  "note": "4 Valley, 3 Ancients, 3 Masters; trio on comfort/decline (Gibbon/Bahcall/Johnson) + 3 cross-wing duos; 10/10 verified"
  }
 ]

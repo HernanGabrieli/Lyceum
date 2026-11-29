@@ -1052,5 +1052,58 @@
    "es": "Paine movió a una nación dando a los lectores comunes un modo más llano y nítido de ver su situación; Dixon y Adamson descubren que los mejores vendedores ganan no sirviendo a las necesidades declaradas sino enseñando al cliente un nuevo modo de ver el problema. La persuasión como replanteo, no como halago.",
    "la": "Persuadere est aliter videre docere, non blandiri."
   }
+ },
+ {
+  "ids": [
+   "v115",
+   "a45"
+  ],
+  "th": "leadership",
+  "br": {
+   "en": "Cato said the master's eye is the best fertiliser; Packard called it management by wandering around. Two millennia apart, both distrust leading from a distance. The owner who walks the field and the manager who walks the floor learn the same thing: attention is the cheapest input, and presence catches the problem a report would hide.",
+   "it": "Catone diceva che l'occhio del padrone è il miglior concime; Packard la chiamava direzione girovagando. A due millenni di distanza, entrambi diffidano del comando da lontano. Il proprietario che percorre il campo e il manager che percorre il reparto imparano la stessa cosa: l'attenzione è l'input più economico, e la presenza coglie il problema che un rapporto nasconderebbe.",
+   "es": "Catón decía que el ojo del amo es el mejor abono; Packard lo llamaba dirección paseando. A dos milenios de distancia, ambos desconfían de mandar desde lejos. El dueño que recorre el campo y el jefe que recorre la planta aprenden lo mismo: la atención es el insumo más barato, y la presencia capta el problema que un informe ocultaría.",
+   "la": "Oculus domini in agro et in officina."
+  }
+ },
+ {
+  "ids": [
+   "a105",
+   "v117",
+   "m50"
+  ],
+  "th": "risk",
+  "br": {
+   "en": "Comfort is the quiet enemy of all three. Gibbon watches an empire rot under its own greatness; Bahcall watches a company crush the fragile ideas that could renew it; Johnson watches a person cling to vanished cheese. Across empire, firm and self, survival belongs to whoever adapts before they are forced to.",
+   "it": "La comodità è il nemico silenzioso di tutti e tre. Gibbon osserva un impero marcire sotto la propria grandezza; Bahcall osserva un'azienda schiacciare le idee fragili che potrebbero rinnovarla; Johnson osserva una persona aggrapparsi al formaggio svanito. Tra impero, impresa e sé, la sopravvivenza spetta a chi si adatta prima di esservi costretto.",
+   "es": "La comodidad es el enemigo silencioso de los tres. Gibbon ve un imperio pudrirse bajo su propia grandeza; Bahcall ve una empresa aplastar las ideas frágiles que podrían renovarla; Johnson ve a una persona aferrarse al queso que ya no está. Entre imperio, empresa y uno mismo, la supervivencia es de quien se adapta antes de verse obligado.",
+   "la": "Otium omnium hostis est."
+  }
+ },
+ {
+  "ids": [
+   "m51",
+   "a07"
+  ],
+  "th": "strategy",
+  "br": {
+   "en": "Sun Tzu wins before the battle; Klaff wins before the pitch. For the general, terrain, timing and alliances settle the fight in advance; for the dealmaker, the frame—whose terms, whose standards—settles the meeting before a word of the offer. Both move the decisive contest earlier, onto ground they have already prepared.",
+   "it": "Sun Tzu vince prima della battaglia; Klaff vince prima della proposta. Per il generale terreno, tempi e alleanze decidono lo scontro in anticipo; per chi tratta, la cornice—i cui termini, i cui criteri—decide l'incontro prima di una sola parola sull'offerta. Entrambi spostano la contesa decisiva più indietro, su un terreno che hanno già preparato.",
+   "es": "Sun Tzu vence antes de la batalla; Klaff vence antes de la propuesta. Para el general, el terreno, los tiempos y las alianzas resuelven el combate de antemano; para quien negocia, el marco—los términos de quién, el criterio de quién—resuelve la reunión antes de una palabra sobre la oferta. Ambos adelantan la contienda decisiva a un terreno que ya han preparado.",
+   "la": "Vince antequam congrediaris."
+  }
+ },
+ {
+  "ids": [
+   "m52",
+   "a98"
+  ],
+  "th": "persuasion",
+  "br": {
+   "en": "Two teachers of the podium, two thousand years apart. Cicero's orator must teach, delight and move; Duarte's presenter opens a gap between what is and what could be and guides the audience across it. Both know that proof alone changes no one: persuasion is an emotional journey the speaker designs, not merely a case they state.",
+   "it": "Due maestri del podio, a duemila anni di distanza. L'oratore di Cicerone deve istruire, dilettare e commuovere; chi presenta secondo Duarte apre un divario tra ciò che è e ciò che potrebbe essere e vi conduce attraverso il pubblico. Entrambi sanno che la sola prova non cambia nessuno: la persuasione è un viaggio emotivo che chi parla progetta, non solo una tesi che espone.",
+   "es": "Dos maestros del estrado, a dos mil años de distancia. El orador de Cicerón debe enseñar, deleitar y conmover; quien presenta según Duarte abre una brecha entre lo que es y lo que podría ser y lleva al público a cruzarla. Ambos saben que la sola prueba no cambia a nadie: la persuasión es un viaje emocional que el que habla diseña, no solo una tesis que expone.",
+   "la": "Non satis est docere; movendum est."
+  }
  }
 ]

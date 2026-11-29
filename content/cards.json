@@ -9014,5 +9014,351 @@
   },
   "added": "2026-11-28T17:00:00Z",
   "batch": "2026-11-28-01"
+ },
+ {
+  "id": "v115",
+  "added": "2026-11-29T17:00:00Z",
+  "batch": "2026-11-29-01",
+  "t": "packard",
+  "era": "1995",
+  "src": "The HP Way, 1995",
+  "h": "Manage by wandering where the work is done.",
+  "b": "At Hewlett-Packard, David Packard made managers leave their desks for casual, unplanned visits to the floor. He called it management by wandering around. The aim is not surveillance but presence: leaders who listen where the work happens hear trouble early, and employees who feel heard raise concerns instead of hiding them until they are expensive.",
+  "d": "This week, visit one team in person with no agenda and no slides. Ask what is in their way, then listen longer than you speak.",
+  "tg": [
+   "leadership"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/The_HP_Way",
+  "note": "",
+  "tr": {
+   "it": [
+    "Dirigi girando dove si fa il lavoro.",
+    "Alla Hewlett-Packard, David Packard faceva uscire i manager dalla scrivania per visite informali e non programmate in reparto. La chiamava direzione girovagando. Lo scopo non è il controllo ma la presenza: i capi che ascoltano dove si lavora colgono i problemi presto, e chi si sente ascoltato solleva le obiezioni invece di nasconderle finché non diventano costose.",
+    "Questa settimana visita di persona un team senza ordine del giorno e senza diapositive. Chiedi che cosa li ostacola, poi ascolta più di quanto parli.",
+    "The HP Way, 1995"
+   ],
+   "es": [
+    "Dirige paseando por donde se hace el trabajo.",
+    "En Hewlett-Packard, David Packard hacía que los directivos dejaran su escritorio para visitas informales y no planeadas a la planta. Lo llamaba dirección paseando. El fin no es la vigilancia sino la presencia: los jefes que escuchan donde se trabaja detectan los problemas pronto, y quien se siente escuchado plantea sus reparos en vez de ocultarlos hasta que salen caros.",
+    "Esta semana visita en persona a un equipo sin agenda y sin diapositivas. Pregunta qué les estorba y luego escucha más de lo que hablas.",
+    "The HP Way, 1995"
+   ],
+   "la": [
+    "Praesens esto ubi labor fit."
+   ]
+  }
+ },
+ {
+  "id": "v116",
+  "added": "2026-11-29T17:00:00Z",
+  "batch": "2026-11-29-01",
+  "t": "bloomberg",
+  "era": "1997",
+  "src": "Bloomberg by Bloomberg, 1997",
+  "h": "Tear out the walls and the titles.",
+  "b": "Michael Bloomberg built his firm with no private offices and no fixed titles: everyone, himself included, sat at an open desk on an open floor. Information moved as fast as a market, status could not hide behind a door, and problems surfaced in plain view. The architecture of the room was a deliberate instrument of management.",
+  "d": "Pick one barrier that keeps your team from seeing each other's work—a wall, a status layer, a private channel—and remove it this quarter.",
+  "tg": [
+   "building",
+   "leadership"
+  ],
+  "v": true,
+  "source_url": "https://openlibrary.org/books/OL1012673M/Bloomberg_by_Bloomberg",
+  "note": "",
+  "tr": {
+   "it": [
+    "Abbatti i muri e i titoli.",
+    "Michael Bloomberg costruì la sua azienda senza uffici privati e senza titoli fissi: tutti, lui compreso, sedevano a una scrivania aperta su un piano aperto. L'informazione correva veloce come un mercato, lo status non poteva nascondersi dietro una porta e i problemi emergevano a vista. L'architettura della stanza era un deliberato strumento di gestione.",
+    "Scegli una barriera che impedisce al tuo team di vedere il lavoro degli altri—un muro, uno strato di status, un canale privato—e rimuovila in questo trimestre.",
+    "Bloomberg by Bloomberg, 1997"
+   ],
+   "es": [
+    "Derriba los muros y los títulos.",
+    "Michael Bloomberg construyó su empresa sin despachos privados y sin títulos fijos: todos, él incluido, se sentaban en un escritorio abierto en una planta abierta. La información corría tan rápido como un mercado, el estatus no podía esconderse tras una puerta y los problemas salían a la vista. La arquitectura de la sala era un instrumento deliberado de gestión.",
+    "Elige una barrera que impida a tu equipo ver el trabajo de los demás—un muro, una capa de estatus, un canal privado—y quítala este trimestre.",
+    "Bloomberg by Bloomberg, 1997"
+   ],
+   "la": [
+    "Parietes et titulos tolle."
+   ]
+  }
+ },
+ {
+  "id": "v117",
+  "added": "2026-11-29T17:00:00Z",
+  "batch": "2026-11-29-01",
+  "t": "bahcall",
+  "era": "2019",
+  "src": "Loonshots, 2019",
+  "h": "Shelter the fragile idea in its own house.",
+  "b": "Safi Bahcall argues that breakthrough projects—loonshots—die not from bad culture but from bad structure. A healthy franchise, built to execute and hit its numbers, will crush a fragile early bet every time. The fix is structural: separate the inventors from the operators, give each its own home and incentives, and let a careful hand move ideas between them.",
+  "d": "Name your most fragile new bet. Move it out from under the team that must hit this quarter's numbers, and give it its own sponsor.",
+  "tg": [
+   "risk",
+   "building"
+  ],
+  "v": true,
+  "source_url": "https://www.goodreads.com/en/book/show/39863447-loonshots",
+  "note": "",
+  "tr": {
+   "it": [
+    "Proteggi l'idea fragile in una casa sua.",
+    "Safi Bahcall sostiene che i progetti rivoluzionari—i loonshot—muoiono non per una cattiva cultura ma per una cattiva struttura. Una divisione sana, costruita per eseguire e centrare i numeri, schiaccerà ogni volta una scommessa fragile e appena nata. La soluzione è strutturale: separare gli inventori dagli operatori, dare a ciascuno casa e incentivi propri, e lasciare che una mano attenta sposti le idee tra loro.",
+    "Individua la tua scommessa nuova più fragile. Toglila al team che deve centrare i numeri del trimestre e dalle uno sponsor dedicato.",
+    "Loonshots, 2019"
+   ],
+   "es": [
+    "Protege la idea frágil en su propia casa.",
+    "Safi Bahcall sostiene que los proyectos rompedores—los loonshots—mueren no por una mala cultura sino por una mala estructura. Una división sana, hecha para ejecutar y cumplir sus números, aplastará cada vez una apuesta frágil y recién nacida. La solución es estructural: separar a los inventores de los operadores, dar a cada uno casa e incentivos propios, y dejar que una mano cuidadosa mueva las ideas entre ambos.",
+    "Identifica tu apuesta nueva más frágil. Sácala del equipo que debe cumplir los números del trimestre y dale un patrocinador propio.",
+    "Loonshots, 2019"
+   ],
+   "la": [
+    "Tenerum inceptum sua in domo serva."
+   ]
+  }
+ },
+ {
+  "id": "v118",
+  "added": "2026-11-29T17:00:00Z",
+  "batch": "2026-11-29-01",
+  "t": "brooks",
+  "era": "1975",
+  "src": "The Mythical Man-Month, 1975",
+  "h": "Adding people to a late project makes it later.",
+  "b": "Fred Brooks observed that software does not divide like bricklaying. Add engineers to a project already behind, and the newcomers must be trained, the work re-partitioned, and every pair must now coordinate—so the team slows before it speeds up. Effort and progress are not the same thing; past a point, more hands cost more than they add.",
+  "d": "When a project slips, resist adding bodies. First cut the scope or move the date; add people only at the very start, never into the fire.",
+  "tg": [
+   "focus",
+   "building"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/The_Mythical_Man-Month",
+  "note": "",
+  "tr": {
+   "it": [
+    "Aggiungere persone a un progetto in ritardo lo ritarda ancora.",
+    "Fred Brooks osservò che il software non si divide come la muratura. Aggiungi ingegneri a un progetto già indietro, e i nuovi vanno formati, il lavoro va ripartito e ogni coppia deve ora coordinarsi—così la squadra rallenta prima di accelerare. Sforzo e progresso non sono la stessa cosa; oltre un certo punto, più mani costano più di quanto aggiungano.",
+    "Quando un progetto slitta, resisti alla tentazione di aggiungere persone. Prima taglia il perimetro o sposta la data; aggiungi gente solo all'inizio, mai dentro l'incendio.",
+    "The Mythical Man-Month, 1975"
+   ],
+   "es": [
+    "Sumar personas a un proyecto atrasado lo atrasa más.",
+    "Fred Brooks observó que el software no se divide como la albañilería. Suma ingenieros a un proyecto ya rezagado, y hay que formar a los nuevos, repartir de nuevo el trabajo y cada par debe ahora coordinarse—así el equipo se frena antes de acelerar. Esfuerzo y avance no son lo mismo; pasado cierto punto, más manos cuestan más de lo que aportan.",
+    "Cuando un proyecto se retrasa, resiste la tentación de sumar gente. Primero recorta el alcance o mueve la fecha; añade personas solo al principio, nunca dentro del incendio.",
+    "The Mythical Man-Month, 1975"
+   ],
+   "la": [
+    "Plures manus opus serum tardant."
+   ]
+  }
+ },
+ {
+  "id": "a104",
+  "added": "2026-11-29T17:00:00Z",
+  "batch": "2026-11-29-01",
+  "t": "xunzi",
+  "era": "c. 250 BC",
+  "src": "Xunzi, c. 3rd century BC",
+  "h": "We are born crooked; learning makes us straight.",
+  "b": "Against Mencius, Xunzi held that human nature left alone runs to appetite and strife. He likened it to warped wood that must be steamed and bent against a frame before it is true. Goodness, therefore, is not inborn but made—an achievement of study, ritual and steady effort. Anyone can become excellent, he insisted, but only by deliberate work.",
+  "d": "Treat a flaw in your character as warped wood, not fixed fate. Choose one daily practice that bends it straight, and hold to it for a month.",
+  "tg": [
+   "character"
+  ],
+  "v": true,
+  "source_url": "https://afe.easia.columbia.edu/main_pop/ps//ps_china-xunzi-human-nature.htm",
+  "note": "",
+  "tr": {
+   "it": [
+    "Nasciamo storti; lo studio ci raddrizza.",
+    "Contro Mencio, Xunzi riteneva che la natura umana, lasciata a sé, scivoli verso l'appetito e il conflitto. La paragonava a un legno curvo che va cotto al vapore e piegato contro una sagoma prima di essere diritto. La bontà, perciò, non è innata ma costruita—una conquista di studio, rito e sforzo costante. Chiunque può diventare eccellente, insisteva, ma solo con un lavoro deliberato.",
+    "Tratta un difetto del tuo carattere come legno storto, non come destino fisso. Scegli una pratica quotidiana che lo raddrizzi e mantienila per un mese.",
+    "Xunzi, III secolo a.C."
+   ],
+   "es": [
+    "Nacemos torcidos; el estudio nos endereza.",
+    "Frente a Mencio, Xunzi sostenía que la naturaleza humana, abandonada a sí misma, se inclina al apetito y la pugna. La comparaba con una madera combada que hay que cocer al vapor y doblar contra una plantilla antes de que quede recta. La bondad, por tanto, no es innata sino hecha—un logro de estudio, rito y esfuerzo constante. Cualquiera puede llegar a ser excelente, insistía, pero solo con trabajo deliberado.",
+    "Trata un defecto de tu carácter como madera torcida, no como destino fijo. Elige una práctica diaria que lo enderece y mantenla durante un mes.",
+    "Xunzi, siglo III a.C."
+   ],
+   "la": [
+    "Natura curva; disciplina rectum facit."
+   ]
+  }
+ },
+ {
+  "id": "a105",
+  "added": "2026-11-29T17:00:00Z",
+  "batch": "2026-11-29-01",
+  "t": "gibbon",
+  "era": "1776",
+  "src": "The Decline and Fall of the Roman Empire, 1776",
+  "h": "Greatness overreaches, and the overreach is the ruin.",
+  "b": "Edward Gibbon judged Rome's collapse the natural effect of immoderate greatness. Conquest multiplied the costs of defence; prosperity dulled civic virtue; and citizens handed their swords to hired barbarians who later turned them inward. The empire fell less to outside enemies than to its own vast weight, once the artificial supports of its earlier vigour were gone.",
+  "d": "Audit where your success has made you soft: a duty you outsourced, a discipline you dropped. Rebuild it now, before sheer scale forces the question.",
+  "tg": [
+   "power",
+   "risk"
+  ],
+  "v": true,
+  "source_url": "https://faculty.georgetown.edu/jod/texts/gibbon.fall.html",
+  "note": "",
+  "tr": {
+   "it": [
+    "La grandezza eccede, e l'eccesso è la rovina.",
+    "Edward Gibbon giudicò il crollo di Roma l'effetto naturale di una grandezza smisurata. La conquista moltiplicò i costi della difesa; la prosperità ottuse la virtù civica; e i cittadini affidarono le loro spade a barbari mercenari che poi le rivolsero all'interno. L'impero cadde meno per i nemici esterni che per il proprio peso enorme, una volta venuti meno i sostegni artificiali del suo antico vigore.",
+    "Esamina dove il successo ti ha reso molle: un compito che hai esternalizzato, una disciplina che hai lasciato. Ricostruiscila ora, prima che la sola dimensione imponga la domanda.",
+    "The Decline and Fall of the Roman Empire, 1776"
+   ],
+   "es": [
+    "La grandeza se excede, y el exceso es la ruina.",
+    "Edward Gibbon juzgó el derrumbe de Roma el efecto natural de una grandeza desmedida. La conquista multiplicó los costes de la defensa; la prosperidad embotó la virtud cívica; y los ciudadanos entregaron sus espadas a bárbaros mercenarios que luego las volvieron hacia dentro. El imperio cayó menos por los enemigos externos que por su propio peso enorme, una vez perdidos los soportes artificiales de su antiguo vigor.",
+    "Examina dónde el éxito te ha ablandado: un deber que externalizaste, una disciplina que dejaste. Reconstrúyela ahora, antes de que el mero tamaño imponga la pregunta.",
+    "The Decline and Fall of the Roman Empire, 1776"
+   ],
+   "la": [
+    "Nimia magnitudo pondere suo ruit."
+   ]
+  }
+ },
+ {
+  "id": "a106",
+  "added": "2026-11-29T17:00:00Z",
+  "batch": "2026-11-29-01",
+  "t": "mozi",
+  "era": "c. 430 BC",
+  "src": "Mozi (Exalting the Worthy), c. 5th century BC",
+  "h": "Raise the able, whatever their birth.",
+  "b": "Mozi attacked rule by bloodline. A state thrives, he argued, only when office, rank and reward follow ability and virtue rather than family or favour. Promote the capable even from among farmers and artisans, and demote the useless noble; then no one is permanently high or low, and talent flows to where it is needed. Merit, not birth, is the engine of good government.",
+  "d": "Review one recent promotion or key hire. Was it decided by demonstrated ability, or by proximity and tenure? Fix the next decision accordingly.",
+  "tg": [
+   "leadership",
+   "power"
+  ],
+  "v": true,
+  "source_url": "https://iep.utm.edu/mozi/",
+  "note": "",
+  "tr": {
+   "it": [
+    "Innalza il capace, qualunque sia la sua nascita.",
+    "Mozi attaccò il governo per stirpe. Uno Stato prospera, sosteneva, solo quando cariche, rango e ricompensa seguono l'abilità e la virtù, non la famiglia o il favore. Promuovi i capaci persino tra contadini e artigiani, e retrocedi il nobile inutile; allora nessuno è per sempre in alto o in basso, e il talento scorre dove serve. Il merito, non la nascita, è il motore del buon governo.",
+    "Riesamina una promozione recente o un'assunzione chiave. È stata decisa dall'abilità dimostrata o dalla vicinanza e dall'anzianità? Correggi di conseguenza la prossima decisione.",
+    "Mozi (Esaltare i meritevoli), V secolo a.C."
+   ],
+   "es": [
+    "Eleva al capaz, sea cual sea su cuna.",
+    "Mozi atacó el gobierno por linaje. Un Estado prospera, sostenía, solo cuando el cargo, el rango y la recompensa siguen a la capacidad y la virtud, no a la familia ni al favor. Asciende a los capaces incluso entre campesinos y artesanos, y degrada al noble inútil; entonces nadie está siempre arriba ni abajo, y el talento fluye adonde hace falta. El mérito, no la cuna, es el motor del buen gobierno.",
+    "Revisa un ascenso reciente o una contratación clave. ¿Se decidió por la capacidad demostrada o por la cercanía y la antigüedad? Corrige en consecuencia la próxima decisión.",
+    "Mozi (Ensalzar a los dignos), siglo V a.C."
+   ],
+   "la": [
+    "Virtutem tolle, non genus."
+   ]
+  }
+ },
+ {
+  "id": "m50",
+  "added": "2026-11-29T17:00:00Z",
+  "batch": "2026-11-29-01",
+  "t": "sjohnson",
+  "era": "1998",
+  "src": "Who Moved My Cheese?, 1998",
+  "h": "When the cheese moves, move with it.",
+  "b": "Spencer Johnson's parable follows characters who lose the cheese they relied on. Those who grieve and wait grow hungrier; those who accept the change early and go looking find more. The lesson is behavioural, not clever: conditions shift whether or not you consent, and the sooner you let go of what is gone, the sooner you find what is next.",
+  "d": "Name one 'old cheese' you keep defending—a routine, a role, a product past its peak. Decide today what you will go out and find instead.",
+  "tg": [
+   "character",
+   "focus"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/Who_Moved_My_Cheese%3F",
+  "note": "",
+  "tr": {
+   "it": [
+    "Quando il formaggio si sposta, spostati anche tu.",
+    "La parabola di Spencer Johnson segue personaggi che perdono il formaggio su cui contavano. Chi si dispera e aspetta ha sempre più fame; chi accetta presto il cambiamento e si mette a cercare ne trova di più. La lezione è di comportamento, non di astuzia: le condizioni cambiano col tuo consenso o senza, e prima lasci andare ciò che non c'è più, prima trovi ciò che viene dopo.",
+    "Individua un 'vecchio formaggio' che continui a difendere—una routine, un ruolo, un prodotto oltre il suo apice. Decidi oggi che cosa andrai a cercare al suo posto.",
+    "Who Moved My Cheese?, 1998"
+   ],
+   "es": [
+    "Cuando el queso se mueve, muévete con él.",
+    "La parábola de Spencer Johnson sigue a personajes que pierden el queso del que dependían. Quienes se lamentan y esperan tienen cada vez más hambre; quienes aceptan pronto el cambio y salen a buscar encuentran más. La lección es de conducta, no de ingenio: las condiciones cambian con tu consentimiento o sin él, y cuanto antes sueltas lo que ya no está, antes hallas lo que viene.",
+    "Identifica un 'queso viejo' que sigues defendiendo—una rutina, un papel, un producto pasado de su cima. Decide hoy qué saldrás a buscar en su lugar.",
+    "Who Moved My Cheese?, 1998"
+   ],
+   "la": [
+    "Mutatis rebus, muta et tu."
+   ]
+  }
+ },
+ {
+  "id": "m51",
+  "added": "2026-11-29T17:00:00Z",
+  "batch": "2026-11-29-01",
+  "t": "klaff",
+  "era": "2011",
+  "src": "Pitch Anything, 2011",
+  "h": "Win the frame before you make the pitch.",
+  "b": "Oren Klaff teaches that every meeting is a contest of frames—the mental setting that decides whose terms govern. If you react to the other side's questions and tests, they own the frame and you are managed by it. Set your own instead: control the agenda, the pace and the standard of judgement, and the offer lands inside a story you wrote, not theirs.",
+  "d": "Before your next pitch, decide the one frame you will hold—the problem, the timeline, or the standard—and open with it, instead of answering on the buyer's terms.",
+  "tg": [
+   "persuasion"
+  ],
+  "v": true,
+  "source_url": "https://archive.org/details/pitchanythinginn0000klaf",
+  "note": "",
+  "tr": {
+   "it": [
+    "Vinci la cornice prima di fare la proposta.",
+    "Oren Klaff insegna che ogni incontro è una contesa di cornici—la scena mentale che decide i cui termini comandano. Se reagisci alle domande e ai test dell'altra parte, la cornice è loro e tu ne sei governato. Imponi invece la tua: controlla l'ordine del giorno, il ritmo e il metro di giudizio, e l'offerta cade dentro una storia scritta da te, non da loro.",
+    "Prima della prossima proposta, scegli l'unica cornice che terrai—il problema, i tempi o il criterio—e aprici, invece di rispondere alle condizioni del compratore.",
+    "Pitch Anything, 2011"
+   ],
+   "es": [
+    "Gana el marco antes de hacer la propuesta.",
+    "Oren Klaff enseña que toda reunión es una contienda de marcos—el escenario mental que decide los términos de quién mandan. Si reaccionas a las preguntas y pruebas de la otra parte, el marco es suyo y tú estás gobernado por él. Impón el tuyo: controla la agenda, el ritmo y el criterio de juicio, y la oferta cae dentro de una historia escrita por ti, no por ellos.",
+    "Antes de tu próxima propuesta, decide el único marco que sostendrás—el problema, el plazo o el criterio—y ábrela con él, en vez de responder según los términos del comprador.",
+    "Pitch Anything, 2011"
+   ],
+   "la": [
+    "Impone formam, deinde suade."
+   ]
+  }
+ },
+ {
+  "id": "m52",
+  "added": "2026-11-29T17:00:00Z",
+  "batch": "2026-11-29-01",
+  "t": "duarte",
+  "era": "2010",
+  "src": "Resonate, 2010",
+  "h": "Open the gap between what is and what could be.",
+  "b": "Nancy Duarte builds a talk like a story. Begin with the audience's present reality—what is—then reveal a better future—what could be—and let the contrast create a tension the listener wants resolved. The audience, not the speaker, is the hero; you are the guide. Move them across that gap again and again, and the talk becomes a journey instead of a report.",
+  "d": "Reshape your next talk around one gap: describe the status quo plainly, then the better future vividly, and make the audience want to cross from one to the other.",
+  "tg": [
+   "persuasion"
+  ],
+  "v": true,
+  "source_url": "https://www.duarte.com/resources/books/resonate/",
+  "note": "",
+  "tr": {
+   "it": [
+    "Apri il divario tra ciò che è e ciò che potrebbe essere.",
+    "Nancy Duarte costruisce un discorso come una storia. Parti dalla realtà presente del pubblico—ciò che è—poi svela un futuro migliore—ciò che potrebbe essere—e lascia che il contrasto crei una tensione che l'ascoltatore vuole sciogliere. L'eroe è il pubblico, non chi parla; tu sei la guida. Fallo attraversare quel divario più e più volte, e il discorso diventa un viaggio invece di un rapporto.",
+    "Ridisegna il prossimo discorso attorno a un solo divario: descrivi con chiarezza lo stato attuale, poi con vivezza il futuro migliore, e fa' desiderare al pubblico di passare dall'uno all'altro.",
+    "Resonate, 2010"
+   ],
+   "es": [
+    "Abre la brecha entre lo que es y lo que podría ser.",
+    "Nancy Duarte construye una charla como una historia. Empieza por la realidad presente del público—lo que es—luego revela un futuro mejor—lo que podría ser—y deja que el contraste cree una tensión que el oyente quiere resolver. El héroe es el público, no quien habla; tú eres el guía. Hazlo cruzar esa brecha una y otra vez, y la charla se vuelve un viaje en vez de un informe.",
+    "Rediseña tu próxima charla en torno a una sola brecha: describe con claridad el estado actual, luego con viveza el futuro mejor, y haz que el público quiera cruzar de uno a otro.",
+    "Resonate, 2010"
+   ],
+   "la": [
+    "Ostende quod est et quod esse possit."
+   ]
+  }
  }
 ]

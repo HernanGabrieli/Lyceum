@@ -3246,5 +3246,143 @@
    "es": "Cirujano plástico y teórico de la autoimagen",
    "la": "Chirurgus plasticus et imaginis sui theoricus"
   }
+ },
+ "packard": {
+  "n": "David Packard",
+  "i": "DP",
+  "r": "Co-founder, Hewlett-Packard",
+  "w": "v",
+  "y": "1912–1996",
+  "names": {},
+  "roles": {
+   "it": "Cofondatore, Hewlett-Packard",
+   "es": "Cofundador, Hewlett-Packard",
+   "la": "Conditor Hewlett-Packard"
+  }
+ },
+ "bloomberg": {
+  "n": "Michael Bloomberg",
+  "i": "MB",
+  "r": "Founder, Bloomberg LP",
+  "w": "v",
+  "y": "b. 1942",
+  "names": {},
+  "roles": {
+   "it": "Fondatore, Bloomberg LP",
+   "es": "Fundador, Bloomberg LP",
+   "la": "Conditor Bloomberg LP"
+  }
+ },
+ "bahcall": {
+  "n": "Safi Bahcall",
+  "i": "SB",
+  "r": "Physicist and biotech entrepreneur",
+  "w": "v",
+  "y": "b. 1968",
+  "names": {},
+  "roles": {
+   "it": "Fisico e imprenditore biotech",
+   "es": "Físico y emprendedor biotecnológico",
+   "la": "Physicus et negotiator"
+  }
+ },
+ "brooks": {
+  "n": "Fred Brooks",
+  "i": "FB",
+  "r": "Computer scientist, IBM and UNC",
+  "w": "v",
+  "y": "1931–2022",
+  "names": {},
+  "roles": {
+   "it": "Informatico, IBM e UNC",
+   "es": "Informático, IBM y UNC",
+   "la": "Computatrorum doctor"
+  }
+ },
+ "xunzi": {
+  "n": "Xunzi",
+  "i": "XU",
+  "r": "Confucian philosopher, Warring States China",
+  "w": "a",
+  "y": "c. 310–235 BC",
+  "names": {
+   "it": "Xunzi",
+   "es": "Xunzi",
+   "la": "Xunzi"
+  },
+  "roles": {
+   "it": "Filosofo confuciano, Cina dei Regni Combattenti",
+   "es": "Filósofo confuciano, China de los Reinos Combatientes",
+   "la": "Philosophus Confucianus, Sina"
+  }
+ },
+ "gibbon": {
+  "n": "Edward Gibbon",
+  "i": "EG",
+  "r": "Historian, England",
+  "w": "a",
+  "y": "1737–1794",
+  "names": {},
+  "roles": {
+   "it": "Storico, Inghilterra",
+   "es": "Historiador, Inglaterra",
+   "la": "Historicus, Anglia"
+  }
+ },
+ "mozi": {
+  "n": "Mozi",
+  "i": "MZ",
+  "r": "Philosopher and founder of Mohism, China",
+  "w": "a",
+  "y": "c. 470–391 BC",
+  "names": {
+   "it": "Mozi",
+   "es": "Mozi",
+   "la": "Mozi"
+  },
+  "roles": {
+   "it": "Filosofo e fondatore del moismo, Cina",
+   "es": "Filósofo y fundador del moísmo, China",
+   "la": "Philosophus et conditor Mohismi, Sina"
+  }
+ },
+ "sjohnson": {
+  "n": "Spencer Johnson",
+  "i": "SJ",
+  "r": "Physician and author on change",
+  "w": "m",
+  "y": "1938–2017",
+  "names": {},
+  "roles": {
+   "it": "Medico e autore sul cambiamento",
+   "es": "Médico y autor sobre el cambio",
+   "la": "Medicus et scriptor de mutatione"
+  }
+ },
+ "klaff": {
+  "n": "Oren Klaff",
+  "i": "OK",
+  "r": "Investment banker and author on pitching",
+  "w": "m",
+  "y": "contemporary",
+  "names": {},
+  "roles": {
+   "it": "Banchiere d'affari e autore sulla presentazione",
+   "es": "Banquero de inversión y autor sobre la presentación",
+   "la": "Argentarius et scriptor de suadendo"
+  }
+ },
+ "duarte": {
+  "n": "Nancy Duarte",
+  "i": "ND",
+  "r": "Communication expert and author",
+  "w": "m",
+  "y": "b. 1957",
+  "names": {},
+  "roles": {
+   "it": "Esperta di comunicazione e autrice",
+   "es": "Experta en comunicación y autora",
+   "la": "Communicationis perita et scriptrix"
+  }
  }
 }
