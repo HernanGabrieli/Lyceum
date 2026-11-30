@@ -1105,5 +1105,58 @@
    "es": "Dos maestros del estrado, a dos mil años de distancia. El orador de Cicerón debe enseñar, deleitar y conmover; quien presenta según Duarte abre una brecha entre lo que es y lo que podría ser y lleva al público a cruzarla. Ambos saben que la sola prueba no cambia a nadie: la persuasión es un viaje emocional que el que habla diseña, no solo una tesis que expone.",
    "la": "Non satis est docere; movendum est."
   }
+ },
+ {
+  "ids": [
+   "v122",
+   "a86"
+  ],
+  "th": "focus",
+  "br": {
+   "en": "Collins measures greatness as a fixed march hit every day; Zeng Guofan built great work from daily diligence. Both trust the steady cadence over the occasional heroic sprint.",
+   "it": "Collins misura la grandezza come una marcia fissa compiuta ogni giorno; Zeng Guofan costruiva grandi opere con la diligenza quotidiana. Entrambi si affidano alla cadenza costante più che allo sprint eroico occasionale.",
+   "es": "Collins mide la grandeza como una marcha fija cumplida cada día; Zeng Guofan construía grandes obras con la diligencia diaria. Ambos confían en el ritmo constante más que en el esfuerzo heroico ocasional.",
+   "la": "Cotidiana diligentia magna perficit, non impetus subitus."
+  }
+ },
+ {
+  "ids": [
+   "a107",
+   "m53",
+   "v110"
+  ],
+  "th": "persuasion",
+  "br": {
+   "en": "Three wings, one art of moving people: Aristotle grounds it in character, emotion and reason; Jones sharpens the exact words; Bezos demands an argument that survives on the page.",
+   "it": "Tre ali, un'unica arte di muovere le persone: Aristotele la fonda su carattere, emozione e ragione; Jones affina le parole esatte; Bezos pretende un argomento che regga sulla pagina.",
+   "es": "Tres alas, un mismo arte de mover a las personas: Aristóteles lo asienta en carácter, emoción y razón; Jones afina las palabras exactas; Bezos exige un argumento que resista en el papel.",
+   "la": "Movere homines: mores, affectus, ratio et recta verba."
+  }
+ },
+ {
+  "ids": [
+   "a109",
+   "v68"
+  ],
+  "th": "power",
+  "br": {
+   "en": "Milton would not license the press; Edmondson would not silence the room. Both hold that truth and good decisions need the freedom to be challenged out loud.",
+   "it": "Milton non voleva autorizzare la stampa; Edmondson non vuole zittire la stanza. Entrambi sostengono che la verità e le buone decisioni hanno bisogno della libertà di essere messe in discussione ad alta voce.",
+   "es": "Milton no licenciaría la imprenta; Edmondson no silenciaría la sala. Ambos sostienen que la verdad y las buenas decisiones necesitan la libertad de ser cuestionadas en voz alta.",
+   "la": "Veritas libero congressu, non silentio, confirmatur."
+  }
+ },
+ {
+  "ids": [
+   "m55",
+   "v121"
+  ],
+  "th": "leadership",
+  "br": {
+   "en": "Re says lead yourself before you lead others; Drucker says manage your own strengths before you manage a career. Authority over oneself sets the ceiling on authority over anyone else.",
+   "it": "Re dice: guida te stesso prima di guidare gli altri; Drucker dice: gestisci i tuoi punti di forza prima di gestire una carriera. L'autorità su se stessi fissa il limite dell'autorità su chiunque altro.",
+   "es": "Re dice: lidérate antes de liderar a otros; Drucker dice: gestiona tus fortalezas antes de gestionar una carrera. La autoridad sobre uno mismo fija el techo de la autoridad sobre los demás.",
+   "la": "Qui se regit, aptus est regere alios."
+  }
  }
 ]

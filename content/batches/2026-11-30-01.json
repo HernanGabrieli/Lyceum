@@ -1,0 +1,362 @@
+[
+ {
+  "id": "v119",
+  "t": "buchheit",
+  "era": "2010",
+  "src": "If Your Product Is Great, It Doesn't Need to Be Good (blog), 2010",
+  "h": "Win by being great at a few things, not good at all.",
+  "b": "Most products try to be competent across every feature and end up unremarkable. Buchheit, who built Gmail, argued the opposite: pick a handful of attributes, make them extraordinary, and let the rest stay merely adequate. Gmail launched fast, with vast storage and search, while ignoring much else. Users forgive many gaps for one thing done superbly.",
+  "d": "List your product's attributes. Choose the two or three that matter most, pour your effort into making them exceptional, and stop polishing the rest.",
+  "tg": ["focus", "building"],
+  "v": true,
+  "source_url": "http://paulbuchheit.blogspot.com/2010/02/if-your-product-is-great-it-doesnt-need.html",
+  "note": "Blog post dated 9 Feb 2010 on paulbuchheit.blogspot.com; thesis confirmed: pick three attributes, get those very right, forget the rest.",
+  "thinker": {
+   "n": "Paul Buchheit", "i": "PB", "r": "Creator of Gmail; early Google engineer and investor", "w": "v", "y": "b. 1977",
+   "roles": {"it": "Creatore di Gmail; ingegnere e investitore", "es": "Creador de Gmail; ingeniero e inversor"}
+  },
+  "tr": {
+   "it": [
+    "Vinci essendo eccellente in poche cose, non discreto in tutte.",
+    "La maggior parte dei prodotti cerca di essere competente in ogni funzione e finisce per non lasciare traccia. Buchheit, che ha creato Gmail, sosteneva l'opposto: scegli poche caratteristiche, rendile straordinarie e lascia che il resto sia soltanto adeguato. Gmail nacque veloce, con enorme spazio e ricerca, trascurando molto altro. Gli utenti perdonano molte lacune per una cosa fatta in modo superbo.",
+    "Elenca le caratteristiche del tuo prodotto. Scegli le due o tre che contano di più, concentra lì ogni sforzo per renderle eccezionali e smetti di rifinire il resto.",
+    "Se il tuo prodotto è grande, non serve che sia buono (blog), 2010"
+   ],
+   "es": [
+    "Gana siendo excelente en pocas cosas, no correcto en todas.",
+    "La mayoría de los productos intenta ser competente en cada función y acaba por no dejar huella. Buchheit, creador de Gmail, defendía lo contrario: elige unas pocas características, hazlas extraordinarias y deja que el resto sea solo adecuado. Gmail nació rápido, con enorme almacenamiento y búsqueda, ignorando mucho más. Los usuarios perdonan muchas carencias por una cosa hecha de forma soberbia.",
+    "Enumera las características de tu producto. Elige las dos o tres que más importan, vuelca ahí tu esfuerzo para hacerlas excepcionales y deja de pulir el resto.",
+    "Si tu producto es grande, no necesita ser bueno (blog), 2010"
+   ],
+   "la": ["Praestantia in paucis vincit, non mediocritas in multis."]
+  },
+  "added": "2026-11-30T16:00:00Z",
+  "batch": "2026-11-30-01"
+ },
+ {
+  "id": "v120",
+  "t": "karp",
+  "era": "2025",
+  "src": "The Technological Republic, 2025",
+  "h": "Aim engineering at the hardest shared problems, not the easiest apps.",
+  "b": "Karp and Zamiska argue that the West's best technical talent drifted toward consumer convenience, shopping, feeds and games, while the hardest collective problems went unserved. They call the belief that someone else will handle the serious work a costly illusion. A technology industry recovers its purpose, they contend, when it rebuilds things that matter to the whole society, not only to the individual user.",
+  "d": "Audit where your best engineers spend their hours. Redirect a share of that talent from incremental features toward the hardest problem your mission actually exists to solve.",
+  "tg": ["building", "strategy"],
+  "v": true,
+  "source_url": "https://www.penguinrandomhouse.com/books/760945/the-technological-republic-by-alexander-c-karp-and-nicholas-w-zamiska/",
+  "note": "Penguin Random House page confirms The Technological Republic by Alexander C. Karp and Nicholas W. Zamiska, 2025; thesis on tech talent and collective problems confirmed by multiple reviews.",
+  "thinker": {
+   "n": "Alex Karp", "i": "AK", "r": "Co-founder and CEO of Palantir Technologies", "w": "v", "y": "b. 1967",
+   "roles": {"it": "Cofondatore e amministratore delegato di Palantir Technologies", "es": "Cofundador y director ejecutivo de Palantir Technologies"}
+  },
+  "tr": {
+   "it": [
+    "Rivolgi l'ingegno ai problemi comuni più difficili, non alle app più facili.",
+    "Karp e Zamiska sostengono che il miglior talento tecnico dell'Occidente sia scivolato verso la comodità del consumatore, acquisti, feed e giochi, mentre i problemi collettivi più difficili restavano senza risposta. Chiamano costosa illusione la convinzione che a quel lavoro serio pensi qualcun altro. Un settore tecnologico ritrova il suo scopo, affermano, quando ricostruisce ciò che conta per l'intera società, non solo per il singolo utente.",
+    "Verifica dove i tuoi migliori ingegneri passano le ore. Sposta parte di quel talento dalle funzioni incrementali al problema più difficile che la tua missione esiste per risolvere.",
+    "The Technological Republic, 2025"
+   ],
+   "es": [
+    "Dirige el talento a los problemas comunes más difíciles, no a las apps más fáciles.",
+    "Karp y Zamiska sostienen que el mejor talento técnico de Occidente se deslizó hacia la comodidad del consumidor, compras, feeds y juegos, mientras los problemas colectivos más difíciles quedaban sin resolver. Llaman costosa ilusión a la creencia de que otro se ocupará del trabajo serio. Una industria tecnológica recupera su propósito, afirman, cuando reconstruye lo que importa a toda la sociedad, no solo al usuario individual.",
+    "Revisa dónde pasan las horas tus mejores ingenieros. Redirige parte de ese talento de las funciones incrementales al problema más difícil que tu misión existe para resolver.",
+    "The Technological Republic, 2025"
+   ],
+   "la": ["Ingenium ad maxima, non ad levissima, dirige."]
+  },
+  "added": "2026-11-30T16:00:00Z",
+  "batch": "2026-11-30-01"
+ },
+ {
+  "id": "v121",
+  "t": "drucker",
+  "era": "1999",
+  "src": "Managing Oneself, Harvard Business Review, 1999",
+  "h": "In knowledge work, you must manage your own career.",
+  "b": "Drucker observed that knowledge workers outlive their employers and must direct themselves. You cannot build on weaknesses, so find your true strengths through feedback analysis: write down what you expect from each decision, then compare the result months later. Know how you perform, what you value, and where you belong, then place yourself where you can contribute most.",
+  "d": "Before your next major decision, write down what you expect to happen. In nine months, compare outcome to expectation; let the pattern reveal your real strengths.",
+  "tg": ["character", "focus"],
+  "v": true,
+  "source_url": "https://hbr.org/2005/01/managing-oneself",
+  "note": "HBR classic 'Managing Oneself' by Peter F. Drucker, first published 1999 (reprinted); feedback-analysis and strengths thesis confirmed on hbr.org.",
+  "tr": {
+   "it": [
+    "Nel lavoro della conoscenza devi gestire la tua stessa carriera.",
+    "Drucker osservò che i lavoratori della conoscenza sopravvivono alle loro aziende e devono guidare se stessi. Non si costruisce sui difetti: scopri i tuoi veri punti di forza con l'analisi dei risultati, scrivi cosa ti aspetti da ogni decisione e, mesi dopo, confrontalo con l'esito. Sappi come rendi, cosa conta per te e dove sei al tuo posto, poi collocati dove puoi dare di più.",
+    "Prima della prossima decisione importante, scrivi cosa ti aspetti che accada. Dopo nove mesi confronta l'esito con l'attesa: lascia che lo schema riveli i tuoi veri punti di forza.",
+    "Gestire se stessi, Harvard Business Review, 1999"
+   ],
+   "es": [
+    "En el trabajo del conocimiento, debes gestionar tu propia carrera.",
+    "Drucker observó que los trabajadores del conocimiento sobreviven a sus empresas y deben dirigirse a sí mismos. No se construye sobre las debilidades: descubre tus verdaderas fortalezas con el análisis de resultados, anota qué esperas de cada decisión y, meses después, compáralo con lo ocurrido. Conoce cómo rindes, qué valoras y dónde encajas, y luego sitúate donde más puedas contribuir.",
+    "Antes de tu próxima decisión importante, anota qué esperas que ocurra. A los nueve meses, compara el resultado con la expectativa: deja que el patrón revele tus verdaderas fortalezas.",
+    "Gestionarse a uno mismo, Harvard Business Review, 1999"
+   ],
+   "la": ["Teipsum rege: vires tuas cognosce et colloca."]
+  },
+  "added": "2026-11-30T16:00:00Z",
+  "batch": "2026-11-30-01"
+ },
+ {
+  "id": "v122",
+  "t": "collins",
+  "era": "2011",
+  "src": "Great by Choice, 2011",
+  "h": "March a fixed distance every day, in good times and bad.",
+  "b": "Studying firms that thrived through turmoil, Collins found they set a clear, self-imposed performance marker and hit it with fanatic consistency, advancing in hard years and holding back in booms to avoid overreach. He calls it the twenty-mile march. The steady pace, not occasional heroics, is what separated the great companies from rivals who surged and then stumbled.",
+  "d": "Set one performance bar you can hit every period, in any conditions. Commit to reaching it without fail, and to not racing far past it when times are easy.",
+  "tg": ["focus", "strategy"],
+  "v": true,
+  "source_url": "https://www.jimcollins.com/books/great-by-choice.html",
+  "note": "jimcollins.com confirms Great by Choice (Collins & Hansen, 2011) and the 20 Mile March concept of consistent, self-imposed progress.",
+  "duo": {
+   "ids": ["v122", "a86"], "th": "focus",
+   "br": {
+    "en": "Collins measures greatness as a fixed march hit every day; Zeng Guofan built great work from daily diligence. Both trust the steady cadence over the occasional heroic sprint.",
+    "it": "Collins misura la grandezza come una marcia fissa compiuta ogni giorno; Zeng Guofan costruiva grandi opere con la diligenza quotidiana. Entrambi si affidano alla cadenza costante più che allo sprint eroico occasionale.",
+    "es": "Collins mide la grandeza como una marcha fija cumplida cada día; Zeng Guofan construía grandes obras con la diligencia diaria. Ambos confían en el ritmo constante más que en el esfuerzo heroico ocasional.",
+    "la": "Cotidiana diligentia magna perficit, non impetus subitus."
+   }
+  },
+  "tr": {
+   "it": [
+    "Percorri ogni giorno la stessa distanza, nei tempi buoni e in quelli duri.",
+    "Studiando aziende che hanno prosperato nel caos, Collins vide che fissavano un traguardo di risultato chiaro e autoimposto e lo centravano con fanatica costanza, avanzando negli anni duri e frenando nei boom per non strafare. La chiama la marcia delle venti miglia. È il passo costante, non le imprese occasionali, a separare le grandi aziende dai rivali che scattavano e poi inciampavano.",
+    "Fissa un livello di risultato che puoi raggiungere in ogni periodo e in ogni condizione. Impegnati a centrarlo sempre e a non correre troppo oltre quando i tempi sono facili.",
+    "Great by Choice, 2011"
+   ],
+   "es": [
+    "Recorre cada día la misma distancia, en tiempos buenos y malos.",
+    "Al estudiar empresas que prosperaron en la turbulencia, Collins vio que fijaban una meta de desempeño clara y autoimpuesta y la cumplían con constancia fanática, avanzando en los años duros y frenando en las bonanzas para no excederse. La llama la marcha de las veinte millas. Es el ritmo constante, no las hazañas ocasionales, lo que separó a las grandes de rivales que se dispararon y luego tropezaron.",
+    "Fija un nivel de desempeño que puedas alcanzar en cada período y en cualquier condición. Comprométete a cumplirlo siempre y a no correr mucho más allá cuando el tiempo es fácil.",
+    "Great by Choice, 2011"
+   ],
+   "la": ["Cotidie idem iter confice, rebus secundis adversisque."]
+  },
+  "added": "2026-11-30T16:00:00Z",
+  "batch": "2026-11-30-01"
+ },
+ {
+  "id": "a107",
+  "t": "aristotle",
+  "era": "c. 350 BC",
+  "src": "Rhetoric, c. 350 BC",
+  "h": "Persuasion rests on character, emotion, and argument together.",
+  "b": "Aristotle held that we are moved three ways at once. Ethos is the speaker's credibility; pathos is the state of feeling the audience is brought into; logos is the proof of the argument itself. A case that neglects any one of the three persuades weakly. The skilled speaker establishes trust, reaches the listener's emotion, and still carries the reasoning.",
+  "d": "Before an important pitch, check all three appeals: have you earned credibility, addressed how the audience feels, and made the logical case? Strengthen whichever is weakest.",
+  "tg": ["persuasion"],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/Modes_of_persuasion",
+  "note": "Aristotle's Rhetoric (4th c. BC) and the three modes ethos, pathos, logos confirmed via Wikipedia and multiple secondary sources.",
+  "duo": {
+   "ids": ["a107", "m53", "v110"], "th": "persuasion",
+   "br": {
+    "en": "Three wings, one art of moving people: Aristotle grounds it in character, emotion and reason; Jones sharpens the exact words; Bezos demands an argument that survives on the page.",
+    "it": "Tre ali, un'unica arte di muovere le persone: Aristotele la fonda su carattere, emozione e ragione; Jones affina le parole esatte; Bezos pretende un argomento che regga sulla pagina.",
+    "es": "Tres alas, un mismo arte de mover a las personas: Aristóteles lo asienta en carácter, emoción y razón; Jones afina las palabras exactas; Bezos exige un argumento que resista en el papel.",
+    "la": "Movere homines: mores, affectus, ratio et recta verba."
+   }
+  },
+  "tr": {
+   "it": [
+    "La persuasione nasce insieme da carattere, emozione e ragionamento.",
+    "Aristotele riteneva che veniamo mossi in tre modi insieme. L'ethos è la credibilità di chi parla; il pathos è lo stato d'animo in cui si porta chi ascolta; il logos è la prova del ragionamento stesso. Un discorso che trascura anche uno solo dei tre persuade debolmente. L'oratore abile stabilisce fiducia, raggiunge l'emozione di chi ascolta e porta comunque il ragionamento.",
+    "Prima di un intervento importante, verifica i tre appelli: hai conquistato credibilità, considerato ciò che prova il pubblico e costruito l'argomento logico? Rafforza quello più debole.",
+    "Retorica, c. 350 a.C."
+   ],
+   "es": [
+    "La persuasión nace a la vez de carácter, emoción y argumento.",
+    "Aristóteles sostenía que nos conmueven tres vías a la vez. El ethos es la credibilidad de quien habla; el pathos es el estado de ánimo al que se lleva al público; el logos es la prueba del propio razonamiento. Un discurso que descuida uno solo de los tres persuade con debilidad. El orador hábil gana confianza, alcanza la emoción del oyente y sostiene además el razonamiento.",
+    "Antes de una exposición importante, revisa los tres recursos: ¿has ganado credibilidad, atendido lo que siente el público y construido el argumento lógico? Refuerza el más débil.",
+    "Retórica, c. 350 a.C."
+   ],
+   "la": ["Mores, affectus et ratio simul persuadent."]
+  },
+  "added": "2026-11-30T16:00:00Z",
+  "batch": "2026-11-30-01"
+ },
+ {
+  "id": "a108",
+  "t": "machiavelli",
+  "era": "1531",
+  "src": "Discourses on Livy, 1531",
+  "h": "Good laws, not good rulers, keep a republic free.",
+  "b": "In his commentary on Rome, Machiavelli argued that liberty endures through institutions, not the virtue of any single leader. He went further: the open conflict between the people and the powerful, so often condemned, was what forced Rome to create the laws that protected freedom. Managed tension, not enforced harmony, is what makes a state durable.",
+  "d": "Do not suppress every disagreement between groups in your organization. Channel it into rules and checks; the friction, handled openly, produces better institutions than imposed calm.",
+  "tg": ["power", "building"],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/Discourses_on_Livy",
+  "note": "Discourses on Livy published posthumously 1531; thesis that institutions and the people-vs-great conflict sustain Roman liberty confirmed via Wikipedia and Stanford Encyclopedia.",
+  "tr": {
+   "it": [
+    "Buone leggi, non buoni governanti, mantengono libera una repubblica.",
+    "Nel suo commento su Roma, Machiavelli sostenne che la libertà dura grazie alle istituzioni, non alla virtù di un solo capo. Andò oltre: il conflitto aperto tra il popolo e i potenti, così spesso condannato, fu ciò che costrinse Roma a creare le leggi che tutelavano la libertà. È la tensione governata, non l'armonia imposta, a rendere durevole uno Stato.",
+    "Non soffocare ogni disaccordo tra i gruppi della tua organizzazione. Incanalalo in regole e contrappesi: l'attrito, gestito apertamente, produce istituzioni migliori della calma imposta.",
+    "Discorsi sopra la prima deca di Tito Livio, 1531"
+   ],
+   "es": [
+    "Buenas leyes, no buenos gobernantes, mantienen libre a una república.",
+    "En su comentario sobre Roma, Maquiavelo sostuvo que la libertad perdura por las instituciones, no por la virtud de un solo líder. Fue más lejos: el conflicto abierto entre el pueblo y los poderosos, tantas veces condenado, fue lo que obligó a Roma a crear las leyes que protegían la libertad. Es la tensión gobernada, no la armonía impuesta, lo que hace durable a un Estado.",
+    "No sofoques cada desacuerdo entre los grupos de tu organización. Canalízalo en reglas y contrapesos: la fricción, gestionada en abierto, produce mejores instituciones que la calma impuesta.",
+    "Discursos sobre la primera década de Tito Livio, 1531"
+   ],
+   "la": ["Leges, non principes, libertatem tuentur."]
+  },
+  "added": "2026-11-30T16:00:00Z",
+  "batch": "2026-11-30-01"
+ },
+ {
+  "id": "a109",
+  "t": "milton",
+  "era": "1644",
+  "src": "Areopagitica, 1644",
+  "h": "Let truth and error grapple; truth wins the open encounter.",
+  "b": "Protesting a licensing law, Milton argued that suppressing a book does not protect a people from error; it only keeps truth from being tested. Let ideas contend freely, he wrote, and truth will prevail in a free and open encounter. A society that silences dissent weakens the very conviction it means to defend.",
+  "d": "When a view you dislike surfaces on your team, let it be argued in the open rather than quietly shut down. Tested conclusions hold; unchallenged ones stay brittle.",
+  "tg": ["power", "persuasion"],
+  "v": true,
+  "source_url": "https://firstamendmentwatch.org/history-speaks-essay-john-milton-areopagitica-1644/",
+  "note": "Areopagitica (1644), Milton's pamphlet against pre-publication licensing; the 'free and open encounter' of truth and error confirmed. Milton is off-roster but clearly an Ancients-wing (pre-1900) thinker.",
+  "thinker": {
+   "n": "John Milton", "i": "JM", "r": "English poet and polemicist", "w": "a", "y": "1608-1674",
+   "roles": {"it": "Poeta e polemista inglese", "es": "Poeta y polemista inglés"}
+  },
+  "duo": {
+   "ids": ["a109", "v68"], "th": "power",
+   "br": {
+    "en": "Milton would not license the press; Edmondson would not silence the room. Both hold that truth and good decisions need the freedom to be challenged out loud.",
+    "it": "Milton non voleva autorizzare la stampa; Edmondson non vuole zittire la stanza. Entrambi sostengono che la verità e le buone decisioni hanno bisogno della libertà di essere messe in discussione ad alta voce.",
+    "es": "Milton no licenciaría la imprenta; Edmondson no silenciaría la sala. Ambos sostienen que la verdad y las buenas decisiones necesitan la libertad de ser cuestionadas en voz alta.",
+    "la": "Veritas libero congressu, non silentio, confirmatur."
+   }
+  },
+  "tr": {
+   "it": [
+    "Lascia che verità ed errore si scontrino: la verità vince allo scoperto.",
+    "Protestando contro una legge sulle licenze di stampa, Milton sostenne che sopprimere un libro non protegge un popolo dall'errore: impedisce soltanto che la verità sia messa alla prova. Lascia che le idee si confrontino liberamente, scrisse, e la verità prevarrà in un incontro libero e aperto. Una società che zittisce il dissenso indebolisce proprio la convinzione che vuole difendere.",
+    "Quando in squadra emerge un'opinione che non ti piace, falla discutere allo scoperto invece di spegnerla in silenzio. Le conclusioni messe alla prova reggono; quelle mai contestate restano fragili.",
+    "Areopagitica, 1644"
+   ],
+   "es": [
+    "Deja que verdad y error se enfrenten: la verdad vence al descubierto.",
+    "Al protestar contra una ley de licencias de imprenta, Milton sostuvo que suprimir un libro no protege a un pueblo del error: solo impide que la verdad se ponga a prueba. Deja que las ideas contiendan libremente, escribió, y la verdad prevalecerá en un encuentro libre y abierto. Una sociedad que silencia la disidencia debilita la propia convicción que pretende defender.",
+    "Cuando en tu equipo surja una opinión que te disgusta, deja que se discuta en abierto en vez de apagarla en silencio. Las conclusiones probadas aguantan; las nunca cuestionadas quedan frágiles.",
+    "Areopagítica, 1644"
+   ],
+   "la": ["Veritas libero congressu errorem superat."]
+  },
+  "added": "2026-11-30T16:00:00Z",
+  "batch": "2026-11-30-01"
+ },
+ {
+  "id": "m53",
+  "t": "philjones",
+  "era": "2017",
+  "src": "Exactly What to Say: The Magic Words for Influence and Impact, 2017",
+  "h": "The exact words you choose decide the answer you get.",
+  "b": "Jones, a sales trainer, argues that outcomes turn on precise phrasing more than on grand arguments. Small, rehearsed openers lower a listener's resistance: asking a question out of curiosity turns a blunt probe into an invitation. Knowing exactly what to say, and when, is a learnable skill, not a gift. Prepare the words before the moment arrives.",
+  "d": "Pick one conversation you keep having. Script its opening sentence in advance, wording it to invite rather than pressure, and practice it until it sounds natural.",
+  "tg": ["persuasion"],
+  "v": true,
+  "source_url": "https://www.goodreads.com/book/show/35414701-exactly-what-to-say",
+  "note": "Exactly What to Say (Phil M. Jones, Box of Tricks, 2017); 'magic words' and precise-phrasing thesis confirmed. Jones is off-roster but clearly a Masters-wing sales trainer.",
+  "thinker": {
+   "n": "Phil M. Jones", "i": "PJ", "r": "Sales trainer and author", "w": "m", "y": "contemporary",
+   "roles": {"it": "Formatore di vendita e autore", "es": "Formador de ventas y autor"}
+  },
+  "tr": {
+   "it": [
+    "Le parole esatte che scegli decidono la risposta che ottieni.",
+    "Jones, formatore di vendita, sostiene che i risultati dipendono dalla formulazione precisa più che dai grandi argomenti. Brevi aperture preparate abbassano la resistenza di chi ascolta: fare una domanda per curiosità trasforma un sondaggio brusco in un invito. Sapere esattamente cosa dire, e quando, è un'abilità che si impara, non un dono. Prepara le parole prima del momento.",
+    "Scegli una conversazione che ripeti spesso. Scrivi in anticipo la frase di apertura, formulandola per invitare invece che forzare, e provala finché non suona naturale.",
+    "Exactly What to Say, 2017"
+   ],
+   "es": [
+    "Las palabras exactas que eliges deciden la respuesta que obtienes.",
+    "Jones, formador de ventas, sostiene que los resultados dependen de la formulación precisa más que de los grandes argumentos. Breves aperturas ensayadas bajan la resistencia del oyente: hacer una pregunta por curiosidad convierte un sondeo brusco en una invitación. Saber exactamente qué decir, y cuándo, es una habilidad que se aprende, no un don. Prepara las palabras antes del momento.",
+    "Elige una conversación que repites a menudo. Escribe de antemano la frase de apertura, formulándola para invitar en vez de presionar, y practícala hasta que suene natural.",
+    "Exactly What to Say, 2017"
+   ],
+   "la": ["Verba apte electa responsum regunt."]
+  },
+  "added": "2026-11-30T16:00:00Z",
+  "batch": "2026-11-30-01"
+ },
+ {
+  "id": "m54",
+  "t": "vilaseca",
+  "era": "2013",
+  "src": "What Would You Do If You Weren't Afraid? (Qué harías si no tuvieras miedo), 2013",
+  "h": "Fear keeps you in work that drains you; ownership frees you.",
+  "b": "Vilaseca argues that many stay in jobs that exhaust them because changing feels dangerous, so they blame the economy or their employer. His remedy is to stop playing the victim and accept that you co-create your own circumstances. Ask what you would do if you had no fear, and the honest answer points toward the work you are actually meant to build.",
+  "d": "Write down one professional choice you avoid purely out of fear. Separate the real risk from the imagined one, and take the first small, reversible step toward it.",
+  "tg": ["character", "risk"],
+  "v": true,
+  "source_url": "https://www.goodreads.com/book/show/17835561-qu-har-as-si-no-tuvieras-miedo",
+  "note": "Qué harías si no tuvieras miedo (Borja Vilaseca, Conecta, 2013, ISBN 978-84-15431-28-2); theme of professional reinvention and co-creating one's circumstances confirmed.",
+  "thinker": {
+   "n": "Borja Vilaseca", "i": "BV", "r": "Spanish writer and educator on personal development", "w": "m", "y": "contemporary",
+   "roles": {"it": "Scrittore spagnolo ed educatore allo sviluppo personale", "es": "Escritor y formador español en desarrollo personal"}
+  },
+  "tr": {
+   "it": [
+    "La paura ti trattiene in un lavoro che ti svuota; la responsabilità ti libera.",
+    "Vilaseca sostiene che molti restano in lavori che li esauriscono perché cambiare sembra pericoloso, e così danno la colpa all'economia o al datore di lavoro. Il suo rimedio è smettere di fare la vittima e accettare che sei co-creatore delle tue circostanze. Chiediti cosa faresti se non avessi paura: la risposta sincera indica il lavoro che davvero sei chiamato a costruire.",
+    "Scrivi una scelta professionale che eviti solo per paura. Separa il rischio reale da quello immaginato e compi il primo passo piccolo e reversibile verso di essa.",
+    "Che cosa faresti se non avessi paura? (Qué harías si no tuvieras miedo), 2013"
+   ],
+   "es": [
+    "El miedo te retiene en un trabajo que te vacía; la responsabilidad te libera.",
+    "Vilaseca sostiene que muchos permanecen en trabajos que los agotan porque cambiar parece peligroso, y así culpan a la economía o a su empleador. Su remedio es dejar de hacerse la víctima y aceptar que eres cocreador de tus circunstancias. Pregúntate qué harías si no tuvieras miedo: la respuesta sincera señala el trabajo que de verdad estás llamado a construir.",
+    "Anota una decisión profesional que evitas solo por miedo. Separa el riesgo real del imaginado y da el primer paso pequeño y reversible hacia ella.",
+    "Qué harías si no tuvieras miedo, 2013"
+   ],
+   "la": ["Qui metum vincit, viam suam invenit."]
+  },
+  "added": "2026-11-30T16:00:00Z",
+  "batch": "2026-11-30-01"
+ },
+ {
+  "id": "m55",
+  "t": "robertore",
+  "era": "2006",
+  "src": "Leader di te stesso, 2006",
+  "h": "You cannot lead others until you first lead yourself.",
+  "b": "Re, who brought motivational coaching to an Italian audience, argues that leadership begins inward. Before you can direct a team, you must manage your own emotional states, attention, and standards, choosing deliberately how you respond rather than merely reacting. Self-command is the foundation; the authority you hold over yourself sets the ceiling on the influence you can have over anyone else.",
+  "d": "Each morning, decide the state you want to lead from, calm, focused, resolute, and one habit that protects it. Govern yourself first; influence over others follows.",
+  "tg": ["leadership", "character"],
+  "v": true,
+  "source_url": "https://www.lafeltrinelli.it/leader-di-te-stesso-come-libro-roberto-re/e/9788804556442",
+  "note": "Leader di te stesso (Roberto Re, Mondadori); publisher listing confirms work and 2006 edition. Re is an Italian personal-growth trainer, clearly Masters wing.",
+  "thinker": {
+   "n": "Roberto Re", "i": "RR", "r": "Italian coach and trainer in personal growth", "w": "m", "y": "contemporary",
+   "roles": {"it": "Coach e formatore italiano di crescita personale", "es": "Coach y formador italiano de crecimiento personal"}
+  },
+  "duo": {
+   "ids": ["m55", "v121"], "th": "leadership",
+   "br": {
+    "en": "Re says lead yourself before you lead others; Drucker says manage your own strengths before you manage a career. Authority over oneself sets the ceiling on authority over anyone else.",
+    "it": "Re dice: guida te stesso prima di guidare gli altri; Drucker dice: gestisci i tuoi punti di forza prima di gestire una carriera. L'autorità su se stessi fissa il limite dell'autorità su chiunque altro.",
+    "es": "Re dice: lidérate antes de liderar a otros; Drucker dice: gestiona tus fortalezas antes de gestionar una carrera. La autoridad sobre uno mismo fija el techo de la autoridad sobre los demás.",
+    "la": "Qui se regit, aptus est regere alios."
+   }
+  },
+  "tr": {
+   "it": [
+    "Non puoi guidare gli altri finché non guidi prima te stesso.",
+    "Re, che ha portato il coaching motivazionale al pubblico italiano, sostiene che la leadership comincia dall'interno. Prima di guidare una squadra devi gestire i tuoi stati emotivi, l'attenzione e gli standard, scegliendo con intenzione come rispondere invece di limitarti a reagire. Il dominio di sé è il fondamento: l'autorità che hai su te stesso fissa il limite dell'influenza che puoi avere su chiunque altro.",
+    "Ogni mattina decidi lo stato da cui vuoi guidare, calmo, concentrato, risoluto, e un'abitudine che lo protegga. Governa prima te stesso: l'influenza sugli altri segue.",
+    "Leader di te stesso, 2006"
+   ],
+   "es": [
+    "No puedes liderar a otros hasta que primero te lideras a ti mismo.",
+    "Re, que llevó el coaching motivacional al público italiano, sostiene que el liderazgo empieza por dentro. Antes de dirigir a un equipo debes gestionar tus estados emocionales, tu atención y tus estándares, eligiendo con intención cómo respondes en lugar de solo reaccionar. El dominio de uno mismo es el cimiento: la autoridad que tienes sobre ti fija el techo de la influencia que puedes tener sobre cualquier otro.",
+    "Cada mañana decide el estado desde el que quieres liderar, calmado, concentrado, resuelto, y un hábito que lo proteja. Gobiérnate primero; la influencia sobre otros llega después.",
+    "Leader di te stesso (Líder de ti mismo), 2006"
+   ],
+   "la": ["Prius te ipsum rege, deinde alios."]
+  },
+  "added": "2026-11-30T16:00:00Z",
+  "batch": "2026-11-30-01"
+ }
+]

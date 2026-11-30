@@ -3384,5 +3384,77 @@
    "es": "Experta en comunicación y autora",
    "la": "Communicationis perita et scriptrix"
   }
+ },
+ "buchheit": {
+  "n": "Paul Buchheit",
+  "i": "PB",
+  "r": "Creator of Gmail; early Google engineer and investor",
+  "w": "v",
+  "y": "b. 1977",
+  "names": {},
+  "roles": {
+   "it": "Creatore di Gmail; ingegnere e investitore",
+   "es": "Creador de Gmail; ingeniero e inversor"
+  }
+ },
+ "karp": {
+  "n": "Alex Karp",
+  "i": "AK",
+  "r": "Co-founder and CEO of Palantir Technologies",
+  "w": "v",
+  "y": "b. 1967",
+  "names": {},
+  "roles": {
+   "it": "Cofondatore e amministratore delegato di Palantir Technologies",
+   "es": "Cofundador y director ejecutivo de Palantir Technologies"
+  }
+ },
+ "milton": {
+  "n": "John Milton",
+  "i": "JM",
+  "r": "English poet and polemicist",
+  "w": "a",
+  "y": "1608-1674",
+  "names": {},
+  "roles": {
+   "it": "Poeta e polemista inglese",
+   "es": "Poeta y polemista inglés"
+  }
+ },
+ "philjones": {
+  "n": "Phil M. Jones",
+  "i": "PJ",
+  "r": "Sales trainer and author",
+  "w": "m",
+  "y": "contemporary",
+  "names": {},
+  "roles": {
+   "it": "Formatore di vendita e autore",
+   "es": "Formador de ventas y autor"
+  }
+ },
+ "vilaseca": {
+  "n": "Borja Vilaseca",
+  "i": "BV",
+  "r": "Spanish writer and educator on personal development",
+  "w": "m",
+  "y": "contemporary",
+  "names": {},
+  "roles": {
+   "it": "Scrittore spagnolo ed educatore allo sviluppo personale",
+   "es": "Escritor y formador español en desarrollo personal"
+  }
+ },
+ "robertore": {
+  "n": "Roberto Re",
+  "i": "RR",
+  "r": "Italian coach and trainer in personal growth",
+  "w": "m",
+  "y": "contemporary",
+  "names": {},
+  "roles": {
+   "it": "Coach e formatore italiano di crescita personale",
+   "es": "Coach y formador italiano de crecimiento personal"
+  }
  }
 }
