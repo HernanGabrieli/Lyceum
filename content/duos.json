@@ -1158,5 +1158,45 @@
    "es": "Re dice: lidérate antes de liderar a otros; Drucker dice: gestiona tus fortalezas antes de gestionar una carrera. La autoridad sobre uno mismo fija el techo de la autoridad sobre los demás.",
    "la": "Qui se regit, aptus est regere alios."
   }
+ },
+ {
+  "ids": [
+   "v124",
+   "a11"
+  ],
+  "th": "character",
+  "br": {
+   "en": "Horowitz and Aristotle agree across millennia: you are what you repeatedly do. Aristotle makes character the compound interest of repeated acts; Horowitz makes culture the sum of the behaviours a company actually performs. Neither trusts stated intentions. Identity, personal or corporate, is read from conduct and built one repeated action at a time.",
+   "it": "Horowitz e Aristotele concordano attraverso i millenni: sei ciò che fai ripetutamente. Aristotele fa del carattere l'interesse composto degli atti ripetuti; Horowitz fa della cultura la somma dei comportamenti che un'azienda davvero mette in atto. Nessuno dei due si fida delle intenzioni dichiarate. L'identità, personale o aziendale, si legge dalla condotta e si costruisce un'azione ripetuta alla volta.",
+   "es": "Horowitz y Aristóteles coinciden a través de los milenios: eres lo que haces de forma repetida. Aristóteles hace del carácter el interés compuesto de los actos repetidos; Horowitz hace de la cultura la suma de las conductas que una empresa realmente practica. Ninguno se fía de las intenciones declaradas. La identidad, personal o corporativa, se lee en la conducta y se construye una acción repetida tras otra.",
+   "la": "Id es quod saepe facis."
+  }
+ },
+ {
+  "ids": [
+   "a110",
+   "v122",
+   "m57"
+  ],
+  "th": "focus",
+  "br": {
+   "en": "Across eighteen centuries the verdict holds: mastery is repetition. Vegetius drills recruits until courage is automatic, Collins marches a fixed distance in every season, and Holmes practises twelve basics to perfection. None trusts bursts of brilliance; each trusts the discipline of doing the fundamental thing again and again.",
+   "it": "Attraverso diciotto secoli il verdetto tiene: la maestria è ripetizione. Vegezio addestra le reclute finché il coraggio diventa automatico, Collins marcia una distanza fissa in ogni stagione e Holmes porta a perfezione dodici fondamentali. Nessuno confida nei lampi di genio; ciascuno confida nella disciplina di rifare la cosa essenziale, ancora e ancora.",
+   "es": "A lo largo de dieciocho siglos el veredicto se mantiene: la maestría es repetición. Vegecio adiestra a los reclutas hasta que el valor es automático, Collins marcha una distancia fija en toda estación y Holmes perfecciona doce fundamentos. Ninguno confía en los destellos de genialidad; cada uno confía en la disciplina de rehacer lo esencial, una y otra vez.",
+   "la": "Peritia repetitione, non impetu, nascitur."
+  }
+ },
+ {
+  "ids": [
+   "m56",
+   "a05"
+  ],
+  "th": "character",
+  "br": {
+   "en": "A useful tension. Peale urges you to expect the best and bend events with a confident mind; Epictetus warns that much lies outside your control and effort spent there is wasted. Read together they draw the line: cultivate attitude where it moves the outcome, accept what it cannot, and never mistake optimism for power over what is not yours.",
+   "it": "Una tensione utile. Peale esorta ad aspettarsi il meglio e a piegare gli eventi con una mente fiduciosa; Epitteto avverte che molto sfugge al nostro controllo e che lo sforzo speso lì è sprecato. Letti insieme tracciano il confine: coltiva l'atteggiamento dove sposta l'esito, accetta ciò che non può e non scambiare l'ottimismo per potere su ciò che non è tuo.",
+   "es": "Una tensión útil. Peale anima a esperar lo mejor y a doblegar los hechos con una mente confiada; Epicteto advierte que mucho escapa a nuestro control y que el esfuerzo gastado allí se pierde. Leídos juntos trazan la línea: cultiva la actitud donde mueve el resultado, acepta lo que no puede y no confundas el optimismo con poder sobre lo que no es tuyo.",
+   "la": "Mentem rege; cetera accipe."
+  }
  }
 ]

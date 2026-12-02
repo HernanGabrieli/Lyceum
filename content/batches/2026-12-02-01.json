@@ -1,0 +1,262 @@
+[
+ {
+  "id": "v123",
+  "t": "hoffman",
+  "era": "2012",
+  "src": "The Start-Up of You, 2012",
+  "h": "Run your career the way a founder runs a startup: in permanent beta.",
+  "b": "Hoffman argues a career is never a finished product. Like a start-up, you ship an imperfect version of yourself, gather feedback and iterate; you stay competitive by investing in skills and relationships before you need them. Permanent beta is a posture of continuous adaptation, so disruption finds you already moving, not standing still.",
+  "d": "Pick one skill the market will reward in three years and start building it this quarter, before your current role requires it.",
+  "tg": ["building", "character"],
+  "v": true,
+  "source_url": "https://www.entrepreneur.com/living/reid-hoffman-permanent-beta-and-the-startup-of-you/223099",
+  "note": "",
+  "tr": {
+   "it": ["Gestisci la carriera come un fondatore gestisce una startup: in beta permanente.", "Hoffman sostiene che una carriera non è mai un prodotto finito. Come una start-up, rilasci una versione imperfetta di te stesso, raccogli feedback e iteri; resti competitivo investendo in competenze e relazioni prima di averne bisogno. La beta permanente è un atteggiamento di adattamento continuo, così il cambiamento ti trova già in movimento, non fermo.", "Scegli una competenza che il mercato premierà fra tre anni e inizia a costruirla questo trimestre, prima che il tuo ruolo attuale la richieda.", "The Start-Up of You, 2012"],
+   "es": ["Gestiona tu carrera como un fundador gestiona una startup: en beta permanente.", "Hoffman sostiene que una carrera nunca es un producto terminado. Como una start-up, lanzas una versión imperfecta de ti mismo, recoges feedback e iteras; sigues siendo competitivo invirtiendo en habilidades y relaciones antes de necesitarlas. La beta permanente es una actitud de adaptación continua, de modo que la disrupción te encuentra ya en movimiento, no detenido.", "Elige una habilidad que el mercado recompensará dentro de tres años y empieza a construirla este trimestre, antes de que tu puesto actual la exija.", "The Start-Up of You, 2012"],
+   "la": ["Semper te ipsum renova"]
+  },
+  "added": "2026-12-02T09:00:00Z",
+  "batch": "2026-12-02-01"
+ },
+ {
+  "id": "v124",
+  "t": "horowitz",
+  "era": "2019",
+  "src": "What You Do Is Who You Are, 2019",
+  "h": "Culture is the behaviour you tolerate, not the values on the wall.",
+  "b": "Horowitz contends that culture is not a statement of values but the set of actions people take when no manager is watching. What leaders consistently do, reward and allow becomes the real code; written aspirations that daily behaviour contradicts are quietly ignored. To change a culture, change concrete practices, because people read conduct, not slogans.",
+  "d": "Name one behaviour you say you value but routinely tolerate the opposite of; design a visible rule or ritual this week that forces the stated value.",
+  "tg": ["leadership", "character"],
+  "v": true,
+  "source_url": "https://computerhistory.org/blog/what-you-do-is-who-you-are-exploring-culture-with-ben-horowitz/",
+  "note": "",
+  "tr": {
+   "it": ["La cultura è il comportamento che tolleri, non i valori appesi al muro.", "Horowitz sostiene che la cultura non è una dichiarazione di valori, ma l'insieme delle azioni che le persone compiono quando nessun capo guarda. Ciò che i leader fanno, premiano e permettono con costanza diventa il vero codice; le aspirazioni scritte che la condotta quotidiana smentisce vengono ignorate in silenzio. Per cambiare una cultura, cambia le pratiche concrete, perché le persone leggono i comportamenti, non gli slogan.", "Indica un comportamento che dici di apprezzare ma di cui tolleri abitualmente l'opposto; progetta questa settimana una regola o un rito visibile che imponga il valore dichiarato.", "What You Do Is Who You Are, 2019"],
+   "es": ["La cultura es la conducta que toleras, no los valores colgados en la pared.", "Horowitz sostiene que la cultura no es una declaración de valores, sino el conjunto de acciones que la gente realiza cuando ningún jefe la observa. Lo que los líderes hacen, premian y permiten de forma constante se convierte en el código real; las aspiraciones escritas que la conducta diaria contradice se ignoran en silencio. Para cambiar una cultura, cambia las prácticas concretas, porque la gente lee los hechos, no los lemas.", "Nombra una conducta que dices valorar pero cuyo opuesto toleras a diario; diseña esta semana una regla o un ritual visible que imponga el valor declarado.", "What You Do Is Who You Are, 2019"],
+   "la": ["Facta, non verba, mores creant"]
+  },
+  "duo": {
+   "ids": ["v124", "a11"],
+   "th": "character",
+   "br": {
+    "en": "Horowitz and Aristotle agree across millennia: you are what you repeatedly do. Aristotle makes character the compound interest of repeated acts; Horowitz makes culture the sum of the behaviours a company actually performs. Neither trusts stated intentions. Identity, personal or corporate, is read from conduct and built one repeated action at a time.",
+    "it": "Horowitz e Aristotele concordano attraverso i millenni: sei ciò che fai ripetutamente. Aristotele fa del carattere l'interesse composto degli atti ripetuti; Horowitz fa della cultura la somma dei comportamenti che un'azienda davvero mette in atto. Nessuno dei due si fida delle intenzioni dichiarate. L'identità, personale o aziendale, si legge dalla condotta e si costruisce un'azione ripetuta alla volta.",
+    "es": "Horowitz y Aristóteles coinciden a través de los milenios: eres lo que haces de forma repetida. Aristóteles hace del carácter el interés compuesto de los actos repetidos; Horowitz hace de la cultura la suma de las conductas que una empresa realmente practica. Ninguno se fía de las intenciones declaradas. La identidad, personal o corporativa, se lee en la conducta y se construye una acción repetida tras otra.",
+    "la": "Id es quod saepe facis."
+   }
+  },
+  "added": "2026-12-02T09:00:00Z",
+  "batch": "2026-12-02-01"
+ },
+ {
+  "id": "v125",
+  "t": "andreessen",
+  "era": "2011",
+  "src": "Why Software Is Eating the World, Wall Street Journal, 2011",
+  "h": "Software is eating the world: every industry is becoming a software business.",
+  "b": "In 2011 Andreessen observed that companies built on code were displacing incumbents across retail, media, logistics and finance, delivering their product as an online service with higher margins and faster iteration. The lesson for established firms is stark: either master software as the core of the business, or be outcompeted by a newcomer that already has.",
+  "d": "Audit where your product still runs on manual process or paper; pick the one step a competitor could automate and turn it into software first.",
+  "tg": ["strategy", "building"],
+  "v": true,
+  "source_url": "https://a16z.com/why-software-is-eating-the-world/",
+  "note": "",
+  "tr": {
+   "it": ["Il software sta divorando il mondo: ogni settore diventa un'impresa di software.", "Nel 2011 Andreessen osservò che le aziende fondate sul codice stavano soppiantando gli operatori storici nel commercio, nei media, nella logistica e nella finanza, offrendo il prodotto come servizio online con margini più alti e iterazioni più rapide. La lezione per le imprese consolidate è netta: o padroneggiano il software come cuore dell'attività, o verranno battute da un nuovo arrivato che lo ha già fatto.", "Verifica dove il tuo prodotto gira ancora su processi manuali o carta; scegli il passaggio che un concorrente potrebbe automatizzare e trasformalo in software per primo.", "Why Software Is Eating the World, Wall Street Journal, 2011"],
+   "es": ["El software se está comiendo el mundo: cada industria se vuelve un negocio de software.", "En 2011 Andreessen observó que las empresas construidas sobre código estaban desplazando a las dominantes en el comercio, los medios, la logística y las finanzas, entregando su producto como un servicio en línea con mayores márgenes e iteraciones más rápidas. La lección para las firmas establecidas es tajante: o dominan el software como núcleo del negocio, o serán superadas por un recién llegado que ya lo hizo.", "Audita dónde tu producto aún funciona con procesos manuales o papel; elige el paso que un competidor podría automatizar y conviértelo en software antes que él.", "Why Software Is Eating the World, Wall Street Journal, 2011"],
+   "la": ["Ars computandi omnia vincit"]
+  },
+  "added": "2026-12-02T09:00:00Z",
+  "batch": "2026-12-02-01"
+ },
+ {
+  "id": "v126",
+  "t": "mauboussin",
+  "era": "2012",
+  "src": "The Success Equation, 2012",
+  "h": "Separate skill from luck before you judge a result.",
+  "b": "Mauboussin places activities on a continuum between pure skill and pure luck. Where luck weighs heavily, a single outcome reveals little about ability, and reversion to the mean dominates, so judge the process, not the score. Paradoxically, as everyone's skill rises and converges, luck decides more of the gap between winners, and good decisions can still lose.",
+  "d": "Before rewarding or blaming a result, ask where the activity sits on the luck-skill scale; for luck-heavy outcomes, grade the decision process instead.",
+  "tg": ["risk", "money"],
+  "v": true,
+  "source_url": "https://www.amazon.com/Success-Equation-Untangling-Business-Investing/dp/1422184234",
+  "note": "",
+  "thinker": {
+   "n": "Michael J. Mauboussin", "i": "MM", "r": "Investment strategist and author", "w": "v", "y": "b. 1964",
+   "names": {},
+   "roles": {"it": "Stratega degli investimenti e autore", "es": "Estratega de inversiones y autor", "la": "Rei nummariae peritus et scriptor"}
+  },
+  "tr": {
+   "it": ["Separa l'abilità dalla fortuna prima di giudicare un risultato.", "Mauboussin colloca le attività lungo un continuum tra pura abilità e pura fortuna. Dove la fortuna pesa molto, un singolo esito dice poco sulla capacità e domina il ritorno verso la media: giudica il processo, non il punteggio. Paradossalmente, man mano che l'abilità di tutti cresce e converge, è la fortuna a decidere gran parte del divario tra i vincitori, e una buona decisione può comunque perdere.", "Prima di premiare o incolpare un risultato, chiediti dove si collochi l'attività sulla scala fortuna-abilità; per gli esiti dominati dalla fortuna, valuta invece il processo decisionale.", "The Success Equation, 2012"],
+   "es": ["Separa la habilidad de la suerte antes de juzgar un resultado.", "Mauboussin sitúa las actividades en un continuo entre la pura habilidad y la pura suerte. Donde la suerte pesa mucho, un solo resultado dice poco sobre la capacidad y domina la reversión a la media: juzga el proceso, no el marcador. Paradójicamente, a medida que la habilidad de todos sube y converge, es la suerte la que decide gran parte de la diferencia entre los ganadores, y una buena decisión aún puede perder.", "Antes de premiar o culpar un resultado, pregúntate dónde se sitúa la actividad en la escala suerte-habilidad; para los resultados dominados por la suerte, evalúa en cambio el proceso de decisión.", "The Success Equation, 2012"],
+   "la": ["Fortunam ab arte secerne"]
+  },
+  "added": "2026-12-02T09:00:00Z",
+  "batch": "2026-12-02-01"
+ },
+ {
+  "id": "a110",
+  "t": "vegetius",
+  "era": "c. 390 AD",
+  "src": "Epitoma Rei Militaris (De Re Militari), c. 390 AD",
+  "h": "Courage is manufactured by training, not issued at birth.",
+  "b": "Writing to reform a declining Roman army, Vegetius held that victory belongs to the drilled, not the many: few men are born brave, but constant training in arms makes them so. Disciplined recruits, rehearsing manoeuvres until they are second nature, defeat larger but untrained forces. Skill grown by repetition, he argued, is the true root of valour.",
+  "d": "Take the task your team most fears doing under pressure and rehearse it in calm conditions until the response is automatic, not improvised.",
+  "tg": ["focus", "strategy"],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/De_re_militari",
+  "note": "",
+  "thinker": {
+   "n": "Vegetius", "i": "VG", "r": "Roman military writer", "w": "a", "y": "fl. c. 390 AD",
+   "names": {"it": "Vegezio", "es": "Vegecio"},
+   "roles": {"it": "Scrittore militare romano", "es": "Escritor militar romano", "la": "Scriptor rei militaris Romanus"}
+  },
+  "tr": {
+   "it": ["Il coraggio si fabbrica con l'addestramento, non si riceve alla nascita.", "Scrivendo per riformare un esercito romano in declino, Vegezio sosteneva che la vittoria appartiene agli addestrati, non ai numerosi: pochi nascono coraggiosi, ma l'esercizio costante delle armi li rende tali. Le reclute disciplinate, che ripetono le manovre finché diventano una seconda natura, sconfiggono forze più grandi ma non addestrate. L'abilità coltivata con la ripetizione, affermava, è la vera radice del valore.", "Prendi il compito che la tua squadra teme di più sotto pressione e provalo in condizioni tranquille finché la risposta diventa automatica, non improvvisata.", "Epitoma Rei Militaris (De Re Militari), c. 390 d.C."],
+   "es": ["El valor se fabrica con el entrenamiento, no se recibe al nacer.", "Al escribir para reformar un ejército romano en decadencia, Vegecio sostenía que la victoria pertenece a los adiestrados, no a los numerosos: pocos nacen valientes, pero el ejercicio constante de las armas los hace tales. Los reclutas disciplinados, que ensayan las maniobras hasta volverlas una segunda naturaleza, derrotan a fuerzas mayores pero no entrenadas. La destreza cultivada con la repetición, afirmaba, es la verdadera raíz del valor.", "Toma la tarea que tu equipo más teme hacer bajo presión y ensáyala en condiciones tranquilas hasta que la respuesta sea automática, no improvisada.", "Epitoma Rei Militaris (De Re Militari), c. 390 d. C."],
+   "la": ["Disciplina, non multitudo, bella vincit"]
+  },
+  "duo": {
+   "ids": ["a110", "v122", "m57"],
+   "th": "focus",
+   "br": {
+    "en": "Across eighteen centuries the verdict holds: mastery is repetition. Vegetius drills recruits until courage is automatic, Collins marches a fixed distance in every season, and Holmes practises twelve basics to perfection. None trusts bursts of brilliance; each trusts the discipline of doing the fundamental thing again and again.",
+    "it": "Attraverso diciotto secoli il verdetto tiene: la maestria è ripetizione. Vegezio addestra le reclute finché il coraggio diventa automatico, Collins marcia una distanza fissa in ogni stagione e Holmes porta a perfezione dodici fondamentali. Nessuno confida nei lampi di genio; ciascuno confida nella disciplina di rifare la cosa essenziale, ancora e ancora.",
+    "es": "A lo largo de dieciocho siglos el veredicto se mantiene: la maestría es repetición. Vegecio adiestra a los reclutas hasta que el valor es automático, Collins marcha una distancia fija en toda estación y Holmes perfecciona doce fundamentos. Ninguno confía en los destellos de genialidad; cada uno confía en la disciplina de rehacer lo esencial, una y otra vez.",
+    "la": "Peritia repetitione, non impetu, nascitur."
+   }
+  },
+  "added": "2026-12-02T09:00:00Z",
+  "batch": "2026-12-02-01"
+ },
+ {
+  "id": "a111",
+  "t": "douglass",
+  "era": "1857",
+  "src": "West India Emancipation speech, Canandaigua, New York, 1857",
+  "h": "Power concedes nothing without a demand.",
+  "b": "Speaking on the anniversary of Caribbean emancipation, Douglass insisted that no progress arrives without struggle and no entrenched power yields unless it is asked, pressed and resisted. The limit of what a people will submit to marks the exact measure of the injustice done to them. Change comes to those who make a clear, sustained demand, never to those who wait quietly.",
+  "d": "Identify the concession you are hoping someone will grant unprompted; replace the hope with a specific, stated request and a consequence for refusal.",
+  "tg": ["power", "persuasion"],
+  "v": true,
+  "source_url": "https://www.gilderlehrman.org/ap-african-american-studies/unit-2/organizing-for-freedom/west-india-emancipation-1857",
+  "note": "",
+  "thinker": {
+   "n": "Frederick Douglass", "i": "FD", "r": "Abolitionist, orator and statesman", "w": "a", "y": "1818–1895",
+   "names": {},
+   "roles": {"it": "Abolizionista, oratore e statista", "es": "Abolicionista, orador y estadista", "la": "Servitutis abolitor et orator"}
+  },
+  "tr": {
+   "it": ["Il potere non concede nulla senza una richiesta.", "Parlando nell'anniversario dell'emancipazione caraibica, Douglass insistette sul fatto che nessun progresso arriva senza lotta e che nessun potere consolidato cede se non viene richiesto, incalzato e contrastato. Il limite di ciò a cui un popolo si sottomette segna la misura esatta dell'ingiustizia che subisce. Il cambiamento arriva a chi avanza una richiesta chiara e costante, mai a chi attende in silenzio.", "Individua la concessione che speri qualcuno ti faccia spontaneamente; sostituisci la speranza con una richiesta precisa e dichiarata e una conseguenza in caso di rifiuto.", "Discorso per l'emancipazione delle Indie Occidentali, Canandaigua, New York, 1857"],
+   "es": ["El poder no concede nada sin una exigencia.", "Al hablar en el aniversario de la emancipación caribeña, Douglass insistió en que ningún progreso llega sin lucha y en que ningún poder afianzado cede si no se le exige, presiona y resiste. El límite de lo que un pueblo tolera marca la medida exacta de la injusticia que recibe. El cambio llega a quienes formulan una exigencia clara y sostenida, nunca a quienes esperan en silencio.", "Identifica la concesión que esperas que alguien te otorgue por iniciativa propia; sustituye la esperanza por una petición concreta y declarada, con una consecuencia si se niega.", "Discurso por la emancipación de las Indias Occidentales, Canandaigua, Nueva York, 1857"],
+   "la": ["Potestas nihil sine postulatione concedit"]
+  },
+  "added": "2026-12-02T09:00:00Z",
+  "batch": "2026-12-02-01"
+ },
+ {
+  "id": "a112",
+  "t": "juvenal",
+  "era": "c. 115 AD",
+  "src": "Satires, Satire VI, c. 115 AD",
+  "h": "Who will guard the guardians themselves?",
+  "b": "Juvenal posed a problem that outlived its context: if you post watchmen to enforce good conduct, who constrains the watchmen? Any guardian with power can be bribed or corrupted, so control that relies on the virtue of the controllers is no control at all. Durable oversight needs guardians who are themselves watched, by rules and by rivals with independent interests.",
+  "d": "Find the role in your organisation that audits or approves others with no one checking it; add an independent reviewer or rotate the duty.",
+  "tg": ["power", "character"],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/Quis_custodiet_ipsos_custodes",
+  "note": "",
+  "thinker": {
+   "n": "Juvenal", "i": "JU", "r": "Roman satirist", "w": "a", "y": "c. 55–127 AD",
+   "names": {"it": "Giovenale", "es": "Juvenal", "la": "Iuvenalis"},
+   "roles": {"it": "Satirico romano", "es": "Satírico romano", "la": "Satiricus Romanus"}
+  },
+  "tr": {
+   "it": ["Chi sorveglierà gli stessi sorveglianti?", "Giovenale pose un problema sopravvissuto al suo contesto: se metti dei guardiani a far rispettare la buona condotta, chi tiene a freno i guardiani? Ogni custode dotato di potere può essere corrotto, perciò un controllo che si affida alla virtù dei controllori non è affatto un controllo. Una vigilanza duratura richiede guardiani a loro volta sorvegliati, da regole e da rivali con interessi indipendenti.", "Trova il ruolo nella tua organizzazione che controlla o approva gli altri senza che nessuno lo verifichi; aggiungi un revisore indipendente o fa' ruotare l'incarico.", "Satire, Satira VI, c. 115 d.C."],
+   "es": ["¿Quién vigilará a los propios vigilantes?", "Juvenal planteó un problema que sobrevivió a su contexto: si pones vigilantes para hacer cumplir la buena conducta, ¿quién frena a los vigilantes? Todo guardián con poder puede ser sobornado o corrompido, así que un control que depende de la virtud de los controladores no es ningún control. Una supervisión duradera necesita guardianes a su vez vigilados, por reglas y por rivales con intereses independientes.", "Encuentra el puesto de tu organización que audita o aprueba a los demás sin que nadie lo revise; añade un revisor independiente o rota la función.", "Sátiras, Sátira VI, c. 115 d. C."],
+   "la": ["Quis custodiet ipsos custodes?"]
+  },
+  "added": "2026-12-02T09:00:00Z",
+  "batch": "2026-12-02-01"
+ },
+ {
+  "id": "m56",
+  "t": "peale",
+  "era": "1952",
+  "src": "The Power of Positive Thinking, 1952",
+  "h": "Expect the best, and you change the odds of getting it.",
+  "b": "Peale, a minister writing for anxious readers, argued that a persistent optimistic attitude is not decoration but a working tool: confidence steadies nerves, sustains effort through setbacks and makes others more willing to cooperate. Habitual negative thought, by contrast, drains energy before the attempt. Picture the outcome you want, repeat it, and act as if it is reachable.",
+  "d": "Before a hard meeting, write one sentence describing the best realistic outcome and rehearse it, replacing the catastrophe you were silently predicting.",
+  "tg": ["character", "focus"],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/The_Power_of_Positive_Thinking",
+  "note": "",
+  "thinker": {
+   "n": "Norman Vincent Peale", "i": "NP", "r": "Minister and self-help author", "w": "m", "y": "1898–1993",
+   "names": {},
+   "roles": {"it": "Pastore e autore di self-help", "es": "Pastor y autor de autoayuda", "la": "Minister sacrorum et scriptor"}
+  },
+  "tr": {
+   "it": ["Aspettati il meglio e cambierai le probabilità di ottenerlo.", "Peale, pastore che scriveva per lettori ansiosi, sosteneva che un atteggiamento ottimista costante non è un ornamento ma uno strumento di lavoro: la fiducia calma i nervi, sostiene lo sforzo nelle battute d'arresto e rende gli altri più disposti a collaborare. Il pensiero negativo abituale, al contrario, consuma energia prima ancora del tentativo. Immagina l'esito che vuoi, ripetilo e agisci come se fosse raggiungibile.", "Prima di una riunione difficile, scrivi una frase che descriva il miglior esito realistico e ripetila, sostituendo la catastrofe che stavi prevedendo in silenzio.", "Il potere del pensiero positivo, 1952"],
+   "es": ["Espera lo mejor y cambiarás las probabilidades de conseguirlo.", "Peale, un pastor que escribía para lectores angustiados, sostenía que una actitud optimista constante no es un adorno sino una herramienta de trabajo: la confianza calma los nervios, sostiene el esfuerzo ante los reveses y hace a los demás más dispuestos a colaborar. El pensamiento negativo habitual, en cambio, agota la energía antes del intento. Imagina el resultado que quieres, repítelo y actúa como si fuera alcanzable.", "Antes de una reunión difícil, escribe una frase que describa el mejor resultado realista y ensáyala, reemplazando la catástrofe que predecías en silencio.", "El poder del pensamiento positivo, 1952"],
+   "la": ["Optima semper exspecta"]
+  },
+  "duo": {
+   "ids": ["m56", "a05"],
+   "th": "character",
+   "br": {
+    "en": "A useful tension. Peale urges you to expect the best and bend events with a confident mind; Epictetus warns that much lies outside your control and effort spent there is wasted. Read together they draw the line: cultivate attitude where it moves the outcome, accept what it cannot, and never mistake optimism for power over what is not yours.",
+    "it": "Una tensione utile. Peale esorta ad aspettarsi il meglio e a piegare gli eventi con una mente fiduciosa; Epitteto avverte che molto sfugge al nostro controllo e che lo sforzo speso lì è sprecato. Letti insieme tracciano il confine: coltiva l'atteggiamento dove sposta l'esito, accetta ciò che non può e non scambiare l'ottimismo per potere su ciò che non è tuo.",
+    "es": "Una tensión útil. Peale anima a esperar lo mejor y a doblegar los hechos con una mente confiada; Epicteto advierte que mucho escapa a nuestro control y que el esfuerzo gastado allí se pierde. Leídos juntos trazan la línea: cultiva la actitud donde mueve el resultado, acepta lo que no puede y no confundas el optimismo con poder sobre lo que no es tuyo.",
+    "la": "Mentem rege; cetera accipe."
+   }
+  },
+  "added": "2026-12-02T09:00:00Z",
+  "batch": "2026-12-02-01"
+ },
+ {
+  "id": "m57",
+  "t": "cholmes",
+  "era": "2007",
+  "src": "The Ultimate Sales Machine, 2007",
+  "h": "Master a few things done thousands of times, not thousands done once.",
+  "b": "Holmes, a sales trainer, argued that performance comes from 'pigheaded discipline': rather than chase every new tactic, pick the twelve activities that matter and repeat them relentlessly until they are flawless. Mastery, he wrote, is not talent but the willingness to practise the basics long after they feel boring. Consistency on a few fundamentals beats novelty on many.",
+  "d": "List the dozen activities that actually drive your results, schedule the top three as weekly non-negotiables, and run them unchanged for a quarter.",
+  "tg": ["focus", "money"],
+  "v": true,
+  "source_url": "https://www.penguin.com.au/books/the-ultimate-sales-machine-9781101218334",
+  "note": "",
+  "thinker": {
+   "n": "Chet Holmes", "i": "CH", "r": "Sales trainer and consultant", "w": "m", "y": "1957–2012",
+   "names": {},
+   "roles": {"it": "Formatore e consulente di vendita", "es": "Formador y consultor de ventas", "la": "Vendendi magister"}
+  },
+  "tr": {
+   "it": ["Padroneggia poche cose fatte migliaia di volte, non migliaia fatte una volta sola.", "Holmes, formatore di vendita, sosteneva che la prestazione nasce da una «disciplina testarda»: invece di rincorrere ogni nuova tattica, scegli le dodici attività che contano e ripetile senza sosta finché non sono impeccabili. La maestria, scriveva, non è talento ma la volontà di esercitare i fondamentali molto dopo che sono diventati noiosi. La costanza su pochi fondamentali batte la novità su molti.", "Elenca la dozzina di attività che davvero producono i tuoi risultati, fissa le prime tre come appuntamenti settimanali irrinunciabili e ripetile invariate per un trimestre.", "The Ultimate Sales Machine, 2007"],
+   "es": ["Domina unas pocas cosas hechas miles de veces, no miles hechas una sola vez.", "Holmes, formador de ventas, sostenía que el rendimiento nace de una «disciplina terca»: en lugar de perseguir cada nueva táctica, elige las doce actividades que importan y repítelas sin descanso hasta que sean impecables. La maestría, escribió, no es talento sino la voluntad de practicar los fundamentos mucho después de que aburran. La constancia en unos pocos fundamentos vence a la novedad en muchos.", "Enumera la docena de actividades que de verdad generan tus resultados, agenda las tres primeras como citas semanales innegociables y mantenlas sin cambios durante un trimestre.", "The Ultimate Sales Machine, 2007"],
+   "la": ["Pauca saepe, non multa semel"]
+  },
+  "added": "2026-12-02T09:00:00Z",
+  "batch": "2026-12-02-01"
+ },
+ {
+  "id": "m58",
+  "t": "berger",
+  "era": "2013",
+  "src": "Contagious: Why Things Catch On, 2013",
+  "h": "Ideas spread on social value and triggers, not on luck.",
+  "b": "Berger, a marketing professor, studied why some things catch on and found that virality is engineered, not magical. Messages travel when sharing makes people look good, when everyday cues keep them top of mind, and when they carry emotion, visibility, practical use or a story. Most word of mouth is offline, so design the idea to be easy and rewarding to pass along.",
+  "d": "Before launching a message, add one feature that makes sharers look smart and one everyday trigger that reminds people to mention it.",
+  "tg": ["persuasion", "building"],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/Jonah_Berger",
+  "note": "",
+  "tr": {
+   "it": ["Le idee si diffondono per valore sociale e stimoli, non per fortuna.", "Berger, professore di marketing, ha studiato perché alcune cose prendono piede e ha scoperto che la viralità si progetta, non è magia. I messaggi viaggiano quando condividerli fa fare bella figura, quando segnali quotidiani li tengono in mente e quando portano emozione, visibilità, utilità pratica o una storia. Gran parte del passaparola è offline: progetta l'idea perché sia facile e gratificante da trasmettere.", "Prima di lanciare un messaggio, aggiungi un elemento che faccia apparire intelligente chi lo condivide e uno stimolo quotidiano che ricordi alle persone di citarlo.", "Contagious: Why Things Catch On, 2013"],
+   "es": ["Las ideas se difunden por valor social y disparadores, no por suerte.", "Berger, profesor de marketing, estudió por qué algunas cosas triunfan y descubrió que la viralidad se diseña, no es magia. Los mensajes viajan cuando compartirlos hace quedar bien, cuando señales cotidianas los mantienen presentes y cuando llevan emoción, visibilidad, utilidad práctica o una historia. Gran parte del boca a boca es fuera de línea: diseña la idea para que sea fácil y gratificante de transmitir.", "Antes de lanzar un mensaje, añade un elemento que haga quedar listo a quien lo comparte y un disparador cotidiano que recuerde a la gente mencionarlo.", "Contagious: Why Things Catch On, 2013"],
+   "la": ["Verba apta sua sponte volant"]
+  },
+  "added": "2026-12-02T09:00:00Z",
+  "batch": "2026-12-02-01"
+ }
+]

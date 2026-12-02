@@ -3456,5 +3456,90 @@
    "it": "Coach e formatore italiano di crescita personale",
    "es": "Coach y formador italiano de crecimiento personal"
   }
+ },
+ "mauboussin": {
+  "n": "Michael J. Mauboussin",
+  "i": "MM",
+  "r": "Investment strategist and author",
+  "w": "v",
+  "y": "b. 1964",
+  "names": {},
+  "roles": {
+   "it": "Stratega degli investimenti e autore",
+   "es": "Estratega de inversiones y autor",
+   "la": "Rei nummariae peritus et scriptor"
+  }
+ },
+ "vegetius": {
+  "n": "Vegetius",
+  "i": "VG",
+  "r": "Roman military writer",
+  "w": "a",
+  "y": "fl. c. 390 AD",
+  "names": {
+   "it": "Vegezio",
+   "es": "Vegecio"
+  },
+  "roles": {
+   "it": "Scrittore militare romano",
+   "es": "Escritor militar romano",
+   "la": "Scriptor rei militaris Romanus"
+  }
+ },
+ "douglass": {
+  "n": "Frederick Douglass",
+  "i": "FD",
+  "r": "Abolitionist, orator and statesman",
+  "w": "a",
+  "y": "1818–1895",
+  "names": {},
+  "roles": {
+   "it": "Abolizionista, oratore e statista",
+   "es": "Abolicionista, orador y estadista",
+   "la": "Servitutis abolitor et orator"
+  }
+ },
+ "juvenal": {
+  "n": "Juvenal",
+  "i": "JU",
+  "r": "Roman satirist",
+  "w": "a",
+  "y": "c. 55–127 AD",
+  "names": {
+   "it": "Giovenale",
+   "es": "Juvenal",
+   "la": "Iuvenalis"
+  },
+  "roles": {
+   "it": "Satirico romano",
+   "es": "Satírico romano",
+   "la": "Satiricus Romanus"
+  }
+ },
+ "peale": {
+  "n": "Norman Vincent Peale",
+  "i": "NP",
+  "r": "Minister and self-help author",
+  "w": "m",
+  "y": "1898–1993",
+  "names": {},
+  "roles": {
+   "it": "Pastore e autore di self-help",
+   "es": "Pastor y autor de autoayuda",
+   "la": "Minister sacrorum et scriptor"
+  }
+ },
+ "cholmes": {
+  "n": "Chet Holmes",
+  "i": "CH",
+  "r": "Sales trainer and consultant",
+  "w": "m",
+  "y": "1957–2012",
+  "names": {},
+  "roles": {
+   "it": "Formatore e consulente di vendita",
+   "es": "Formador y consultor de ventas",
+   "la": "Vendendi magister"
+  }
  }
 }

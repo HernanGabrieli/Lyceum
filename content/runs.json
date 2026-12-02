@@ -722,5 +722,36 @@
    "m55": "https://www.lafeltrinelli.it/leader-di-te-stesso-come-libro-roberto-re/e/9788804556442"
   },
   "note": "4 Valley, 3 Ancients, 3 Masters; persuasion trio (Aristotle/Jones/Bezos) + 3 cross-wing duos; 10/10 verified"
+ },
+ {
+  "at": "2026-12-02T04:09:09Z",
+  "batch": "2026-12-02-01",
+  "by": "lyceum-curator",
+  "ids": [
+   "v123",
+   "v124",
+   "v125",
+   "v126",
+   "a110",
+   "a111",
+   "a112",
+   "m56",
+   "m57",
+   "m58"
+  ],
+  "verified": 10,
+  "sources": {
+   "v123": "https://www.entrepreneur.com/living/reid-hoffman-permanent-beta-and-the-startup-of-you/223099",
+   "v124": "https://computerhistory.org/blog/what-you-do-is-who-you-are-exploring-culture-with-ben-horowitz/",
+   "v125": "https://a16z.com/why-software-is-eating-the-world/",
+   "v126": "https://www.amazon.com/Success-Equation-Untangling-Business-Investing/dp/1422184234",
+   "a110": "https://en.wikipedia.org/wiki/De_re_militari",
+   "a111": "https://www.gilderlehrman.org/ap-african-american-studies/unit-2/organizing-for-freedom/west-india-emancipation-1857",
+   "a112": "https://en.wikipedia.org/wiki/Quis_custodiet_ipsos_custodes",
+   "m56": "https://en.wikipedia.org/wiki/The_Power_of_Positive_Thinking",
+   "m57": "https://www.penguin.com.au/books/the-ultimate-sales-machine-9781101218334",
+   "m58": "https://en.wikipedia.org/wiki/Jonah_Berger"
+  },
+  "note": "4 Valley, 3 Ancients, 3 Masters; attitude/selling/persuasion; 1 trio + 2 duos; 10/10 verified"
  }
 ]
