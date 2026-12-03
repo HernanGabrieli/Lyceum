@@ -1198,5 +1198,45 @@
    "es": "Una tensión útil. Peale anima a esperar lo mejor y a doblegar los hechos con una mente confiada; Epicteto advierte que mucho escapa a nuestro control y que el esfuerzo gastado allí se pierde. Leídos juntos trazan la línea: cultiva la actitud donde mueve el resultado, acepta lo que no puede y no confundas el optimismo con poder sobre lo que no es tuyo.",
    "la": "Mentem rege; cetera accipe."
   }
+ },
+ {
+  "ids": [
+   "v129",
+   "a96"
+  ],
+  "th": "focus",
+  "br": {
+   "en": "Pliny shapes the day before it scatters him; Mintzberg shows the manager's day resists all shaping. Hold both: expect fragments, and still impose a few priorities on them.",
+   "it": "Plinio da forma alla giornata prima che lo disperda; Mintzberg mostra che la giornata del manager resiste a ogni forma. Tieni insieme entrambi: aspettati i frammenti, e imponi comunque loro poche priorita.",
+   "es": "Plinio da forma al dia antes de que lo disperse; Mintzberg muestra que el dia del directivo resiste toda forma. Sosten ambos: espera los fragmentos y, aun asi, imponles unas pocas prioridades.",
+   "la": "Finge diem fractum, sed pauca impera."
+  }
+ },
+ {
+  "ids": [
+   "a115",
+   "v33"
+  ],
+  "th": "strategy",
+  "br": {
+   "en": "Buffett draws a circle and refuses to act outside it; Gracian says find the one gift inside that circle and make it formidable. Know your edge, then deepen it rather than widen it.",
+   "it": "Buffett traccia un cerchio e rifiuta di agire fuori di esso; Gracian dice di trovare l'unico dono dentro quel cerchio e renderlo formidabile. Conosci il tuo vantaggio, poi approfondiscilo invece di allargarlo.",
+   "es": "Buffett traza un circulo y se niega a actuar fuera de el; Gracian dice que encuentres el unico don dentro de ese circulo y lo hagas formidable. Conoce tu ventaja y profundizala en vez de ensancharla.",
+   "la": "Intra fines tuos donum praecipuum alte excole."
+  }
+ },
+ {
+  "ids": [
+   "m59",
+   "a56",
+   "v41"
+  ],
+  "th": "character",
+  "br": {
+   "en": "Three angles on generosity: Ferrazzi gives to build relationships before he needs them, Maimonides gives so the receiver needs no more, and Benioff builds giving into the company from day one. Give early, give to empower, and make it structural.",
+   "it": "Tre angoli sulla generosita: Ferrazzi dona per costruire relazioni prima di averne bisogno, Maimonide dona perche chi riceve non abbia piu bisogno, e Benioff integra il dono nell'azienda fin dal primo giorno. Dona presto, dona per rendere autonomi, e rendilo strutturale.",
+   "es": "Tres angulos sobre la generosidad: Ferrazzi da para construir relaciones antes de necesitarlas, Maimonides da para que quien recibe no necesite mas, y Benioff integra el dar en la empresa desde el primer dia. Da pronto, da para dar autonomia, y hazlo estructural.",
+   "la": "Da mature, da ad libertatem, da ex instituto."
+  }
  }
 ]

@@ -10058,5 +10058,354 @@
   },
   "added": "2026-12-02T09:00:00Z",
   "batch": "2026-12-02-01"
+ },
+ {
+  "id": "v127",
+  "t": "ries",
+  "era": "2011",
+  "src": "The Lean Startup, 2011",
+  "h": "A pivot changes the strategy, not the vision.",
+  "b": "When a product fails to find traction, founders face a choice: abandon the vision or change the route to it. A pivot keeps one foot on the core vision and swings the other toward a new strategy - a different customer, channel, or model. Treating failed experiments as data, not verdicts, lets a team change course without losing its reason to exist.",
+  "d": "Before scrapping a struggling product, write the vision and the current strategy separately; change only the strategy, and set a date to test the new one.",
+  "tg": [
+   "strategy",
+   "risk"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/The_Lean_Startup",
+  "note": "",
+  "tr": {
+   "it": [
+    "Il pivot cambia la strategia, non la visione.",
+    "Quando un prodotto non trova mercato, il fondatore deve scegliere: abbandonare la visione o cambiare la strada per raggiungerla. Il pivot tiene un piede sulla visione di fondo e sposta l'altro verso una nuova strategia - un cliente, un canale o un modello diverso. Trattare gli esperimenti falliti come dati, non come sentenze, permette di cambiare rotta senza perdere la ragione di esistere.",
+    "Prima di abbandonare un prodotto in difficolta, scrivi separatamente la visione e la strategia attuale; cambia solo la strategia e fissa una data per metterla alla prova.",
+    "The Lean Startup, 2011"
+   ],
+   "es": [
+    "El pivote cambia la estrategia, no la vision.",
+    "Cuando un producto no encuentra mercado, el fundador enfrenta una decision: abandonar la vision o cambiar el camino hacia ella. El pivote mantiene un pie en la vision central y mueve el otro hacia una nueva estrategia - otro cliente, canal o modelo. Tratar los experimentos fallidos como datos, no como sentencias, permite cambiar de rumbo sin perder la razon de existir.",
+    "Antes de descartar un producto que no despega, escribe por separado la vision y la estrategia actual; cambia solo la estrategia y fija una fecha para probarla.",
+    "El metodo Lean Startup, 2011"
+   ],
+   "la": [
+    "Mutatur consilium, non visio."
+   ]
+  },
+  "added": "2026-12-03T08:00:00Z",
+  "batch": "2026-12-03-01"
+ },
+ {
+  "id": "v128",
+  "t": "chang",
+  "era": "1987",
+  "src": "Oral History of Morris Chang (Computer History Museum), 2007",
+  "h": "The foundry that never competes with its customers wins them all.",
+  "b": "Chang built the first chip factory that designs nothing of its own and only manufactures what others design. By promising never to compete with the customers whose products it makes, the foundry earns the trust to hold their most valuable secrets. Each client's accumulated designs then become a cost of switching away, turning neutrality into a durable, compounding advantage.",
+  "d": "If you serve rivals who distrust each other, remove every reason for that distrust: publicly forgo competing with them, and make neutrality the product you sell.",
+  "tg": [
+   "strategy",
+   "building"
+  ],
+  "v": true,
+  "source_url": "https://www.computerhistory.org/collections/catalog/102658129",
+  "note": "",
+  "tr": {
+   "it": [
+    "La fonderia che non compete mai con i clienti li conquista tutti.",
+    "Chang costrui la prima fabbrica di chip che non progetta nulla di proprio e produce soltanto cio che altri progettano. Promettendo di non competere mai con i clienti di cui realizza i prodotti, la fonderia guadagna la fiducia necessaria a custodire i loro segreti piu preziosi. I progetti accumulati da ogni cliente diventano poi un costo per cambiare fornitore, trasformando la neutralita in un vantaggio durevole che si accresce nel tempo.",
+    "Se servi rivali che diffidano l'uno dell'altro, elimina ogni motivo di diffidenza: rinuncia pubblicamente a competere con loro e fai della neutralita il prodotto che vendi.",
+    "Oral History of Morris Chang (Computer History Museum), 2007"
+   ],
+   "es": [
+    "La fundicion que nunca compite con sus clientes los gana a todos.",
+    "Chang construyo la primera fabrica de chips que no disena nada propio y solo fabrica lo que otros disenan. Al prometer que nunca competira con los clientes cuyos productos elabora, la fundicion gana la confianza necesaria para guardar sus secretos mas valiosos. Los disenos acumulados de cada cliente se vuelven luego un costo de cambiar de proveedor, y convierten la neutralidad en una ventaja duradera que crece con el tiempo.",
+    "Si sirves a rivales que desconfian entre si, elimina todo motivo de desconfianza: renuncia publicamente a competir con ellos y haz de la neutralidad el producto que vendes.",
+    "Oral History of Morris Chang (Computer History Museum), 2007"
+   ],
+   "la": [
+    "Officina quae non aemulatur omnes clientes trahit."
+   ]
+  },
+  "added": "2026-12-03T08:00:00Z",
+  "batch": "2026-12-03-01"
+ },
+ {
+  "id": "v129",
+  "t": "mintzberg",
+  "era": "1973",
+  "src": "The Nature of Managerial Work, 1973",
+  "h": "A manager's real day is fragmented and reactive, not calm planning.",
+  "b": "Watching managers at work, Mintzberg found their days are not the orderly reflection textbooks describe. The real job is a stream of brief, varied, interrupted activities, driven by live events and verbal information rather than tidy plans. A manager who expects long stretches of quiet strategy will feel like a failure; one who designs the fragments to serve a few priorities turns the chaos into leverage.",
+  "d": "Accept that interruptions are the job; pick two or three priorities in advance, and steer each short, unplanned encounter toward one of them.",
+  "tg": [
+   "leadership",
+   "focus"
+  ],
+  "v": true,
+  "source_url": "https://search.worldcat.org/title/The-nature-of-managerial-work/oclc/604937",
+  "note": "",
+  "tr": {
+   "it": [
+    "La vera giornata del manager e frammentata e reattiva, non pianificazione serena.",
+    "Osservando i manager al lavoro, Mintzberg scopri che le loro giornate non sono la riflessione ordinata descritta dai manuali. Il vero lavoro e un flusso di attivita brevi, varie e interrotte, guidate da eventi in diretta e da informazioni verbali piu che da piani ordinati. Chi si aspetta lunghi momenti di strategia tranquilla si sentira un fallito; chi dispone i frammenti al servizio di poche priorita trasforma il caos in leva.",
+    "Accetta che le interruzioni siano il lavoro; scegli in anticipo due o tre priorita e orienta ogni breve incontro imprevisto verso una di esse.",
+    "The Nature of Managerial Work, 1973"
+   ],
+   "es": [
+    "El verdadero dia del directivo es fragmentado y reactivo, no planificacion serena.",
+    "Al observar a los directivos en accion, Mintzberg descubrio que sus dias no son la reflexion ordenada que describen los manuales. El trabajo real es un flujo de actividades breves, variadas e interrumpidas, movidas por hechos en vivo e informacion verbal mas que por planes prolijos. Quien espera largos tramos de estrategia tranquila se sentira un fracaso; quien ordena los fragmentos al servicio de unas pocas prioridades convierte el caos en palanca.",
+    "Acepta que las interrupciones son el trabajo; elige de antemano dos o tres prioridades y orienta cada breve encuentro imprevisto hacia una de ellas.",
+    "The Nature of Managerial Work, 1973"
+   ],
+   "la": [
+    "Munus ducis fractum et subitum, non quieta cogitatio."
+   ]
+  },
+  "added": "2026-12-03T08:00:00Z",
+  "batch": "2026-12-03-01"
+ },
+ {
+  "id": "v130",
+  "t": "harnish",
+  "era": "2014",
+  "src": "Scaling Up, 2014",
+  "h": "What runs a small company stalls a growing one; install new rhythms.",
+  "b": "The informal habits that carry a founder through the first dozen employees quietly break as the company grows. Harnish argues that scaling depends less on strategy than on execution disciplines: a few clear priorities, hard data reviewed daily and weekly, and a fixed cadence of short meetings. Without that rhythm, a larger team drifts out of alignment and growth consumes the cash it should generate.",
+  "d": "Pick one top priority for the quarter, choose one or two numbers to watch daily, and hold a short standing meeting on a fixed schedule to check both.",
+  "tg": [
+   "building",
+   "leadership"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/Verne_Harnish",
+  "note": "",
+  "tr": {
+   "it": [
+    "Cio che guida una piccola impresa blocca quella che cresce; installa nuovi ritmi.",
+    "Le abitudini informali che accompagnano un fondatore attraverso i primi dipendenti si rompono in silenzio quando l'azienda cresce. Harnish sostiene che scalare dipende meno dalla strategia che dalle discipline di esecuzione: poche priorita chiare, dati concreti esaminati ogni giorno e ogni settimana, e una cadenza fissa di riunioni brevi. Senza quel ritmo, una squadra piu grande perde l'allineamento e la crescita divora il denaro che dovrebbe generare.",
+    "Scegli una priorita principale per il trimestre, individua uno o due numeri da osservare ogni giorno e tieni una breve riunione fissa per controllarli entrambi.",
+    "Scaling Up, 2014"
+   ],
+   "es": [
+    "Lo que guia a una empresa pequena frena a la que crece; instala nuevos ritmos.",
+    "Los habitos informales que llevan a un fundador a traves de sus primeros empleados se rompen en silencio cuando la empresa crece. Harnish sostiene que escalar depende menos de la estrategia que de las disciplinas de ejecucion: unas pocas prioridades claras, datos concretos revisados cada dia y cada semana, y una cadencia fija de reuniones breves. Sin ese ritmo, un equipo mas grande pierde la alineacion y el crecimiento devora el dinero que deberia generar.",
+    "Elige una prioridad principal para el trimestre, escoge uno o dos numeros para observar a diario y manten una reunion breve y fija para revisar ambos.",
+    "Scaling Up, 2014"
+   ],
+   "la": [
+    "Quod parvam regit, crescentem tardat; novos impone modos."
+   ]
+  },
+  "added": "2026-12-03T08:00:00Z",
+  "batch": "2026-12-03-01"
+ },
+ {
+  "id": "a113",
+  "t": "isocrates",
+  "era": "c. 354 BC",
+  "src": "Antidosis, c. 354 BC",
+  "h": "Speech, not strength, is what raised us above the beasts.",
+  "b": "Isocrates held that the power to persuade one another is what separates humans from animals. Because we can reason together through words, we built cities, made laws, and invented the arts; almost nothing we value was established without speech. He concluded that the ability to speak well is the surest sign of sound thinking - so education in reasoned discourse is the foundation of a civilized life.",
+  "d": "Treat the ability to argue clearly as a core skill, not a flourish: spend real time teaching your team to reason aloud and make a case in plain words.",
+  "tg": [
+   "persuasion",
+   "power"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/Antidosis_(treatise)",
+  "note": "",
+  "tr": {
+   "it": [
+    "La parola, non la forza, ci ha innalzati sopra le bestie.",
+    "Isocrate riteneva che il potere di persuaderci a vicenda sia cio che separa gli uomini dagli animali. Poiche possiamo ragionare insieme attraverso le parole, abbiamo costruito citta, fatto leggi e inventato le arti; quasi nulla di cio che apprezziamo e nato senza il discorso. Ne concluse che saper parlare bene e il segno piu sicuro di un pensiero solido - e che l'educazione al discorso ragionato e il fondamento di una vita civile.",
+    "Tratta la capacita di argomentare con chiarezza come un'abilita centrale, non un ornamento: dedica tempo vero a insegnare alla tua squadra a ragionare ad alta voce e a sostenere una tesi con parole semplici.",
+    "Antidosis, c. 354 a.C."
+   ],
+   "es": [
+    "La palabra, no la fuerza, nos elevo por encima de las bestias.",
+    "Isocrates sostenia que el poder de persuadirnos unos a otros es lo que separa a los hombres de los animales. Como podemos razonar juntos mediante palabras, levantamos ciudades, hicimos leyes e inventamos las artes; casi nada de lo que valoramos se establecio sin el discurso. Concluyo que hablar bien es la senal mas segura de un pensamiento solido, y que educar en el discurso razonado es el cimiento de una vida civilizada.",
+    "Trata la capacidad de argumentar con claridad como una habilidad central, no un adorno: dedica tiempo real a ensenar a tu equipo a razonar en voz alta y a defender una idea con palabras sencillas.",
+    "Antidosis, c. 354 a.C."
+   ],
+   "la": [
+    "Oratio, non vis, nos supra beluas extulit."
+   ]
+  },
+  "added": "2026-12-03T08:00:00Z",
+  "batch": "2026-12-03-01"
+ },
+ {
+  "id": "a114",
+  "t": "xenophon",
+  "era": "c. 362 BC",
+  "src": "Oeconomicus, c. 362 BC",
+  "h": "A well-run estate is proof of leadership, not of good servants.",
+  "b": "In Xenophon's dialogue on managing a household, wealth is not what you own but how well you order and use it. A prosperous estate reveals an owner who has taught, organized, and inspired the people in it - winning willing obedience through example and instruction rather than force. Disorder, lost tools, and idle hands are failures of the master, not of fate or of hired help.",
+  "d": "Before blaming your staff for a messy operation, ask what you have taught, ordered, and modeled; fix the system and the example first.",
+  "tg": [
+   "money",
+   "building"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/Oeconomicus",
+  "note": "",
+  "tr": {
+   "it": [
+    "Una tenuta ben gestita prova la guida, non la bonta dei servi.",
+    "Nel dialogo di Senofonte sulla gestione della casa, la ricchezza non e cio che possiedi ma quanto bene lo ordini e lo usi. Una tenuta prospera rivela un padrone che ha istruito, organizzato e ispirato chi vi lavora - ottenendo obbedienza volontaria con l'esempio e l'insegnamento piu che con la forza. Disordine, attrezzi smarriti e mani oziose sono colpe del padrone, non del caso ne dei dipendenti.",
+    "Prima di incolpare il personale per un'attivita disordinata, chiediti cosa hai insegnato, ordinato e mostrato; correggi prima il sistema e l'esempio.",
+    "Economico, c. 362 a.C."
+   ],
+   "es": [
+    "Una hacienda bien llevada prueba el liderazgo, no la bondad de los criados.",
+    "En el dialogo de Jenofonte sobre la gestion del hogar, la riqueza no es lo que posees sino cuan bien lo ordenas y lo usas. Una hacienda prospera revela a un dueno que ha ensenado, organizado e inspirado a quienes trabajan en ella, logrando obediencia voluntaria con el ejemplo y la instruccion mas que con la fuerza. El desorden, las herramientas perdidas y las manos ociosas son faltas del amo, no del azar ni de los empleados.",
+    "Antes de culpar a tu personal por una operacion desordenada, preguntate que has ensenado, ordenado y mostrado; corrige primero el sistema y el ejemplo.",
+    "Economico, c. 362 a.C."
+   ],
+   "la": [
+    "Res domestica bene gesta ducem probat, non servos."
+   ]
+  },
+  "added": "2026-12-03T08:00:00Z",
+  "batch": "2026-12-03-01"
+ },
+ {
+  "id": "a115",
+  "t": "gracian",
+  "era": "1647",
+  "src": "The Art of Worldly Wisdom, 1647",
+  "h": "Find your one pre-eminent gift, and perfect that above all.",
+  "b": "Gracian observed that most people never discover the single faculty in which they could excel, and so, spreading their effort evenly, become superior at nothing. The wiser course is to notice where your natural strength clearly surpasses others - judgment, nerve, craft - and cultivate that one gift to eminence. Mastered, it lifts everything else; neglected, every other talent stays merely adequate.",
+  "d": "Name the single capability where you clearly outmatch your peers, then pour disproportionate practice into it instead of patching your weaknesses.",
+  "tg": [
+   "character",
+   "strategy"
+  ],
+  "v": true,
+  "source_url": "https://monadnock.net/gracian/wisdom.html",
+  "note": "",
+  "tr": {
+   "it": [
+    "Trova il tuo dono preminente e perfeziona quello sopra ogni cosa.",
+    "Gracian osservo che la maggior parte delle persone non scopre mai l'unica facolta in cui potrebbe eccellere e cosi, distribuendo lo sforzo in modo uniforme, non diventa superiore in nulla. La via piu saggia e notare dove la tua forza naturale supera chiaramente gli altri - giudizio, coraggio, mestiere - e coltivare quell'unico dono fino all'eccellenza. Padroneggiato, eleva tutto il resto; trascurato, ogni altro talento resta appena sufficiente.",
+    "Nomina l'unica capacita in cui superi chiaramente i tuoi pari, poi riversa in essa una pratica sproporzionata invece di rattoppare le tue debolezze.",
+    "Oracolo manuale, 1647"
+   ],
+   "es": [
+    "Encuentra tu don preeminente y perfeccionalo por encima de todo.",
+    "Gracian observo que la mayoria de la gente nunca descubre la unica facultad en la que podria sobresalir y asi, repartiendo el esfuerzo por igual, no llega a ser superior en nada. El camino mas sabio es notar donde tu fuerza natural supera con claridad a los demas - juicio, temple, oficio - y cultivar ese unico don hasta la eminencia. Dominado, eleva todo lo demas; descuidado, cualquier otro talento queda apenas suficiente.",
+    "Nombra la unica capacidad en la que superas con claridad a tus pares, y vuelca en ella una practica desproporcionada en vez de remendar tus debilidades.",
+    "Oraculo manual y arte de prudencia, 1647"
+   ],
+   "la": [
+    "Praecipuum donum excole prae ceteris."
+   ]
+  },
+  "added": "2026-12-03T08:00:00Z",
+  "batch": "2026-12-03-01"
+ },
+ {
+  "id": "m59",
+  "t": "ferrazzi",
+  "era": "2005",
+  "src": "Never Eat Alone, 2005",
+  "h": "Build the relationship long before you need anything from it.",
+  "b": "Ferrazzi treats a network not as favors to be traded but as generosity practiced steadily over time. You reach out, help, and connect people without keeping a ledger or expecting an immediate return. Because trust and goodwill accumulate quietly, the relationships are already strong when you finally need them - and the person who only calls in a crisis arrives too late to be believed.",
+  "d": "Each week, do one useful thing for someone before you need anything back - an introduction, a resource, a note - especially people you are not currently selling to.",
+  "tg": [
+   "persuasion",
+   "character"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/Keith_Ferrazzi",
+  "note": "",
+  "tr": {
+   "it": [
+    "Costruisci la relazione molto prima di averne bisogno.",
+    "Ferrazzi considera una rete non come favori da scambiare ma come generosita praticata con costanza nel tempo. Ti fai avanti, aiuti e metti in contatto le persone senza tenere un registro ne aspettarti un ritorno immediato. Poiche fiducia e benevolenza si accumulano in silenzio, le relazioni sono gia solide quando finalmente ti servono - e chi chiama solo nella crisi arriva troppo tardi per essere creduto.",
+    "Ogni settimana fai una cosa utile per qualcuno prima di aver bisogno di qualcosa in cambio - una presentazione, una risorsa, un messaggio - soprattutto con chi non stai vendendo nulla.",
+    "Never Eat Alone, 2005"
+   ],
+   "es": [
+    "Construye la relacion mucho antes de necesitar algo de ella.",
+    "Ferrazzi entiende una red no como favores que se intercambian sino como generosidad practicada con constancia en el tiempo. Te acercas, ayudas y conectas a las personas sin llevar una cuenta ni esperar un retorno inmediato. Como la confianza y la buena voluntad se acumulan en silencio, las relaciones ya son firmes cuando por fin las necesitas - y quien solo llama en la crisis llega demasiado tarde para ser creido.",
+    "Cada semana haz algo util por alguien antes de necesitar algo a cambio - una presentacion, un recurso, una nota - sobre todo con quienes no les estas vendiendo nada.",
+    "Never Eat Alone, 2005"
+   ],
+   "la": [
+    "Necte amicitiam antequam ea egeas."
+   ]
+  },
+  "added": "2026-12-03T08:00:00Z",
+  "batch": "2026-12-03-01"
+ },
+ {
+  "id": "m60",
+  "t": "godin",
+  "era": "2003",
+  "src": "Purple Cow, 2003",
+  "h": "Be remarkable, or the market will not even see you.",
+  "b": "Godin argues that ordinary products are now invisible: consumers are flooded with choices and ignore anything safe and average. The only reliable marketing is to build something remarkable enough that people choose to talk about it - a purple cow in a field of brown ones. Spreading the word is then done by enthusiastic customers, not by louder advertising aimed at everyone.",
+  "d": "Before adding another promotion, ask whether the product itself gives anyone a reason to tell a friend; if not, change the product, not the ad budget.",
+  "tg": [
+   "persuasion",
+   "building"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/Purple_Cow:_Transform_Your_Business_by_Being_Remarkable",
+  "note": "",
+  "tr": {
+   "it": [
+    "Sii straordinario, o il mercato non ti vedra nemmeno.",
+    "Godin sostiene che i prodotti ordinari sono ormai invisibili: i consumatori, sommersi di scelte, ignorano tutto cio che e sicuro e nella media. L'unico marketing affidabile e creare qualcosa di abbastanza straordinario da spingere le persone a parlarne - una mucca viola in un campo di mucche marroni. A diffondere la voce sono poi i clienti entusiasti, non una pubblicita piu rumorosa rivolta a tutti.",
+    "Prima di aggiungere un'altra promozione, chiediti se il prodotto in se da a qualcuno un motivo per parlarne a un amico; se no, cambia il prodotto, non il budget pubblicitario.",
+    "La mucca viola, 2003"
+   ],
+   "es": [
+    "Se extraordinario, o el mercado ni siquiera te vera.",
+    "Godin sostiene que los productos corrientes hoy son invisibles: los consumidores, inundados de opciones, ignoran todo lo que es seguro y promedio. El unico marketing fiable es crear algo lo bastante extraordinario como para que la gente decida hablar de ello - una vaca purpura en un campo de vacas marrones. Entonces son los clientes entusiastas quienes corren la voz, no una publicidad mas ruidosa dirigida a todos.",
+    "Antes de anadir otra promocion, preguntate si el producto en si da a alguien un motivo para contarselo a un amigo; si no, cambia el producto, no el presupuesto publicitario.",
+    "La vaca purpura, 2003"
+   ],
+   "la": [
+    "Esto mirabilis, aut invisibilis manebis."
+   ]
+  },
+  "added": "2026-12-03T08:00:00Z",
+  "batch": "2026-12-03-01"
+ },
+ {
+  "id": "m61",
+  "t": "voss",
+  "era": "2016",
+  "src": "Never Split the Difference, 2016",
+  "h": "Ask how and what, and let the other side solve your problem.",
+  "b": "Voss, a former hostage negotiator, found that open questions beginning with how or what quietly shift the work onto the other party. Asked how you are supposed to do that, a counterpart starts solving your constraint as if it were their own, and feels in control while doing it. Avoiding why, which sounds like an accusation, keeps them engaged and steadily reveals what they actually need.",
+  "d": "When pushed toward terms you can't accept, don't argue; ask how you are supposed to do that, and let the other side reckon with your limits.",
+  "tg": [
+   "persuasion"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/Chris_Voss",
+  "note": "",
+  "tr": {
+   "it": [
+    "Chiedi come e cosa, e lascia che l'altro risolva il tuo problema.",
+    "Voss, ex negoziatore di ostaggi, scopri che le domande aperte che iniziano con come o cosa spostano in silenzio il lavoro sull'altra parte. Alla domanda come dovrei fare una cosa simile, l'interlocutore inizia a risolvere il tuo vincolo come se fosse suo, e nel farlo si sente al comando. Evitare perche, che suona come un'accusa, lo tiene coinvolto e rivela a poco a poco cio di cui ha davvero bisogno.",
+    "Quando ti spingono verso condizioni che non puoi accettare, non discutere; chiedi come dovrei fare una cosa simile e lascia che l'altro si misuri con i tuoi limiti.",
+    "Never Split the Difference, 2016"
+   ],
+   "es": [
+    "Pregunta como y que, y deja que el otro resuelva tu problema.",
+    "Voss, ex negociador de rehenes, descubrio que las preguntas abiertas que empiezan con como o que trasladan en silencio el trabajo a la otra parte. Ante como se supone que haga eso, el interlocutor empieza a resolver tu restriccion como si fuera suya, y al hacerlo se siente al mando. Evitar por que, que suena a acusacion, lo mantiene implicado y revela poco a poco lo que de verdad necesita.",
+    "Cuando te empujen hacia condiciones que no puedes aceptar, no discutas; pregunta como se supone que haga eso y deja que el otro se enfrente a tus limites.",
+    "Rompe la barrera del no, 2016"
+   ],
+   "la": [
+    "Roga quomodo et quid; alter tuum solvet."
+   ]
+  },
+  "added": "2026-12-03T08:00:00Z",
+  "batch": "2026-12-03-01"
  }
 ]

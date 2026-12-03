@@ -3541,5 +3541,74 @@
    "es": "Formador y consultor de ventas",
    "la": "Vendendi magister"
   }
+ },
+ "chang": {
+  "n": "Morris Chang",
+  "i": "MC",
+  "r": "Founder of TSMC, the dedicated chip foundry",
+  "w": "v",
+  "y": "b. 1931",
+  "names": {},
+  "roles": {
+   "it": "Fondatore di TSMC, la fonderia di chip dedicata",
+   "es": "Fundador de TSMC, la fundicion de chips dedicada",
+   "la": "Conditor officinae electronicae"
+  }
+ },
+ "harnish": {
+  "n": "Verne Harnish",
+  "i": "VH",
+  "r": "Author on scaling companies, founder of EO",
+  "w": "v",
+  "y": "b. 1959",
+  "names": {},
+  "roles": {
+   "it": "Autore sulla crescita delle imprese, fondatore di EO",
+   "es": "Autor sobre el crecimiento de empresas, fundador de EO",
+   "la": "Scriptor de societatibus augendis"
+  }
+ },
+ "isocrates": {
+  "n": "Isocrates",
+  "i": "IS",
+  "r": "Athenian orator and founder of a school of rhetoric",
+  "w": "a",
+  "y": "436-338 BC",
+  "names": {
+   "it": "Isocrate",
+   "es": "Isocrates",
+   "la": "Isocrates"
+  },
+  "roles": {
+   "it": "Oratore ateniese e fondatore di una scuola di retorica",
+   "es": "Orador ateniense y fundador de una escuela de retorica",
+   "la": "Orator Atheniensis et rhetoricae magister"
+  }
+ },
+ "ferrazzi": {
+  "n": "Keith Ferrazzi",
+  "i": "KF",
+  "r": "Author on relationships and networking",
+  "w": "m",
+  "y": "b. 1966",
+  "names": {},
+  "roles": {
+   "it": "Autore su relazioni e networking",
+   "es": "Autor sobre relaciones y networking",
+   "la": "Scriptor de amicitiis colendis"
+  }
+ },
+ "godin": {
+  "n": "Seth Godin",
+  "i": "SG",
+  "r": "Marketing author and entrepreneur",
+  "w": "m",
+  "y": "b. 1960",
+  "names": {},
+  "roles": {
+   "it": "Autore di marketing e imprenditore",
+   "es": "Autor de marketing y emprendedor",
+   "la": "Scriptor de mercatura"
+  }
  }
 }

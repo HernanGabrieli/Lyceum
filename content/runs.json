@@ -753,5 +753,36 @@
    "m58": "https://en.wikipedia.org/wiki/Jonah_Berger"
   },
   "note": "4 Valley, 3 Ancients, 3 Masters; attitude/selling/persuasion; 1 trio + 2 duos; 10/10 verified"
+ },
+ {
+  "at": "2026-12-03T08:52:18Z",
+  "batch": "2026-12-03-01",
+  "by": "lyceum-curator",
+  "ids": [
+   "v127",
+   "v128",
+   "v129",
+   "v130",
+   "a113",
+   "a114",
+   "a115",
+   "m59",
+   "m60",
+   "m61"
+  ],
+  "verified": 10,
+  "sources": {
+   "v127": "https://en.wikipedia.org/wiki/The_Lean_Startup",
+   "v128": "https://www.computerhistory.org/collections/catalog/102658129",
+   "v129": "https://search.worldcat.org/title/The-nature-of-managerial-work/oclc/604937",
+   "v130": "https://en.wikipedia.org/wiki/Verne_Harnish",
+   "a113": "https://en.wikipedia.org/wiki/Antidosis_(treatise)",
+   "a114": "https://en.wikipedia.org/wiki/Oeconomicus",
+   "a115": "https://monadnock.net/gracian/wisdom.html",
+   "m59": "https://en.wikipedia.org/wiki/Keith_Ferrazzi",
+   "m60": "https://en.wikipedia.org/wiki/Purple_Cow:_Transform_Your_Business_by_Being_Remarkable",
+   "m61": "https://en.wikipedia.org/wiki/Chris_Voss"
+  },
+  "note": "4 Valley, 3 Ancients, 3 Masters; 3 dialogues incl. a trio; 10/10 verified"
  }
 ]
