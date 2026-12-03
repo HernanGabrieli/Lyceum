@@ -29,6 +29,10 @@ def card(cid, key, title, **over):
 def write_corpus(root):
     """A three-card corpus, one card per wing; v02 was retired: it is in runs.json but not in cards.json."""
     files = {
+        "wings.json": {"ids": ["v", "a", "m"],
+                       "names": {"en": {"v": "Valley", "a": "Ancients", "m": "Masters"}, "it": {"v": "Valley", "a": "Antichi", "m": "Maestri"},
+                                 "es": {"v": "Valley", "a": "Antiguos", "m": "Maestros"}, "la": {"v": "Vallis", "a": "Antiqui", "m": "Magistri"}},
+                       "quota": {"v": 4, "a": 3, "m": 3}},
         "topics.json": {"ids": ["strategy", "focus"],
                         "names": {"en": {"strategy": "Strategy", "focus": "Focus"}, "it": {"strategy": "Strategia", "focus": "Focus"},
                                   "es": {"strategy": "Estrategia", "focus": "Foco"}, "la": {"strategy": "Consilium", "focus": "Intentio"}}},
@@ -107,6 +111,33 @@ class CorpusTest(unittest.TestCase):
     def test_admit_requires_a_thinker_object_for_a_new_thinker(self):
         errors = self.corpus.admit([card("a02", "epictetus", "Some things are up to us, others are not.")]).errors
         self.assertTrue(any("new thinker epictetus needs a thinker object" in e for e in errors))
+
+    # --- wings are content, like topics ---
+    def open_a_fourth_wing(self):
+        self.corpus.wings["ids"].append("s")
+        for lang, name in (("en", "Scientists"), ("it", "Scienziati"), ("es", "Científicos"), ("la", "Physici")):
+            self.corpus.wings["names"][lang]["s"] = name
+        self.corpus.thinkers["curie"] = {"n": "Marie Curie", "i": "MC", "r": "Physicist", "w": "s", "y": "1867–1934",
+                                         "names": {}, "roles": {"it": "Fisica", "es": "Física"}}
+
+    def test_a_card_of_an_unknown_wing_is_refused_and_the_message_lists_the_wings(self):
+        errors = self.corpus.admit([card("s01", "grove", "Nothing in life is to be feared, only understood.")]).errors
+        self.assertIn("[0] s01: bad id (vNN, aNN or mNN)", errors)
+
+    def test_a_new_wing_is_admitted_once_wings_json_names_it(self):
+        self.open_a_fourth_wing()
+        self.assertEqual(self.corpus.check(), [])
+        self.assertEqual(self.corpus.admit([card("s01", "curie", "Nothing in life is to be feared, only understood.")]).errors, [])
+
+    def test_check_reports_a_wing_without_a_name_in_one_language(self):
+        self.open_a_fourth_wing()
+        del self.corpus.wings["names"]["la"]["s"]
+        self.assertIn("wing s: no name in la", self.corpus.check())
+
+    def test_site_data_carries_the_wings_and_their_names(self):
+        block = self.corpus.site_data()
+        self.assertIn('const WINGS=["v","a","m"];', block)
+        self.assertIn('const WINGN={"en":{"v":"Valley","a":"Ancients","m":"Masters"}', block)
 
     # --- merge: all or nothing ---
     def new_card_with_thinker_and_duo(self):

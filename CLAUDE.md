@@ -5,7 +5,7 @@ Microlearning app: one idea per card from three wings — Silicon Valley builder
 ## Layout
 - `site/index.template.html` – the whole UI (CSS + JS). Data goes where `/*__LYCEUM_DATA__*/` sits. Edit this file for UI changes only.
 - `site/pwa/` – manifest, icons and service worker; `build.py` copies them into `dist/` and stamps `sw.js` with a hash of the page so every deploy refreshes the cache. The app installs from GitHub Pages (Add to Home Screen) and works offline after the first visit; a service worker never runs from `file://` or inside a claude.ai artifact, and the page does not depend on it.
-- `content/` – source of truth: `topics.json`, `thinkers.json`, `cards.json`, `duos.json`, `runs.json`, `batches/` (one file per curator run, kept as audit trail).
+- `content/` – source of truth: `wings.json`, `topics.json`, `thinkers.json`, `cards.json`, `duos.json`, `runs.json`, `batches/` (one file per curator run, kept as audit trail).
 - `scripts/corpus.py` – the Corpus module: loads `content/`, holds its rules (referential check, batch admission), merges a batch all-or-nothing and projects the data block for the page. `build.py` (content → `dist/index.html`), `validate_batch.py` and `merge_batch.py` (curator pipeline) are thin command-line adapters over it.
 - `tests/` – unit tests that go through the Corpus interface on a temporary corpus, plus one check of the real `content/`.
 - `dist/index.html` – generated and git-ignored. Never edit by hand; `scripts/build.py` produces it (locally for Docker and for publishing as a claude.ai artifact; GitHub Actions builds it for Pages).
@@ -23,7 +23,7 @@ Microlearning app: one idea per card from three wings — Silicon Valley builder
 - A rule about the corpus is written once, in `scripts/corpus.py`, with a test in `tests/`; the scripts only parse arguments and print.
 - Content changes go through the scripts; UI changes go through the template; both end in a commit. Keep commits small and named (`curator: batch 2026-11-11-01, 10 cards, 7 verified` / `ui: ...`).
 - Card ids are never reused or renumbered, even after deletion. A card id starts with its thinker's wing letter (v, a, m); `validate_batch.py --seed` is only for opening a new wing with a single-wing batch.
-- Wing discipline: sales trainers, speakers and self-help authors are Masters, never Valley. Topics live in `content/topics.json` (nine, including `persuasion`); adding one means adding its four names there.
+- Wing discipline: sales trainers, speakers and self-help authors are Masters, never Valley. Topics live in `content/topics.json` (nine, including `persuasion`); adding one means adding its four names there. Wings live in `content/wings.json` (ids, names in four languages, default quota per batch): the scripts and the page read them from there, so filters, chips and the Explore sections follow. Opening a wing means one entry there, its card material in the template CSS (`.c<id>`, `.av.<id>`, `.w-<id>`) and its definition in the curator skill.
 - `v:true` (red check) means a source was verified in that run and `source_url` is present. Never set it from memory.
 - Card text is the curator's own words; no quotations from modern authors; no brands, logos or private persons.
 - Languages: EN is the base; IT and ES are full translations; LA is title-only by design (grammar risk). The UI strings live in the `UI` object in the template.

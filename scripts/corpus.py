@@ -9,7 +9,8 @@ One module owns what build.py, validate_batch.py and merge_batch.py used to repe
   corpus.save()         write thinkers, cards, duos and runs
   corpus.site_data()    the data block stamped into the page
 The three scripts are command-line adapters over this module, and tests/test_corpus.py goes through it too.
-Wings: v = Valley, a = Ancients, m = Masters. A card id starts with its thinker's wing letter.
+Wings are content, like topics: content/wings.json lists their ids (one letter each), their names in four
+languages and the default quota per batch. A card id starts with its thinker's wing letter.
 """
 import copy
 import datetime
@@ -18,10 +19,10 @@ import os
 import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-WINGS = ("v", "a", "m")
-ID_RE, T_RE = re.compile(r"^[avm]\d{2,3}$"), re.compile(r"^[a-z][a-z0-9_]{1,23}$")
+T_RE = re.compile(r"^[a-z][a-z0-9_]{1,23}$")
 LIMITS = {"h": 140, "b": 700, "d": 320, "src": 140, "era": 24}
 LANGS = ("it", "es", "la")
+WING_LANGS = ("en", "it", "es", "la")
 WRITTEN = ("thinkers.json", "cards.json", "duos.json", "runs.json")
 
 
@@ -36,6 +37,11 @@ def _norm(s):
 
 def _js(v):
     return json.dumps(v, ensure_ascii=False, separators=(",", ":"))
+
+
+def _or_list(items):
+    items = list(items)
+    return items[0] if len(items) == 1 else ", ".join(items[:-1]) + " or " + items[-1]
 
 
 class CorpusError(Exception):
@@ -54,9 +60,13 @@ class Admission:
 
 
 class Corpus:
-    def __init__(self, topics, thinkers, cards, duos, runs, directory=None):
-        self.topics, self.thinkers, self.cards, self.duos, self.runs = topics, thinkers, cards, duos, runs
+    def __init__(self, wings, topics, thinkers, cards, duos, runs, directory=None):
+        self.wings, self.topics, self.thinkers, self.cards, self.duos, self.runs = wings, topics, thinkers, cards, duos, runs
         self.directory = directory
+
+    @property
+    def wing_ids(self):
+        return tuple(self.wings["ids"])
 
     @classmethod
     def open(cls, directory=None):
@@ -65,12 +75,21 @@ class Corpus:
         def load(name):
             with open(os.path.join(directory, name), encoding="utf-8") as f:
                 return json.load(f)
-        return cls(load("topics.json"), load("thinkers.json"), load("cards.json"), load("duos.json"), load("runs.json"), directory)
+        return cls(load("wings.json"), load("topics.json"), load("thinkers.json"), load("cards.json"), load("duos.json"),
+                   load("runs.json"), directory)
 
     # ---------- the corpus against itself ----------
     def check(self):
         topics, thinkers, cards, duos = self.topics, self.thinkers, self.cards, self.duos
+        WINGS = self.wing_ids
         errs = []
+        if len(set(WINGS)) != len(WINGS): errs.append("duplicate wing ids")
+        for w in WINGS:
+            if not re.match(r"^[a-z]$", str(w)): errs.append(f"wing {w}: id must be one lowercase letter")
+            for l in WING_LANGS:
+                if not self.wings.get("names", {}).get(l, {}).get(w): errs.append(f"wing {w}: no name in {l}")
+        for w in self.wings.get("quota", {}):
+            if w not in WINGS: errs.append(f"quota for unknown wing {w}")
         ids = {c["id"] for c in cards}
         if len(ids) != len(cards): errs.append("duplicate card ids")
         for k, t in thinkers.items():
@@ -92,6 +111,8 @@ class Corpus:
     def admit(self, batch, seed=False):
         """seed: a lane-launch batch (one wing only, topic cap 6), only for opening a new wing."""
         topics, cards, duos, runs = self.topics, self.cards, self.duos, self.runs
+        WINGS = self.wing_ids
+        ID_RE = re.compile(rf"^[{''.join(WINGS)}]\d{{2,3}}$")
         thinkers = dict(self.thinkers)                          # new thinkers of this batch are noted here, not in the corpus
         TOP = set(topics["ids"]); known_ids = {c["id"] for c in cards}; titles = {c["h"] for c in cards}
         used_ids = known_ids | {i for r in runs for i in r.get("ids", [])}   # ids are never recycled, even after a card is retired
@@ -105,7 +126,7 @@ class Corpus:
             for k in ("id", "t", "era", "src", "h", "b", "d", "tg", "added", "batch", "tr"):
                 if k not in c: errs.append(f"{tag}: missing {k}")
             cid = str(c.get("id", ""))
-            if not ID_RE.match(cid): errs.append(f"{tag}: bad id (vNN, aNN or mNN)")
+            if not ID_RE.match(cid): errs.append(f"{tag}: bad id ({_or_list(w + 'NN' for w in WINGS)})")
             if cid in used_ids: errs.append(f"{tag}: id already used (ids are never recycled)")
             if cid in bids: errs.append(f"{tag}: id repeated in batch")
             bids.add(cid)
@@ -127,7 +148,7 @@ class Corpus:
                 else:
                     for k in ("n", "i", "r", "w", "y"):
                         if not th.get(k): errs.append(f"{tag}: thinker.{k} missing")
-                    if th.get("w") not in WINGS: errs.append(f"{tag}: thinker.w must be v, a or m")
+                    if th.get("w") not in WINGS: errs.append(f"{tag}: thinker.w must be {_or_list(WINGS)}")
                     elif th["w"] != wing: errs.append(f"{tag}: id series {wing} vs thinker.w {th['w']}")
                     if len(str(th.get("i", ""))) > 3: errs.append(f"{tag}: initials longer than 3")
                     for l in ("it", "es"):
@@ -196,7 +217,7 @@ class Corpus:
         run = {"at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "batch": batch_id, "by": "lyceum-curator",
                "ids": [c["id"] for c in batch], "verified": verified, "sources": sources, "note": note}
         runs.append(run)
-        errs = Corpus(self.topics, thinkers, cards, duos, runs, self.directory).check()
+        errs = Corpus(self.wings, self.topics, thinkers, cards, duos, runs, self.directory).check()
         if errs: raise CorpusError(errs)
         self.thinkers, self.cards, self.duos, self.runs = thinkers, cards, duos, runs
         return run
@@ -219,9 +240,10 @@ class Corpus:
         L = {l: {c["id"]: c["tr"][l] for c in cards if c.get("tr", {}).get(l)} for l in LANGS}
         DUOS = [{"ids": duo_ids(d), "th": d["th"], "br": d["br"]} for d in duos]
         return (f"const TOPICS={_js(TOPICS)};const TOPN={_js(topics['names'])};const THINKERS={_js(THINKERS)};"
-                f"const TNAME={_js(TNAME)};const TROLE={_js(TROLE)};const CARDS={_js(CARDS)};const L={_js(L)};const DUOS={_js(DUOS)};")
+                f"const TNAME={_js(TNAME)};const TROLE={_js(TROLE)};const CARDS={_js(CARDS)};const L={_js(L)};const DUOS={_js(DUOS)};"
+                f"const WINGS={_js(list(self.wing_ids))};const WINGN={_js(self.wings['names'])};")
 
     def counts(self):
-        wings = {w: sum(1 for c in self.cards if c["id"][0] == w) for w in WINGS}
+        wings = {w: sum(1 for c in self.cards if c["id"][0] == w) for w in self.wing_ids}
         return (f"{len(self.cards)} cards {wings}, {len(self.thinkers)} thinkers, {len(self.duos)} dialogues, "
                 f"{sum(1 for c in self.cards if c['v'])} verified")
