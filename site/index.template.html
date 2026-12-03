@@ -187,8 +187,13 @@ h2.sec:first-child{margin-top:10px}
 .side.w-m{background:linear-gradient(140deg,#0D2231 0%,#113140 100%);color:#E6E9EE}
 .duo-row:not(.trio) .side:nth-child(1){padding-right:28px}.duo-row:not(.trio) .side:nth-child(2){padding-left:30px}
 .duo.mini .duo-row:not(.trio) .side:nth-child(1){padding-right:26px}.duo.mini .duo-row:not(.trio) .side:nth-child(2){padding-left:28px}
-.duo-row.trio{flex-direction:column}
-.duo-row.trio .amp{position:relative;left:auto;top:auto;transform:none;margin:-15px auto;z-index:2;flex:0 0 auto}
+.duo-row.trio{flex-wrap:wrap}
+.duo-row.trio .pair{display:flex;flex:1 1 100%;position:relative}
+.duo-row.trio .pair .side{flex:1}
+.duo-row.trio .pair .side:nth-child(1){padding-right:28px}.duo-row.trio .pair .side:nth-child(2){padding-left:30px}
+.duo.mini .duo-row.trio .pair .side:nth-child(1){padding-right:26px}.duo.mini .duo-row.trio .pair .side:nth-child(2){padding-left:28px}
+.duo-row.trio .amp.low{top:auto;bottom:0;transform:translate(-50%,50%);z-index:3}
+.duo-row.trio .side.below{flex:1 1 100%;padding-top:30px}
 .side .lbl{font-size:12px;opacity:.7}
 .side .sw{font-weight:600;font-size:13.5px;margin-top:4px}
 .side .si{font-family:var(--serif);font-size:17px;line-height:1.25;margin-top:6px}
@@ -433,10 +438,11 @@ function cardHTML(c){
 }
 
 function duoHTML(d,mini){
- const cs=d.ids.map(byId).filter(Boolean),trio=cs.length>2;
- const side=c=>`<button class="side w-${wing(c)}" data-act="openone" data-v="${c.id}"><div class="lbl">${esc(wingName(wing(c)))}</div><div class="sw">${esc(tname(c.t))}</div><div class="si">${esc(tx(c).h)}</div></button>`;
+ const ORD={a:0,v:1,m:2};
+ const cs=d.ids.map(byId).filter(Boolean).sort((x,y)=>(ORD[wing(x)]??9)-(ORD[wing(y)]??9)),trio=cs.length>2;
+ const side=(c,extra)=>`<button class="side w-${wing(c)}${extra?" "+extra:""}" data-act="openone" data-v="${c.id}"><div class="lbl">${esc(wingName(wing(c)))}</div><div class="sw">${esc(tname(c.t))}</div><div class="si">${esc(tx(c).h)}</div></button>`;
  const amp=`<div class="amp">&amp;</div>`;
- const row=trio?cs.map(side).join(amp):cs.map(side).join("")+amp;
+ const row=trio?`<div class="pair">${side(cs[0])}${side(cs[1])}${amp}<div class="amp low">&amp;</div></div>${side(cs[2],"below")}`:cs.map(c=>side(c)).join("")+amp;
  return `<div class="duo${mini?" mini":""}" data-duo="${d.ids.join("-")}">
   <div class="duo-h">${mini?T("todayDuo"):T("thenNow")}<em>${esc(tn(d.th))}</em></div>
   <div class="duo-row${trio?" trio":""}">${row}</div>
