@@ -33,6 +33,12 @@ def write_corpus(root):
                        "names": {"en": {"v": "Valley", "a": "Ancients", "m": "Masters"}, "it": {"v": "Valley", "a": "Antichi", "m": "Maestri"},
                                  "es": {"v": "Valley", "a": "Antiguos", "m": "Maestros"}, "la": {"v": "Vallis", "a": "Antiqui", "m": "Magistri"}},
                        "quota": {"v": 4, "a": 3, "m": 3}},
+        "roster.json": {"candidates": [{"w": "a", "g": "", "name": "Seneca", "work": "Letters"},
+                                       {"w": "a", "g": "", "name": "Epictetus", "work": "Enchiridion, c. 125"},
+                                       {"w": "m", "g": "Effectiveness", "name": "Covey", "work": ""},
+                                       {"w": "m", "g": "Effectiveness", "name": "Steve Covey", "work": "The 7 Habits, 1989"},
+                                       {"w": "v", "g": "Builders", "name": "Akio Morita", "work": "Made in Japan, 1986"}],
+                        "dialogues": ["Seneca ↔ Grove (time as the scarce input)"]},
         "topics.json": {"ids": ["strategy", "focus"],
                         "names": {"en": {"strategy": "Strategy", "focus": "Focus"}, "it": {"strategy": "Strategia", "focus": "Focus"},
                                   "es": {"strategy": "Estrategia", "focus": "Foco"}, "la": {"strategy": "Consilium", "focus": "Intentio"}}},
@@ -139,6 +145,52 @@ class CorpusTest(unittest.TestCase):
         self.assertIn('const WINGS=["v","a","m"];', block)
         self.assertIn('const WINGN={"en":{"v":"Valley","a":"Ancients","m":"Masters"}', block)
 
+    # --- brief: what the curator needs before writing a batch ---
+    def test_brief_gives_the_next_id_of_each_wing_counting_retired_ids(self):
+        self.assertIn("v03 a02 m02", self.corpus.brief())
+
+    def test_brief_lists_every_card_with_thinker_topics_and_title(self):
+        self.assertIn("v01 grove [strategy] | Output is the measure of a manager.", self.corpus.brief())
+
+    def test_brief_offers_only_candidates_not_yet_in_the_corpus(self):
+        brief = self.corpus.brief()
+        self.assertIn("Epictetus (Enchiridion, c. 125)", brief)
+        self.assertIn("Akio Morita (Made in Japan, 1986)", brief)
+        self.assertNotIn("Seneca (Letters)", brief)
+
+    def test_brief_recognises_a_candidate_listed_by_surname_only(self):
+        candidates = self.corpus.brief().split("## Candidates")[1].split("##")[0]
+        self.assertNotIn("Covey", candidates)
+
+    def test_brief_recognises_a_candidate_despite_a_middle_initial_or_a_short_first_name(self):
+        candidates = self.corpus.brief().split("## Candidates")[1].split("##")[0]
+        self.assertNotIn("Steve Covey", candidates)   # the corpus has him as "Stephen R. Covey"
+
+    def test_brief_keeps_a_candidate_who_only_shares_a_surname_with_a_thinker(self):
+        self.corpus.roster["candidates"].append({"w": "a", "g": "", "name": "Lucius Seneca the Elder", "work": "Controversiae"})
+        self.corpus.roster["candidates"].append({"w": "v", "g": "", "name": "Robert Grove", "work": "A Work, 2001"})
+        candidates = self.corpus.brief().split("## Candidates")[1].split("##")[0]
+        self.assertIn("Robert Grove", candidates)
+
+    def test_the_pipeline_does_not_depend_on_the_roster(self):
+        os.remove(os.path.join(self.dir, "roster.json"))
+        corpus = Corpus.open(self.dir)
+        self.assertEqual(corpus.check(), [])
+        self.assertEqual(corpus.admit([card("v03", "grove", "Meetings are the medium of managerial work.")]).errors, [])
+        self.assertIn("## Candidates not yet in the corpus", corpus.brief())
+
+    def test_brief_states_the_limits_that_admit_enforces(self):
+        brief = self.corpus.brief()
+        self.assertIn("35-85 words", brief)
+        self.assertIn("at most 2 cards per thinker", brief)
+        self.assertIn("at most 4 cards per topic", brief)
+
+    def test_brief_prints_the_default_split_from_wings_json(self):
+        self.assertIn("v 4 · a 3 · m 3", self.corpus.brief())
+
+    def test_brief_lists_existing_dialogues_so_they_are_not_repeated(self):
+        self.assertIn("a01+v01 strategy", self.corpus.brief())
+
     # --- merge: all or nothing ---
     def new_card_with_thinker_and_duo(self):
         thinker = {"n": "Epictetus", "i": "E", "r": "Stoic teacher", "w": "a", "y": "c. 50–135", "names": {"it": "Epitteto", "la": ""},
@@ -223,6 +275,14 @@ class CommandLineTest(unittest.TestCase):
             self.assertEqual(r.returncode, 1)
             self.assertIn("id already used (ids are never recycled)", r.stdout)
             self.assertRegex(r.stdout, r"\n\d+ error\(s\)\n$")
+
+    def test_brief_prints_a_compact_brief_of_the_repository_corpus(self):
+        r = self.run_script("brief.py")
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        self.assertIn("## Next ids", r.stdout)
+        content = os.path.join(REPO, "content")
+        inventory = sum(os.path.getsize(os.path.join(content, n)) for n in ("cards.json", "thinkers.json", "duos.json", "runs.json", "topics.json"))
+        self.assertLess(len(r.stdout.encode("utf-8")), inventory / 10, "the brief must stay an order of magnitude smaller than the files it replaces")
 
     def test_validate_without_arguments_prints_usage_with_exit_code_2(self):
         r = self.run_script("validate_batch.py")

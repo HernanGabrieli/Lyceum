@@ -8,6 +8,7 @@ One module owns what build.py, validate_batch.py and merge_batch.py used to repe
   corpus.merge(batch)   admit, apply and re-check in memory, all or nothing; nothing is written
   corpus.save()         write thinkers, cards, duos and runs
   corpus.site_data()    the data block stamped into the page
+  corpus.brief()        what the curator needs before writing a batch, in a few KB instead of the five files
 The three scripts are command-line adapters over this module, and tests/test_corpus.py goes through it too.
 Wings are content, like topics: content/wings.json lists their ids (one letter each), their names in four
 languages and the default quota per batch. A card id starts with its thinker's wing letter.
@@ -20,7 +21,9 @@ import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 T_RE = re.compile(r"^[a-z][a-z0-9_]{1,23}$")
-LIMITS = {"h": 140, "b": 700, "d": 320, "src": 140, "era": 24}
+LIMITS = {"h": 140, "b": 700, "d": 320, "src": 140, "era": 24}          # max characters per card field
+RULES = {"body_words": (35, 85), "tags": (1, 3), "latin_words": 14, "duo_cards": (2, 3),
+         "per_thinker": 2, "per_topic": 4, "per_topic_seed": 6, "balance_from": 8, "min_duos": 2}
 LANGS = ("it", "es", "la")
 WING_LANGS = ("en", "it", "es", "la")
 WRITTEN = ("thinkers.json", "cards.json", "duos.json", "runs.json")
@@ -37,6 +40,23 @@ def _norm(s):
 
 def _js(v):
     return json.dumps(v, ensure_ascii=False, separators=(",", ":"))
+
+
+def _in_corpus(candidate, names):
+    """A roster name is taken when it is a thinker's name, part of one (a surname alone), one author of a pair,
+    or the same surname with a first name that starts alike ("Lou Gerstner" is "Louis V. Gerstner Jr.")."""
+    def within(a, b):
+        return re.search(r"(?<!\w)" + re.escape(a) + r"(?!\w)", b) is not None
+
+    def tokens(name):                                   # words of a name, without initials and Jr./Sr.
+        return [t for t in re.findall(r"[^\W\d_]+", name.lower()) if len(t) > 1 and t not in ("jr", "sr", "ii", "iii")]
+    for part in re.split(r"\s*&\s*", candidate.lower()):
+        a = tokens(part)
+        for n in names:
+            if within(part, n.lower()) or within(n.lower(), part): return True
+            b = tokens(n)
+            if len(a) >= 2 and len(b) >= 2 and a[-1] == b[-1] and a[0][:3] == b[0][:3]: return True
+    return False
 
 
 def _or_list(items):
@@ -60,9 +80,10 @@ class Admission:
 
 
 class Corpus:
-    def __init__(self, wings, topics, thinkers, cards, duos, runs, directory=None):
+    def __init__(self, wings, topics, thinkers, cards, duos, runs, directory=None, roster=None):
         self.wings, self.topics, self.thinkers, self.cards, self.duos, self.runs = wings, topics, thinkers, cards, duos, runs
         self.directory = directory
+        self.roster = roster or {"candidates": [], "dialogues": []}
 
     @property
     def wing_ids(self):
@@ -76,7 +97,8 @@ class Corpus:
             with open(os.path.join(directory, name), encoding="utf-8") as f:
                 return json.load(f)
         return cls(load("wings.json"), load("topics.json"), load("thinkers.json"), load("cards.json"), load("duos.json"),
-                   load("runs.json"), directory)
+                   load("runs.json"), directory,
+                   load("roster.json") if os.path.exists(os.path.join(directory, "roster.json")) else None)   # only the brief needs it
 
     # ---------- the corpus against itself ----------
     def check(self):
@@ -134,9 +156,9 @@ class Corpus:
                 v = c.get(k, "")
                 if not isinstance(v, str) or not v or len(v) > mx: errs.append(f"{tag}: {k} empty or longer than {mx}")
             wb = len(str(c.get("b", "")).split())
-            if wb and not 35 <= wb <= 85: errs.append(f"{tag}: body has {wb} words (target 45-70)")
+            if wb and not RULES["body_words"][0] <= wb <= RULES["body_words"][1]: errs.append(f"{tag}: body has {wb} words (target 45-70)")
             tg = c.get("tg", [])
-            if not isinstance(tg, list) or not 1 <= len(tg) <= 3 or not set(tg) <= TOP: errs.append(f"{tag}: bad tg {tg}")
+            if not isinstance(tg, list) or not RULES["tags"][0] <= len(tg) <= RULES["tags"][1] or not set(tg) <= TOP: errs.append(f"{tag}: bad tg {tg}")
             for t in (tg if isinstance(tg, list) else []): per_top[t] = per_top.get(t, 0) + 1
             t = str(c.get("t", "")); wing = cid[:1]
             if not T_RE.match(t): errs.append(f"{tag}: bad thinker key")
@@ -165,7 +187,7 @@ class Corpus:
                 if not isinstance(a, list) or len(a) != 4 or not all(isinstance(x, str) and x for x in a): errs.append(f"{tag}: tr.{l} must be [h,b,d,src]")
             la = tr.get("la")
             if not isinstance(la, list) or not la or not la[0]: errs.append(f"{tag}: tr.la must be [title]")
-            elif len(la[0].split()) > 14: errs.append(f"{tag}: Latin title longer than 14 words")
+            elif len(la[0].split()) > RULES["latin_words"]: errs.append(f"{tag}: Latin title longer than {RULES['latin_words']} words")
             if c.get("v") is True and not c.get("source_url"): errs.append(f"{tag}: v:true requires source_url")
             if "duo" in c:
                 d = c["duo"]
@@ -173,7 +195,7 @@ class Corpus:
                 else:
                     # a dialogue may cite cards that exist or arrive with this batch; a retired id is not a card
                     di = duo_ids(d); pool = known_ids | bids | {x.get("id") for x in batch if isinstance(x, dict)}
-                    if not 2 <= len(di) <= 3 or len(set(di)) != len(di): errs.append(f"{tag}: duo.ids must list 2-3 distinct cards")
+                    if not RULES["duo_cards"][0] <= len(di) <= RULES["duo_cards"][1] or len(set(di)) != len(di): errs.append(f"{tag}: duo.ids must list 2-3 distinct cards")
                     for x in di:
                         if x not in pool: errs.append(f"{tag}: duo references unknown card {x}")
                     if len({wing_of.get(x) for x in di if x in wing_of}) < 2: errs.append(f"{tag}: a dialogue needs at least two different wings")
@@ -182,13 +204,14 @@ class Corpus:
                         if not d.get("br", {}).get(l): errs.append(f"{tag}: duo.br.{l} missing")
             if not re.match(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$", str(c.get("added", ""))): errs.append(f"{tag}: added must be ISO 8601 UTC")
         for t, n in per_t.items():
-            if n > 2: errs.append(f"batch: {n} cards for thinker {t} (max 2)")
+            if n > RULES["per_thinker"]: errs.append(f"batch: {n} cards for thinker {t} (max {RULES['per_thinker']})")
         for t, n in per_top.items():
-            if n > (6 if seed else 4): errs.append(f"batch: {n} cards tagged {t} (max {6 if seed else 4})")
+            cap = RULES["per_topic_seed"] if seed else RULES["per_topic"]
+            if n > cap: errs.append(f"batch: {n} cards tagged {t} (max {cap})")
         nd = sum(1 for c in batch if "duo" in c)
         wings = {w: sum(1 for c in batch if str(c.get("id", "")).startswith(w)) for w in WINGS}
-        if len(batch) >= 8:
-            if nd < 2: errs.append(f"batch: only {nd} dialogue(s), expected at least 2")
+        if len(batch) >= RULES["balance_from"]:
+            if nd < RULES["min_duos"]: errs.append(f"batch: only {nd} dialogue(s), expected at least {RULES['min_duos']}")
             if not seed and sum(1 for w in wings.values() if w) < 2: errs.append(f"batch: cards come from a single wing {wings}")
             if not seed and max(wings.values()) > len(batch) // 2: errs.append(f"batch: one wing holds more than half the batch {wings}")
         return Admission(errs, f"OK: {len(batch)} cards, {nd} dialogues, wings {wings}, topics {per_top}")
@@ -242,6 +265,47 @@ class Corpus:
         return (f"const TOPICS={_js(TOPICS)};const TOPN={_js(topics['names'])};const THINKERS={_js(THINKERS)};"
                 f"const TNAME={_js(TNAME)};const TROLE={_js(TROLE)};const CARDS={_js(CARDS)};const L={_js(L)};const DUOS={_js(DUOS)};"
                 f"const WINGS={_js(list(self.wing_ids))};const WINGN={_js(self.wings['names'])};")
+
+    # ---------- the corpus as the curator needs it ----------
+    def brief(self):
+        """Everything the curator must know before writing a batch: next ids, what exists, who is left, the limits in force."""
+        W = self.wing_ids
+        used = {c["id"] for c in self.cards} | {i for r in self.runs for i in r.get("ids", [])}
+        nxt = []
+        for w in W:
+            nums = [int(i[1:]) for i in used if i[:1] == w and i[1:].isdigit()]
+            nxt.append(f"{w}{(max(nums) if nums else 0) + 1:02d}")
+        per_thinker = {}
+        for c in self.cards: per_thinker[c["t"]] = per_thinker.get(c["t"], 0) + 1
+        names = [t["n"] for t in self.thinkers.values()]
+        quota = self.wings.get("quota", {})
+        (lo, hi), (tlo, thi), (dlo, dhi) = RULES["body_words"], RULES["tags"], RULES["duo_cards"]
+        out = ["# Lyceum curator brief", f"corpus: {self.counts()}", "",
+               "## Next ids", " ".join(nxt), "ids are never reused, also after a card is retired; one series per wing", "",
+               "## Default split per batch (content/wings.json; the run prompt may change it)",
+               " · ".join(f"{w} {quota[w]}" for w in W if w in quota), "",
+               "## Hard limits (scripts/validate_batch.py refuses a batch beyond these)",
+               f"- characters: title {LIMITS['h']}, body {LIMITS['b']}, action {LIMITS['d']}, source {LIMITS['src']}, era {LIMITS['era']}",
+               f"- body {lo}-{hi} words; Latin title at most {RULES['latin_words']} words; {tlo}-{thi} topics per card; v:true only with source_url",
+               f"- per batch: at most {RULES['per_thinker']} cards per thinker, at most {RULES['per_topic']} cards per topic",
+               f"- from {RULES['balance_from']} cards up: at least {RULES['min_duos']} dialogues, at least 2 wings, no wing above half the batch",
+               f"- a dialogue: {dlo}-{dhi} distinct cards (existing or in this batch), at least two wings, not an existing set", "",
+               "## Cards per topic", " · ".join(f"{t} {sum(1 for c in self.cards if t in c['tg'])}" for t in self.topics["ids"]), "",
+               "## Thinkers in the corpus (key=cards, by wing)"]
+        for w in W:
+            out.append(f"{w}: " + " ".join(f"{k}={per_thinker.get(k, 0)}" for k, t in self.thinkers.items() if t.get("w") == w))
+        out += ["", "## Candidates not yet in the corpus (content/roster.json)"]
+        for w in W:
+            left = [c for c in self.roster.get("candidates", []) if c.get("w") == w and not _in_corpus(c["name"], names)]
+            out.append(f"{w}: " + " · ".join(c["name"] + (f" ({c['work']})" if c.get("work") else "") for c in left))
+        out += ["", "## Dialogue suggestions (content/roster.json)", " · ".join(self.roster.get("dialogues", [])), "",
+                "## Last runs", *[f"{r.get('batch')}: {len(r.get('ids', []))} cards, {r.get('verified')} verified"
+                                  + (f"; warning: {r['warning']}" if r.get("warning") else "") for r in self.runs[-3:]], "",
+                "## Existing dialogues (cards, topic)",
+                " · ".join("+".join(duo_ids(d)) + " " + d["th"] for d in self.duos), "",
+                "## Existing cards (id, thinker key, topics, title)"]
+        out += [f"{c['id']} {c['t']} [{','.join(c['tg'])}] | {c['h']}" for c in self.cards]
+        return "\n".join(out) + "\n"
 
     def counts(self):
         wings = {w: sum(1 for c in self.cards if c["id"][0] == w) for w in self.wing_ids}

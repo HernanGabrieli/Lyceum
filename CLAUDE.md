@@ -5,15 +5,16 @@ Microlearning app: one idea per card from three wings — Silicon Valley builder
 ## Layout
 - `site/index.template.html` – the whole UI (CSS + JS). Data goes where `/*__LYCEUM_DATA__*/` sits. Edit this file for UI changes only.
 - `site/pwa/` – manifest, icons and service worker; `build.py` copies them into `dist/` and stamps `sw.js` with a hash of the page so every deploy refreshes the cache. The app installs from GitHub Pages (Add to Home Screen) and works offline after the first visit; a service worker never runs from `file://` or inside a claude.ai artifact, and the page does not depend on it.
-- `content/` – source of truth: `wings.json`, `topics.json`, `thinkers.json`, `cards.json`, `duos.json`, `runs.json`, `batches/` (one file per curator run, kept as audit trail).
+- `content/` – source of truth: `wings.json`, `topics.json`, `roster.json` (candidate thinkers and dialogue ideas for the curator), `thinkers.json`, `cards.json`, `duos.json`, `runs.json`, `batches/` (one file per curator run, kept as audit trail).
 - `scripts/corpus.py` – the Corpus module: loads `content/`, holds its rules (referential check, batch admission), merges a batch all-or-nothing and projects the data block for the page. `build.py` (content → `dist/index.html`), `validate_batch.py` and `merge_batch.py` (curator pipeline) are thin command-line adapters over it.
 - `tests/` – unit tests that go through the Corpus interface on a temporary corpus, plus one check of the real `content/`.
 - `dist/index.html` – generated and git-ignored. Never edit by hand; `scripts/build.py` produces it (locally for Docker and for publishing as a claude.ai artifact; GitHub Actions builds it for Pages).
-- `.claude/skills/lyceum-curator/` – the curator agent (skill), with its schema and roster.
+- `.claude/skills/lyceum-curator/` – the curator agent (skill), with its schema and a note on the roster. Its inventory step is `scripts/brief.py`, not a read of `content/`.
 - `ops/` – scheduled runs (Windows Task Scheduler, cron) and Docker serving. `.github/workflows/` – Pages deploy on push, cloud curator on cron.
 
 ## Commands
 - Test: `python3 -m unittest discover -s tests`
+- Curator brief (next ids, existing titles, candidates left, limits in force): `python3 scripts/brief.py`
 - Build: `python3 scripts/build.py`
 - Validate a batch: `python3 scripts/validate_batch.py content/batches/<file>.json`
 - Merge a batch (validates, appends, rebuilds): `python3 scripts/merge_batch.py content/batches/<file>.json --note "..."`

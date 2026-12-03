@@ -20,7 +20,7 @@ Rebuilding `dist/` is enough; nginx serves the new file immediately.
 
 ## Run the curator by hand (Claude Code, from the repo root)
 ```bash
-claude "Run the lyceum-curator skill: one batch of 10 cards, 5 Valley + 5 Ancients. Verify every source. End with the report."
+claude "Run the lyceum-curator skill: one batch of 10 cards with the default split. Verify every source. End with the report."
 ```
 
 ## Run it every 12 hours (headless)
