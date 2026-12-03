@@ -1,0 +1,203 @@
+"""Tests for the Corpus module, through its interface only.
+run: python3 -m unittest discover -s tests -v
+"""
+import datetime
+import json
+import os
+import subprocess
+import sys
+import tempfile
+import unittest
+
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(REPO, "scripts"))
+
+from corpus import Corpus, CorpusError  # noqa: E402
+
+BODY = " ".join(["word"] * 50)  # 50 words: inside the accepted body length
+
+
+def card(cid, key, title, **over):
+    c = {"id": cid, "t": key, "era": "1990", "src": "A Work, 1990", "h": title, "b": BODY,
+         "d": "Do one concrete thing on Monday morning.", "tg": ["strategy"], "v": False,
+         "added": "2026-11-20T08:00:00Z", "batch": "2026-11-20-01",
+         "tr": {"it": ["titolo", "corpo", "usala", "fonte"], "es": ["título", "cuerpo", "úsala", "fuente"], "la": ["titulus"]}}
+    c.update(over)
+    return c
+
+
+def write_corpus(root):
+    """A three-card corpus, one card per wing; v02 was retired: it is in runs.json but not in cards.json."""
+    files = {
+        "topics.json": {"ids": ["strategy", "focus"],
+                        "names": {"en": {"strategy": "Strategy", "focus": "Focus"}, "it": {"strategy": "Strategia", "focus": "Focus"},
+                                  "es": {"strategy": "Estrategia", "focus": "Foco"}, "la": {"strategy": "Consilium", "focus": "Intentio"}}},
+        "thinkers.json": {"grove": {"n": "Andy Grove", "i": "AG", "r": "CEO", "w": "v", "y": "1936–2016", "names": {}, "roles": {"it": "CEO", "es": "CEO"}},
+                          "seneca": {"n": "Seneca", "i": "S", "r": "Stoic", "w": "a", "y": "c. 4 BC–65", "names": {}, "roles": {"it": "Stoico", "es": "Estoico"}},
+                          "covey": {"n": "Stephen R. Covey", "i": "SC", "r": "Author", "w": "m", "y": "1932–2012", "names": {}, "roles": {"it": "Autore", "es": "Autor"}}},
+        "cards.json": [card("v01", "grove", "Output is the measure of a manager."),
+                       card("a01", "seneca", "Time is the only wealth nobody can return."),
+                       card("m01", "covey", "Begin with the end in mind.")],
+        "duos.json": [{"ids": ["a01", "v01"], "th": "strategy", "br": {"en": "bridge", "it": "ponte", "es": "puente"}}],
+        "runs.json": [{"at": "2026-11-10T08:00:00Z", "batch": "seed", "by": "lyceum-curator", "ids": ["v01", "a01", "m01", "v02"],
+                       "verified": 0, "sources": {}, "note": ""}],
+    }
+    for name, obj in files.items():
+        with open(os.path.join(root, name), "w", encoding="utf-8") as f:
+            json.dump(obj, f, ensure_ascii=False, indent=1)
+
+
+class CorpusTest(unittest.TestCase):
+    def setUp(self):
+        self._tmp = tempfile.TemporaryDirectory()
+        self.dir = self._tmp.name
+        write_corpus(self.dir)
+        self.corpus = Corpus.open(self.dir)
+
+    def tearDown(self):
+        self._tmp.cleanup()
+
+    def read(self, name):
+        with open(os.path.join(self.dir, name), "rb") as f:
+            return f.read()
+
+    # --- check: the corpus is consistent with itself ---
+    def test_check_passes_on_a_consistent_corpus(self):
+        self.assertEqual(self.corpus.check(), [])
+
+    def test_check_reports_a_card_whose_thinker_is_unknown(self):
+        self.corpus.cards.append(card("v03", "nobody", "A card from nobody."))
+        self.assertIn("v03: unknown thinker nobody", self.corpus.check())
+
+    def test_check_reports_a_card_filed_under_the_wrong_wing(self):
+        self.corpus.cards.append(card("a02", "grove", "A Valley thinker under an Ancients id."))
+        self.assertIn("a02: id series does not match thinker wing", self.corpus.check())
+
+    def test_check_reports_a_dialogue_pointing_to_a_missing_card(self):
+        self.corpus.duos.append({"ids": ["a01", "v09"], "th": "strategy", "br": {"en": "x"}})
+        self.assertTrue(any("missing card v09" in e for e in self.corpus.check()))
+
+    # --- admit: is this batch allowed in? ---
+    def test_admit_accepts_a_valid_batch(self):
+        admission = self.corpus.admit([card("v03", "grove", "Meetings are the medium of managerial work.")])
+        self.assertEqual(admission.errors, [])
+
+    def test_admit_rejects_an_id_already_in_the_corpus(self):
+        errors = self.corpus.admit([card("v01", "grove", "Paranoia keeps a company alive.")]).errors
+        self.assertTrue(any("id already used" in e for e in errors))
+
+    def test_admit_rejects_an_id_retired_from_the_corpus(self):
+        errors = self.corpus.admit([card("v02", "grove", "Paranoia keeps a company alive.")]).errors
+        self.assertTrue(any("id already used" in e for e in errors))
+
+    def test_admit_rejects_a_dialogue_citing_a_retired_card(self):
+        duo = {"ids": ["v02", "a01"], "th": "strategy", "br": {"en": "x", "it": "x", "es": "x"}}
+        errors = self.corpus.admit([card("m02", "covey", "Sharpen the saw before it dulls.", duo=duo)]).errors
+        self.assertTrue(any("duo references unknown card v02" in e for e in errors))
+
+    def test_admit_rejects_a_title_that_restates_an_existing_one(self):
+        errors = self.corpus.admit([card("v03", "grove", "Output is the true measure of a manager.")]).errors
+        self.assertTrue(any("looks like a duplicate" in e for e in errors))
+
+    def test_admit_rejects_a_dialogue_inside_a_single_wing(self):
+        duo = {"ids": ["v01", "v03"], "th": "strategy", "br": {"en": "x", "it": "x", "es": "x"}}
+        errors = self.corpus.admit([card("v03", "grove", "Meetings are the medium of managerial work.", duo=duo)]).errors
+        self.assertTrue(any("at least two different wings" in e for e in errors))
+
+    def test_admit_requires_a_thinker_object_for_a_new_thinker(self):
+        errors = self.corpus.admit([card("a02", "epictetus", "Some things are up to us, others are not.")]).errors
+        self.assertTrue(any("new thinker epictetus needs a thinker object" in e for e in errors))
+
+    # --- merge: all or nothing ---
+    def new_card_with_thinker_and_duo(self):
+        thinker = {"n": "Epictetus", "i": "E", "r": "Stoic teacher", "w": "a", "y": "c. 50–135", "names": {"it": "Epitteto", "la": ""},
+                   "roles": {"it": "Maestro stoico", "es": "Maestro estoico"}}
+        duo = {"ids": ["a02", "m01"], "th": "focus", "br": {"en": "bridge", "it": "ponte", "es": "puente"}}
+        return card("a02", "epictetus", "Some things are up to us, others are not.", thinker=thinker, duo=duo,
+                    v=True, source_url="https://example.org/enchiridion")
+
+    def test_merge_adds_the_card_its_thinker_its_dialogue_and_a_run(self):
+        run = self.corpus.merge([self.new_card_with_thinker_and_duo()], note="one card",
+                                now=datetime.datetime(2026, 12, 3, 8, 0, 0, tzinfo=datetime.timezone.utc))
+        self.assertEqual([c["id"] for c in self.corpus.cards][-1], "a02")
+        self.assertNotIn("thinker", self.corpus.cards[-1])
+        self.assertNotIn("duo", self.corpus.cards[-1])
+        self.assertEqual(self.corpus.thinkers["epictetus"]["names"], {"it": "Epitteto"})
+        self.assertEqual(self.corpus.duos[-1], {"ids": ["a02", "m01"], "th": "focus", "br": {"en": "bridge", "it": "ponte", "es": "puente"}})
+        self.assertEqual(run, {"at": "2026-12-03T08:00:00Z", "batch": "2026-11-20-01", "by": "lyceum-curator", "ids": ["a02"],
+                               "verified": 1, "sources": {"a02": "https://example.org/enchiridion"}, "note": "one card"})
+        self.assertEqual(self.corpus.runs[-1], run)
+
+    def test_merge_writes_nothing_until_save(self):
+        before = self.read("cards.json")
+        self.corpus.merge([self.new_card_with_thinker_and_duo()])
+        self.assertEqual(self.read("cards.json"), before)
+        self.corpus.save()
+        self.assertIn("a02", [c["id"] for c in Corpus.open(self.dir).cards])
+
+    def test_merge_refuses_an_invalid_batch_and_leaves_the_corpus_untouched(self):
+        with self.assertRaises(CorpusError) as caught:
+            self.corpus.merge([card("v01", "grove", "Paranoia keeps a company alive.")])
+        self.assertTrue(any("id already used" in e for e in caught.exception.errors))
+        self.assertEqual(len(self.corpus.cards), 3)
+        self.assertEqual(len(self.corpus.runs), 1)
+
+    def test_merge_does_not_alter_the_batch_it_was_given(self):
+        batch = [self.new_card_with_thinker_and_duo()]
+        self.corpus.merge(batch)
+        self.assertIn("thinker", batch[0])
+
+    def test_save_keeps_the_files_byte_for_byte_when_nothing_changed(self):
+        before = {n: self.read(n) for n in ("thinkers.json", "cards.json", "duos.json", "runs.json")}
+        self.corpus.save()
+        self.assertEqual({n: self.read(n) for n in before}, before)
+
+    # --- site data: what the page receives ---
+    def test_site_data_carries_cards_without_curator_only_fields(self):
+        self.corpus.merge([self.new_card_with_thinker_and_duo()])
+        block = self.corpus.site_data()
+        self.assertTrue(block.startswith("const TOPICS="))
+        self.assertIn('"id":"a02"', block)
+        self.assertNotIn("source_url", block)
+        self.assertNotIn("example.org", block)
+
+
+class LiveCorpusTest(unittest.TestCase):
+    def test_the_repository_corpus_is_consistent(self):
+        self.assertEqual(Corpus.open().check(), [])
+
+
+class CommandLineTest(unittest.TestCase):
+    """The three scripts are adapters: same commands, same messages, same exit codes as before."""
+
+    def run_script(self, name, *args):
+        return subprocess.run([sys.executable, os.path.join(REPO, "scripts", name), *args], capture_output=True, text=True)
+
+    def test_build_writes_the_page_and_reports_the_counts(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out = os.path.join(tmp, "index.html")
+            r = self.run_script("build.py", "--out", out)
+            self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+            self.assertRegex(r.stdout, r"^built .*index\.html: \d+ cards \{'v': \d+, 'a': \d+, 'm': \d+\}, \d+ thinkers, \d+ dialogues, \d+ verified\n$")
+            with open(out, encoding="utf-8") as f:
+                self.assertIn("const CARDS=", f.read())
+            self.assertTrue(os.path.exists(os.path.join(tmp, "sw.js")))
+
+    def test_validate_rejects_a_batch_that_reuses_an_id_with_exit_code_1(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = os.path.join(tmp, "batch.json")
+            with open(path, "w", encoding="utf-8") as f:
+                json.dump([card("v01", "grove", "A title nobody has used in this library yet.")], f)
+            r = self.run_script("validate_batch.py", path)
+            self.assertEqual(r.returncode, 1)
+            self.assertIn("id already used (ids are never recycled)", r.stdout)
+            self.assertRegex(r.stdout, r"\n\d+ error\(s\)\n$")
+
+    def test_validate_without_arguments_prints_usage_with_exit_code_2(self):
+        r = self.run_script("validate_batch.py")
+        self.assertEqual(r.returncode, 2)
+        self.assertIn("usage:", r.stdout)
+
+
+if __name__ == "__main__":
+    unittest.main()

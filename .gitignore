@@ -2,3 +2,4 @@ logs/
 curator_run.json
 .DS_Store
 dist/
+__pycache__/
