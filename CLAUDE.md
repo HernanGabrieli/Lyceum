@@ -8,10 +8,10 @@ Microlearning app: one idea per card from three wings — Silicon Valley builder
 - `site/pwa/` – manifest, icons and service worker; `build.py` copies them into `dist/` and stamps `sw.js` with a hash of the page so every deploy refreshes the cache. The app installs from GitHub Pages (Add to Home Screen) and works offline after the first visit; a service worker never runs from `file://` or inside a claude.ai artifact, and the page does not depend on it.
 - `content/` – source of truth: `wings.json`, `topics.json`, `roster.json` (candidate thinkers and dialogue ideas for the curator), `thinkers.json`, `cards.json`, `duos.json`, `runs.json`, `batches/` (one file per curator run, kept as audit trail).
 - `scripts/corpus.py` – the Corpus module: loads `content/`, holds its rules (referential check, batch admission), merges a batch all-or-nothing and projects the data block for the page. `build.py` (content → `dist/index.html`), `validate_batch.py` and `merge_batch.py` (curator pipeline) are thin command-line adapters over it.
-- `tests/` – `test_corpus.py` goes through the Corpus interface on a temporary corpus, plus one check of the real `content/`; `progress.test.js` goes through the progress interface with a memory store and a clock it controls.
+- `tests/` – `test_workflows.py` guards the two workflows (one deploy definition, no silent curator failure); `test_corpus.py` goes through the Corpus interface on a temporary corpus, plus one check of the real `content/`; `progress.test.js` goes through the progress interface with a memory store and a clock it controls.
 - `dist/index.html` – generated and git-ignored. Never edit by hand; `scripts/build.py` produces it (locally for Docker and for publishing as a claude.ai artifact; GitHub Actions builds it for Pages).
 - `.claude/skills/lyceum-curator/` – the curator agent (skill), with its schema and a note on the roster. Its inventory step is `scripts/brief.py`, not a read of `content/`.
-- `ops/` – scheduled runs (Windows Task Scheduler, cron) and Docker serving. `.github/workflows/` – Pages deploy on push, cloud curator on cron.
+- `ops/` – scheduled runs (Windows Task Scheduler, cron) and Docker serving. `.github/workflows/` – `pages.yml` is the one place where the app is tested, built and deployed (on push, by hand, or called by the curator); `curate.yml` runs the cloud curator on cron, pushes its commit and calls `pages.yml`. A curator run that produces no commit fails, so it shows in GitHub.
 
 ## Commands
 - Test: `python3 -m unittest discover -s tests` and `node --test tests/*.test.js`

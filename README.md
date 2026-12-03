@@ -38,7 +38,7 @@ git push -u origin main
 ```
 Then in the repository settings: Pages → Build and deployment → Source: **GitHub Actions**. Every push to `main` that touches `content/`, `site/` or `scripts/` rebuilds `dist/` and deploys it to `https://hernangabrieli.github.io/Lyceum/`. `dist/` is not committed; it is built by the workflow (and locally by `scripts/build.py` for Docker or for publishing to claude.ai).
 
-Cloud curator (optional): add the repository secret `ANTHROPIC_API_KEY`; `.github/workflows/curate.yml` then runs the curator on its cron, pushes the commit and redeploys Pages. It bills the API, not the Claude subscription.
+Cloud curator (optional): add the repository secret `ANTHROPIC_API_KEY`; `.github/workflows/curate.yml` then runs the curator on its cron, pushes the commit and calls `pages.yml` to test, build and redeploy. A run that produces no commit is marked failed. GitHub starts scheduled runs late, sometimes by many hours: a missing batch in the morning is usually a late run, and the Actions tab tells which. It bills the API, not the Claude subscription.
 
 ## Publish to claude.ai
 Run `python3 scripts/build.py` first. `dist/index.html` is self-contained: in a chat with the Artifact tool, publish it with `url` of the existing artifact. The artifact's own database (`cards` collection) is no longer used; this repo is the source of truth.

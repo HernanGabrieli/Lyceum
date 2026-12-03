@@ -32,33 +32,27 @@ jobs:
           claude -p "$(cat ops/curator_prompt.txt)" \
             --permission-mode acceptEdits \
             --allowedTools "Read,Edit,Write,Glob,Grep,WebSearch,WebFetch,Bash(python3 scripts/*),Bash(git add *),Bash(git commit *),Bash(git status*),Bash(git log*),Bash(git remote*)" \
-            --output-format json > curator_run.json || true
+            --output-format json > curator_run.json || echo "::warning::claude exited with an error; the steps below decide whether the run produced a batch"
           tail -c 4000 curator_run.json
       - name: Push the curator's commit, if any
         id: push
         run: |
-          if [ "$(git rev-list origin/main..HEAD --count)" -gt 0 ]; then git push; echo "changed=true" >> "$GITHUB_OUTPUT"; else echo "changed=false" >> "$GITHUB_OUTPUT"; fi
-  # Pushes made with GITHUB_TOKEN do not trigger other workflows, so the Pages deploy runs here.
-  build:
+          if [ "$(git rev-list origin/main..HEAD --count)" -gt 0 ]; then
+            git pull --rebase origin main      # main may have moved while the curator was writing
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+      - name: A run without a commit is a failed run
+        if: steps.push.outputs.changed != 'true'
+        run: |
+          echo "::error::The curator produced no commit. Its last output is in the 'Run the curator headless' step."
+          exit 1
+  # Pushes made with GITHUB_TOKEN do not trigger other workflows, so the curator calls the Pages workflow itself.
+  publish:
     needs: curate
     if: needs.curate.outputs.changed == 'true'
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-        with: { ref: main }
-      - uses: actions/setup-python@v5
-        with: { python-version: "3.12" }
-      - run: python3 scripts/build.py
-      - uses: actions/configure-pages@v5
-        with: { enablement: true }
-      - uses: actions/upload-pages-artifact@v3
-        with: { path: dist }
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
+    uses: ./.github/workflows/pages.yml
+    with:
+      ref: main
