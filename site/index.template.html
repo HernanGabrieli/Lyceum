@@ -304,6 +304,7 @@ es:{tag:"Cinco minutos al d\u00eda",today:"Hoy",explore:"Explorar",dialogues:"Di
 la:{tag:"Quinque minuta cotidie",today:"Hodie",explore:"Explora",dialogues:"Dialogi",stash:"Thesaurus",you:"Tu",ofIdeas:"ex {g} sententiis",goalDone:"Pensum hodiernum factum. Perge legere, aut cras redi.",streakLine:"Series {s} dierum. {n} {ideas} hodie restant.",startLine:"Lege {g} sententias ut seriem incipias.",idea:"sententia",ideas:"sententiae",foryou:"Tibi",all:"Omnia",review:"Repetitio",reviewSub:"Duae sententiae servatae post hebdomadem et mensem redeunt. Relege.",savedAgo:"Servata ante {n} dies",hAgo:"H notata ante {n} dies",reviewsDone:"repetitiones factae",library:"sententiae in bibliotheca",more:"Ostende {n} sententias plures",end:"Hoc est omne hodiernum. Cras novus ordo.",save:"Serva",saved:"Servata",agree:"Consentio",agreed:"Consensi",share:"Communica",deeper:"Altius",useToday:"Hodie adhibe",todayDuo:"Dialogus hodiernus",thenNow:"Tunc et nunc",then:"Tunc",now:"Nunc",duoSub:"Duae aut tres mentes de uno argumento, saeculis distantes, et linea inter eas. Digito trahe.",searchPh:"Quaere sententias, auctores, argumenta",thinkers:"Auctores",topics:"Argumenta",bothEras:"ambae aetates",noMatch:"Nulla sententia congruit cum \u201c{q}\u201d. Tenta nomen auctoris aut argumentum.",yourStashes:"Thesauri tui",stashEmpty:"Nihil adhuc servatum. Tange Serva in qualibet sententia.",newStash:"Novus thesaurus",myStash:"Thesaurus meus",saveTo:"Serva in",orNew:"Aut novus thesaurus",namePh:"Nomen, e.g. Consilium",create:"Crea",giveName:"Primum nomen da",savedTo:"Servata in {s}",change:"Muta",removed:"E thesauro remota",created:"Creatus {s}",emptyStash:"Thesaurus vacuus est. Serva sententiam.",progress:"Progressus tuus",dayStreak:"dies continui",ideasRead:"sententiae lectae",ideasSaved:"sententiae servatae",hSignals:"signa H",settings:"Optiones",dailyGoal:"Pensum cotidianum",dailyGoalHint:"Sententiae per diem antequam anulus impleatur",look:"Species",lookHint:"Nox aut argentum",night:"Nox",silver:"Argentum",yourTopics:"Argumenta tua",noneChosen:"Nullum electum; omnia ostenduntur",changeBtn:"Muta",resetT:"Progressum dele",resetHint:"Seriem, lectiones, signa H et thesauros in hoc instrumento delet",reset:"Dele",tapAgain:"Iterum tange ut confirmes",cleared:"Progressus deletus",goalToast:"Pensum factum. Series {s} dierum.",verified:"Fons inquisitione profunda confirmatus",verifiedCount:"{v} ex {n} fontibus confirmati. Ceteri inquisitionem exspectant.",about:"Lyceum specimen est. Quaeque sententia verbis curatoris e fontibus publicis contracta est, non citata; tempora operum antiquorum circiter. {n} sententiae, {t} auctores, {d} dialogi. Nulli societati, editori aut auctori adiunctum.",tuned:"Signa H tua ordinem flectunt ad: {x}.",tunedNone:"Tange H in sententiis quibus consentis. Ordo discit.",obTag:"Quinque minuta cotidie cum mentibus quae negotia aedificaverunt: conditores Vallis, qui multo ante venerunt, et magistri animi atque persuasionis.",obQ:"In qua re melior fieri vis?",start:"Incipe legere",skip:"Omitte, omnia ostende",saveTopics:"Argumenta serva",back:"Retro",bothOnTheme:"Ambae aetates uno argumento",laNote:"Latine: tituli, indices et pontes dialogorum; corpus sententiarum Anglice manet.",hHint:"H: consentio. Ordo inde discit.",newB:"Nova"}
 };
 /*__LYCEUM_DATA__*/
+/*__LYCEUM_PROGRESS__*/
 
 /* ---------- icons ---------- */
 function I(n,on){
@@ -329,35 +330,19 @@ function I(n,on){
 }
 
 /* ---------- state ---------- */
-const KEY="lyceum_v1";
-const LEGACY_FILTER={valley:"v",ancients:"a",masters:"m"}; /* filters saved before wings.json existed */
-const DEF={onb:false,int:[],skin:"night",lang:null,goal:5,streak:0,last:null,td:{d:null,c:0},read:[],h:[],saved:{},marks:{},rv:{},rvDone:0,stashes:[{id:"s1",n:""}],total:0,tab:"today",filter:"foryou"};
-function load(){try{const r=localStorage.getItem(KEY);if(r){const o=JSON.parse(r);if(o.likes&&!o.h)o.h=o.likes;if(LEGACY_FILTER[o.filter])o.filter=LEGACY_FILTER[o.filter];return Object.assign(JSON.parse(JSON.stringify(DEF)),o);}}catch(e){}return JSON.parse(JSON.stringify(DEF));}
-function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
-let S=load();
-if(!S.lang){const nl=(navigator.language||"en").slice(0,2).toLowerCase();S.lang=(nl==="it"||nl==="es")?nl:"en";}
-function ymd(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");}
-const TODAY=ymd(new Date()),YEST=ymd(new Date(Date.now()-864e5));
-const countToday=()=>S.td.d===TODAY?S.td.c:0;
-const streakNow=()=>(S.last===TODAY||S.last===YEST)?S.streak:0;
-/* review schedule: a card kept (saved or H) comes back after 7 and 30 days */
-[...Object.keys(S.saved),...S.h].forEach(id=>{if(!S.marks[id])S.marks[id]=TODAY;});
-const STAGES=[["d7",7],["d30",30]];
-function daysSince(ymdStr){const [y,m,d]=ymdStr.split("-").map(Number);const t0=new Date();t0.setHours(0,0,0,0);return Math.round((t0.getTime()-new Date(y,m-1,d).getTime())/864e5);}
-function dueReviews(){
- const ids=new Set([...Object.keys(S.saved),...S.h]),out=[];
- ids.forEach(id=>{const c=byId(id),mk=S.marks[id];if(!c||!mk)return;const age=daysSince(mk),st=S.rv[id]||{};
-  for(const [k,days] of STAGES){if(age>=days&&(!st[k]||st[k]===TODAY)){out.push({c,id,stage:k,age,done:st[k]===TODAY,why:S.saved[id]?"saved":"h"});break;}}});
- out.sort((x,y)=>(y.done?0:1)-(x.done?0:1)||y.age-x.age);
- return out.slice(0,2);
-}
+/* the reader's progress lives in site/progress.js, pasted above by build.py; the page hands it localStorage and the clock */
+const P=createProgress(
+ {get(){return localStorage.getItem("lyceum_v1");},set(v){localStorage.setItem("lyceum_v1",v);},remove(){localStorage.removeItem("lyceum_v1");}},
+ ()=>new Date(),
+ {lang:(()=>{const nl=(navigator.language||"en").slice(0,2).toLowerCase();return (nl==="it"||nl==="es")?nl:"en";})()});
+let S=P.state; /* read here, changed only through P */
+const countToday=()=>P.countToday(),streakNow=()=>P.streakNow();
+function dueReviews(){return P.dueReviews(id=>!!byId(id)).map(x=>Object.assign({c:byId(x.id)},x));}
 function markReview(id,stage){
- const st=S.rv[id]||(S.rv[id]={});if(st[stage])return;
- st[stage]=TODAY;S.rvDone=(S.rvDone||0)+1;
- if(S.td.d!==TODAY){S.streak=(S.last===YEST)?S.streak+1:1;S.td={d:TODAY,c:0};S.last=TODAY;}
- S.td.c++;save();renderHeader();
+ const r=P.markReview(id,stage);if(!r.counted)return;
+ renderHeader();
  document.querySelectorAll(`.rvwrap[data-id="${id}"] .rvlbl`).forEach(e=>e.classList.add("done"));
- if(S.td.c===S.goal)toast(T("goalToast",{s:S.streak}));
+ if(r.goalReached)toast(T("goalToast",{s:S.streak}));
 }
 const byId=id=>CARDS.find(c=>c.id===id);
 const wing=c=>THINKERS[c.t].w;
@@ -411,10 +396,10 @@ let feedN=8;
 let pendingSave=null;
 let toastT=null;
 
-function todayDuo(){const rnd=seeded("duo"+TODAY);return DUOS[Math.floor(rnd()*DUOS.length)];}
+function todayDuo(){const rnd=seeded("duo"+P.today());return DUOS[Math.floor(rnd()*DUOS.length)];}
 
 function feed(){
- const rnd=seeded("feed"+TODAY);
+ const rnd=seeded("feed"+P.today());
  let cs=CARDS.slice();
  if(WINGS.includes(S.filter))cs=cs.filter(c=>wing(c)===S.filter);
  shuffle(cs,rnd);
@@ -463,7 +448,7 @@ function renderHeader(){
  const n=countToday(),g=S.goal,p=Math.min(1,n/g),C=2*Math.PI*15.5;
  $("#ring").innerHTML=`<svg viewBox="0 0 38 38"><circle class="bgc" cx="19" cy="19" r="15.5"/><circle class="fgc" cx="19" cy="19" r="15.5" stroke-dasharray="${C.toFixed(1)}" stroke-dashoffset="${(C*(1-p)).toFixed(1)}"/></svg><div class="num">${n}</div>`;
  const sk=streakNow(),st=$("#streak");
- st.className="streak"+(sk>0?(S.last===TODAY?" hot":" risk"):"");
+ st.className="streak"+(sk>0?(P.readToday()?" hot":" risk"):"");
  st.innerHTML=I("flame")+`<span>${sk}</span>`;
  $("#tagline").textContent=T("tag");
  $("#langs").innerHTML=LANGS.map(([k,l])=>`<button class="lb${S.lang===k?" on":""}" data-act="lang" data-v="${k}">${l}</button>`).join("");
@@ -579,7 +564,7 @@ function render(scrollTop){
  observe(document.getElementById(id));
 }
 
-function go(tab){cur.tab=tab;S.tab=tab;save();render();}
+function go(tab){cur.tab=tab;P.set({tab});render();}
 function openList(opts){cur.list=Object.assign({from:cur.tab==="list"?cur.list.from:cur.tab},opts);cur.tab="list";render();}
 
 /* ---------- reading, streaks ---------- */
@@ -592,12 +577,10 @@ function observe(root){
  root.querySelectorAll(".card[data-id]").forEach(el=>IO.observe(el));
 }
 function markRead(id){
- if(S.read.includes(id))return;
- S.read.push(id);S.total++;
- if(S.td.d!==TODAY){S.streak=(S.last===YEST)?S.streak+1:1;S.td={d:TODAY,c:0};S.last=TODAY;}
- S.td.c++;save();renderHeader();
+ const r=P.markRead(id);if(!r.counted)return;
+ renderHeader();
  document.querySelectorAll(`.card[data-id="${id}"] .era`).forEach(e=>e.classList.add("read"));
- if(S.td.c===S.goal)toast(T("goalToast",{s:S.streak}));
+ if(r.goalReached)toast(T("goalToast",{s:S.streak}));
 }
 function refreshCard(id){
  document.querySelectorAll(`.card[data-id="${id}"]`).forEach(el=>{const open=el.classList.contains("open");const tmp=document.createElement("div");tmp.innerHTML=cardHTML(byId(id));const nu=tmp.firstElementChild;if(open)nu.classList.add("open");el.replaceWith(nu);if(IO)IO.observe(nu);});
@@ -618,25 +601,25 @@ function openSheet(mode,cardId){
  if(mode!=="pick")setTimeout(()=>{const i=$("#ns");if(i)i.focus();},50);
 }
 function closeSheet(){$("#sheetwrap").classList.remove("on");pendingSave=null;}
-function saveTo(cardId,stashId){S.saved[cardId]=stashId;if(!S.marks[cardId])S.marks[cardId]=TODAY;save();refreshCard(cardId);const s=S.stashes.find(x=>x.id===stashId);toast(T("savedTo",{s:stashName(s)}),T("change"),()=>openSheet("pick",cardId));if(cur.tab==="stash")renderStash();}
+function saveTo(cardId,stashId){P.saveTo(cardId,stashId);refreshCard(cardId);const s=S.stashes.find(x=>x.id===stashId);toast(T("savedTo",{s:stashName(s)}),T("change"),()=>openSheet("pick",cardId));if(cur.tab==="stash")renderStash();}
 function share(c){
  const x=tx(c);const text=`${x.h} \u2014 ${tname(c.t)}, ${x.s}.\n${x.b}\n(Lyceum)`;
  if(navigator.share){navigator.share({title:x.h,text}).catch(()=>{});return;}
  try{navigator.clipboard.writeText(text).then(()=>toast("Copied"),()=>toast("Could not copy"));}catch(e){toast("Could not copy");}
 }
-function reset(){const lang=S.lang,skin=S.skin;localStorage.removeItem(KEY);S=JSON.parse(JSON.stringify(DEF));S.onb=true;S.lang=lang;S.skin=skin;save();feedN=8;go("today");toast(T("cleared"));}
+function reset(){P.reset();S=P.state;feedN=8;go("today");toast(T("cleared"));}
 
 document.getElementById("device").addEventListener("click",e=>{
  const el=e.target.closest("[data-act]");if(!el)return;
  const act=el.dataset.act,v=el.dataset.v,card=el.closest(".card"),id=card?card.dataset.id:null;
  switch(act){
   case "tab":go(v);break;
-  case "lang":S.lang=v;save();if($("#ob").classList.contains("on"))onboard(!!S.onb);render(false);break;
-  case "filter":S.filter=v;feedN=8;save();renderToday();observe($("#v-today"));break;
+  case "lang":P.set({lang:v});if($("#ob").classList.contains("on"))onboard(!!S.onb);render(false);break;
+  case "filter":P.set({filter:v});feedN=8;renderToday();observe($("#v-today"));break;
   case "more":feedN+=8;renderToday();observe($("#v-today"));break;
   case "deeper":card.classList.toggle("open");markRead(id);break;
-  case "save":if(S.saved[id]){delete S.saved[id];save();refreshCard(id);toast(T("removed"));if(cur.tab==="list"&&cur.list.stash){cur.list.ids=cur.list.ids.filter(x=>x!==id);renderList();}}else if(S.stashes.length===1){saveTo(id,S.stashes[0].id);}else{openSheet("pick",id);}break;
-  case "h":{const k=S.h.indexOf(id);if(k>=0)S.h.splice(k,1);else{S.h.push(id);if(!S.marks[id])S.marks[id]=TODAY;markRead(id);}save();refreshCard(id);break;}
+  case "save":if(S.saved[id]){P.unsave(id);refreshCard(id);toast(T("removed"));if(cur.tab==="list"&&cur.list.stash){cur.list.ids=cur.list.ids.filter(x=>x!==id);renderList();}}else if(S.stashes.length===1){saveTo(id,S.stashes[0].id);}else{openSheet("pick",id);}break;
+  case "h":if(P.toggleH(id))markRead(id);refreshCard(id);break;
   case "share":share(byId(id));break;
   case "topic":openList({title:()=>tn(v),sub:()=>T("bothOnTheme"),ids:CARDS.filter(c=>c.tg.includes(v)).map(c=>c.id)});break;
   case "thinker":openList({title:()=>tname(v),sub:()=>`${trole(v)}, ${THINKERS[v].y}`,ids:CARDS.filter(c=>c.t===v).map(c=>c.id)});break;
@@ -646,16 +629,16 @@ document.getElementById("device").addEventListener("click",e=>{
   case "openstash":{const s=S.stashes.find(x=>x.id===v);openList({title:()=>stashName(s),sub:null,ids:Object.keys(S.saved).filter(k=>S.saved[k]===v),stash:v,empty:()=>T("emptyStash")});break;}
   case "newstash":openSheet("new");break;
   case "pickstash":saveTo(pendingSave,v);closeSheet();break;
-  case "mkstash":{const inp=$("#ns"),name=(inp.value||"").trim();if(!name){inp.focus();inp.placeholder=T("giveName");return;}const ns={id:"s"+Date.now(),n:name};S.stashes.push(ns);save();if(pendingSave)saveTo(pendingSave,ns.id);else{toast(T("created",{s:name}));renderStash();}closeSheet();break;}
-  case "goal":S.goal=+v;save();renderYou();renderHeader();break;
-  case "skin":S.skin=v;document.documentElement.dataset.skin=v;save();renderYou();break;
+  case "mkstash":{const inp=$("#ns"),name=(inp.value||"").trim();if(!name){inp.focus();inp.placeholder=T("giveName");return;}const ns=P.addStash(name);if(pendingSave)saveTo(pendingSave,ns.id);else{toast(T("created",{s:name}));renderStash();}closeSheet();break;}
+  case "goal":P.set({goal:+v});renderYou();renderHeader();break;
+  case "skin":P.set({skin:v});document.documentElement.dataset.skin=v;renderYou();break;
   case "reonboard":onboard(true);break;
   case "reset":if(el.dataset.arm){reset();}else{el.dataset.arm="1";el.textContent=T("tapAgain");setTimeout(()=>{el.removeAttribute("data-arm");el.textContent=T("reset");},3000);}break;
   case "toastact":{const t=$("#toast");t.classList.remove("on");if(t._fn)t._fn();break;}
   case "obchip":el.classList.toggle("on");break;
-  case "oblang":S.lang=v;save();onboard(!!S.onb);renderHeader();break;
-  case "obstart":{const sel=[...document.querySelectorAll("#ob .chip.on")].map(c=>c.dataset.v);S.int=sel;S.onb=true;S.filter=sel.length?"foryou":"all";save();$("#ob").classList.remove("on");go("today");break;}
-  case "obskip":S.int=[];S.onb=true;S.filter="all";save();$("#ob").classList.remove("on");go("today");break;
+  case "oblang":P.set({lang:v});onboard(!!S.onb);renderHeader();break;
+  case "obstart":{const sel=[...document.querySelectorAll("#ob .chip.on")].map(c=>c.dataset.v);P.set({int:sel,onb:true,filter:sel.length?"foryou":"all"});$("#ob").classList.remove("on");go("today");break;}
+  case "obskip":P.set({int:[],onb:true,filter:"all"});$("#ob").classList.remove("on");go("today");break;
  }
 });
 $("#sheetwrap").addEventListener("click",e=>{if(e.target.id==="sheetwrap")closeSheet();});

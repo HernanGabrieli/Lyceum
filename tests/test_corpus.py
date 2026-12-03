@@ -266,6 +266,15 @@ class CommandLineTest(unittest.TestCase):
                 self.assertIn("const CARDS=", f.read())
             self.assertTrue(os.path.exists(os.path.join(tmp, "sw.js")))
 
+    def test_build_pastes_the_progress_module_and_leaves_no_placeholder(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out = os.path.join(tmp, "index.html")
+            self.assertEqual(self.run_script("build.py", "--out", out).returncode, 0)
+            with open(out, encoding="utf-8") as f:
+                page = f.read()
+            self.assertIn("function createProgress(", page)
+            self.assertNotIn("__LYCEUM_", page)
+
     def test_validate_rejects_a_batch_that_reuses_an_id_with_exit_code_1(self):
         with tempfile.TemporaryDirectory() as tmp:
             path = os.path.join(tmp, "batch.json")

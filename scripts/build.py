@@ -22,9 +22,12 @@ def build(out=None):
     corpus = Corpus.open()
     errs = corpus.check()
     if errs: raise BuildError("\n".join(errs))
-    tpl = open(os.path.join(ROOT, "site", "index.template.html"), encoding="utf-8").read()
-    if "/*__LYCEUM_DATA__*/" not in tpl: raise BuildError("template placeholder missing")
-    html = tpl.replace("/*__LYCEUM_DATA__*/", corpus.site_data())
+    html = open(os.path.join(ROOT, "site", "index.template.html"), encoding="utf-8").read()
+    progress = open(os.path.join(ROOT, "site", "progress.js"), encoding="utf-8").read()
+    # the page stays one file: the data block and the progress module are pasted where the template marks them
+    for mark, text in (("/*__LYCEUM_DATA__*/", corpus.site_data()), ("/*__LYCEUM_PROGRESS__*/", progress)):
+        if mark not in html: raise BuildError("template placeholder missing")
+        html = html.replace(mark, text)
     os.makedirs(os.path.dirname(out), exist_ok=True)
     open(out, "w", encoding="utf-8").write(html)
     # PWA files: manifest, icons, and the service worker stamped with a content hash so each deploy refreshes the cache

@@ -8,6 +8,7 @@ Open https://hernangabrieli.github.io/Lyceum/ in Safari or Chrome and choose "Ad
 ## Quick start
 ```bash
 python3 -m unittest discover -s tests   # the corpus rules and the three scripts
+node --test tests/*.test.js             # the reader's progress (streak, goal, review)
 python3 scripts/build.py          # -> dist/index.html
 open dist/index.html              # or double-click; nothing to install
 ```
