@@ -16,10 +16,11 @@ class BuildError(Exception):
     pass
 
 
-def build(out=None):
-    """Write the page and its PWA files; return the one-line summary. Raises BuildError with the reasons."""
+def build(out=None, corpus=None):
+    """Write the page and its PWA files; return the one-line summary. Raises BuildError with the reasons, before writing anything.
+    corpus: build from this Corpus instead of content/ on disk (merge_batch.py builds the merged corpus before saving it)."""
     out = out or os.path.join(ROOT, "dist", "index.html")
-    corpus = Corpus.open()
+    corpus = corpus or Corpus.open()
     errs = corpus.check()
     if errs: raise BuildError("\n".join(errs))
     html = open(os.path.join(ROOT, "site", "index.template.html"), encoding="utf-8").read()

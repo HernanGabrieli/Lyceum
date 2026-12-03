@@ -4,6 +4,7 @@ run: python3 -m unittest discover -s tests -v
 import datetime
 import json
 import os
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -292,6 +293,27 @@ class CommandLineTest(unittest.TestCase):
         content = os.path.join(REPO, "content")
         inventory = sum(os.path.getsize(os.path.join(content, n)) for n in ("cards.json", "thinkers.json", "duos.json", "runs.json", "topics.json"))
         self.assertLess(len(r.stdout.encode("utf-8")), inventory / 10, "the brief must stay an order of magnitude smaller than the files it replaces")
+
+    def test_merge_writes_nothing_when_the_page_cannot_be_built(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            for part in ("scripts", "site", "content"):
+                shutil.copytree(os.path.join(REPO, part), os.path.join(tmp, part), ignore=shutil.ignore_patterns("__pycache__"))
+            template = os.path.join(tmp, "site", "index.template.html")
+            with open(template, encoding="utf-8") as f:
+                broken = f.read().replace("/*__LYCEUM_DATA__*/", "")
+            with open(template, "w", encoding="utf-8") as f:
+                f.write(broken)
+            corpus = Corpus.open(os.path.join(tmp, "content"))
+            thinker = next(k for k, t in corpus.thinkers.items() if t["w"] == "v")
+            batch = os.path.join(tmp, "content", "batches", "atomicity.json")
+            with open(batch, "w", encoding="utf-8") as f:
+                json.dump([card("v999", thinker, "Zyxwv qponm lkjih gfedc placeholder thesis.")], f)
+            before = {n: open(os.path.join(tmp, "content", n), "rb").read() for n in ("cards.json", "thinkers.json", "duos.json", "runs.json")}
+            r = subprocess.run([sys.executable, os.path.join(tmp, "scripts", "merge_batch.py"), batch], capture_output=True, text=True)
+            self.assertEqual(r.returncode, 1, r.stdout + r.stderr)
+            self.assertIn("template placeholder missing", r.stdout)
+            after = {n: open(os.path.join(tmp, "content", n), "rb").read() for n in before}
+            self.assertEqual(after, before, "content/ must be untouched when the build fails")
 
     def test_validate_without_arguments_prints_usage_with_exit_code_2(self):
         r = self.run_script("validate_batch.py")
