@@ -784,5 +784,36 @@
    "m61": "https://en.wikipedia.org/wiki/Chris_Voss"
   },
   "note": "4 Valley, 3 Ancients, 3 Masters; 3 dialogues incl. a trio; 10/10 verified"
+ },
+ {
+  "at": "2026-12-04T15:55:50Z",
+  "batch": "2026-12-04-01",
+  "by": "lyceum-curator",
+  "ids": [
+   "v131",
+   "v132",
+   "v133",
+   "v134",
+   "a116",
+   "a117",
+   "a118",
+   "m62",
+   "m63",
+   "m64"
+  ],
+  "verified": 10,
+  "sources": {
+   "v131": "https://books.google.com/books/about/Build.html?id=L7dQEAAAQBAJ",
+   "v132": "https://www.simonandschuster.com/books/Exponential-Organizations/Salim-Ismail/9781626814233",
+   "v133": "https://itrevolution.com/product/accelerate/",
+   "v134": "https://cup.columbia.edu/book/narrative-and-numbers/9780231180481/",
+   "a116": "https://en.wikipedia.org/wiki/Vitruvius",
+   "a117": "https://en.wikiquote.org/wiki/Archimedes",
+   "a118": "https://en.wikipedia.org/wiki/The_Goose_that_Laid_the_Golden_Eggs",
+   "m62": "https://books.google.com/books/about/Talk_Like_TED.html?id=3YzqAQAAQBAJ",
+   "m63": "https://www.penguinrandomhouse.com/books/200789/the-happiness-advantage-by-shawn-achor/",
+   "m64": "https://www.hbs.edu/faculty/Pages/item.aspx?num=20852"
+  },
+  "note": "4 Valley, 3 Ancients, 3 Masters; 4 dialogues incl. a persuasion trio; 10/10 verified"
  }
 ]

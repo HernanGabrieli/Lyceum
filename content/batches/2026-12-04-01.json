@@ -1,0 +1,281 @@
+[
+  {
+    "id": "v131",
+    "t": "fadell",
+    "era": "2022",
+    "src": "Build: An Unorthodox Guide to Making Things Worth Making, 2022",
+    "h": "Know whether a decision runs on data or on judgment.",
+    "b": "Fadell separates choices into two kinds. Data-driven decisions rest on measurable evidence and are easy to defend. Opinion-driven decisions rest on vision, because no data yet exists, the case for a first-of-its-kind product. Trouble comes when a leader demands numbers for an opinion call: the team stalls in analysis while the window closes. Naming the type first keeps the decision moving.",
+    "d": "Before your next big call, label it data or judgment. If it is judgment, decide and move, and stop waiting for numbers that will never arrive.",
+    "tg": ["leadership", "focus"],
+    "v": true,
+    "source_url": "https://books.google.com/books/about/Build.html?id=L7dQEAAAQBAJ",
+    "note": "",
+    "thinker": {
+      "n": "Tony Fadell", "i": "TF", "r": "Engineer, product leader and startup founder", "w": "v", "y": "b. 1969",
+      "roles": {"it": "Ingegnere, product leader e fondatore di startup", "es": "Ingeniero, líder de producto y fundador de startups"}
+    },
+    "tr": {
+      "it": ["Riconosci se una decisione si fonda sui dati o sul giudizio.", "Fadell divide le scelte in due tipi. Le decisioni guidate dai dati poggiano su prove misurabili e sono facili da difendere. Quelle guidate dall'opinione poggiano sulla visione, perché i dati ancora non esistono: è il caso di un prodotto mai visto prima. Il guaio arriva quando un leader pretende numeri per una scelta d'opinione: la squadra si blocca nell'analisi mentre la finestra si chiude. Dare prima un nome al tipo tiene viva la decisione.", "Prima della prossima scelta importante, etichettala: dati o giudizio? Se è giudizio, decidi e procedi, e smetti di aspettare numeri che non arriveranno mai.", "Build: An Unorthodox Guide to Making Things Worth Making, 2022"],
+      "es": ["Reconoce si una decisión se basa en datos o en criterio.", "Fadell divide las decisiones en dos tipos. Las guiadas por datos se apoyan en pruebas medibles y son fáciles de defender. Las guiadas por la opinión se apoyan en la visión, porque aún no existen datos: es el caso de un producto nunca visto. El problema llega cuando un líder exige cifras para una decisión de criterio: el equipo se paraliza en el análisis mientras la ventana se cierra. Nombrar primero el tipo mantiene viva la decisión.", "Antes de tu próxima decisión importante, etiquétala: ¿datos o criterio? Si es criterio, decide y avanza, y deja de esperar cifras que nunca llegarán.", "Build: An Unorthodox Guide to Making Things Worth Making, 2022"],
+      "la": ["Scito utrum consilium ex datis an ex iudicio pendeat."]
+    },
+    "added": "2026-12-04T08:00:00Z",
+    "batch": "2026-12-04-01"
+  },
+  {
+    "id": "v132",
+    "t": "ismail",
+    "era": "2014",
+    "src": "Exponential Organizations, 2014",
+    "h": "Scale on borrowed assets and a transformative purpose, not on what you own.",
+    "b": "Ismail studied firms that grew at least tenfold faster than peers. Their edge was not more capital or staff but leverage: they rent assets, computing, and crowds they do not own, and bind it all to a massive transformative purpose that attracts talent and partners. Owning less, they scale without the drag of fixed costs, while linear rivals buy, hire, and slow.",
+    "d": "List three assets you currently own and operate. For one, find a platform, contractor, or community that could supply it on demand, and run a small test this quarter.",
+    "tg": ["strategy", "building"],
+    "v": true,
+    "source_url": "https://www.simonandschuster.com/books/Exponential-Organizations/Salim-Ismail/9781626814233",
+    "note": "",
+    "thinker": {
+      "n": "Salim Ismail", "i": "SI", "r": "Technology entrepreneur and business theorist", "w": "v", "y": "b. 1965",
+      "roles": {"it": "Imprenditore tecnologico e teorico d'impresa", "es": "Emprendedor tecnológico y teórico de la empresa"}
+    },
+    "tr": {
+      "it": ["Cresci sfruttando risorse che non possiedi, trainato da uno scopo enorme.", "Ismail ha studiato imprese cresciute almeno dieci volte più in fretta delle rivali. Il loro vantaggio non era più capitale o più personale, ma la leva: affittano risorse, calcolo e folle che non possiedono, e legano tutto a uno scopo trasformativo enorme che attrae talenti e partner. Possedendo meno, scalano senza il peso dei costi fissi, mentre le rivali lineari comprano, assumono e rallentano.", "Elenca tre risorse che oggi possiedi e gestisci. Per una, trova una piattaforma, un fornitore o una comunità che possa fornirla su richiesta, e fai una piccola prova in questo trimestre.", "Exponential Organizations, 2014"],
+      "es": ["Crece apalancando activos que no posees, impulsado por un propósito enorme.", "Ismail estudió empresas que crecieron al menos diez veces más rápido que sus rivales. Su ventaja no era más capital ni más personal, sino el apalancamiento: alquilan activos, cómputo y multitudes que no poseen, y lo atan todo a un propósito transformador enorme que atrae talento y socios. Al poseer menos, escalan sin el lastre de los costes fijos, mientras las rivales lineales compran, contratan y se frenan.", "Enumera tres activos que hoy posees y operas. Para uno, busca una plataforma, un proveedor o una comunidad que pueda aportarlo bajo demanda, y haz una pequeña prueba este trimestre.", "Exponential Organizations, 2014"],
+      "la": ["Cresce rebus alienis et proposito ingenti, non tuis."]
+    },
+    "duo": {
+      "ids": ["a117", "v132"], "th": "strategy",
+      "br": {
+        "en": "Archimedes moves a great weight with a lever and a fixed point; Ismail moves a market with assets he borrows rather than owns. Both grow by leverage, not by brute mass, so find the fulcrum instead of adding more force.",
+        "it": "Archimede muove un gran peso con una leva e un punto fermo; Ismail muove un mercato con risorse che prende in prestito invece di possedere. Entrambi crescono per leva, non per massa bruta: trova il fulcro invece di aggiungere forza.",
+        "es": "Arquímedes mueve un gran peso con una palanca y un punto fijo; Ismail mueve un mercado con activos que toma prestados en vez de poseer. Ambos crecen por apalancamiento, no por masa bruta: encuentra el fulcro en vez de añadir fuerza.",
+        "la": "Vecte, non mole, et pondus et mercatus movetur."
+      }
+    },
+    "added": "2026-12-04T08:00:00Z",
+    "batch": "2026-12-04-01"
+  },
+  {
+    "id": "v133",
+    "t": "forsgren",
+    "era": "2018",
+    "src": "Accelerate: The Science of Lean Software and DevOps, 2018",
+    "h": "In software, speed and stability climb together, not in trade-off.",
+    "b": "Forsgren and colleagues measured thousands of teams across four years. The myth said you must trade delivery speed for reliability. The data showed the opposite: elite teams deploy far more often and recover from failure far faster, at once. The same practices, automated testing, continuous delivery, loosely coupled design, produce both. Chasing stability by slowing down, it turns out, buys neither.",
+    "d": "Track four numbers this month: deploy frequency, lead time, change-failure rate, and recovery time. Improve the pipeline that moves all four, and do not slow releases to protect stability.",
+    "tg": ["building", "focus"],
+    "v": true,
+    "source_url": "https://itrevolution.com/product/accelerate/",
+    "note": "",
+    "thinker": {
+      "n": "Nicole Forsgren", "i": "NF", "r": "Computer scientist and software-delivery researcher", "w": "v", "y": "b. 1978",
+      "roles": {"it": "Informatica e ricercatrice sulla consegna del software", "es": "Informática e investigadora de la entrega de software"}
+    },
+    "tr": {
+      "it": ["Nel software velocità e stabilità salgono insieme, non in cambio l'una dell'altra.", "Forsgren e colleghi hanno misurato migliaia di squadre in quattro anni. Il mito diceva di dover barattare la velocità di consegna con l'affidabilità. I dati hanno mostrato il contrario: le squadre d'élite rilasciano molto più spesso e si riprendono dai guasti molto più in fretta, al tempo stesso. Le stesse pratiche, test automatici, consegna continua, architettura poco accoppiata, producono entrambe. Rallentare per avere stabilità non regala né l'una né l'altra.", "Misura quattro numeri questo mese: frequenza dei rilasci, tempo di consegna, tasso di guasti da modifica e tempo di ripristino. Migliora la catena che muove tutti e quattro, e non rallentare i rilasci per proteggere la stabilità.", "Accelerate: The Science of Lean Software and DevOps, 2018"],
+      "es": ["En el software, velocidad y estabilidad suben juntas, no a costa una de otra.", "Forsgren y sus colegas midieron miles de equipos durante cuatro años. El mito decía que había que cambiar velocidad de entrega por fiabilidad. Los datos mostraron lo contrario: los equipos de élite despliegan mucho más a menudo y se recuperan de los fallos mucho más rápido, a la vez. Las mismas prácticas, pruebas automáticas, entrega continua, arquitectura poco acoplada, producen ambas. Frenar para ganar estabilidad no da ninguna de las dos.", "Mide cuatro números este mes: frecuencia de despliegue, tiempo de entrega, tasa de fallos por cambio y tiempo de recuperación. Mejora la cadena que mueve los cuatro, y no frenes los lanzamientos para proteger la estabilidad.", "Accelerate: The Science of Lean Software and DevOps, 2018"],
+      "la": ["Celeritas et stabilitas simul crescunt, non altera pro altera."]
+    },
+    "duo": {
+      "ids": ["a116", "v133"], "th": "building",
+      "br": {
+        "en": "Vitruvius refused to trade strength, use, or beauty, a building needs all three; Forsgren's data refuses to trade speed for stability, good software needs both. The apparent trade-off is a failure of method, not a law.",
+        "it": "Vitruvio non baratta solidità, utilità e bellezza: un edificio le vuole tutte e tre; i dati di Forsgren non barattano velocità e stabilità: un buon software le vuole entrambe. Il presunto compromesso è un difetto di metodo, non una legge.",
+        "es": "Vitruvio no cambia solidez, utilidad ni belleza: un edificio las quiere las tres; los datos de Forsgren no cambian velocidad por estabilidad: un buen software quiere ambas. El supuesto dilema es un fallo de método, no una ley.",
+        "la": "Excellentia virtutes non permutat sed simul poscit."
+      }
+    },
+    "added": "2026-12-04T08:00:00Z",
+    "batch": "2026-12-04-01"
+  },
+  {
+    "id": "v134",
+    "t": "damodaran",
+    "era": "2017",
+    "src": "Narrative and Numbers: The Value of Stories in Business, 2017",
+    "h": "Value is a story disciplined by numbers; neither stands alone.",
+    "b": "Damodaran argues that spreadsheets without a story drift into false precision, while stories without numbers become fairy tales. A sound valuation ties the two: the narrative sets the business's possible path, and the numbers test whether it is plausible and probable. When the story changes, the figures must move with it, and a figure you cannot explain in words is one you do not truly understand.",
+    "d": "For your next forecast, write the one-paragraph story behind the numbers. If the words and the figures disagree, fix whichever is lying before you present either.",
+    "tg": ["money", "strategy"],
+    "v": true,
+    "source_url": "https://cup.columbia.edu/book/narrative-and-numbers/9780231180481/",
+    "note": "",
+    "thinker": {
+      "n": "Aswath Damodaran", "i": "AD", "r": "Finance professor and valuation scholar", "w": "v", "y": "b. 1957",
+      "roles": {"it": "Professore di finanza e studioso della valutazione", "es": "Profesor de finanzas y estudioso de la valoración"}
+    },
+    "tr": {
+      "it": ["Il valore è una storia disciplinata dai numeri; nessuno dei due basta da solo.", "Damodaran sostiene che i fogli di calcolo senza una storia scivolano in una falsa precisione, mentre le storie senza numeri diventano favole. Una valutazione solida lega i due: la narrazione indica il cammino possibile dell'impresa e i numeri verificano se è plausibile e probabile. Quando la storia cambia, le cifre devono muoversi con essa, e una cifra che non sai spiegare a parole è una cifra che non capisci davvero.", "Per la tua prossima previsione, scrivi in un paragrafo la storia dietro i numeri. Se parole e cifre non concordano, correggi quella che mente prima di presentare l'una o l'altra.", "Narrative and Numbers: The Value of Stories in Business, 2017"],
+      "es": ["El valor es una historia disciplinada por los números; ninguno basta por sí solo.", "Damodaran sostiene que las hojas de cálculo sin una historia caen en una falsa precisión, mientras que las historias sin números se vuelven cuentos de hadas. Una valoración sólida une ambas: el relato marca el camino posible del negocio y los números comprueban si es plausible y probable. Cuando la historia cambia, las cifras deben moverse con ella, y una cifra que no sabes explicar con palabras es una que no entiendes de verdad.", "Para tu próxima proyección, escribe en un párrafo la historia detrás de los números. Si las palabras y las cifras no concuerdan, corrige la que miente antes de presentar cualquiera.", "Narrative and Numbers: The Value of Stories in Business, 2017"],
+      "la": ["Aestimatio fabula est numeris cohibita."]
+    },
+    "added": "2026-12-04T08:00:00Z",
+    "batch": "2026-12-04-01"
+  },
+  {
+    "id": "a116",
+    "t": "vitruvius",
+    "era": "c. 15 BC",
+    "src": "De Architectura (The Ten Books on Architecture), c. 15 BC",
+    "h": "A thing that endures is sound, useful, and beautiful together.",
+    "b": "Vitruvius held that every building must unite three qualities: firmitas, strength that withstands time; utilitas, a plan that serves its use; and venustas, a form that pleases the eye. Drop any one and the work fails, a beautiful ruin, a sturdy eyesore, a handsome building no one can use. The three are not a menu but a single standard, and only together do they pass the test of time.",
+    "d": "Judge your current project against all three: is it durable, genuinely useful, and well-made to look at? Name the weakest of the three and spend this week raising it.",
+    "tg": ["building", "character"],
+    "v": true,
+    "source_url": "https://en.wikipedia.org/wiki/Vitruvius",
+    "note": "",
+    "thinker": {
+      "n": "Vitruvius", "i": "V", "r": "Roman architect and engineer", "w": "a", "y": "c. 80-15 BC",
+      "names": {"it": "Vitruvio", "es": "Vitruvio", "la": "Vitruvius"},
+      "roles": {"it": "Architetto e ingegnere romano", "es": "Arquitecto e ingeniero romano"}
+    },
+    "tr": {
+      "it": ["Ciò che dura è saldo, utile e bello insieme.", "Vitruvio sosteneva che ogni edificio deve unire tre qualità: firmitas, la solidità che resiste al tempo; utilitas, una pianta che serve al suo scopo; venustas, una forma che piace all'occhio. Togline una e l'opera fallisce: una bella rovina, un robusto obbrobrio, un bell'edificio che nessuno può usare. Le tre non sono un menù ma un unico criterio, e solo insieme superano la prova del tempo.", "Giudica il tuo progetto attuale su tutte e tre: è duraturo, davvero utile e bello da vedere? Indica la più debole delle tre e dedica questa settimana a rafforzarla.", "De architectura (I dieci libri dell'architettura), c. 15 a.C."],
+      "es": ["Lo que perdura es sólido, útil y bello a la vez.", "Vitruvio sostenía que todo edificio debe unir tres cualidades: firmitas, la solidez que resiste al tiempo; utilitas, una planta que sirve a su uso; venustas, una forma que agrada al ojo. Quita una y la obra fracasa: una bella ruina, un robusto adefesio, un hermoso edificio que nadie puede usar. Las tres no son un menú sino un único criterio, y solo juntas superan la prueba del tiempo.", "Juzga tu proyecto actual en las tres: ¿es duradero, de veras útil y bello a la vista? Señala la más débil de las tres y dedica esta semana a reforzarla.", "De architectura (Los diez libros de arquitectura), c. 15 a. C."],
+      "la": ["Quod durat firmum, utile et pulchrum simul est."]
+    },
+    "added": "2026-12-04T08:00:00Z",
+    "batch": "2026-12-04-01"
+  },
+  {
+    "id": "a117",
+    "t": "archimedes",
+    "era": "c. 250 BC",
+    "src": "On the Equilibrium of Planes; the lever boast reported by Pappus, c. AD 340",
+    "h": "Given a lever and a place to stand, little force moves great weight.",
+    "b": "Archimedes proved the law of the lever: a small force far from the pivot balances a large load near it. He is said to have boasted that, given a firm place to stand, he could move the earth itself. The lesson for any builder is to stop pushing harder and find the fulcrum, the point where modest effort, well placed, shifts what raw strength never could.",
+    "d": "Name the heaviest goal you are shoving at directly. Ask where its lever sits, a partner, a tool, a rule, a channel, and apply your effort there instead.",
+    "tg": ["power", "strategy"],
+    "v": true,
+    "source_url": "https://en.wikiquote.org/wiki/Archimedes",
+    "note": "Lever law in On the Equilibrium of Planes; the 'move the earth' boast is reported by Pappus of Alexandria, Synagoge VIII.",
+    "thinker": {
+      "n": "Archimedes", "i": "A", "r": "Greek mathematician and engineer", "w": "a", "y": "c. 287-212 BC",
+      "names": {"it": "Archimede", "es": "Arquímedes", "la": "Archimedes"},
+      "roles": {"it": "Matematico e ingegnere greco", "es": "Matemático e ingeniero griego"}
+    },
+    "tr": {
+      "it": ["Con una leva e un punto d'appoggio, poca forza muove un gran peso.", "Archimede dimostrò la legge della leva: una forza piccola, lontana dal fulcro, equilibra un carico grande vicino ad esso. Si racconta che si vantasse di poter spostare la Terra stessa, se solo avesse un punto fermo dove stare. La lezione per chi costruisce è smettere di spingere più forte e trovare il fulcro: il punto in cui uno sforzo modesto, ben collocato, sposta ciò che la pura forza non potrebbe.", "Indica l'obiettivo più pesante che stai spingendo di petto. Chiediti dove sia la sua leva, un partner, uno strumento, una regola, un canale, e applica lì il tuo sforzo.", "Sull'equilibrio dei piani; il motto della leva riferito da Pappo, c. 340 d.C."],
+      "es": ["Con una palanca y un punto de apoyo, poca fuerza mueve un gran peso.", "Arquímedes demostró la ley de la palanca: una fuerza pequeña, lejos del fulcro, equilibra una carga grande cercana a él. Se cuenta que presumía de poder mover la Tierra misma, con solo tener un punto firme donde apoyarse. La lección para quien construye es dejar de empujar más fuerte y encontrar el fulcro: el punto donde un esfuerzo modesto, bien colocado, mueve lo que la pura fuerza no podría.", "Señala el objetivo más pesado que estás empujando de frente. Pregúntate dónde está su palanca, un socio, una herramienta, una regla, un canal, y aplica allí tu esfuerzo.", "Sobre el equilibrio de los planos; el dicho de la palanca referido por Papo, c. 340 d. C."],
+      "la": ["Vecte dato et loco, parva vis magnum pondus movet."]
+    },
+    "added": "2026-12-04T08:00:00Z",
+    "batch": "2026-12-04-01"
+  },
+  {
+    "id": "a118",
+    "t": "aesop",
+    "era": "c. 560 BC",
+    "src": "Aesop's Fables: The Goose That Laid the Golden Eggs, c. 560 BC",
+    "h": "Grab for all the gold at once, and you kill the source of it.",
+    "b": "In Aesop's fable a man owns a goose that lays one golden egg a day. Impatient for the whole fortune, he kills the bird to take the gold inside, and finds nothing, having destroyed the only source he had. The tale warns against the greed that trades a durable, renewing flow for a single windfall. What quietly produces value is worth more intact than cashed out.",
+    "d": "Find the goose in your business, the customer, team, or asset that renews value steadily, and check you are not over-extracting it for one quarter's number.",
+    "tg": ["money", "character"],
+    "v": true,
+    "source_url": "https://en.wikipedia.org/wiki/The_Goose_that_Laid_the_Golden_Eggs",
+    "note": "Aesop is a traditional figure; the fable belongs to the ancient Aesopic corpus (Perry 87).",
+    "thinker": {
+      "n": "Aesop", "i": "AE", "r": "Greek fabulist", "w": "a", "y": "c. 620-564 BC",
+      "names": {"it": "Esopo", "es": "Esopo", "la": "Aesopus"},
+      "roles": {"it": "Favolista greco", "es": "Fabulista griego"}
+    },
+    "tr": {
+      "it": ["Afferra tutto l'oro in una volta e uccidi la fonte che lo dava.", "Nella favola di Esopo un uomo possiede un'oca che depone un uovo d'oro al giorno. Impaziente di avere l'intera fortuna, uccide l'animale per prenderne l'oro dentro, e non trova nulla: ha distrutto l'unica fonte che aveva. Il racconto mette in guardia dall'avidità che baratta un flusso duraturo e rinnovabile per un solo colpo di fortuna. Ciò che produce valore in silenzio vale di più intatto che incassato.", "Trova l'oca della tua impresa, il cliente, la squadra o la risorsa che rinnova valore con costanza, e verifica di non spremerla troppo per il numero di un trimestre.", "Favole di Esopo: L'oca dalle uova d'oro, c. 560 a.C."],
+      "es": ["Arrebata todo el oro de una vez y matarás la fuente que lo daba.", "En la fábula de Esopo un hombre tiene una oca que pone un huevo de oro al día. Impaciente por la fortuna entera, mata al animal para sacarle el oro de dentro, y no encuentra nada: ha destruido la única fuente que tenía. El relato advierte contra la codicia que cambia un flujo duradero y renovable por un solo golpe de suerte. Lo que produce valor en silencio vale más intacto que cobrado.", "Encuentra la oca de tu negocio, el cliente, el equipo o el activo que renueva valor con constancia, y comprueba que no lo exprimes en exceso por la cifra de un trimestre.", "Fábulas de Esopo: La oca de los huevos de oro, c. 560 a. C."],
+      "la": ["Noli fontem assiduum perdere dum totum simul rapis."]
+    },
+    "added": "2026-12-04T08:00:00Z",
+    "batch": "2026-12-04-01"
+  },
+  {
+    "id": "m62",
+    "t": "gallo",
+    "era": "2014",
+    "src": "Talk Like TED: The 9 Public-Speaking Secrets of the World's Top Minds, 2014",
+    "h": "To move an audience, wrap one idea in emotion and a story.",
+    "b": "Gallo analysed hundreds of the most-watched TED talks and found a pattern. The speakers who moved people were passionate about a single idea, made the audience feel something, and carried the point on a story rather than a list of facts. Our memory holds narrative and emotion far better than data. State everything and you are forgotten; frame one idea vividly and it travels.",
+    "d": "Before your next presentation, cut to one core idea. Find the story and the feeling that carry it, and drop every slide that only adds more facts.",
+    "tg": ["persuasion"],
+    "v": true,
+    "source_url": "https://books.google.com/books/about/Talk_Like_TED.html?id=3YzqAQAAQBAJ",
+    "note": "",
+    "thinker": {
+      "n": "Carmine Gallo", "i": "CG", "r": "Communications coach and author", "w": "m", "y": "b. 1965",
+      "roles": {"it": "Formatore di comunicazione e autore", "es": "Coach de comunicación y autor"}
+    },
+    "tr": {
+      "it": ["Per muovere un pubblico, avvolgi una sola idea in emozione e in una storia.", "Gallo ha analizzato centinaia dei TED talk più visti e vi ha trovato uno schema. Gli oratori che muovevano il pubblico erano appassionati di una sola idea, facevano provare un'emozione e portavano il punto con una storia, non con un elenco di fatti. La nostra memoria trattiene racconto ed emozione assai meglio dei dati. Dì tutto e verrai dimenticato; inquadra con vividezza una sola idea e viaggerà.", "Prima della prossima presentazione, riduci a una sola idea centrale. Trova la storia e l'emozione che la portano, ed elimina ogni slide che aggiunge solo altri fatti.", "Talk Like TED: The 9 Public-Speaking Secrets of the World's Top Minds, 2014"],
+      "es": ["Para mover a un público, envuelve una sola idea en emoción y una historia.", "Gallo analizó cientos de las charlas TED más vistas y halló un patrón. Los oradores que movían al público eran apasionados por una sola idea, hacían sentir algo y llevaban el punto con una historia, no con una lista de datos. Nuestra memoria retiene el relato y la emoción mucho mejor que los datos. Dilo todo y te olvidarán; enmarca con viveza una sola idea y viajará.", "Antes de tu próxima presentación, redúcela a una sola idea central. Encuentra la historia y la emoción que la llevan, y elimina toda diapositiva que solo añada más datos.", "Talk Like TED: The 9 Public-Speaking Secrets of the World's Top Minds, 2014"],
+      "la": ["Qui movet unam rem cum affectu et fabula iungit."]
+    },
+    "duo": {
+      "ids": ["a107", "v110", "m62"], "th": "persuasion",
+      "br": {
+        "en": "Aristotle sets the elements of persuasion, character, feeling, and reason; Bezos sharpens the reason into honest prose; Gallo makes the feeling land through one vivid story. Each supplies a part of the same craft.",
+        "it": "Aristotele fissa gli elementi della persuasione, carattere, emozione e ragione; Bezos affila la ragione in prosa onesta; Gallo fa arrivare l'emozione con una storia vivida. Ciascuno dà una parte dello stesso mestiere.",
+        "es": "Aristóteles fija los elementos de la persuasión, carácter, emoción y razón; Bezos afila la razón en prosa honesta; Gallo hace llegar la emoción con una historia vívida. Cada uno aporta una parte del mismo oficio.",
+        "la": "Persuadere est ex more, affectu et ratione simul texere."
+      }
+    },
+    "added": "2026-12-04T08:00:00Z",
+    "batch": "2026-12-04-01"
+  },
+  {
+    "id": "m63",
+    "t": "achor",
+    "era": "2010",
+    "src": "The Happiness Advantage, 2010",
+    "h": "Happiness comes before success and helps cause it, not the reverse.",
+    "b": "Achor draws on positive-psychology research to overturn the usual formula. We assume success will make us happy, so we postpone contentment until the next goal. The studies run the other way: a positive brain is measurably more productive, creative, and resilient than a neutral or stressed one. Mood is not the prize at the finish line but an input to performance, one a leader can raise on purpose.",
+    "d": "Start one small daily habit that lifts mood before work, brief gratitude, a short walk, one kind message, and treat it as performance fuel, not indulgence.",
+    "tg": ["character", "focus"],
+    "v": true,
+    "source_url": "https://www.penguinrandomhouse.com/books/200789/the-happiness-advantage-by-shawn-achor/",
+    "note": "",
+    "thinker": {
+      "n": "Shawn Achor", "i": "SA", "r": "Positive-psychology researcher and author", "w": "m", "y": "contemporary",
+      "roles": {"it": "Ricercatore di psicologia positiva e autore", "es": "Investigador de psicología positiva y autor"}
+    },
+    "tr": {
+      "it": ["La felicità non è il premio del successo: lo alimenta.", "Achor si basa sulla ricerca di psicologia positiva per rovesciare la formula consueta. Diamo per scontato che il successo ci renderà felici e così rimandiamo la serenità al traguardo seguente. Gli studi vanno nel senso opposto: un cervello positivo è in modo misurabile più produttivo, creativo e resiliente di uno neutro o sotto stress. L'umore non è il premio al traguardo ma un ingrediente della prestazione, che un leader può alzare di proposito.", "Avvia una piccola abitudine quotidiana che solleva l'umore prima del lavoro, breve gratitudine, una camminata, un messaggio gentile, e trattala come carburante, non come svago.", "The Happiness Advantage, 2010"],
+      "es": ["La felicidad no es el premio del éxito: lo alimenta.", "Achor se apoya en la investigación de psicología positiva para invertir la fórmula habitual. Damos por hecho que el éxito nos hará felices y así aplazamos la serenidad hasta la siguiente meta. Los estudios van al revés: un cerebro positivo es de forma medible más productivo, creativo y resiliente que uno neutro o estresado. El ánimo no es el premio en la meta, sino un ingrediente del rendimiento, que un líder puede elevar a propósito.", "Empieza un pequeño hábito diario que levante el ánimo antes del trabajo, breve gratitud, una caminata, un mensaje amable, y trátalo como combustible, no como capricho.", "The Happiness Advantage, 2010"],
+      "la": ["Felicitas non praemium successus sed eius fomentum est."]
+    },
+    "added": "2026-12-04T08:00:00Z",
+    "batch": "2026-12-04-01"
+  },
+  {
+    "id": "m64",
+    "t": "malhotra",
+    "era": "2007",
+    "src": "Negotiation Genius, 2007",
+    "h": "What looks like negotiating genius is preparation and reading interests.",
+    "b": "Malhotra argues that brilliant negotiators are made, not born. Behind the apparent genius is thorough preparation: knowing your own best alternative, uncovering why the other side wants what it wants, and looking for trades that enlarge the deal before splitting it. Charisma and nerve matter little next to this homework. Understand the interests beneath the positions, and most hard bargains open without a fight.",
+    "d": "Before your next negotiation, write three things: your walk-away alternative, what the other side truly needs, and one trade that could make the pie larger for both.",
+    "tg": ["persuasion", "power"],
+    "v": true,
+    "source_url": "https://www.hbs.edu/faculty/Pages/item.aspx?num=20852",
+    "note": "",
+    "thinker": {
+      "n": "Deepak Malhotra", "i": "DM", "r": "Negotiation scholar and author", "w": "m", "y": "contemporary",
+      "roles": {"it": "Studioso di negoziazione e autore", "es": "Estudioso de la negociación y autor"}
+    },
+    "tr": {
+      "it": ["Quel che pare genio al tavolo è preparazione e lettura degli interessi.", "Malhotra sostiene che i grandi negoziatori si formano, non nascono. Dietro il genio apparente c'è una preparazione minuziosa: conoscere la propria migliore alternativa, scoprire perché l'altra parte vuole ciò che vuole e cercare scambi che allarghino l'accordo prima di dividerlo. Carisma e sfrontatezza contano poco accanto a questo lavoro. Capisci gli interessi sotto le posizioni e quasi ogni trattativa difficile si apre senza lotta.", "Prima della prossima trattativa, scrivi tre cose: la tua alternativa di ritirata, ciò di cui l'altra parte ha davvero bisogno e uno scambio che allarghi la torta per entrambi.", "Negotiation Genius, 2007"],
+      "es": ["Lo que parece genio en la mesa es preparación y leer los intereses.", "Malhotra sostiene que los grandes negociadores se hacen, no nacen. Tras el genio aparente hay una preparación minuciosa: conocer tu mejor alternativa, descubrir por qué la otra parte quiere lo que quiere y buscar intercambios que agranden el acuerdo antes de repartirlo. El carisma y el descaro cuentan poco frente a este trabajo. Entiende los intereses bajo las posiciones y casi todo trato difícil se abre sin pelea.", "Antes de tu próxima negociación, escribe tres cosas: tu alternativa de retirada, lo que la otra parte de veras necesita y un intercambio que agrande el pastel para ambos.", "Negotiation Genius, 2007"],
+      "la": ["Ingenium pacti est praeparatio et studia perspecta."]
+    },
+    "duo": {
+      "ids": ["a07", "m64"], "th": "strategy",
+      "br": {
+        "en": "Sun Tzu wins before the battle by knowing both sides; Malhotra wins before the bargaining by preparing and uncovering interests. Across two thousand years, the victory is decided in the homework, not the clash.",
+        "it": "Sun Tzu vince prima della battaglia conoscendo entrambe le parti; Malhotra vince prima della trattativa preparandosi e scoprendo gli interessi. A duemila anni di distanza, la vittoria si decide nel lavoro preparatorio, non nello scontro.",
+        "es": "Sun Tzu vence antes de la batalla conociendo a ambas partes; Malhotra vence antes de la negociación preparándose y descubriendo los intereses. A dos mil años de distancia, la victoria se decide en el trabajo previo, no en el choque.",
+        "la": "Victoria ante certamen comparatur, non in ipso."
+      }
+    },
+    "added": "2026-12-04T08:00:00Z",
+    "batch": "2026-12-04-01"
+  }
+]

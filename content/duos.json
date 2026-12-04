@@ -1238,5 +1238,58 @@
    "es": "Tres angulos sobre la generosidad: Ferrazzi da para construir relaciones antes de necesitarlas, Maimonides da para que quien recibe no necesite mas, y Benioff integra el dar en la empresa desde el primer dia. Da pronto, da para dar autonomia, y hazlo estructural.",
    "la": "Da mature, da ad libertatem, da ex instituto."
   }
+ },
+ {
+  "ids": [
+   "a117",
+   "v132"
+  ],
+  "th": "strategy",
+  "br": {
+   "en": "Archimedes moves a great weight with a lever and a fixed point; Ismail moves a market with assets he borrows rather than owns. Both grow by leverage, not by brute mass, so find the fulcrum instead of adding more force.",
+   "it": "Archimede muove un gran peso con una leva e un punto fermo; Ismail muove un mercato con risorse che prende in prestito invece di possedere. Entrambi crescono per leva, non per massa bruta: trova il fulcro invece di aggiungere forza.",
+   "es": "Arquímedes mueve un gran peso con una palanca y un punto fijo; Ismail mueve un mercado con activos que toma prestados en vez de poseer. Ambos crecen por apalancamiento, no por masa bruta: encuentra el fulcro en vez de añadir fuerza.",
+   "la": "Vecte, non mole, et pondus et mercatus movetur."
+  }
+ },
+ {
+  "ids": [
+   "a116",
+   "v133"
+  ],
+  "th": "building",
+  "br": {
+   "en": "Vitruvius refused to trade strength, use, or beauty, a building needs all three; Forsgren's data refuses to trade speed for stability, good software needs both. The apparent trade-off is a failure of method, not a law.",
+   "it": "Vitruvio non baratta solidità, utilità e bellezza: un edificio le vuole tutte e tre; i dati di Forsgren non barattano velocità e stabilità: un buon software le vuole entrambe. Il presunto compromesso è un difetto di metodo, non una legge.",
+   "es": "Vitruvio no cambia solidez, utilidad ni belleza: un edificio las quiere las tres; los datos de Forsgren no cambian velocidad por estabilidad: un buen software quiere ambas. El supuesto dilema es un fallo de método, no una ley.",
+   "la": "Excellentia virtutes non permutat sed simul poscit."
+  }
+ },
+ {
+  "ids": [
+   "a107",
+   "v110",
+   "m62"
+  ],
+  "th": "persuasion",
+  "br": {
+   "en": "Aristotle sets the elements of persuasion, character, feeling, and reason; Bezos sharpens the reason into honest prose; Gallo makes the feeling land through one vivid story. Each supplies a part of the same craft.",
+   "it": "Aristotele fissa gli elementi della persuasione, carattere, emozione e ragione; Bezos affila la ragione in prosa onesta; Gallo fa arrivare l'emozione con una storia vivida. Ciascuno dà una parte dello stesso mestiere.",
+   "es": "Aristóteles fija los elementos de la persuasión, carácter, emoción y razón; Bezos afila la razón en prosa honesta; Gallo hace llegar la emoción con una historia vívida. Cada uno aporta una parte del mismo oficio.",
+   "la": "Persuadere est ex more, affectu et ratione simul texere."
+  }
+ },
+ {
+  "ids": [
+   "a07",
+   "m64"
+  ],
+  "th": "strategy",
+  "br": {
+   "en": "Sun Tzu wins before the battle by knowing both sides; Malhotra wins before the bargaining by preparing and uncovering interests. Across two thousand years, the victory is decided in the homework, not the clash.",
+   "it": "Sun Tzu vince prima della battaglia conoscendo entrambe le parti; Malhotra vince prima della trattativa preparandosi e scoprendo gli interessi. A duemila anni di distanza, la vittoria si decide nel lavoro preparatorio, non nello scontro.",
+   "es": "Sun Tzu vence antes de la batalla conociendo a ambas partes; Malhotra vence antes de la negociación preparándose y descubriendo los intereses. A dos mil años de distancia, la victoria se decide en el trabajo previo, no en el choque.",
+   "la": "Victoria ante certamen comparatur, non in ipso."
+  }
  }
 ]

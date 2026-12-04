@@ -3610,5 +3610,137 @@
    "es": "Autor de marketing y emprendedor",
    "la": "Scriptor de mercatura"
   }
+ },
+ "fadell": {
+  "n": "Tony Fadell",
+  "i": "TF",
+  "r": "Engineer, product leader and startup founder",
+  "w": "v",
+  "y": "b. 1969",
+  "names": {},
+  "roles": {
+   "it": "Ingegnere, product leader e fondatore di startup",
+   "es": "Ingeniero, líder de producto y fundador de startups"
+  }
+ },
+ "ismail": {
+  "n": "Salim Ismail",
+  "i": "SI",
+  "r": "Technology entrepreneur and business theorist",
+  "w": "v",
+  "y": "b. 1965",
+  "names": {},
+  "roles": {
+   "it": "Imprenditore tecnologico e teorico d'impresa",
+   "es": "Emprendedor tecnológico y teórico de la empresa"
+  }
+ },
+ "forsgren": {
+  "n": "Nicole Forsgren",
+  "i": "NF",
+  "r": "Computer scientist and software-delivery researcher",
+  "w": "v",
+  "y": "b. 1978",
+  "names": {},
+  "roles": {
+   "it": "Informatica e ricercatrice sulla consegna del software",
+   "es": "Informática e investigadora de la entrega de software"
+  }
+ },
+ "damodaran": {
+  "n": "Aswath Damodaran",
+  "i": "AD",
+  "r": "Finance professor and valuation scholar",
+  "w": "v",
+  "y": "b. 1957",
+  "names": {},
+  "roles": {
+   "it": "Professore di finanza e studioso della valutazione",
+   "es": "Profesor de finanzas y estudioso de la valoración"
+  }
+ },
+ "vitruvius": {
+  "n": "Vitruvius",
+  "i": "V",
+  "r": "Roman architect and engineer",
+  "w": "a",
+  "y": "c. 80-15 BC",
+  "names": {
+   "it": "Vitruvio",
+   "es": "Vitruvio",
+   "la": "Vitruvius"
+  },
+  "roles": {
+   "it": "Architetto e ingegnere romano",
+   "es": "Arquitecto e ingeniero romano"
+  }
+ },
+ "archimedes": {
+  "n": "Archimedes",
+  "i": "A",
+  "r": "Greek mathematician and engineer",
+  "w": "a",
+  "y": "c. 287-212 BC",
+  "names": {
+   "it": "Archimede",
+   "es": "Arquímedes",
+   "la": "Archimedes"
+  },
+  "roles": {
+   "it": "Matematico e ingegnere greco",
+   "es": "Matemático e ingeniero griego"
+  }
+ },
+ "aesop": {
+  "n": "Aesop",
+  "i": "AE",
+  "r": "Greek fabulist",
+  "w": "a",
+  "y": "c. 620-564 BC",
+  "names": {
+   "it": "Esopo",
+   "es": "Esopo",
+   "la": "Aesopus"
+  },
+  "roles": {
+   "it": "Favolista greco",
+   "es": "Fabulista griego"
+  }
+ },
+ "gallo": {
+  "n": "Carmine Gallo",
+  "i": "CG",
+  "r": "Communications coach and author",
+  "w": "m",
+  "y": "b. 1965",
+  "names": {},
+  "roles": {
+   "it": "Formatore di comunicazione e autore",
+   "es": "Coach de comunicación y autor"
+  }
+ },
+ "achor": {
+  "n": "Shawn Achor",
+  "i": "SA",
+  "r": "Positive-psychology researcher and author",
+  "w": "m",
+  "y": "contemporary",
+  "names": {},
+  "roles": {
+   "it": "Ricercatore di psicologia positiva e autore",
+   "es": "Investigador de psicología positiva y autor"
+  }
+ },
+ "malhotra": {
+  "n": "Deepak Malhotra",
+  "i": "DM",
+  "r": "Negotiation scholar and author",
+  "w": "m",
+  "y": "contemporary",
+  "names": {},
+  "roles": {
+   "it": "Studioso di negoziazione e autore",
+   "es": "Estudioso de la negociación y autor"
+  }
  }
 }
