@@ -815,5 +815,36 @@
    "m64": "https://www.hbs.edu/faculty/Pages/item.aspx?num=20852"
   },
   "note": "4 Valley, 3 Ancients, 3 Masters; 4 dialogues incl. a persuasion trio; 10/10 verified"
+ },
+ {
+  "at": "2026-12-05T16:14:13Z",
+  "batch": "2026-12-05-01",
+  "by": "lyceum-curator",
+  "ids": [
+   "v135",
+   "v136",
+   "v137",
+   "v138",
+   "a119",
+   "a120",
+   "a121",
+   "m65",
+   "m66",
+   "m67"
+  ],
+  "verified": 10,
+  "sources": {
+   "v135": "https://en.wikipedia.org/wiki/High_Output_Management",
+   "v136": "https://books.google.com/books/about/No_Rules_Rules.html?id=1u6_DwAAQBAJ",
+   "v137": "https://en.wikipedia.org/wiki/Zero_to_One",
+   "v138": "http://www.paulgraham.com/makersschedule.html",
+   "a119": "https://www.dar-al-masnavi.org/n.a-III-1259.html",
+   "a120": "http://classics.mit.edu/Antoninus/meditations.10.ten.html",
+   "a121": "https://en.wikisource.org/wiki/The_Art_of_War_(Sun)/Section_VI",
+   "m65": "https://en.wikipedia.org/wiki/How_to_Win_Friends_and_Influence_People",
+   "m66": "https://www.simonandschuster.com/books/The-7-Habits-of-Highly-Effective-People/Stephen-R-Covey/The-Covey-Habits-Series/9781982137137",
+   "m67": "https://en.wikipedia.org/wiki/Robert_Cialdini"
+  },
+  "note": "4 Valley, 3 Ancients, 3 Masters; trio Grove/Marcus/McKeown on focus; Rumi opens from roster"
  }
 ]

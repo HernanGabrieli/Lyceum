@@ -3742,5 +3742,22 @@
    "it": "Studioso di negoziazione e autore",
    "es": "Estudioso de la negociación y autor"
   }
+ },
+ "rumi": {
+  "n": "Rumi",
+  "i": "R",
+  "r": "Persian poet and Sufi mystic",
+  "w": "a",
+  "y": "1207-1273",
+  "names": {
+   "it": "Rumi",
+   "es": "Rumi",
+   "la": "Rumi"
+  },
+  "roles": {
+   "it": "Poeta persiano e mistico sufi",
+   "es": "Poeta persa y místico sufí",
+   "la": "Poeta Persicus et mysticus"
+  }
  }
 }

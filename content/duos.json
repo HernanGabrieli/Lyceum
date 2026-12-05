@@ -1291,5 +1291,45 @@
    "es": "Sun Tzu vence antes de la batalla conociendo a ambas partes; Malhotra vence antes de la negociación preparándose y descubriendo los intereses. A dos mil años de distancia, la victoria se decide en el trabajo previo, no en el choque.",
    "la": "Victoria ante certamen comparatur, non in ipso."
   }
+ },
+ {
+  "ids": [
+   "v135",
+   "a04",
+   "m23"
+  ],
+  "th": "focus",
+  "br": {
+   "en": "Grove says pour your hours into the few acts that multiply through others; Marcus says do less, but do it better; McKeown says choose the vital few and starve the rest. Three voices, one discipline: effect comes from concentration, not from doing more.",
+   "it": "Grove dice di versare le ore nei pochi atti che si moltiplicano attraverso gli altri; Marco dice di fare meno, ma meglio; McKeown dice di scegliere i pochi essenziali e affamare il resto. Tre voci, una sola disciplina: l'effetto nasce dalla concentrazione, non dal fare di più.",
+   "es": "Grove dice que vuelques tus horas en los pocos actos que se multiplican a través de otros; Marco dice que hagas menos, pero mejor; McKeown dice que elijas los pocos esenciales y prives de atención al resto. Tres voces, una disciplina: el efecto nace de la concentración, no de hacer más.",
+   "la": "Vis ex contentione, non ex copia, venit."
+  }
+ },
+ {
+  "ids": [
+   "a121",
+   "m15"
+  ],
+  "th": "strategy",
+  "br": {
+   "en": "Sun Tzu avoids the enemy's strength and flows to the weak point; Fisher and Ury step past hardened positions to the interests beneath. Neither wins by a frontal clash: both reach the aim by moving around resistance rather than straight through it.",
+   "it": "Sun Tzu evita la forza del nemico e scorre verso il punto debole; Fisher e Ury oltrepassano le posizioni irrigidite per arrivare agli interessi sottostanti. Nessuno vince con lo scontro frontale: entrambi raggiungono il fine aggirando la resistenza invece di attraversarla.",
+   "es": "Sun Tzu evita la fuerza del enemigo y fluye hacia el punto débil; Fisher y Ury rebasan las posiciones endurecidas hasta los intereses de debajo. Ninguno vence por el choque frontal: ambos alcanzan el fin rodeando la resistencia en vez de atravesarla.",
+   "la": "Non per vim sed circum eam vincitur."
+  }
+ },
+ {
+  "ids": [
+   "a65",
+   "m65"
+  ],
+  "th": "persuasion",
+  "br": {
+   "en": "Demosthenes rouses a comfortable crowd into action; Carnegie moves one person by appreciation rather than attack. Both know that people are stirred by what touches their pride and desire, not by being scolded into agreement.",
+   "it": "Demostene scuote una folla indolente e la spinge all'azione; Carnegie muove la singola persona con l'apprezzamento anziché con l'attacco. Entrambi sanno che le persone si smuovono per ciò che tocca il loro orgoglio e desiderio, non per essere rimproverate fino al consenso.",
+   "es": "Demóstenes sacude a una multitud cómoda y la lleva a la acción; Carnegie mueve a una persona con el aprecio y no con el ataque. Ambos saben que a la gente la conmueve lo que toca su orgullo y su deseo, no el ser regañada hasta ceder.",
+   "la": "Homines laude et desiderio, non obiurgatione, moventur."
+  }
  }
 ]

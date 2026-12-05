@@ -10756,5 +10756,351 @@
   },
   "added": "2026-12-04T08:00:00Z",
   "batch": "2026-12-04-01"
+ },
+ {
+  "id": "v135",
+  "t": "grove",
+  "era": "1983",
+  "src": "High Output Management, 1983",
+  "h": "Pour your hours into the few activities that multiply across the team.",
+  "b": "Grove measured a manager's output as the output of everyone they touch, not what they personally finish. A few acts carry high leverage: a one-on-one, a training session, a decision made once that guides many. A little time spent there moves the work of dozens. Most managers give under a third of their hours to such acts; shift that share and the whole team's output climbs.",
+  "d": "List this week's activities and mark the few that influence many people at once, training, hiring, a repeatable decision, then move more of your hours onto them.",
+  "tg": [
+   "leadership",
+   "focus"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/High_Output_Management",
+  "note": "",
+  "tr": {
+   "it": [
+    "Versa le tue ore nelle poche attività che si moltiplicano nella squadra.",
+    "Grove misurava il risultato di un manager come il risultato di tutti coloro che tocca, non come ciò che finisce di persona. Pochi atti hanno un'alta leva: un colloquio a tu per tu, una sessione di formazione, una decisione presa una volta che guida molti. Poco tempo speso lì muove il lavoro di decine di persone. Gran parte dei manager dedica a questi atti meno di un terzo delle ore; sposta quella quota e il risultato dell'intera squadra sale.",
+    "Elenca le attività di questa settimana e segna le poche che influenzano molte persone insieme, formazione, selezione, una decisione ripetibile, poi spostaci più ore.",
+    "High Output Management, 1983"
+   ],
+   "es": [
+    "Vuelca tus horas en las pocas actividades que se multiplican en el equipo.",
+    "Grove medía el resultado de un directivo como el resultado de todos a quienes alcanza, no como lo que termina él mismo. Unos pocos actos tienen gran apalancamiento: un cara a cara, una sesión de formación, una decisión tomada una vez que guía a muchos. Poco tiempo invertido allí mueve el trabajo de decenas. La mayoría de los directivos dedica a esos actos menos de un tercio de sus horas; cambia esa proporción y el resultado de todo el equipo sube.",
+    "Enumera las actividades de esta semana y marca las pocas que influyen en muchas personas a la vez, formación, contratación, una decisión repetible, y vuelca más horas en ellas.",
+    "High Output Management, 1983"
+   ],
+   "la": [
+    "Horas in pauca quae plurimum valent confer."
+   ]
+  },
+  "added": "2026-12-05T08:00:00Z",
+  "batch": "2026-12-05-01"
+ },
+ {
+  "id": "v136",
+  "t": "hastings",
+  "era": "2020",
+  "src": "No Rules Rules: Netflix and the Culture of Reinvention, 2020",
+  "h": "Lead with context, not control.",
+  "b": "Hastings found that detailed rules and sign-offs slow a company and dull its best people. Instead he gives each team the context, the strategy, the stakes, the numbers, and lets them decide, keeping the firm highly aligned yet loosely coupled. This works only at high talent density; with weak hires, control is still needed. Where talent is dense, context scales far better than any rulebook.",
+  "d": "Before writing another rule, ask whether your team lacks a rule or lacks context. Share the goal, the stakes, and the data, then let them choose how.",
+  "tg": [
+   "leadership"
+  ],
+  "v": true,
+  "source_url": "https://books.google.com/books/about/No_Rules_Rules.html?id=1u6_DwAAQBAJ",
+  "note": "",
+  "tr": {
+   "it": [
+    "Guida col contesto, non col controllo.",
+    "Hastings scoprì che regole minute e approvazioni rallentano un'azienda e spengono le persone migliori. Dà invece a ogni squadra il contesto, la strategia, la posta in gioco, i numeri, e la lascia decidere, tenendo l'azienda molto allineata ma poco vincolata. Funziona solo con un'alta densità di talento; con assunzioni deboli il controllo serve ancora. Dove il talento è denso, il contesto scala assai meglio di qualsiasi regolamento.",
+    "Prima di scrivere un'altra regola, chiediti se alla squadra manca una regola o manca il contesto. Condividi l'obiettivo, la posta e i dati, poi lascia che scelgano il come.",
+    "No Rules Rules: Netflix e la cultura della reinvenzione, 2020"
+   ],
+   "es": [
+    "Dirige con contexto, no con control.",
+    "Hastings descubrió que las reglas minuciosas y las aprobaciones frenan a una empresa y apagan a sus mejores personas. En su lugar da a cada equipo el contexto, la estrategia, lo que está en juego, las cifras, y le deja decidir, manteniendo la firma muy alineada pero poco acoplada. Esto solo funciona con alta densidad de talento; con contrataciones débiles aún hace falta control. Donde el talento es denso, el contexto escala mucho mejor que cualquier reglamento.",
+    "Antes de escribir otra regla, pregúntate si al equipo le falta una regla o le falta contexto. Comparte la meta, lo que está en juego y los datos, y deja que elijan el cómo.",
+    "Aquí no hay reglas: Netflix y la cultura de la reinvención, 2020"
+   ],
+   "la": [
+    "Rege contextu, non imperio."
+   ]
+  },
+  "added": "2026-12-05T08:00:00Z",
+  "batch": "2026-12-05-01"
+ },
+ {
+  "id": "v137",
+  "t": "thiel",
+  "era": "2014",
+  "src": "Zero to One: Notes on Startups, or How to Build the Future, 2014",
+  "h": "Better to make the last great advance in a market than the first.",
+  "b": "Thiel argues that being first to a market is worth little if a rival later unseats you; what matters is a durable position that throws off cash for years. The prize goes to the last mover, the one who makes the final decisive improvement and then holds the field through proprietary technology, network effects, scale, or brand. Ask not whether you are early, but whether you will endure.",
+  "d": "Judge your venture by its cash flows a decade out, not by its launch date. Name the advantage, patent, network, scale, or brand, that will still hold rivals off then.",
+  "tg": [
+   "strategy",
+   "money"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/Zero_to_One",
+  "note": "",
+  "tr": {
+   "it": [
+    "Meglio compiere l'ultimo grande progresso in un mercato che il primo.",
+    "Thiel sostiene che arrivare primi in un mercato vale poco se un rivale poi ti scalza; conta una posizione duratura che genera cassa per anni. Il premio va all'ultimo che si muove, colui che compie l'ultimo miglioramento decisivo e poi tiene il campo grazie a tecnologia proprietaria, effetti di rete, scala o marca. Non chiederti se sei in anticipo, ma se durerai.",
+    "Giudica la tua impresa dai flussi di cassa a dieci anni, non dalla data di lancio. Nomina il vantaggio, brevetto, rete, scala o marca, che allora terrà ancora lontani i rivali.",
+    "Da zero a uno, 2014"
+   ],
+   "es": [
+    "Mejor hacer el último gran avance en un mercado que el primero.",
+    "Thiel sostiene que llegar primero a un mercado vale poco si un rival luego te destrona; lo que importa es una posición duradera que genere caja durante años. El premio es para el último en moverse, el que hace la última mejora decisiva y luego retiene el campo mediante tecnología propia, efectos de red, escala o marca. No preguntes si llegas temprano, sino si perdurarás.",
+    "Juzga tu empresa por sus flujos de caja a diez años, no por su fecha de lanzamiento. Nombra la ventaja, patente, red, escala o marca, que entonces seguirá manteniendo a raya a los rivales.",
+    "De cero a uno, 2014"
+   ],
+   "la": [
+    "Melior qui postremus proficit quam qui primus."
+   ]
+  },
+  "added": "2026-12-05T08:00:00Z",
+  "batch": "2026-12-05-01"
+ },
+ {
+  "id": "v138",
+  "t": "graham",
+  "era": "2009",
+  "src": "Maker's Schedule, Manager's Schedule (essay), 2009",
+  "h": "Makers need unbroken blocks; managers run on the hour.",
+  "b": "Graham noticed that managers cut the day into one-hour units and fill them with meetings, while makers, programmers, writers, designers, need half-day blocks and lose far more than an hour to a single interruption. A meeting dropped into the afternoon breaks it into two pieces each too small for hard work. The two schedules collide, and the maker usually loses. Protect deep work by clustering meetings, not scattering them.",
+  "d": "Batch your meetings into one part of the day and guard the rest as unbroken maker time. Defend at least one half-day block for work that is genuinely hard.",
+  "tg": [
+   "focus",
+   "building"
+  ],
+  "v": true,
+  "source_url": "http://www.paulgraham.com/makersschedule.html",
+  "note": "",
+  "tr": {
+   "it": [
+    "Chi crea ha bisogno di blocchi continui; chi gestisce vive sull'ora.",
+    "Graham notò che i manager tagliano la giornata in unità di un'ora e le riempiono di riunioni, mentre chi crea, programmatori, scrittori, designer, ha bisogno di blocchi di mezza giornata e perde ben più di un'ora per una sola interruzione. Una riunione piazzata nel pomeriggio lo spezza in due parti, ciascuna troppo piccola per un lavoro difficile. I due calendari si scontrano, e di solito è chi crea a perdere. Proteggi il lavoro profondo raggruppando le riunioni, non spargendole.",
+    "Raggruppa le riunioni in una parte della giornata e difendi il resto come tempo continuo per creare. Riserva almeno un blocco di mezza giornata al lavoro davvero difficile.",
+    "Maker's Schedule, Manager's Schedule (saggio), 2009"
+   ],
+   "es": [
+    "Quien crea necesita bloques sin cortes; quien gestiona vive por horas.",
+    "Graham observó que los gestores parten el día en unidades de una hora y las llenan de reuniones, mientras que quienes crean, programadores, escritores, diseñadores, necesitan bloques de media jornada y pierden mucho más de una hora por una sola interrupción. Una reunión metida en la tarde la rompe en dos trozos, cada uno demasiado pequeño para un trabajo difícil. Los dos calendarios chocan, y suele perder quien crea. Protege el trabajo profundo agrupando las reuniones, no dispersándolas.",
+    "Agrupa tus reuniones en una parte del día y guarda el resto como tiempo continuo para crear. Defiende al menos un bloque de media jornada para el trabajo de veras difícil.",
+    "Maker's Schedule, Manager's Schedule (ensayo), 2009"
+   ],
+   "la": [
+    "Qui creat continuum tempus poscit; qui regit, horam."
+   ]
+  },
+  "added": "2026-12-05T08:00:00Z",
+  "batch": "2026-12-05-01"
+ },
+ {
+  "id": "a119",
+  "t": "rumi",
+  "era": "c. 1270",
+  "src": "The Masnavi, Book III: The Elephant in the Dark, c. 1270",
+  "h": "In the dark, each hand reports a different beast.",
+  "b": "In Rumi's tale, people crowd into a dark room to know an elephant by touch. One feels the ear and says a fan; another the leg and says a pillar; another the trunk and says a serpent. Each is honest, and each is wrong, mistaking a part for the whole. A single candle would end the quarrel. Before you name a problem, bring light and gather every vantage.",
+  "d": "When your team argues past each other, suspect that each holds only one part. Gather the missing views and the data, the candle, before deciding who is right.",
+  "tg": [
+   "character",
+   "focus"
+  ],
+  "v": true,
+  "source_url": "https://www.dar-al-masnavi.org/n.a-III-1259.html",
+  "note": "Masnavi Book III, lines 1259-1274 (the elephant in the dark); confirmed also at sacred-texts.com/isl/masnavi/msn03.htm.",
+  "tr": {
+   "it": [
+    "Nel buio, ogni mano riferisce una bestia diversa.",
+    "Nel racconto di Rumi, la gente si accalca in una stanza buia per conoscere un elefante col tatto. Chi tocca l'orecchio dice un ventaglio; chi la zampa, un pilastro; chi la proboscide, un serpente. Ognuno è sincero, e ognuno sbaglia, scambiando una parte per il tutto. Una sola candela porrebbe fine alla contesa. Prima di dare un nome a un problema, porta la luce e raccogli ogni punto di vista.",
+    "Quando la squadra discute senza capirsi, sospetta che ciascuno tenga solo una parte. Raccogli le viste mancanti e i dati, la candela, prima di decidere chi ha ragione.",
+    "Il Masnavi, Libro III: L'elefante nel buio, c. 1270"
+   ],
+   "es": [
+    "En la oscuridad, cada mano describe una bestia distinta.",
+    "En el relato de Rumi, la gente se agolpa en un cuarto oscuro para conocer un elefante por el tacto. Quien toca la oreja dice un abanico; quien la pata, un pilar; quien la trompa, una serpiente. Cada uno es sincero, y cada uno se equivoca, confundiendo una parte con el todo. Una sola vela acabaría con la disputa. Antes de nombrar un problema, trae luz y reúne cada punto de vista.",
+    "Cuando tu equipo discute sin entenderse, sospecha que cada uno sostiene solo una parte. Reúne las vistas que faltan y los datos, la vela, antes de decidir quién tiene razón.",
+    "El Masnavi, Libro III: El elefante en la oscuridad, c. 1270"
+   ],
+   "la": [
+    "In tenebris quisque aliam partem elephanti tangit."
+   ]
+  },
+  "added": "2026-12-05T08:00:00Z",
+  "batch": "2026-12-05-01"
+ },
+ {
+  "id": "a120",
+  "t": "marcus",
+  "era": "c. 175",
+  "src": "Meditations, Book X.16, c. 175",
+  "h": "Stop debating what a good person is; be one.",
+  "b": "In the Meditations, Marcus Aurelius cuts off an endless argument with himself: no longer talk about the sort of person a good one should be, but be such. Theory about virtue, he saw, can quietly become a substitute for practising it. The debate flatters us while the day passes unused. Character is settled in acts, not in definitions, so begin, and the definition follows.",
+  "d": "Catch yourself theorising about the right thing to do. Name the single good act available now, meeting kept, truth told, help given, and simply do it.",
+  "tg": [
+   "character"
+  ],
+  "v": true,
+  "source_url": "http://classics.mit.edu/Antoninus/meditations.10.ten.html",
+  "note": "",
+  "tr": {
+   "it": [
+    "Smetti di discutere cosa sia un uomo buono; siilo.",
+    "Nei Pensieri, Marco Aurelio tronca una discussione infinita con se stesso: non parlare più di che tipo di uomo dovrebbe essere il buono, ma siilo. La teoria sulla virtù, vide, può diventare in silenzio un surrogato del praticarla. Il dibattito ci lusinga mentre la giornata passa inutilizzata. Il carattere si decide negli atti, non nelle definizioni: comincia, e la definizione seguirà.",
+    "Coglitici mentre teorizzi sulla cosa giusta da fare. Nomina il singolo atto buono disponibile adesso, un impegno mantenuto, una verità detta, un aiuto dato, e semplicemente fallo.",
+    "Pensieri, X.16, c. 175"
+   ],
+   "es": [
+    "Deja de debatir qué es un hombre bueno; sélo.",
+    "En las Meditaciones, Marco Aurelio corta una discusión interminable consigo mismo: no hables más de qué clase de hombre debería ser el bueno, sino sélo. La teoría sobre la virtud, vio, puede convertirse en silencio en un sustituto de practicarla. El debate nos halaga mientras el día pasa sin usarse. El carácter se decide en los actos, no en las definiciones: empieza, y la definición vendrá después.",
+    "Sorpréndete teorizando sobre lo correcto que debes hacer. Nombra el único acto bueno disponible ahora, una cita cumplida, una verdad dicha, una ayuda dada, y simplemente hazlo.",
+    "Meditaciones, X.16, c. 175"
+   ],
+   "la": [
+    "Noli disputare qualis sit vir bonus; esto."
+   ]
+  },
+  "added": "2026-12-05T08:00:00Z",
+  "batch": "2026-12-05-01"
+ },
+ {
+  "id": "a121",
+  "t": "suntzu",
+  "era": "c. 500 BC",
+  "src": "The Art of War, VI: Weak Points and Strong, c. 500 BC",
+  "h": "Avoid strength, strike weakness, and shape yourself to the ground.",
+  "b": "Sun Tzu likens an army to water: it shuns the heights and runs to the low places. So in any contest, do not batter the point where your rival is strong; move swiftly to where he is weak and unready. Water keeps no fixed shape, and neither should your plan, which must take its form from the ground and the opponent in front of you.",
+  "d": "Map where your competitor is strongest and where he is thin. Commit your effort to the thin point, and let your plan change shape as the ground does.",
+  "tg": [
+   "strategy"
+  ],
+  "v": true,
+  "source_url": "https://en.wikisource.org/wiki/The_Art_of_War_(Sun)/Section_VI",
+  "note": "",
+  "tr": {
+   "it": [
+    "Evita la forza, colpisci la debolezza e prendi forma dal terreno.",
+    "Sun Tzu paragona l'esercito all'acqua: fugge le alture e corre verso i luoghi bassi. Così in ogni contesa, non martellare il punto in cui il rivale è forte; muoviti rapido dove è debole e impreparato. L'acqua non serba forma fissa, e nemmeno dovrebbe il tuo piano, che deve prendere forma dal terreno e dall'avversario che hai davanti.",
+    "Mappa dove il tuo concorrente è più forte e dove è sottile. Dedica lo sforzo al punto sottile, e lascia che il piano cambi forma come fa il terreno.",
+    "L'arte della guerra, VI: Punti deboli e forti, c. 500 a.C."
+   ],
+   "es": [
+    "Evita la fuerza, golpea la debilidad y toma forma del terreno.",
+    "Sun Tzu compara al ejército con el agua: rehúye las alturas y corre a los lugares bajos. Así en toda contienda, no machaques el punto donde tu rival es fuerte; muévete rápido adonde está débil y desprevenido. El agua no guarda forma fija, y tampoco debería tu plan, que ha de tomar su forma del terreno y del adversario que tienes enfrente.",
+    "Mapea dónde es más fuerte tu competidor y dónde es delgado. Dedica tu esfuerzo al punto delgado, y deja que tu plan cambie de forma como lo hace el terreno.",
+    "El arte de la guerra, VI: Puntos débiles y fuertes, c. 500 a. C."
+   ],
+   "la": [
+    "Fortia fuge, infirma pete, aquae more muta."
+   ]
+  },
+  "added": "2026-12-05T08:00:00Z",
+  "batch": "2026-12-05-01"
+ },
+ {
+  "id": "m65",
+  "t": "carnegie",
+  "era": "1936",
+  "src": "How to Win Friends and Influence People, 1936",
+  "h": "Criticism hardens people; honest appreciation moves them.",
+  "b": "Carnegie opened his book on handling people with a blunt rule: do not criticise, condemn, or complain. Criticism wounds pride and puts the other on the defensive, rarely changing behaviour and often entrenching it. People act instead for appreciation and a sense of importance that is honest, not flattery. Lead with genuine regard for what someone does well, and they move with you rather than against you.",
+  "d": "Before correcting someone, first name, sincerely, one thing they did well. Replace a complaint this week with a specific, honest word of appreciation, and watch the response.",
+  "tg": [
+   "persuasion",
+   "leadership"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/How_to_Win_Friends_and_Influence_People",
+  "note": "",
+  "tr": {
+   "it": [
+    "La critica indurisce le persone; l'apprezzamento sincero le muove.",
+    "Carnegie aprì il suo libro sul trattare le persone con una regola netta: non criticare, non condannare, non lamentarti. La critica ferisce l'orgoglio e mette l'altro sulla difensiva, raramente cambia il comportamento e spesso lo irrigidisce. Le persone agiscono invece per l'apprezzamento e per un senso di importanza che sia onesto, non adulazione. Parti da una stima genuina per ciò che qualcuno fa bene, e si muoverà con te anziché contro di te.",
+    "Prima di correggere qualcuno, nomina con sincerità una cosa che ha fatto bene. Questa settimana sostituisci una lamentela con una parola di apprezzamento precisa e onesta, e osserva la risposta.",
+    "Come trattare gli altri e farseli amici, 1936"
+   ],
+   "es": [
+    "La crítica endurece a las personas; el aprecio honesto las mueve.",
+    "Carnegie abrió su libro sobre tratar a las personas con una regla tajante: no critiques, no condenes, no te quejes. La crítica hiere el orgullo y pone al otro a la defensiva, rara vez cambia la conducta y a menudo la afianza. Las personas actúan en cambio por el aprecio y por un sentido de importancia que sea honesto, no adulación. Parte de una estima genuina por lo que alguien hace bien, y se moverá contigo en vez de contra ti.",
+    "Antes de corregir a alguien, nombra con sinceridad una cosa que hizo bien. Esta semana sustituye una queja por una palabra de aprecio concreta y honesta, y observa la respuesta.",
+    "Cómo ganar amigos e influir sobre las personas, 1936"
+   ],
+   "la": [
+    "Reprehensio durat; laus sincera homines movet."
+   ]
+  },
+  "added": "2026-12-05T08:00:00Z",
+  "batch": "2026-12-05-01"
+ },
+ {
+  "id": "m66",
+  "t": "covey",
+  "era": "1989",
+  "src": "The 7 Habits of Highly Effective People, 1989",
+  "h": "Seek first to understand, then to be understood.",
+  "b": "Covey names this the most neglected habit of effective people. Most of us listen only to reply, loading our answer while the other still speaks. He urges the reverse: listen first with the intent to understand, diagnosing before prescribing, as a good doctor would. Once a person feels truly understood, their defences fall and real influence begins. Understanding earned is the opening to being heard.",
+  "d": "In your next hard conversation, do not answer until you can state the other's view so well that they agree you have it. Only then give your own.",
+  "tg": [
+   "persuasion",
+   "leadership"
+  ],
+  "v": true,
+  "source_url": "https://www.simonandschuster.com/books/The-7-Habits-of-Highly-Effective-People/Stephen-R-Covey/The-Covey-Habits-Series/9781982137137",
+  "note": "",
+  "tr": {
+   "it": [
+    "Cerca prima di capire, poi di essere capito.",
+    "Covey la chiama l'abitudine più trascurata delle persone efficaci. I più di noi ascoltano solo per rispondere, caricando la propria replica mentre l'altro parla ancora. Lui invita al contrario: ascolta prima con l'intento di capire, diagnosticando prima di prescrivere, come farebbe un buon medico. Quando una persona si sente davvero compresa, le sue difese cadono e la vera influenza comincia. La comprensione guadagnata è il varco per essere ascoltati.",
+    "Nella prossima conversazione difficile, non rispondere finché non sai esporre la visione dell'altro così bene da fargli dire che l'hai colta. Solo allora dai la tua.",
+    "Le 7 regole per avere successo, 1989"
+   ],
+   "es": [
+    "Busca primero entender, luego ser entendido.",
+    "Covey la llama el hábito más descuidado de las personas eficaces. La mayoría escuchamos solo para responder, cargando nuestra réplica mientras el otro aún habla. Él insta a lo contrario: escucha primero con la intención de comprender, diagnosticando antes de recetar, como haría un buen médico. Cuando una persona se siente de veras comprendida, sus defensas caen y empieza la influencia real. La comprensión ganada es la puerta a ser escuchado.",
+    "En tu próxima conversación difícil, no respondas hasta poder exponer la visión del otro tan bien que te conceda que la tienes. Solo entonces da la tuya.",
+    "Los 7 hábitos de la gente altamente efectiva, 1989"
+   ],
+   "la": [
+    "Prius alium intellege, deinde intellegaris."
+   ]
+  },
+  "added": "2026-12-05T08:00:00Z",
+  "batch": "2026-12-05-01"
+ },
+ {
+  "id": "m67",
+  "t": "cialdini",
+  "era": "1984",
+  "src": "Influence: The Psychology of Persuasion, 1984",
+  "h": "People repay what they are given; so give first.",
+  "b": "Cialdini places reciprocity first among the levers of influence: across cultures, people feel bound to return a favour, a gift, a concession. The pull is strong enough that an unasked-for sample or small kindness can trigger it, and the return is often larger than the gift. Used honestly, value given sincerely comes back; used as a trick, it curdles into manipulation the other soon resents.",
+  "d": "Give something real before you ask, a useful introduction, help, or information, with no strings attached. Offer value first, and let the pull to reciprocate work on its own.",
+  "tg": [
+   "persuasion"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/Robert_Cialdini",
+  "note": "",
+  "tr": {
+   "it": [
+    "Le persone restituiscono ciò che ricevono; perciò dai per primo.",
+    "Cialdini pone la reciprocità al primo posto fra le leve dell'influenza: in ogni cultura, le persone si sentono tenute a ricambiare un favore, un dono, una concessione. La spinta è tanto forte che un campione non richiesto o una piccola gentilezza possono innescarla, e il contraccambio è spesso maggiore del dono. Usata con onestà, il valore dato sinceramente torna indietro; usata come trucco, degenera in manipolazione che l'altro presto detesta.",
+    "Dai qualcosa di reale prima di chiedere, una presentazione utile, un aiuto, un'informazione, senza vincoli. Offri prima valore, e lascia che la spinta a ricambiare agisca da sola.",
+    "Le armi della persuasione, 1984"
+   ],
+   "es": [
+    "Las personas devuelven lo que reciben; por eso da primero.",
+    "Cialdini pone la reciprocidad en primer lugar entre las palancas de la influencia: en toda cultura, las personas se sienten obligadas a devolver un favor, un regalo, una concesión. El tirón es tan fuerte que una muestra no pedida o una pequeña amabilidad pueden dispararlo, y la devolución suele ser mayor que el regalo. Usada con honestidad, el valor dado con sinceridad vuelve; usada como truco, se agria en manipulación que el otro pronto resiente.",
+    "Da algo real antes de pedir, una presentación útil, ayuda o información, sin ataduras. Ofrece valor primero, y deja que el tirón a reciprocar actúe por sí solo.",
+    "Las armas de la persuasión, 1984"
+   ],
+   "la": [
+    "Homines data reddunt; prior ergo da."
+   ]
+  },
+  "added": "2026-12-05T08:00:00Z",
+  "batch": "2026-12-05-01"
  }
 ]
