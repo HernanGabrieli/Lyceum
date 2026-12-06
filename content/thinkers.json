@@ -3759,5 +3759,126 @@
    "es": "Poeta persa y místico sufí",
    "la": "Poeta Persicus et mysticus"
   }
+ },
+ "friedhansson": {
+  "n": "Jason Fried & D. H. Hansson",
+  "i": "FH",
+  "r": "Founders of 37signals (Basecamp)",
+  "w": "v",
+  "y": "b. 1974 / b. 1979",
+  "names": {},
+  "roles": {
+   "it": "Fondatori di 37signals (Basecamp)",
+   "es": "Fundadores de 37signals (Basecamp)",
+   "la": "Conditores societatis 37signals"
+  }
+ },
+ "housel": {
+  "n": "Morgan Housel",
+  "i": "MH",
+  "r": "Financial writer and investor",
+  "w": "v",
+  "y": "b. 1983",
+  "names": {},
+  "roles": {
+   "it": "Scrittore di finanza e investitore",
+   "es": "Escritor financiero e inversor",
+   "la": "Scriptor rei nummariae"
+  }
+ },
+ "son": {
+  "n": "Masayoshi Son",
+  "i": "MS",
+  "r": "Founder and CEO of SoftBank",
+  "w": "v",
+  "y": "b. 1957",
+  "names": {},
+  "roles": {
+   "it": "Fondatore e CEO di SoftBank",
+   "es": "Fundador y CEO de SoftBank",
+   "la": "Conditor et praefectus societatis SoftBank"
+  }
+ },
+ "herodotus": {
+  "n": "Herodotus",
+  "i": "HE",
+  "r": "Greek historian, father of history",
+  "w": "a",
+  "y": "c. 484–425 BC",
+  "names": {
+   "it": "Erodoto",
+   "es": "Heródoto",
+   "la": "Herodotus"
+  },
+  "roles": {
+   "it": "Storico greco, padre della storia",
+   "es": "Historiador griego, padre de la historia",
+   "la": "Historicus Graecus, pater historiae"
+  }
+ },
+ "labruyere": {
+  "n": "Jean de La Bruyère",
+  "i": "LB",
+  "r": "French moralist and essayist",
+  "w": "a",
+  "y": "1645–1696",
+  "names": {},
+  "roles": {
+   "it": "Moralista e saggista francese",
+   "es": "Moralista y ensayista francés",
+   "la": "Moralista et scriptor Gallicus"
+  }
+ },
+ "vico": {
+  "n": "Giambattista Vico",
+  "i": "GV",
+  "r": "Neapolitan philosopher of history",
+  "w": "a",
+  "y": "1668–1744",
+  "names": {},
+  "roles": {
+   "it": "Filosofo napoletano della storia",
+   "es": "Filósofo napolitano de la historia",
+   "la": "Philosophus historiae Neapolitanus"
+  }
+ },
+ "stone": {
+  "n": "W. Clement Stone",
+  "i": "WS",
+  "r": "Insurance magnate and self-help author",
+  "w": "m",
+  "y": "1902–2002",
+  "names": {},
+  "roles": {
+   "it": "Magnate assicurativo e autore di crescita personale",
+   "es": "Magnate de seguros y autor de autoayuda",
+   "la": "Negotiator et scriptor de arte prosperandi"
+  }
+ },
+ "iannarino": {
+  "n": "Anthony Iannarino",
+  "i": "AI",
+  "r": "Sales author and trainer",
+  "w": "m",
+  "y": "b. 1966",
+  "names": {},
+  "roles": {
+   "it": "Autore e formatore di vendite",
+   "es": "Autor y formador de ventas",
+   "la": "Scriptor et magister artis vendendi"
+  }
+ },
+ "greene": {
+  "n": "Robert Greene",
+  "i": "RG",
+  "r": "Author on power and strategy",
+  "w": "m",
+  "y": "b. 1959",
+  "names": {},
+  "roles": {
+   "it": "Autore su potere e strategia",
+   "es": "Autor sobre poder y estrategia",
+   "la": "Scriptor de potestate et consilio"
+  }
  }
 }

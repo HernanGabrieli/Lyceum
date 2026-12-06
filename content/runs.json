@@ -846,5 +846,36 @@
    "m67": "https://en.wikipedia.org/wiki/Robert_Cialdini"
   },
   "note": "4 Valley, 3 Ancients, 3 Masters; trio Grove/Marcus/McKeown on focus; Rumi opens from roster"
+ },
+ {
+  "at": "2026-12-06T16:20:10Z",
+  "batch": "2026-12-06-01",
+  "by": "lyceum-curator",
+  "ids": [
+   "v139",
+   "v140",
+   "v141",
+   "v142",
+   "a122",
+   "a123",
+   "a124",
+   "m68",
+   "m69",
+   "m70"
+  ],
+  "verified": 10,
+  "sources": {
+   "v139": "https://www.library.hbs.edu/working-knowledge/clayton-christensens-how-will-you-measure-your-life",
+   "v140": "https://37signals.com/podcast/planning-is--guessing/",
+   "v141": "https://www.goodreads.com/book/show/41881472-the-psychology-of-money",
+   "v142": "https://www.oreilly.com/library/view/seeing-the-unseen/9781119885832/c03.xhtml",
+   "a122": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0126%3Abook%3D9%3Achapter%3D122",
+   "a123": "https://www.gutenberg.org/files/46633/46633-h/46633-h.htm",
+   "a124": "https://plato.stanford.edu/entries/vico/",
+   "m68": "https://en.wikipedia.org/wiki/Success_Through_a_Positive_Mental_Attitude",
+   "m69": "https://www.penguinrandomhouse.com/books/545423/the-only-sales-guide-youll-ever-need-by-anthony-iannarino/",
+   "m70": "https://en.wikipedia.org/wiki/The_48_Laws_of_Power"
+  },
+  "note": "4 Valley, 3 Ancients, 3 Masters; trio + 2 duos; 10 verified"
  }
 ]

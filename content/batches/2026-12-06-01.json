@@ -1,0 +1,441 @@
+[
+  {
+    "id": "v139",
+    "t": "christensen",
+    "era": "2012",
+    "src": "How Will You Measure Your Life?, 2012",
+    "h": "Beware 'just this once': marginal thinking quietly reallocates your life.",
+    "b": "Businesses weigh each choice at its marginal cost — the small added expense of one more exception — and people do the same. 'Just this once' hides the full price. Under deadline pressure you shift hours from family and principles toward whatever pays back fastest, sure you will rebalance later. You rarely do; the small compromises compound into a life you never chose.",
+    "d": "Name one principle you will never trade for convenience, then this week refuse the first small exception to it — however reasonable that exception sounds.",
+    "tg": ["character", "focus"],
+    "v": true,
+    "source_url": "https://www.library.hbs.edu/working-knowledge/clayton-christensens-how-will-you-measure-your-life",
+    "note": "",
+    "tr": {
+      "it": [
+        "Attenti al 'solo questa volta': il pensiero marginale redistribuisce la tua vita.",
+        "Le aziende valutano ogni scelta al suo costo marginale — la piccola spesa in più di un'eccezione — e le persone fanno lo stesso. 'Solo questa volta' nasconde il prezzo pieno. Sotto la pressione delle scadenze sposti ore dalla famiglia e dai princìpi verso ciò che rende prima, certo di riequilibrare più tardi. Raramente lo fai; i piccoli compromessi si sommano in una vita che non hai scelto.",
+        "Indica un principio che non baratterai mai per comodità, poi questa settimana rifiuta la prima piccola eccezione, per quanto ragionevole sembri.",
+        "Come misurerai la tua vita?, 2012"
+      ],
+      "es": [
+        "Cuidado con el 'solo por esta vez': el pensamiento marginal redistribuye tu vida.",
+        "Las empresas evalúan cada decisión por su coste marginal — el pequeño gasto añadido de una excepción — y las personas hacen lo mismo. 'Solo por esta vez' oculta el precio completo. Bajo la presión de los plazos trasladas horas de la familia y los principios hacia lo que paga antes, seguro de reequilibrar más tarde. Rara vez lo haces; los pequeños compromisos se acumulan en una vida que no elegiste.",
+        "Nombra un principio que nunca cambiarás por comodidad y esta semana rechaza la primera pequeña excepción, por razonable que parezca.",
+        "¿Cómo medirás tu vida?, 2012"
+      ],
+      "la": ["Cave 'semel tantum', quod vitam paulatim dissipat."]
+    },
+    "duo": {
+      "ids": ["m68", "a05", "v139"],
+      "th": "character",
+      "br": {
+        "en": "Three wings on the inner choice: Stone says attitude is a switch you flip each day; Epictetus draws the line between what is yours to control and what is not; Christensen warns that, left unguarded, small daily choices quietly spend your life. You cannot command outcomes, but where you aim your effort and attitude stays yours.",
+        "it": "Tre ali sulla scelta interiore: Stone dice che l'atteggiamento è un interruttore che giri ogni giorno; Epitteto traccia la linea tra ciò che dipende da te e ciò che no; Christensen avverte che, senza vigilanza, le piccole scelte quotidiane spendono in silenzio la tua vita. Non comandi i risultati, ma dove punti sforzo e atteggiamento resta tuo.",
+        "es": "Tres alas sobre la elección interior: Stone dice que la actitud es un interruptor que giras cada día; Epicteto traza la línea entre lo que depende de ti y lo que no; Christensen advierte que, sin vigilancia, las pequeñas decisiones diarias gastan en silencio tu vida. No mandas en los resultados, pero dónde apuntas esfuerzo y actitud sigue siendo tuyo.",
+        "la": "Quod in nobis est, id regimus."
+      }
+    },
+    "added": "2026-12-06T08:00:00Z",
+    "batch": "2026-12-06-01"
+  },
+  {
+    "id": "v140",
+    "t": "friedhansson",
+    "era": "2010",
+    "src": "Rework, 2010",
+    "h": "A plan is a guess; stop obeying one reality already outran.",
+    "b": "A business plan is written when you know least — before customers, rivals, or the market have answered anything. Call it what it is: a guess. The danger comes months later, when the inputs have shifted and the page is still treated as binding. Working without a plan feels reckless, yet obeying a stale one is worse. Decide what to do this week, then revise when next week's evidence arrives.",
+    "d": "Replace this quarter's fixed plan with a one-week commitment: choose the single most important thing to ship by Friday, then re-decide on Monday.",
+    "tg": ["building", "focus"],
+    "v": true,
+    "source_url": "https://37signals.com/podcast/planning-is--guessing/",
+    "note": "",
+    "thinker": {
+      "n": "Jason Fried & D. H. Hansson",
+      "i": "FH",
+      "r": "Founders of 37signals (Basecamp)",
+      "w": "v",
+      "y": "b. 1974 / b. 1979",
+      "roles": {
+        "it": "Fondatori di 37signals (Basecamp)",
+        "es": "Fundadores de 37signals (Basecamp)",
+        "la": "Conditores societatis 37signals"
+      }
+    },
+    "tr": {
+      "it": [
+        "Un piano è una supposizione: smetti di obbedire a uno che la realtà ha già superato.",
+        "Un business plan si scrive quando sai meno di tutto — prima che clienti, rivali o il mercato abbiano risposto a qualcosa. Chiamalo con il suo nome: una supposizione. Il pericolo arriva mesi dopo, quando i presupposti sono cambiati e il foglio è ancora trattato come vincolante. Lavorare senza piano sembra avventato, ma obbedire a uno superato è peggio. Decidi cosa fare questa settimana, poi correggi quando arriva la prova della prossima.",
+        "Sostituisci il piano fisso del trimestre con un impegno di una settimana: scegli la cosa più importante da consegnare entro venerdì, poi ridecidi lunedì.",
+        "Rework, 2010"
+      ],
+      "es": [
+        "Un plan es una conjetura: deja de obedecer a uno que la realidad ya superó.",
+        "Un plan de negocio se escribe cuando menos sabes — antes de que clientes, rivales o el mercado hayan respondido nada. Llámalo por su nombre: una conjetura. El peligro llega meses después, cuando los supuestos han cambiado y la hoja se sigue tratando como obligatoria. Trabajar sin plan parece temerario, pero obedecer a uno caduco es peor. Decide qué hacer esta semana y corrige cuando llegue la prueba de la próxima.",
+        "Sustituye el plan fijo del trimestre por un compromiso de una semana: elige lo más importante que entregarás el viernes y vuelve a decidir el lunes.",
+        "Rework, 2010"
+      ],
+      "la": ["Consilium coniectura est"]
+    },
+    "added": "2026-12-06T08:00:00Z",
+    "batch": "2026-12-06-01"
+  },
+  {
+    "id": "v141",
+    "t": "housel",
+    "era": "2020",
+    "src": "The Psychology of Money, 2020",
+    "h": "Doing well with money is a behaviour, not an IQ.",
+    "b": "Investing success depends far less on intelligence, credentials, or information than on how you behave — how you handle fear, greed, patience, and the pull of comparison. A Vermont janitor quietly left eight million dollars; Wall Street veterans have gone bankrupt. The difference was temperament, not brains. Because behaviour is hard to teach even to clever people, ordinary discipline, held for decades, beats brilliance that cannot sit still.",
+    "d": "Before your next money decision, ask whether fear, greed, or envy is driving it; if so, wait a day and let temperament, not mood, choose.",
+    "tg": ["money", "character"],
+    "v": true,
+    "source_url": "https://www.goodreads.com/book/show/41881472-the-psychology-of-money",
+    "note": "",
+    "thinker": {
+      "n": "Morgan Housel",
+      "i": "MH",
+      "r": "Financial writer and investor",
+      "w": "v",
+      "y": "b. 1983",
+      "roles": {
+        "it": "Scrittore di finanza e investitore",
+        "es": "Escritor financiero e inversor",
+        "la": "Scriptor rei nummariae"
+      }
+    },
+    "tr": {
+      "it": [
+        "Gestire bene il denaro è un comportamento, non un quoziente d'intelligenza.",
+        "Il successo negli investimenti dipende assai meno dall'intelligenza, dai titoli o dalle informazioni che da come ti comporti — da come gestisci paura, avidità, pazienza e il richiamo del confronto. Un bidello del Vermont lasciò in silenzio otto milioni di dollari; veterani di Wall Street sono falliti. La differenza era il temperamento, non il cervello. Poiché il comportamento è difficile da insegnare anche ai più brillanti, la disciplina ordinaria, tenuta per decenni, batte il genio che non sa stare fermo.",
+        "Prima della prossima scelta di denaro, chiediti se a guidarti è paura, avidità o invidia; se sì, aspetta un giorno e lascia decidere il temperamento, non l'umore.",
+        "La psicologia dei soldi, 2020"
+      ],
+      "es": [
+        "Manejar bien el dinero es una conducta, no un coeficiente intelectual.",
+        "El éxito al invertir depende mucho menos de la inteligencia, los títulos o la información que de cómo te comportas — de cómo manejas el miedo, la codicia, la paciencia y el tirón de la comparación. Un conserje de Vermont dejó en silencio ocho millones de dólares; veteranos de Wall Street han quebrado. La diferencia fue el temperamento, no el cerebro. Como la conducta es difícil de enseñar incluso a los más listos, la disciplina corriente, sostenida durante décadas, vence al genio que no sabe quedarse quieto.",
+        "Antes de tu próxima decisión de dinero, pregúntate si te guía el miedo, la codicia o la envidia; si es así, espera un día y deja que decida el temperamento, no el ánimo.",
+        "La psicología del dinero, 2020"
+      ],
+      "la": ["Pecunia moribus regitur, non ingenio"]
+    },
+    "added": "2026-12-06T08:00:00Z",
+    "batch": "2026-12-06-01"
+  },
+  {
+    "id": "v142",
+    "t": "son",
+    "era": "2000",
+    "src": "Time-machine management (SoftBank report), 2000",
+    "h": "Import tomorrow: carry a proven model to a market that has not caught up.",
+    "b": "Markets do not move in step. A business model already working in a more advanced economy previews what a lagging one will soon accept. Treat that gap as a time machine: watch the leading market, then carry the proven idea to the one still behind, arriving early with evidence instead of a guess. The method turned an early bet on an unknown Chinese marketplace into a fortune.",
+    "d": "Pick one market more advanced than yours; find a model thriving there and absent at home, and plan how you would bring it over first.",
+    "tg": ["strategy", "risk"],
+    "v": true,
+    "source_url": "https://www.oreilly.com/library/view/seeing-the-unseen/9781119885832/c03.xhtml",
+    "note": "No single authored book; 'time-machine management' is set out in SoftBank's annual reports and confirmed in the published source above.",
+    "thinker": {
+      "n": "Masayoshi Son",
+      "i": "MS",
+      "r": "Founder and CEO of SoftBank",
+      "w": "v",
+      "y": "b. 1957",
+      "roles": {
+        "it": "Fondatore e CEO di SoftBank",
+        "es": "Fundador y CEO de SoftBank",
+        "la": "Conditor et praefectus societatis SoftBank"
+      }
+    },
+    "tr": {
+      "it": [
+        "Importa il domani: porta un modello collaudato in un mercato che non ti ha ancora raggiunto.",
+        "I mercati non avanzano allo stesso passo. Un modello di business che già funziona in un'economia più avanzata anticipa ciò che una più arretrata accetterà presto. Tratta quella distanza come una macchina del tempo: osserva il mercato guida, poi porta l'idea collaudata in quello ancora indietro, arrivando primo con prove invece che con una scommessa. Il metodo trasformò una scommessa precoce su un ignoto mercato cinese in una fortuna.",
+        "Scegli un mercato più avanzato del tuo; trova un modello che là prospera e da te manca, e pianifica come portarlo per primo.",
+        "Time-machine management (bilancio SoftBank), 2000"
+      ],
+      "es": [
+        "Importa el mañana: lleva un modelo probado a un mercado que aún no te ha alcanzado.",
+        "Los mercados no avanzan al mismo paso. Un modelo de negocio que ya funciona en una economía más avanzada anticipa lo que una más rezagada aceptará pronto. Trata esa distancia como una máquina del tiempo: observa el mercado líder y luego lleva la idea probada al que aún va detrás, llegando primero con pruebas en vez de una apuesta. El método convirtió una apuesta temprana en un desconocido mercado chino en una fortuna.",
+        "Elige un mercado más avanzado que el tuyo; encuentra un modelo que allí prospera y en el tuyo falta, y planea cómo llevarlo primero.",
+        "Time-machine management (informe SoftBank), 2000"
+      ],
+      "la": ["Quod alibi viget, mox hic veniet"]
+    },
+    "added": "2026-12-06T08:00:00Z",
+    "batch": "2026-12-06-01"
+  },
+  {
+    "id": "a122",
+    "t": "herodotus",
+    "era": "c. 430 BC",
+    "src": "The Histories, c. 430 BC",
+    "h": "Soft lands breed soft men; comfort erodes the strength that won it.",
+    "b": "Herodotus closes his history with a warning. Victorious Persians urge Cyrus to move them from their harsh mountains to a conquered, fertile land. He refuses: easy country, he says, breeds easy men, and a people grown comfortable will soon be ruled rather than rule. The lesson outlasts empires — the very success that brings abundance quietly dissolves the hunger and discipline that produced it, unless you guard against your own ease.",
+    "d": "When a win brings comfort, deliberately keep one hard practice you could now drop; ease is pleasant, but it quietly retires the edge that earned the win.",
+    "tg": ["character", "power"],
+    "v": true,
+    "source_url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0126%3Abook%3D9%3Achapter%3D122",
+    "note": "",
+    "thinker": {
+      "n": "Herodotus",
+      "i": "HE",
+      "r": "Greek historian, father of history",
+      "w": "a",
+      "y": "c. 484–425 BC",
+      "names": {"it": "Erodoto", "es": "Heródoto", "la": "Herodotus"},
+      "roles": {
+        "it": "Storico greco, padre della storia",
+        "es": "Historiador griego, padre de la historia",
+        "la": "Historicus Graecus, pater historiae"
+      }
+    },
+    "tr": {
+      "it": [
+        "Le terre molli generano uomini molli: l'agio erode la forza che l'ha conquistato.",
+        "Erodoto chiude la sua storia con un ammonimento. I Persiani vittoriosi spingono Ciro a trasferirli dalle loro aspre montagne a una terra fertile e conquistata. Lui rifiuta: una terra facile, dice, genera uomini facili, e un popolo divenuto comodo sarà presto governato invece di governare. La lezione sopravvive agli imperi — il successo stesso che porta abbondanza dissolve in silenzio la fame e la disciplina che l'hanno prodotto, se non vigili sul tuo stesso agio.",
+        "Quando una vittoria porta comodità, mantieni di proposito una pratica dura che potresti abbandonare; l'agio è piacevole, ma congeda l'acume che ha vinto.",
+        "Le storie, 430 a.C. circa"
+      ],
+      "es": [
+        "Las tierras blandas crían hombres blandos: la comodidad erosiona la fuerza que la ganó.",
+        "Heródoto cierra su historia con una advertencia. Los persas victoriosos instan a Ciro a trasladarlos de sus ásperas montañas a una tierra fértil y conquistada. Él se niega: una tierra fácil, dice, cría hombres fáciles, y un pueblo vuelto cómodo pronto será gobernado en vez de gobernar. La lección sobrevive a los imperios — el mismo éxito que trae abundancia disuelve en silencio el hambre y la disciplina que lo produjeron, si no vigilas tu propia comodidad.",
+        "Cuando una victoria traiga comodidad, conserva a propósito una práctica dura que podrías dejar; la comodidad agrada, pero retira el filo que ganó.",
+        "Historias, c. 430 a.C."
+      ],
+      "la": ["Molles terrae molles viros gignunt"]
+    },
+    "added": "2026-12-06T08:00:00Z",
+    "batch": "2026-12-06-01"
+  },
+  {
+    "id": "a123",
+    "t": "labruyere",
+    "era": "1688",
+    "src": "Les Caractères, 1688",
+    "h": "Among all the ways to say a thought, only one is exactly right.",
+    "b": "La Bruyère held that for any single thought there exists, among all the phrasings that could carry it, just one that is truly right; every other is weaker and leaves a careful reader unsatisfied. Writers imagine many wordings are equally good only because they have not yet found the best. The work is not to pour out words but to hunt the exact phrase, and cut until only it remains.",
+    "d": "Take one sentence that matters this week — an email subject, a headline, a key line — and rewrite it five times until a single best version stands out.",
+    "tg": ["persuasion", "focus"],
+    "v": true,
+    "source_url": "https://www.gutenberg.org/files/46633/46633-h/46633-h.htm",
+    "note": "",
+    "thinker": {
+      "n": "Jean de La Bruyère",
+      "i": "LB",
+      "r": "French moralist and essayist",
+      "w": "a",
+      "y": "1645–1696",
+      "roles": {
+        "it": "Moralista e saggista francese",
+        "es": "Moralista y ensayista francés",
+        "la": "Moralista et scriptor Gallicus"
+      }
+    },
+    "tr": {
+      "it": [
+        "Fra tutti i modi di dire un pensiero, uno solo è esattamente giusto.",
+        "La Bruyère sosteneva che per ogni singolo pensiero esiste, fra tutte le formulazioni che potrebbero esprimerlo, una sola davvero giusta; ogni altra è più debole e lascia insoddisfatto il lettore attento. Gli scrittori immaginano che molte versioni siano ugualmente buone solo perché non hanno ancora trovato la migliore. Il lavoro non è riversare parole, ma cercare la frase esatta, e tagliare finché resta solo quella.",
+        "Prendi una frase che conta questa settimana — l'oggetto di un'email, un titolo, una riga chiave — e riscrivila cinque volte finché emerge una sola versione migliore.",
+        "I caratteri, 1688"
+      ],
+      "es": [
+        "Entre todas las formas de decir un pensamiento, solo una es exactamente la justa.",
+        "La Bruyère sostenía que para cada pensamiento existe, entre todas las formulaciones que podrían expresarlo, una sola verdaderamente acertada; cualquier otra es más débil y deja insatisfecho al lector atento. Los escritores imaginan que muchas versiones son igual de buenas solo porque aún no han hallado la mejor. El trabajo no es verter palabras, sino buscar la frase exacta y recortar hasta que solo quede ella.",
+        "Toma una frase que importe esta semana — el asunto de un correo, un titular, una línea clave — y reescríbela cinco veces hasta que destaque una sola versión mejor.",
+        "Los caracteres, 1688"
+      ],
+      "la": ["Una tantum vox rem recte exprimit"]
+    },
+    "added": "2026-12-06T08:00:00Z",
+    "batch": "2026-12-06-01"
+  },
+  {
+    "id": "a124",
+    "t": "vico",
+    "era": "1725",
+    "src": "The New Science, 1725",
+    "h": "Nations rise, flourish, and decay through the same recurring stages.",
+    "b": "Vico argued that history is not a straight line but a cycle. Nations pass through the same ages — a reverent founding, then a heroic order, then a rational, prosperous maturity — and that very refinement breeds the selfishness and scepticism that pull them back toward barbarism, from which a new cycle begins. The pattern, corsi e ricorsi, means decline is not an accident but the late phase of success.",
+    "d": "Audit where your team sits in the cycle: if comfort and cynicism are rising after success, reintroduce one founding discipline before decline sets in.",
+    "tg": ["strategy", "power"],
+    "v": true,
+    "source_url": "https://plato.stanford.edu/entries/vico/",
+    "note": "",
+    "thinker": {
+      "n": "Giambattista Vico",
+      "i": "GV",
+      "r": "Neapolitan philosopher of history",
+      "w": "a",
+      "y": "1668–1744",
+      "roles": {
+        "it": "Filosofo napoletano della storia",
+        "es": "Filósofo napolitano de la historia",
+        "la": "Philosophus historiae Neapolitanus"
+      }
+    },
+    "tr": {
+      "it": [
+        "Le nazioni sorgono, fioriscono e decadono attraverso le stesse fasi ricorrenti.",
+        "Vico sosteneva che la storia non è una linea retta ma un ciclo. Le nazioni attraversano le stesse età — una fondazione religiosa, poi un ordine eroico, poi una maturità razionale e prospera — e proprio quella raffinatezza genera l'egoismo e lo scetticismo che le ritrascinano verso la barbarie, da cui comincia un nuovo ciclo. Lo schema, corsi e ricorsi, significa che il declino non è un incidente ma la fase tarda del successo.",
+        "Verifica dove sta la tua squadra nel ciclo: se dopo il successo crescono comodità e cinismo, reintroduci una disciplina delle origini prima che inizi il declino.",
+        "La scienza nuova, 1725"
+      ],
+      "es": [
+        "Las naciones surgen, florecen y decaen por las mismas etapas recurrentes.",
+        "Vico sostenía que la historia no es una línea recta sino un ciclo. Las naciones atraviesan las mismas edades — una fundación religiosa, luego un orden heroico, luego una madurez racional y próspera — y ese mismo refinamiento engendra el egoísmo y el escepticismo que las arrastran de vuelta a la barbarie, de la que empieza un nuevo ciclo. El patrón, corsi e ricorsi, significa que la decadencia no es un accidente sino la fase tardía del éxito.",
+        "Revisa dónde está tu equipo en el ciclo: si tras el éxito crecen la comodidad y el cinismo, reintroduce una disciplina de los orígenes antes de que empiece la decadencia.",
+        "Ciencia nueva, 1725"
+      ],
+      "la": ["Gentes oriuntur, florent, occidunt, renascuntur"]
+    },
+    "duo": {
+      "ids": ["a124", "v16"],
+      "th": "strategy",
+      "br": {
+        "en": "Vico and Christensen trace the same arc of decline from opposite ends of history. Vico sees nations ruined by their own refined success, which breeds the cynicism that returns them to barbarism. Christensen sees incumbents ruined by doing everything right — serving their best customers so well they miss the disruptive turn. Both warn that peak success already holds the seed of the fall.",
+        "it": "Vico e Christensen tracciano lo stesso arco di declino da capi opposti della storia. Vico vede le nazioni rovinate dal proprio successo raffinato, che genera il cinismo che le riporta alla barbarie. Christensen vede le aziende dominanti rovinate dal fare tutto bene — servendo così bene i migliori clienti da mancare la svolta dirompente. Entrambi avvertono che l'apice del successo contiene già il seme della caduta.",
+        "es": "Vico y Christensen trazan el mismo arco de decadencia desde extremos opuestos de la historia. Vico ve a las naciones arruinadas por su propio éxito refinado, que engendra el cinismo que las devuelve a la barbarie. Christensen ve a las empresas dominantes arruinadas por hacerlo todo bien — sirviendo tan bien a sus mejores clientes que pierden el giro disruptivo. Ambos advierten que la cima del éxito ya guarda la semilla de la caída.",
+        "la": "Successus ipse semen ruinae gerit."
+      }
+    },
+    "added": "2026-12-06T08:00:00Z",
+    "batch": "2026-12-06-01"
+  },
+  {
+    "id": "m68",
+    "t": "stone",
+    "era": "1960",
+    "src": "Success Through a Positive Mental Attitude, 1960",
+    "h": "Your mind carries a talisman you can flip from negative to positive.",
+    "b": "Stone taught that attitude is a daily choice, not a fixed trait. Picture an invisible talisman each person carries: one face reads PMA, positive mental attitude; the other NMA, negative. The same event meets both, and which face you turn up shapes what you notice, attempt, and endure. Because the choice renews daily, setbacks become raw material — you look for the benefit hidden inside the difficulty and act on it.",
+    "d": "At the next setback today, write one concrete benefit it could contain — a lesson, an opening, a warning — then take one action to realise it.",
+    "tg": ["character"],
+    "v": true,
+    "source_url": "https://en.wikipedia.org/wiki/Success_Through_a_Positive_Mental_Attitude",
+    "note": "Co-authored with Napoleon Hill; this card carries Stone's PMA/NMA 'talisman' idea, distinct from Hill's definite-purpose card (m20).",
+    "thinker": {
+      "n": "W. Clement Stone",
+      "i": "WS",
+      "r": "Insurance magnate and self-help author",
+      "w": "m",
+      "y": "1902–2002",
+      "roles": {
+        "it": "Magnate assicurativo e autore di crescita personale",
+        "es": "Magnate de seguros y autor de autoayuda",
+        "la": "Negotiator et scriptor de arte prosperandi"
+      }
+    },
+    "tr": {
+      "it": [
+        "La tua mente porta un talismano che puoi girare dal negativo al positivo.",
+        "Stone insegnava che l'atteggiamento non è un tratto fisso ma una scelta quotidiana. Immagina un talismano invisibile che ognuno porta con sé: una faccia dice PMA, atteggiamento mentale positivo; l'altra NMA, negativo. Lo stesso evento incontra entrambe, e quale faccia rivolgi in alto plasma ciò che noti, tenti e sopporti. Poiché la scelta si rinnova ogni giorno, le battute d'arresto diventano materia prima — cerchi il beneficio nascosto dentro la difficoltà e agisci.",
+        "Alla prossima battuta d'arresto di oggi, scrivi un beneficio concreto che potrebbe contenere — una lezione, un'apertura, un avvertimento — poi compi un'azione per realizzarlo.",
+        "Success Through a Positive Mental Attitude, 1960"
+      ],
+      "es": [
+        "Tu mente lleva un talismán que puedes girar de lo negativo a lo positivo.",
+        "Stone enseñaba que la actitud no es un rasgo fijo sino una elección diaria. Imagina un talismán invisible que cada persona lleva: una cara dice AMP, actitud mental positiva; la otra AMN, negativa. El mismo suceso encuentra ambas, y qué cara pones arriba moldea lo que notas, intentas y soportas. Como la elección se renueva cada día, los reveses se vuelven materia prima — buscas el beneficio oculto dentro de la dificultad y actúas.",
+        "Ante el próximo revés de hoy, escribe un beneficio concreto que podría contener — una lección, una apertura, un aviso — y luego da un paso para lograrlo.",
+        "La actitud mental positiva, 1960"
+      ],
+      "la": ["Animi habitus cotidie eligitur"]
+    },
+    "added": "2026-12-06T08:00:00Z",
+    "batch": "2026-12-06-01"
+  },
+  {
+    "id": "m69",
+    "t": "iannarino",
+    "era": "2016",
+    "src": "The Only Sales Guide You'll Ever Need, 2016",
+    "h": "When products look alike, you are the difference you sell.",
+    "b": "Iannarino argues that as products and prices converge, the salesperson becomes the primary differentiator — often the only one left. Buyers cannot tell two near-identical offers apart, so they choose the person who creates value inside the sale itself: who diagnoses the real problem, teaches something the buyer did not know, and makes the client the hero of the story. Your character and competence, not your catalogue, win the deal.",
+    "d": "In your next sales conversation, teach the buyer one thing they did not know about their own problem before you mention a single feature of yours.",
+    "tg": ["persuasion", "building"],
+    "v": true,
+    "source_url": "https://www.penguinrandomhouse.com/books/545423/the-only-sales-guide-youll-ever-need-by-anthony-iannarino/",
+    "note": "",
+    "thinker": {
+      "n": "Anthony Iannarino",
+      "i": "AI",
+      "r": "Sales author and trainer",
+      "w": "m",
+      "y": "b. 1966",
+      "roles": {
+        "it": "Autore e formatore di vendite",
+        "es": "Autor y formador de ventas",
+        "la": "Scriptor et magister artis vendendi"
+      }
+    },
+    "tr": {
+      "it": [
+        "Quando i prodotti si somigliano, sei tu la differenza che vendi.",
+        "Iannarino sostiene che, man mano che prodotti e prezzi convergono, il venditore diventa il principale elemento di differenziazione — spesso l'unico rimasto. Chi compra non sa distinguere due offerte quasi identiche, perciò sceglie la persona che crea valore dentro la vendita stessa: chi diagnostica il vero problema, insegna qualcosa che il cliente non sapeva e rende il cliente l'eroe della storia. A vincere l'accordo sono il tuo carattere e la tua competenza, non il catalogo.",
+        "Nella prossima conversazione di vendita, insegna a chi compra una cosa che non sapeva sul suo stesso problema prima di nominare una sola tua caratteristica.",
+        "The Only Sales Guide You'll Ever Need, 2016"
+      ],
+      "es": [
+        "Cuando los productos se parecen, tú eres la diferencia que vendes.",
+        "Iannarino sostiene que, a medida que productos y precios convergen, el vendedor se vuelve el principal factor de diferenciación — a menudo el único que queda. Quien compra no distingue dos ofertas casi idénticas, así que elige a la persona que crea valor dentro de la propia venta: quien diagnostica el problema real, enseña algo que el cliente no sabía y hace del cliente el héroe de la historia. El trato lo ganan tu carácter y tu competencia, no el catálogo.",
+        "En tu próxima conversación de venta, enseña a quien compra algo que no sabía sobre su propio problema antes de mencionar una sola característica tuya.",
+        "The Only Sales Guide You'll Ever Need, 2016"
+      ],
+      "la": ["Mercator ipse discrimen est"]
+    },
+    "added": "2026-12-06T08:00:00Z",
+    "batch": "2026-12-06-01"
+  },
+  {
+    "id": "m70",
+    "t": "greene",
+    "era": "1998",
+    "src": "The 48 Laws of Power, 1998",
+    "h": "Never outshine the master; let those above you feel superior.",
+    "b": "Greene's first law warns the ambitious against a natural error: showing so much brilliance that you eclipse the person you depend on. Superiors who feel outshone grow insecure, and insecurity turns to quiet sabotage. The move is not to hide your ability but to aim it at making the master look good — let them take the credit, and your competence becomes an asset they protect, not a threat they remove.",
+    "d": "When you present strong work to a superior, frame it as advancing their goal and let them own the win in the room; bank the trust, not the applause.",
+    "tg": ["power"],
+    "v": true,
+    "source_url": "https://en.wikipedia.org/wiki/The_48_Laws_of_Power",
+    "note": "Greene is a modern popularizer of power and influence (self-help genre), so he belongs in the Masters wing, not Valley.",
+    "thinker": {
+      "n": "Robert Greene",
+      "i": "RG",
+      "r": "Author on power and strategy",
+      "w": "m",
+      "y": "b. 1959",
+      "roles": {
+        "it": "Autore su potere e strategia",
+        "es": "Autor sobre poder y estrategia",
+        "la": "Scriptor de potestate et consilio"
+      }
+    },
+    "tr": {
+      "it": [
+        "Non eclissare mai il tuo superiore: lascia che chi ti sta sopra si senta superiore.",
+        "La prima legge di Greene mette in guardia gli ambiziosi da un errore naturale: mostrare tanto talento da eclissare la persona da cui dipendi. I superiori che si sentono oscurati diventano insicuri, e l'insicurezza si trasforma in sabotaggio silenzioso. La mossa non è nascondere la tua capacità, ma indirizzarla a far apparire bene il superiore — lascia a lui il merito, e la tua competenza diventa una risorsa che protegge, non una minaccia da rimuovere.",
+        "Quando presenti un buon lavoro a un superiore, inquadralo come un passo avanti verso il suo obiettivo e lascia che il merito sia suo nella stanza; incassa la fiducia, non l'applauso.",
+        "Le 48 leggi del potere, 1998"
+      ],
+      "es": [
+        "Nunca eclipses a tu superior: deja que quien está por encima se sienta superior.",
+        "La primera ley de Greene advierte a los ambiciosos de un error natural: mostrar tanto talento que eclipsas a la persona de la que dependes. Los superiores que se sienten opacados se vuelven inseguros, y la inseguridad se convierte en sabotaje silencioso. La jugada no es ocultar tu capacidad, sino dirigirla a hacer quedar bien al superior — déjale el mérito, y tu competencia se vuelve un activo que protege, no una amenaza que eliminar.",
+        "Cuando presentes un buen trabajo a un superior, enmárcalo como un avance hacia su objetivo y deja que el mérito sea suyo en la sala; cobra la confianza, no el aplauso.",
+        "Las 48 leyes del poder, 1998"
+      ],
+      "la": ["Noli dominum tuum obscurare"]
+    },
+    "duo": {
+      "ids": ["m70", "a10"],
+      "th": "power",
+      "br": {
+        "en": "Two readings of the same court, from above and below. Machiavelli advises the prince who already holds power: be feared or loved, but never hated. Greene advises the courtier climbing toward it: never outshine the master whose favour you need. Together they map the relationship from both seats — the one in charge manages resentment, the one rising manages envy.",
+        "it": "Due letture della stessa corte, dall'alto e dal basso. Machiavelli consiglia il principe che già detiene il potere: essere temuto o amato, ma mai odiato. Greene consiglia il cortigiano che vi sale: non eclissare mai il superiore del cui favore hai bisogno. Insieme mappano il rapporto da entrambi i posti — chi comanda gestisce il risentimento, chi sale gestisce l'invidia.",
+        "es": "Dos lecturas de la misma corte, desde arriba y desde abajo. Maquiavelo aconseja al príncipe que ya tiene el poder: ser temido o amado, pero nunca odiado. Greene aconseja al cortesano que asciende hacia él: nunca eclipsar al superior cuyo favor necesitas. Juntos trazan la relación desde ambos asientos — quien manda gestiona el resentimiento, quien sube gestiona la envidia.",
+        "la": "Qui regit, odium cavet; qui ascendit, invidiam."
+      }
+    },
+    "added": "2026-12-06T08:00:00Z",
+    "batch": "2026-12-06-01"
+  }
+]

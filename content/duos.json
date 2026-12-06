@@ -1331,5 +1331,45 @@
    "es": "Demóstenes sacude a una multitud cómoda y la lleva a la acción; Carnegie mueve a una persona con el aprecio y no con el ataque. Ambos saben que a la gente la conmueve lo que toca su orgullo y su deseo, no el ser regañada hasta ceder.",
    "la": "Homines laude et desiderio, non obiurgatione, moventur."
   }
+ },
+ {
+  "ids": [
+   "m68",
+   "a05",
+   "v139"
+  ],
+  "th": "character",
+  "br": {
+   "en": "Three wings on the inner choice: Stone says attitude is a switch you flip each day; Epictetus draws the line between what is yours to control and what is not; Christensen warns that, left unguarded, small daily choices quietly spend your life. You cannot command outcomes, but where you aim your effort and attitude stays yours.",
+   "it": "Tre ali sulla scelta interiore: Stone dice che l'atteggiamento è un interruttore che giri ogni giorno; Epitteto traccia la linea tra ciò che dipende da te e ciò che no; Christensen avverte che, senza vigilanza, le piccole scelte quotidiane spendono in silenzio la tua vita. Non comandi i risultati, ma dove punti sforzo e atteggiamento resta tuo.",
+   "es": "Tres alas sobre la elección interior: Stone dice que la actitud es un interruptor que giras cada día; Epicteto traza la línea entre lo que depende de ti y lo que no; Christensen advierte que, sin vigilancia, las pequeñas decisiones diarias gastan en silencio tu vida. No mandas en los resultados, pero dónde apuntas esfuerzo y actitud sigue siendo tuyo.",
+   "la": "Quod in nobis est, id regimus."
+  }
+ },
+ {
+  "ids": [
+   "a124",
+   "v16"
+  ],
+  "th": "strategy",
+  "br": {
+   "en": "Vico and Christensen trace the same arc of decline from opposite ends of history. Vico sees nations ruined by their own refined success, which breeds the cynicism that returns them to barbarism. Christensen sees incumbents ruined by doing everything right — serving their best customers so well they miss the disruptive turn. Both warn that peak success already holds the seed of the fall.",
+   "it": "Vico e Christensen tracciano lo stesso arco di declino da capi opposti della storia. Vico vede le nazioni rovinate dal proprio successo raffinato, che genera il cinismo che le riporta alla barbarie. Christensen vede le aziende dominanti rovinate dal fare tutto bene — servendo così bene i migliori clienti da mancare la svolta dirompente. Entrambi avvertono che l'apice del successo contiene già il seme della caduta.",
+   "es": "Vico y Christensen trazan el mismo arco de decadencia desde extremos opuestos de la historia. Vico ve a las naciones arruinadas por su propio éxito refinado, que engendra el cinismo que las devuelve a la barbarie. Christensen ve a las empresas dominantes arruinadas por hacerlo todo bien — sirviendo tan bien a sus mejores clientes que pierden el giro disruptivo. Ambos advierten que la cima del éxito ya guarda la semilla de la caída.",
+   "la": "Successus ipse semen ruinae gerit."
+  }
+ },
+ {
+  "ids": [
+   "m70",
+   "a10"
+  ],
+  "th": "power",
+  "br": {
+   "en": "Two readings of the same court, from above and below. Machiavelli advises the prince who already holds power: be feared or loved, but never hated. Greene advises the courtier climbing toward it: never outshine the master whose favour you need. Together they map the relationship from both seats — the one in charge manages resentment, the one rising manages envy.",
+   "it": "Due letture della stessa corte, dall'alto e dal basso. Machiavelli consiglia il principe che già detiene il potere: essere temuto o amato, ma mai odiato. Greene consiglia il cortigiano che vi sale: non eclissare mai il superiore del cui favore hai bisogno. Insieme mappano il rapporto da entrambi i posti — chi comanda gestisce il risentimento, chi sale gestisce l'invidia.",
+   "es": "Dos lecturas de la misma corte, desde arriba y desde abajo. Maquiavelo aconseja al príncipe que ya tiene el poder: ser temido o amado, pero nunca odiado. Greene aconseja al cortesano que asciende hacia él: nunca eclipsar al superior cuyo favor necesitas. Juntos trazan la relación desde ambos asientos — quien manda gestiona el resentimiento, quien sube gestiona la envidia.",
+   "la": "Qui regit, odium cavet; qui ascendit, invidiam."
+  }
  }
 ]
