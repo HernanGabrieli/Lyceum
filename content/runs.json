@@ -877,5 +877,36 @@
    "m70": "https://en.wikipedia.org/wiki/The_48_Laws_of_Power"
   },
   "note": "4 Valley, 3 Ancients, 3 Masters; trio + 2 duos; 10 verified"
+ },
+ {
+  "at": "2026-12-07T20:40:38Z",
+  "batch": "2026-12-07-01",
+  "by": "lyceum-curator",
+  "ids": [
+   "v143",
+   "v144",
+   "v145",
+   "v146",
+   "a125",
+   "a126",
+   "a127",
+   "m71",
+   "m72",
+   "m73"
+  ],
+  "verified": 10,
+  "sources": {
+   "v143": "https://rpc.cfainstitute.org/blogs/enterprising-investor/2019/book-review-principles-for-navigating-big-debt-crises",
+   "v144": "https://en.wikipedia.org/wiki/Thinking,_Fast_and_Slow",
+   "v145": "https://www.goodreads.com/book/show/55338968-the-cold-start-problem",
+   "v146": "https://press.stripe.com/high-growth-handbook",
+   "a125": "https://en.wikipedia.org/wiki/Novum_Organum",
+   "a126": "https://www.aei.org/articles/alexis-de-tocqueville-and-the-art-of-association/",
+   "a127": "https://en.wikisource.org/wiki/The_Essays_of_Montaigne/Book_I/Chapter_XXV",
+   "m71": "https://www.meridiancoaching.ca/wp-content/uploads/2018/08/Definition-and-Lencioni-Teams-.pdf",
+   "m72": "https://www.wiley.com/en-no/The+10X+Rule:+The+Only+Difference+Between+Success+and+Failure-p-9780470627600",
+   "m73": "https://leaders.com/articles/leadership/dare-to-lead/"
+  },
+  "note": "4 Valley, 3 Ancients, 3 Masters; biases, trust, scaling and 10x; 4 dialogues incl. one trio"
  }
 ]

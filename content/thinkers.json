@@ -3880,5 +3880,70 @@
    "es": "Autor sobre poder y estrategia",
    "la": "Scriptor de potestate et consilio"
   }
+ },
+ "andrewchen": {
+  "n": "Andrew Chen",
+  "i": "AC",
+  "r": "Growth investor and author",
+  "w": "v",
+  "y": "contemporary",
+  "names": {},
+  "roles": {
+   "it": "Investitore e autore sulla crescita",
+   "es": "Inversor y autor sobre crecimiento",
+   "la": "Investor et scriptor de incremento"
+  }
+ },
+ "eladgil": {
+  "n": "Elad Gil",
+  "i": "EG",
+  "r": "Entrepreneur and startup investor",
+  "w": "v",
+  "y": "b. 1977",
+  "names": {},
+  "roles": {
+   "it": "Imprenditore e investitore in startup",
+   "es": "Emprendedor e inversor en startups",
+   "la": "Conditor societatum et investor"
+  }
+ },
+ "lencioni": {
+  "n": "Patrick Lencioni",
+  "i": "PL",
+  "r": "Management consultant and author",
+  "w": "m",
+  "y": "b. 1965",
+  "names": {},
+  "roles": {
+   "it": "Consulente di management e autore",
+   "es": "Consultor de gestión y autor",
+   "la": "Consultor administrationis et scriptor"
+  }
+ },
+ "cardone": {
+  "n": "Grant Cardone",
+  "i": "GC",
+  "r": "Sales trainer and author",
+  "w": "m",
+  "y": "b. 1958",
+  "names": {},
+  "roles": {
+   "it": "Formatore di vendite e autore",
+   "es": "Formador de ventas y autor",
+   "la": "Magister artis vendendi et scriptor"
+  }
+ },
+ "brenebrown": {
+  "n": "Brené Brown",
+  "i": "BB",
+  "r": "Research professor and author",
+  "w": "m",
+  "y": "b. 1965",
+  "names": {},
+  "roles": {
+   "it": "Professoressa ricercatrice e autrice",
+   "es": "Profesora investigadora y autora",
+   "la": "Professora investigatrix et scriptrix"
+  }
  }
 }

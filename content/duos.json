@@ -1371,5 +1371,58 @@
    "es": "Dos lecturas de la misma corte, desde arriba y desde abajo. Maquiavelo aconseja al príncipe que ya tiene el poder: ser temido o amado, pero nunca odiado. Greene aconseja al cortesano que asciende hacia él: nunca eclipsar al superior cuyo favor necesitas. Juntos trazan la relación desde ambos asientos — quien manda gestiona el resentimiento, quien sube gestiona la envidia.",
    "la": "Qui regit, odium cavet; qui ascendit, invidiam."
   }
+ },
+ {
+  "ids": [
+   "v143",
+   "a49"
+  ],
+  "th": "money",
+  "br": {
+   "en": "Bagehot and Dalio both read a credit panic as a mechanism, not a mystery. Bagehot gives the rule for the moment of collapse: lend freely, against good collateral, to halt the run. Dalio pulls back to the whole cycle that produces such moments, showing how the deleveraging is balanced over years. One hands you the emergency tourniquet; the other, the long convalescence.",
+   "it": "Bagehot e Dalio leggono entrambi il panico creditizio come un meccanismo, non un mistero. Bagehot dà la regola per il momento del crollo: presta senza esitare, contro buone garanzie, per fermare la corsa agli sportelli. Dalio allarga lo sguardo all'intero ciclo che produce quei momenti, mostrando come il deleveraging si equilibri negli anni. Uno ti porge il laccio d'emergenza; l'altro, la lunga convalescenza.",
+   "es": "Bagehot y Dalio leen ambos el pánico crediticio como un mecanismo, no un misterio. Bagehot da la regla para el momento del colapso: presta sin reparos, contra buena garantía, para frenar la corrida. Dalio se aleja hasta el ciclo entero que produce esos momentos, mostrando cómo el desapalancamiento se equilibra a lo largo de años. Uno te tiende el torniquete de urgencia; el otro, la larga convalecencia.",
+   "la": "Alter vulnus ligat, alter longam salutem curat."
+  }
+ },
+ {
+  "ids": [
+   "a125",
+   "v144"
+  ],
+  "th": "risk",
+  "br": {
+   "en": "Four centuries apart, Bacon and Kahneman draw the same map of a mind that deceives itself. Bacon names the idols — of tribe, cave, marketplace and theatre — that bend judgment away from the evidence. Kahneman measures one of them in the laboratory, showing how loss aversion and a shifting reference point quietly steer our choices. Both conclude that clear thinking begins by distrusting the very instrument doing the thinking.",
+   "it": "A quattro secoli di distanza, Bacon e Kahneman tracciano la stessa mappa di una mente che inganna se stessa. Bacon nomina gli idoli — della tribù, della caverna, del mercato e del teatro — che allontanano il giudizio dalle prove. Kahneman ne misura uno in laboratorio, mostrando come l'avversione alle perdite e un punto di riferimento mutevole guidino di nascosto le nostre scelte. Entrambi concludono che il pensiero chiaro comincia diffidando dello strumento stesso che pensa.",
+   "es": "A cuatro siglos de distancia, Bacon y Kahneman trazan el mismo mapa de una mente que se engaña a sí misma. Bacon nombra los ídolos — de la tribu, la caverna, el mercado y el teatro — que apartan el juicio de la prueba. Kahneman mide uno de ellos en el laboratorio, mostrando cómo la aversión a la pérdida y un punto de referencia cambiante guían en silencio nuestras elecciones. Ambos concluyen que el pensar claro empieza por desconfiar del propio instrumento que piensa.",
+   "la": "Clara mens instrumento suo diffidit."
+  }
+ },
+ {
+  "ids": [
+   "a39",
+   "v68",
+   "m71"
+  ],
+  "th": "character",
+  "br": {
+   "en": "Three wings circle trust from different angles. La Rochefoucauld, the cynic, warns that behind the show of virtue sits self-interest, so trust is never naive. Edmondson shows the modern antidote: psychological safety, where people dare to speak because candour is not punished. Lencioni names what that safety stands on — vulnerability offered first. Clear-eyed about motives, the two moderns still build the trust the old moralist doubts.",
+   "it": "Tre ali girano attorno alla fiducia da angolazioni diverse. La Rochefoucauld, il cinico, avverte che dietro lo spettacolo della virtù siede l'interesse personale, perciò la fiducia non è mai ingenua. Edmondson mostra l'antidoto moderno: la sicurezza psicologica, dove si osa parlare perché la franchezza non è punita. Lencioni nomina ciò su cui quella sicurezza poggia — la vulnerabilità offerta per prima. Lucidi sui moventi, i due moderni costruiscono comunque la fiducia di cui dubita il vecchio moralista.",
+   "es": "Tres alas rodean la confianza desde ángulos distintos. La Rochefoucauld, el cínico, advierte que tras el espectáculo de la virtud se sienta el interés propio, así que la confianza nunca es ingenua. Edmondson muestra el antídoto moderno: la seguridad psicológica, donde se osa hablar porque la franqueza no se castiga. Lencioni nombra aquello sobre lo que esa seguridad se apoya — la vulnerabilidad ofrecida primero. Lúcidos sobre los motivos, los dos modernos construyen igual la confianza que el viejo moralista duda.",
+   "la": "Fiducia ex vulnere oblato nascitur."
+  }
+ },
+ {
+  "ids": [
+   "m72",
+   "v61"
+  ],
+  "th": "risk",
+  "br": {
+   "en": "A founder and a sales trainer reach the same multiplier from opposite worlds. Page tells engineers that a 10x goal is often easier than a 10% one, because it forces a wholly new approach instead of grinding the old one harder. Cardone tells sellers to multiply the effort to match it: massive targets need massive action. Between them stand the ambition and the labour that ambition actually requires.",
+   "it": "Un fondatore e un formatore di vendite arrivano allo stesso moltiplicatore da mondi opposti. Page dice agli ingegneri che un obiettivo 10x è spesso più facile di uno al 10%, perché impone un approccio del tutto nuovo invece di spremere più forte quello vecchio. Cardone dice ai venditori di moltiplicare lo sforzo per eguagliarlo: traguardi enormi richiedono azione enorme. Tra i due stanno l'ambizione e la fatica che l'ambizione davvero esige.",
+   "es": "Un fundador y un formador de ventas llegan al mismo multiplicador desde mundos opuestos. Page dice a los ingenieros que una meta 10x suele ser más fácil que una del 10%, porque obliga a un enfoque enteramente nuevo en vez de exprimir más el viejo. Cardone dice a los vendedores que multipliquen el esfuerzo para igualarla: los objetivos enormes necesitan acción enorme. Entre ambos están la ambición y el trabajo que la ambición realmente exige.",
+   "la": "Magna meta magnum laborem poscit."
+  }
  }
 ]
