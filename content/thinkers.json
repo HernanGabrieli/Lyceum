@@ -3945,5 +3945,135 @@
    "es": "Profesora investigadora y autora",
    "la": "Professora investigatrix et scriptrix"
   }
+ },
+ "mcgregor": {
+  "n": "Douglas McGregor",
+  "i": "DM",
+  "r": "Management scholar",
+  "w": "v",
+  "y": "1906-1964",
+  "names": {},
+  "roles": {
+   "it": "Studioso di management",
+   "es": "Estudioso del management",
+   "la": "Rerum administrandarum investigator"
+  }
+ },
+ "follett": {
+  "n": "Mary Parker Follett",
+  "i": "MF",
+  "r": "Management theorist",
+  "w": "v",
+  "y": "1868-1933",
+  "names": {},
+  "roles": {
+   "it": "Teorica del management",
+   "es": "Teórica del management",
+   "la": "Administrationis theoretica"
+  }
+ },
+ "herzberg": {
+  "n": "Frederick Herzberg",
+  "i": "FH",
+  "r": "Psychologist of work",
+  "w": "v",
+  "y": "1923-2000",
+  "names": {},
+  "roles": {
+   "it": "Psicologo del lavoro",
+   "es": "Psicólogo del trabajo",
+   "la": "Psychologus laboris"
+  }
+ },
+ "ansoff": {
+  "n": "Igor Ansoff",
+  "i": "IA",
+  "r": "Strategic-management scholar",
+  "w": "v",
+  "y": "1918-2002",
+  "names": {},
+  "roles": {
+   "it": "Studioso di strategia d'impresa",
+   "es": "Estudioso de la estrategia empresarial",
+   "la": "Peritus rei strategicae"
+  }
+ },
+ "rousseau": {
+  "n": "Jean-Jacques Rousseau",
+  "i": "JR",
+  "r": "Philosopher",
+  "w": "a",
+  "y": "1712-1778",
+  "names": {},
+  "roles": {
+   "it": "Filosofo",
+   "es": "Filósofo",
+   "la": "Philosophus"
+  }
+ },
+ "madison": {
+  "n": "James Madison",
+  "i": "JM",
+  "r": "Statesman and political theorist",
+  "w": "a",
+  "y": "1751-1836",
+  "names": {},
+  "roles": {
+   "it": "Statista e teorico politico",
+   "es": "Estadista y teórico político",
+   "la": "Vir rei publicae et politices theoreticus"
+  }
+ },
+ "guanzhong": {
+  "n": "Guan Zhong",
+  "i": "GZ",
+  "r": "Chancellor of Qi",
+  "w": "a",
+  "y": "c. 720-645 BC",
+  "names": {},
+  "roles": {
+   "it": "Cancelliere di Qi",
+   "es": "Canciller de Qi",
+   "la": "Cancellarius Qi"
+  }
+ },
+ "schwartz": {
+  "n": "David J. Schwartz",
+  "i": "DS",
+  "r": "Motivational author",
+  "w": "m",
+  "y": "1927-1987",
+  "names": {},
+  "roles": {
+   "it": "Autore motivazionale",
+   "es": "Autor motivacional",
+   "la": "Scriptor ad animos excitandos"
+  }
+ },
+ "sandler": {
+  "n": "David H. Sandler",
+  "i": "DS",
+  "r": "Sales trainer",
+  "w": "m",
+  "y": "1930-1995",
+  "names": {},
+  "roles": {
+   "it": "Formatore di vendita",
+   "es": "Formador de ventas",
+   "la": "Vendendi magister"
+  }
+ },
+ "dawson": {
+  "n": "Roger Dawson",
+  "i": "RD",
+  "r": "Negotiation trainer",
+  "w": "m",
+  "y": "b. 1940",
+  "names": {},
+  "roles": {
+   "it": "Formatore di negoziazione",
+   "es": "Formador de negociación",
+   "la": "Negotiationis magister"
+  }
  }
 }

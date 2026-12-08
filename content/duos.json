@@ -1424,5 +1424,45 @@
    "es": "Un fundador y un formador de ventas llegan al mismo multiplicador desde mundos opuestos. Page dice a los ingenieros que una meta 10x suele ser más fácil que una del 10%, porque obliga a un enfoque enteramente nuevo en vez de exprimir más el viejo. Cardone dice a los vendedores que multipliquen el esfuerzo para igualarla: los objetivos enormes necesitan acción enorme. Entre ambos están la ambición y el trabajo que la ambición realmente exige.",
    "la": "Magna meta magnum laborem poscit."
   }
+ },
+ {
+  "ids": [
+   "v147",
+   "a95"
+  ],
+  "th": "leadership",
+  "br": {
+   "en": "Expectation is generative: McGregor shows that managing from Theory Y calls out effort, just as Goethe's treating people as they could be helps them become it.",
+   "it": "L'aspettativa è generativa: McGregor mostra che gestire secondo la Teoria Y suscita impegno, proprio come trattare le persone secondo ciò che potrebbero essere, in Goethe, le aiuta a diventarlo.",
+   "es": "La expectativa es generativa: McGregor muestra que dirigir desde la Teoría Y despierta esfuerzo, igual que tratar a las personas según lo que podrían ser, en Goethe, las ayuda a serlo.",
+   "la": "Quales credis homines, tales fiunt."
+  }
+ },
+ {
+  "ids": [
+   "v148",
+   "a129",
+   "m71"
+  ],
+  "th": "power",
+  "br": {
+   "en": "Conflict cannot be wished away: Follett integrates it into a better answer, Madison channels its effects through structure, and Lencioni makes trust the ground that lets it stay productive.",
+   "it": "Il conflitto non si può eliminare: Follett lo integra in una soluzione migliore, Madison ne incanala gli effetti con la struttura e Lencioni fa della fiducia il terreno che lo mantiene produttivo.",
+   "es": "El conflicto no se puede eliminar: Follett lo integra en una solución mejor, Madison canaliza sus efectos con la estructura y Lencioni hace de la confianza el terreno que lo mantiene productivo.",
+   "la": "Discordia non tollitur, sed temperatur."
+  }
+ },
+ {
+  "ids": [
+   "m76",
+   "a64"
+  ],
+  "th": "persuasion",
+  "br": {
+   "en": "Two schools of leverage: Richelieu keeps every channel of negotiation always open, while Dawson guards the power that ends one — the readiness to walk away.",
+   "it": "Due scuole di leva negoziale: Richelieu tiene sempre aperto ogni canale di trattativa, mentre Dawson custodisce il potere che la chiude — la prontezza ad andarsene.",
+   "es": "Dos escuelas de la ventaja: Richelieu mantiene siempre abierto todo canal de negociación, mientras Dawson guarda el poder que la cierra: la disposición a marcharse.",
+   "la": "Semper negotiare, sed paratus discedere."
+  }
  }
 ]

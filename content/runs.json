@@ -908,5 +908,36 @@
    "m73": "https://leaders.com/articles/leadership/dare-to-lead/"
   },
   "note": "4 Valley, 3 Ancients, 3 Masters; biases, trust, scaling and 10x; 4 dialogues incl. one trio"
+ },
+ {
+  "at": "2026-12-08T19:27:32Z",
+  "batch": "2026-12-08-01",
+  "by": "lyceum-curator",
+  "ids": [
+   "v147",
+   "v148",
+   "v149",
+   "v150",
+   "a128",
+   "a129",
+   "a130",
+   "m74",
+   "m75",
+   "m76"
+  ],
+  "verified": 10,
+  "sources": {
+   "v147": "https://www.britannica.com/topic/The-Human-Side-of-Enterprise",
+   "v148": "https://en.wikipedia.org/wiki/Mary_Parker_Follett",
+   "v149": "https://en.wikipedia.org/wiki/Two-factor_theory",
+   "v150": "https://en.wikipedia.org/wiki/Ansoff_matrix",
+   "a128": "https://www.britannica.com/topic/The-Social-Contract",
+   "a129": "https://billofrightsinstitute.org/primary-sources/federalist-no-10/",
+   "a130": "https://www.chinesethought.cn/EN/shuyu_show.aspx?shuyu_id=3948",
+   "m74": "https://en.wikipedia.org/wiki/The_Magic_of_Thinking_Big",
+   "m75": "https://www.goodreads.com/book/show/165447.You_Can_t_Teach_a_Kid_to_Ride_a_Bike_at_a_Seminar_",
+   "m76": "https://www.goodreads.com/book/show/73127.Secrets_of_Power_Negotiating"
+  },
+  "note": "4 Valley management theorists, 3 Ancients, 3 Masters; 3 dialogues incl. all-wing conflict trio"
  }
 ]

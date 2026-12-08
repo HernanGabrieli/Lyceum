@@ -1,0 +1,369 @@
+[
+  {
+    "id": "v147",
+    "t": "mcgregor",
+    "era": "1960",
+    "src": "The Human Side of Enterprise, 1960",
+    "h": "Your assumptions about people become the way they behave.",
+    "b": "McGregor argued that every manager acts on a private theory of human nature. Theory X assumes people dislike work and must be coerced; Theory Y assumes they seek responsibility when the work has meaning. The assumption is self-fulfilling: control breeds the passivity it expects, while trust releases the effort it presumes. Management style, not human nature, sets the ceiling on what a workforce gives.",
+    "d": "Write down the assumptions behind one control you impose on your team; then test whether removing it raises or lowers the result.",
+    "tg": ["leadership", "character"],
+    "v": true,
+    "source_url": "https://www.britannica.com/topic/The-Human-Side-of-Enterprise",
+    "note": "",
+    "thinker": {
+      "n": "Douglas McGregor", "i": "DM", "r": "Management scholar", "w": "v", "y": "1906-1964",
+      "roles": {"it": "Studioso di management", "es": "Estudioso del management", "la": "Rerum administrandarum investigator"}
+    },
+    "tr": {
+      "it": [
+        "Le tue ipotesi sulle persone diventano il loro modo di comportarsi.",
+        "McGregor sostenne che ogni manager agisce in base a una teoria implicita sulla natura umana. La Teoria X presume che le persone detestino il lavoro e vadano costrette; la Teoria Y presume che cerchino responsabilità quando il lavoro ha un senso. L'ipotesi si autoavvera: il controllo genera la passività che si aspetta, mentre la fiducia libera l'impegno che presuppone. È lo stile di gestione, non la natura umana, a fissare il tetto di ciò che un organico dà.",
+        "Metti per iscritto le ipotesi dietro un controllo che imponi al tuo team; poi verifica se rimuoverlo alza o abbassa il risultato.",
+        "The Human Side of Enterprise, 1960"
+      ],
+      "es": [
+        "Tus suposiciones sobre las personas se convierten en su forma de actuar.",
+        "McGregor sostuvo que todo directivo actúa según una teoría privada sobre la naturaleza humana. La Teoría X supone que las personas detestan el trabajo y hay que coaccionarlas; la Teoría Y supone que buscan responsabilidad cuando el trabajo tiene sentido. La suposición se cumple sola: el control engendra la pasividad que espera, mientras la confianza libera el esfuerzo que presume. El estilo de dirección, no la naturaleza humana, fija el techo de lo que da una plantilla.",
+        "Anota las suposiciones que hay tras un control que impones a tu equipo; luego comprueba si retirarlo mejora o empeora el resultado.",
+        "The Human Side of Enterprise, 1960"
+      ],
+      "la": ["Opinio de hominibus mores eorum fingit."]
+    },
+    "duo": {
+      "ids": ["v147", "a95"], "th": "leadership",
+      "br": {
+        "en": "Expectation is generative: McGregor shows that managing from Theory Y calls out effort, just as Goethe's treating people as they could be helps them become it.",
+        "it": "L'aspettativa è generativa: McGregor mostra che gestire secondo la Teoria Y suscita impegno, proprio come trattare le persone secondo ciò che potrebbero essere, in Goethe, le aiuta a diventarlo.",
+        "es": "La expectativa es generativa: McGregor muestra que dirigir desde la Teoría Y despierta esfuerzo, igual que tratar a las personas según lo que podrían ser, en Goethe, las ayuda a serlo.",
+        "la": "Quales credis homines, tales fiunt."
+      }
+    },
+    "added": "2026-12-08T09:00:00Z",
+    "batch": "2026-12-08-01"
+  },
+  {
+    "id": "v148",
+    "t": "follett",
+    "era": "1941",
+    "src": "Dynamic Administration, 1941",
+    "h": "Integrate conflict; do not dominate or split the difference.",
+    "b": "Follett treated conflict as neither evil nor a contest to be won. A manager has three options: domination, which breeds resentment; compromise, where each side surrenders something it values; and integration, which reframes the clash until both sides' real needs are met at once. Integration demands uncovering the interest beneath each demand. Handled this way, friction becomes the raw material of a better solution.",
+    "d": "In your next disagreement, ask each side what it actually needs, not what it is demanding, then search for an option that serves both.",
+    "tg": ["power", "leadership"],
+    "v": true,
+    "source_url": "https://en.wikipedia.org/wiki/Mary_Parker_Follett",
+    "note": "",
+    "thinker": {
+      "n": "Mary Parker Follett", "i": "MF", "r": "Management theorist", "w": "v", "y": "1868-1933",
+      "roles": {"it": "Teorica del management", "es": "Teórica del management", "la": "Administrationis theoretica"}
+    },
+    "tr": {
+      "it": [
+        "Integra il conflitto; non dominare né dividere la differenza.",
+        "Follett non considerava il conflitto né un male né una gara da vincere. Un manager ha tre opzioni: la dominazione, che genera risentimento; il compromesso, in cui ciascuna parte rinuncia a qualcosa a cui tiene; e l'integrazione, che riformula lo scontro finché i bisogni reali di entrambi sono soddisfatti insieme. L'integrazione richiede di scoprire l'interesse dietro ogni richiesta. Così trattato, l'attrito diventa la materia prima di una soluzione migliore.",
+        "Nel tuo prossimo disaccordo, chiedi a ciascuna parte di cosa ha davvero bisogno, non cosa pretende, poi cerca un'opzione che serva entrambe.",
+        "Dynamic Administration, 1941"
+      ],
+      "es": [
+        "Integra el conflicto; no domines ni partas la diferencia.",
+        "Follett no veía el conflicto ni como un mal ni como una contienda que ganar. Un directivo tiene tres opciones: la dominación, que genera resentimiento; el compromiso, en el que cada parte renuncia a algo que valora; y la integración, que replantea el choque hasta satisfacer a la vez las necesidades reales de ambos. La integración exige descubrir el interés que hay tras cada exigencia. Así tratada, la fricción se vuelve la materia prima de una solución mejor.",
+        "En tu próximo desacuerdo, pregunta a cada parte qué necesita de verdad, no qué exige, y luego busca una opción que sirva a ambas.",
+        "Dynamic Administration, 1941"
+      ],
+      "la": ["Noli dominari nec dividere: discordiam concilia."]
+    },
+    "duo": {
+      "ids": ["v148", "a129", "m71"], "th": "power",
+      "br": {
+        "en": "Conflict cannot be wished away: Follett integrates it into a better answer, Madison channels its effects through structure, and Lencioni makes trust the ground that lets it stay productive.",
+        "it": "Il conflitto non si può eliminare: Follett lo integra in una soluzione migliore, Madison ne incanala gli effetti con la struttura e Lencioni fa della fiducia il terreno che lo mantiene produttivo.",
+        "es": "El conflicto no se puede eliminar: Follett lo integra en una solución mejor, Madison canaliza sus efectos con la estructura y Lencioni hace de la confianza el terreno que lo mantiene productivo.",
+        "la": "Discordia non tollitur, sed temperatur."
+      }
+    },
+    "added": "2026-12-08T09:00:00Z",
+    "batch": "2026-12-08-01"
+  },
+  {
+    "id": "v149",
+    "t": "herzberg",
+    "era": "1968",
+    "src": "One More Time: How Do You Motivate Employees?, HBR 1968",
+    "h": "Removing what dissatisfies people does not make them motivated.",
+    "b": "Herzberg found that satisfaction and dissatisfaction run on separate scales. Pay, status and working conditions are hygiene factors: when poor they anger people, but fixing them only reaches neutral. True motivation comes from the work itself — achievement, recognition, responsibility and growth. A firm can eliminate every grievance and still have a listless staff, because comfort is not the same force as meaningful work.",
+    "d": "Separate your retention levers into two lists — remove-the-irritant and enrich-the-work — and make sure you are not funding only the first.",
+    "tg": ["leadership", "building"],
+    "v": true,
+    "source_url": "https://en.wikipedia.org/wiki/Two-factor_theory",
+    "note": "",
+    "thinker": {
+      "n": "Frederick Herzberg", "i": "FH", "r": "Psychologist of work", "w": "v", "y": "1923-2000",
+      "roles": {"it": "Psicologo del lavoro", "es": "Psicólogo del trabajo", "la": "Psychologus laboris"}
+    },
+    "tr": {
+      "it": [
+        "Rimuovere ciò che insoddisfa le persone non le motiva.",
+        "Herzberg scoprì che soddisfazione e insoddisfazione corrono su scale distinte. Retribuzione, status e condizioni di lavoro sono fattori igienici: quando scarsi irritano le persone, ma sistemarli porta solo alla neutralità. La vera motivazione nasce dal lavoro stesso — risultato, riconoscimento, responsabilità e crescita. Un'azienda può eliminare ogni lamentela e avere comunque personale apatico, perché la comodità non è la stessa forza del lavoro che ha un senso.",
+        "Dividi le tue leve di retention in due liste — togliere l'irritante e arricchire il lavoro — e assicurati di non finanziare solo la prima.",
+        "One More Time: How Do You Motivate Employees?, HBR 1968"
+      ],
+      "es": [
+        "Eliminar lo que insatisface a las personas no las motiva.",
+        "Herzberg descubrió que satisfacción e insatisfacción corren por escalas distintas. Salario, estatus y condiciones de trabajo son factores de higiene: cuando son malos irritan a la gente, pero arreglarlos solo llega a lo neutro. La verdadera motivación nace del trabajo mismo: logro, reconocimiento, responsabilidad y crecimiento. Una empresa puede eliminar toda queja y seguir con una plantilla apática, porque la comodidad no es la misma fuerza que el trabajo con sentido.",
+        "Divide tus palancas de retención en dos listas —quitar lo que irrita y enriquecer el trabajo— y asegúrate de no financiar solo la primera.",
+        "One More Time: How Do You Motivate Employees?, HBR 1968"
+      ],
+      "la": ["Quod offendit tollere non est movere."]
+    },
+    "added": "2026-12-08T09:00:00Z",
+    "batch": "2026-12-08-01"
+  },
+  {
+    "id": "v150",
+    "t": "ansoff",
+    "era": "1965",
+    "src": "Corporate Strategy, 1965",
+    "h": "Growth has four moves; name which one you are making.",
+    "b": "Ansoff mapped every growth option onto two axes — products and markets — giving four distinct plays: sell more of today's product to today's customers, carry it to new markets, build new products for current customers, or diversify into both at once. Each step away from the familiar multiplies risk. Naming the quadrant forces a firm to price the uncertainty it is actually taking on.",
+    "d": "Plot each growth initiative on the product-market grid; for any move into new products and new markets, demand a risk budget to match.",
+    "tg": ["strategy", "risk"],
+    "v": true,
+    "source_url": "https://en.wikipedia.org/wiki/Ansoff_matrix",
+    "note": "",
+    "thinker": {
+      "n": "Igor Ansoff", "i": "IA", "r": "Strategic-management scholar", "w": "v", "y": "1918-2002",
+      "roles": {"it": "Studioso di strategia d'impresa", "es": "Estudioso de la estrategia empresarial", "la": "Peritus rei strategicae"}
+    },
+    "tr": {
+      "it": [
+        "La crescita ha quattro mosse; nomina quale stai facendo.",
+        "Ansoff dispose ogni opzione di crescita su due assi — prodotti e mercati — ottenendo quattro mosse distinte: vendere di più del prodotto odierno ai clienti odierni, portarlo in nuovi mercati, creare nuovi prodotti per i clienti attuali, o diversificare su entrambi insieme. Ogni passo lontano dal noto moltiplica il rischio. Nominare il quadrante costringe l'azienda a dare un prezzo all'incertezza che si sta davvero assumendo.",
+        "Colloca ogni iniziativa di crescita sulla griglia prodotto-mercato; per ogni mossa verso nuovi prodotti e nuovi mercati, pretendi un budget di rischio adeguato.",
+        "Corporate Strategy, 1965"
+      ],
+      "es": [
+        "El crecimiento tiene cuatro jugadas; nombra cuál estás haciendo.",
+        "Ansoff situó cada opción de crecimiento sobre dos ejes —productos y mercados— y obtuvo cuatro jugadas distintas: vender más del producto actual a los clientes actuales, llevarlo a nuevos mercados, crear nuevos productos para los clientes actuales, o diversificarse en ambos a la vez. Cada paso lejos de lo conocido multiplica el riesgo. Nombrar el cuadrante obliga a la empresa a poner precio a la incertidumbre que realmente asume.",
+        "Sitúa cada iniciativa de crecimiento en la matriz producto-mercado; para toda jugada hacia nuevos productos y nuevos mercados, exige un presupuesto de riesgo acorde.",
+        "Corporate Strategy, 1965"
+      ],
+      "la": ["Quattuor sunt viae crescendi; elige scienter."]
+    },
+    "added": "2026-12-08T09:00:00Z",
+    "batch": "2026-12-08-01"
+  },
+  {
+    "id": "a128",
+    "t": "rousseau",
+    "era": "1762",
+    "src": "The Social Contract, 1762",
+    "h": "A group's shared good is more than the sum of private wants.",
+    "b": "Rousseau distinguished the general will — what serves the common good — from the will of all, the mere tally of individual preferences. A body politic endures only when its members bind themselves to the first, not the second. The lesson for any association is that counting private votes rarely reveals the shared interest; that must be deliberated toward, and once found it has a claim on everyone.",
+    "d": "Before polling your team's preferences, define the shared objective they all depend on; weigh options against that, not against the loudest personal ask.",
+    "tg": ["power", "character"],
+    "v": true,
+    "source_url": "https://www.britannica.com/topic/The-Social-Contract",
+    "note": "",
+    "thinker": {
+      "n": "Jean-Jacques Rousseau", "i": "JR", "r": "Philosopher", "w": "a", "y": "1712-1778",
+      "roles": {"it": "Filosofo", "es": "Filósofo", "la": "Philosophus"}
+    },
+    "tr": {
+      "it": [
+        "Il bene comune di un gruppo è più della somma dei desideri privati.",
+        "Rousseau distinse la volontà generale — ciò che serve il bene comune — dalla volontà di tutti, il semplice computo delle preferenze individuali. Un corpo politico dura solo quando i suoi membri si legano alla prima, non alla seconda. La lezione per qualsiasi associazione è che contare i voti privati rivela di rado l'interesse condiviso: a quello si arriva deliberando, e una volta trovato ha una pretesa su tutti.",
+        "Prima di sondare le preferenze del tuo team, definisci l'obiettivo condiviso da cui tutti dipendono; valuta le opzioni rispetto a quello, non alla richiesta personale più rumorosa.",
+        "Il contratto sociale, 1762"
+      ],
+      "es": [
+        "El bien común de un grupo es más que la suma de los deseos privados.",
+        "Rousseau distinguió la voluntad general —lo que sirve al bien común— de la voluntad de todos, el mero recuento de las preferencias individuales. Un cuerpo político perdura solo cuando sus miembros se atan a la primera, no a la segunda. La lección para cualquier asociación es que contar los votos privados rara vez revela el interés compartido: a él se llega deliberando, y una vez hallado obliga a todos.",
+        "Antes de sondear las preferencias de tu equipo, define el objetivo compartido del que todos dependen; sopesa las opciones frente a él, no frente a la petición personal más ruidosa.",
+        "El contrato social, 1762"
+      ],
+      "la": ["Voluntas communis plus est quam summa voluntatum."]
+    },
+    "added": "2026-12-08T09:00:00Z",
+    "batch": "2026-12-08-01"
+  },
+  {
+    "id": "a129",
+    "t": "madison",
+    "era": "1787",
+    "src": "The Federalist No. 10, 1787",
+    "h": "You cannot abolish faction without killing liberty; govern its effects.",
+    "b": "Madison argued that factions — groups driven by interest or passion against others — spring from human nature and unequal property. Removing their causes means either destroying the freedom that feeds them or forcing everyone to think alike, both cures worse than the disease. The remedy is structural: enlarge the arena and divide power so that no single faction can seize a lasting majority.",
+    "d": "Rather than trying to suppress competing camps in your organisation, design decision rules and checks so no one bloc can capture the outcome.",
+    "tg": ["power", "risk"],
+    "v": true,
+    "source_url": "https://billofrightsinstitute.org/primary-sources/federalist-no-10/",
+    "note": "",
+    "thinker": {
+      "n": "James Madison", "i": "JM", "r": "Statesman and political theorist", "w": "a", "y": "1751-1836",
+      "roles": {"it": "Statista e teorico politico", "es": "Estadista y teórico político", "la": "Vir rei publicae et politices theoreticus"}
+    },
+    "tr": {
+      "it": [
+        "Non puoi abolire la fazione senza uccidere la libertà; governane gli effetti.",
+        "Madison sostenne che le fazioni — gruppi mossi da interesse o passione contro altri — nascono dalla natura umana e dalla proprietà diseguale. Rimuoverne le cause significa o distruggere la libertà che le nutre o costringere tutti a pensare allo stesso modo, rimedi entrambi peggiori del male. Il rimedio è strutturale: allargare l'arena e dividere il potere perché nessuna singola fazione possa conquistare una maggioranza duratura.",
+        "Invece di sopprimere i campi rivali nella tua organizzazione, progetta regole di decisione e contrappesi perché nessun blocco possa catturare l'esito.",
+        "Il Federalista n. 10, 1787"
+      ],
+      "es": [
+        "No puedes abolir la facción sin matar la libertad; gobierna sus efectos.",
+        "Madison sostuvo que las facciones —grupos movidos por el interés o la pasión contra otros— brotan de la naturaleza humana y de la propiedad desigual. Quitar sus causas supone o destruir la libertad que las alimenta o forzar a todos a pensar igual, remedios ambos peores que la enfermedad. El remedio es estructural: ampliar la arena y dividir el poder para que ninguna facción sola logre una mayoría duradera.",
+        "En vez de suprimir los bandos rivales de tu organización, diseña reglas de decisión y contrapesos para que ningún bloque pueda capturar el resultado.",
+        "El Federalista n.º 10, 1787"
+      ],
+      "la": ["Factionem tollere non potes sine libertate; effectus tempera."]
+    },
+    "added": "2026-12-08T09:00:00Z",
+    "batch": "2026-12-08-01"
+  },
+  {
+    "id": "a130",
+    "t": "guanzhong",
+    "era": "c. 645 BC",
+    "src": "Guanzi, c. 4th c. BC",
+    "h": "Fill the granaries first; manners and honour follow plenty.",
+    "b": "The Guanzi, tradition's record of Guan Zhong's statecraft, holds that when granaries are full people grasp propriety, and when food and clothing suffice they grasp honour and disgrace. Material security is treated not as the reward of virtue but as its precondition. A ruler who wants an orderly, principled people must first secure their livelihood; moral exhortation laid on want yields little.",
+    "d": "Before demanding higher standards of conduct from a group, check that their basic material needs are met; secure the floor, then raise the bar.",
+    "tg": ["money", "character"],
+    "v": true,
+    "source_url": "https://www.chinesethought.cn/EN/shuyu_show.aspx?shuyu_id=3948",
+    "note": "Line from the Guanzi, compiled c. 4th c. BC and traditionally ascribed to Guan Zhong (d. 645 BC); confirmed by China's Key Concepts database and the Guan Zhong entry on Wikipedia.",
+    "thinker": {
+      "n": "Guan Zhong", "i": "GZ", "r": "Chancellor of Qi", "w": "a", "y": "c. 720-645 BC",
+      "roles": {"it": "Cancelliere di Qi", "es": "Canciller de Qi", "la": "Cancellarius Qi"}
+    },
+    "tr": {
+      "it": [
+        "Riempi prima i granai; le buone maniere e l'onore seguono l'abbondanza.",
+        "Il Guanzi, memoria tradizionale dell'arte di governo di Guan Zhong, afferma che quando i granai sono pieni le persone colgono la correttezza, e quando cibo e vesti bastano colgono l'onore e la vergogna. La sicurezza materiale è trattata non come premio della virtù ma come sua condizione preliminare. Un governante che vuole un popolo ordinato e retto deve prima garantirne il sostentamento; l'esortazione morale posata sul bisogno rende poco.",
+        "Prima di esigere standard di condotta più alti da un gruppo, verifica che i loro bisogni materiali di base siano soddisfatti; assicura il pavimento, poi alza l'asticella.",
+        "Guanzi, ca. IV sec. a.C."
+      ],
+      "es": [
+        "Llena primero los graneros; los modales y el honor siguen a la abundancia.",
+        "El Guanzi, memoria tradicional del arte de gobierno de Guan Zhong, sostiene que cuando los graneros están llenos la gente capta la corrección, y cuando el alimento y el vestido bastan capta el honor y la deshonra. La seguridad material se trata no como premio de la virtud, sino como su condición previa. Un gobernante que quiere un pueblo ordenado y recto debe asegurar primero su sustento; la exhortación moral puesta sobre la carencia rinde poco.",
+        "Antes de exigir normas de conducta más altas a un grupo, comprueba que sus necesidades materiales básicas estén cubiertas; asegura el suelo y luego sube el listón.",
+        "Guanzi, ca. s. IV a. C."
+      ],
+      "la": ["Plenis horreis mores et pudor sequuntur."]
+    },
+    "added": "2026-12-08T09:00:00Z",
+    "batch": "2026-12-08-01"
+  },
+  {
+    "id": "m74",
+    "t": "schwartz",
+    "era": "1959",
+    "src": "The Magic of Thinking Big, 1959",
+    "h": "The size of your belief sets the size of your result.",
+    "b": "Schwartz argued that success tracks the magnitude of what a person genuinely believes possible, not raw talent or circumstance. Belief is not wishing; it is the working assumption that shapes which opportunities you notice and which risks you accept. People who expect little edit their effort down to match, and so confirm the small forecast. Thinking big enlarges the field of action before any skill is applied.",
+    "d": "Take one goal you have quietly shrunk to feel safe, restate it at its original size, and list the first action that scale demands.",
+    "tg": ["character", "focus"],
+    "v": true,
+    "source_url": "https://en.wikipedia.org/wiki/The_Magic_of_Thinking_Big",
+    "note": "",
+    "thinker": {
+      "n": "David J. Schwartz", "i": "DS", "r": "Motivational author", "w": "m", "y": "1927-1987",
+      "roles": {"it": "Autore motivazionale", "es": "Autor motivacional", "la": "Scriptor ad animos excitandos"}
+    },
+    "tr": {
+      "it": [
+        "La misura della tua convinzione fissa la misura del tuo risultato.",
+        "Schwartz sostenne che il successo segue la grandezza di ciò che una persona crede davvero possibile, non il talento grezzo o le circostanze. La convinzione non è un desiderio; è l'ipotesi operativa che modella quali occasioni noti e quali rischi accetti. Chi si aspetta poco riduce l'impegno di conseguenza, e così conferma la previsione modesta. Pensare in grande allarga il campo d'azione prima che entri in gioco qualunque abilità.",
+        "Prendi un obiettivo che hai silenziosamente ridotto per sentirti al sicuro, riformulalo alla sua misura originale ed elenca la prima azione che quella scala richiede.",
+        "La magia di pensare in grande, 1959"
+      ],
+      "es": [
+        "El tamaño de tu creencia fija el tamaño de tu resultado.",
+        "Schwartz sostuvo que el éxito sigue la magnitud de lo que una persona cree de verdad posible, no el talento en bruto ni las circunstancias. La creencia no es un deseo; es la hipótesis operativa que moldea qué oportunidades adviertes y qué riesgos aceptas. Quien espera poco recorta su esfuerzo en consecuencia, y así confirma el pronóstico pequeño. Pensar en grande amplía el campo de acción antes de aplicar habilidad alguna.",
+        "Toma una meta que hayas encogido en silencio para sentirte seguro, reformúlala a su tamaño original y enumera la primera acción que esa escala exige.",
+        "La magia de pensar en grande, 1959"
+      ],
+      "la": ["Quantum credis, tantum efficis."]
+    },
+    "added": "2026-12-08T09:00:00Z",
+    "batch": "2026-12-08-01"
+  },
+  {
+    "id": "m75",
+    "t": "sandler",
+    "era": "1995",
+    "src": "You Can't Teach a Kid to Ride a Bike at a Seminar, 1995",
+    "h": "Qualify hard before you present; chase pain, money and the decider.",
+    "b": "Sandler rejected the pitch-to-everyone reflex. His system qualifies a prospect ruthlessly before any presentation: find the real pain that drives a purchase, confirm the money exists, and verify you are talking to the person who decides. A clear, early 'no' is treated as a win, because it ends unqualified effort. The presentation becomes almost an afterthought once the fit has been established.",
+    "d": "On your next call, resist presenting; instead surface the prospect's real problem, test their budget, and confirm who signs — and leave if any is missing.",
+    "tg": ["persuasion", "focus"],
+    "v": true,
+    "source_url": "https://www.goodreads.com/book/show/165447.You_Can_t_Teach_a_Kid_to_Ride_a_Bike_at_a_Seminar_",
+    "note": "",
+    "thinker": {
+      "n": "David H. Sandler", "i": "DS", "r": "Sales trainer", "w": "m", "y": "1930-1995",
+      "roles": {"it": "Formatore di vendita", "es": "Formador de ventas", "la": "Vendendi magister"}
+    },
+    "tr": {
+      "it": [
+        "Qualifica a fondo prima di presentare; cerca il problema, il budget e chi decide.",
+        "Sandler rifiutava il riflesso di presentare a chiunque. Il suo sistema qualifica il potenziale cliente senza sconti prima di ogni presentazione: trovare il problema reale che muove l'acquisto, confermare che il budget esista e verificare di parlare con chi decide. Un 'no' chiaro e precoce è considerato una vittoria, perché pone fine allo sforzo non qualificato. La presentazione diventa quasi secondaria una volta accertata la compatibilità.",
+        "Alla prossima chiamata, resisti alla presentazione; fai invece emergere il problema reale, verifica il budget e conferma chi firma — e vattene se manca qualcosa.",
+        "You Can't Teach a Kid to Ride a Bike at a Seminar, 1995"
+      ],
+      "es": [
+        "Califica a fondo antes de presentar; busca el dolor, el dinero y quien decide.",
+        "Sandler rechazaba el reflejo de presentar a cualquiera. Su sistema califica al posible cliente sin concesiones antes de toda presentación: hallar el dolor real que mueve la compra, confirmar que el dinero existe y verificar que se habla con quien decide. Un 'no' claro y temprano se considera una victoria, porque pone fin al esfuerzo no calificado. La presentación se vuelve casi secundaria una vez establecida la compatibilidad.",
+        "En tu próxima llamada, resiste presentar; en su lugar saca a la luz el problema real, comprueba el presupuesto y confirma quién firma, y márchate si falta algo.",
+        "You Can't Teach a Kid to Ride a Bike at a Seminar, 1995"
+      ],
+      "la": ["Prius proba emptorem quam merces ostendas."]
+    },
+    "added": "2026-12-08T09:00:00Z",
+    "batch": "2026-12-08-01"
+  },
+  {
+    "id": "m76",
+    "t": "dawson",
+    "era": "1987",
+    "src": "Secrets of Power Negotiating, 1987",
+    "h": "Never take the first offer; keep the power to walk away.",
+    "b": "Dawson's power negotiating rests on a few disciplines: ask for more than you expect, flinch at the first proposal, let the other side name a number first, and never accept an opening offer even when it beats your target. Behind all of them sits one source of leverage — a credible willingness to walk away. The moment you cannot leave, you have already conceded the deal.",
+    "d": "Before your next negotiation, decide and write your walk-away point; in the room, counter the first offer rather than accepting it, however good it looks.",
+    "tg": ["persuasion", "power"],
+    "v": true,
+    "source_url": "https://www.goodreads.com/book/show/73127.Secrets_of_Power_Negotiating",
+    "note": "",
+    "thinker": {
+      "n": "Roger Dawson", "i": "RD", "r": "Negotiation trainer", "w": "m", "y": "b. 1940",
+      "roles": {"it": "Formatore di negoziazione", "es": "Formador de negociación", "la": "Negotiationis magister"}
+    },
+    "tr": {
+      "it": [
+        "Non accettare mai la prima offerta; conserva il potere di andartene.",
+        "Il negoziare di potere di Dawson poggia su poche discipline: chiedere più di quanto ti aspetti, trasalire alla prima proposta, lasciare che sia l'altra parte a fare il primo numero e non accettare mai un'offerta d'apertura, anche quando supera il tuo obiettivo. Dietro tutte sta un'unica fonte di leva — una credibile disponibilità ad andarsene. Nel momento in cui non puoi lasciare, hai già concesso l'accordo.",
+        "Prima della prossima trattativa, decidi e scrivi il tuo punto di rinuncia; nella stanza, controbatti alla prima offerta invece di accettarla, per quanto buona sembri.",
+        "Secrets of Power Negotiating, 1987"
+      ],
+      "es": [
+        "Nunca aceptes la primera oferta; conserva el poder de marcharte.",
+        "El negociar de poder de Dawson se apoya en unas pocas disciplinas: pedir más de lo que esperas, inmutarte ante la primera propuesta, dejar que la otra parte diga un número primero y no aceptar nunca una oferta de apertura, aunque supere tu objetivo. Tras todas ellas hay una sola fuente de ventaja: una disposición creíble a marcharte. En el momento en que no puedes irte, ya has concedido el trato.",
+        "Antes de tu próxima negociación, decide y anota tu punto de retirada; en la sala, contesta a la primera oferta en vez de aceptarla, por buena que parezca.",
+        "Secrets of Power Negotiating, 1987"
+      ],
+      "la": ["Primam condicionem noli accipere; para te discedere."]
+    },
+    "duo": {
+      "ids": ["m76", "a64"], "th": "persuasion",
+      "br": {
+        "en": "Two schools of leverage: Richelieu keeps every channel of negotiation always open, while Dawson guards the power that ends one — the readiness to walk away.",
+        "it": "Due scuole di leva negoziale: Richelieu tiene sempre aperto ogni canale di trattativa, mentre Dawson custodisce il potere che la chiude — la prontezza ad andarsene.",
+        "es": "Dos escuelas de la ventaja: Richelieu mantiene siempre abierto todo canal de negociación, mientras Dawson guarda el poder que la cierra: la disposición a marcharse.",
+        "la": "Semper negotiare, sed paratus discedere."
+      }
+    },
+    "added": "2026-12-08T09:00:00Z",
+    "batch": "2026-12-08-01"
+  }
+]
