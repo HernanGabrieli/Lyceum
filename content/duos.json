@@ -1464,5 +1464,110 @@
    "es": "Dos escuelas de la ventaja: Richelieu mantiene siempre abierto todo canal de negociación, mientras Dawson guarda el poder que la cierra: la disposición a marcharse.",
    "la": "Semper negotiare, sed paratus discedere."
   }
+ },
+ {
+  "ids": [
+   "v151",
+   "a20"
+  ],
+  "th": "strategy",
+  "br": {
+   "en": "Smith shows wealth grows when work is broken into specialised parts; Barksdale adds that the same splitting — and its reverse, bundling — is itself the business. Division of labour and the packaging of its output are two turns of one wheel.",
+   "it": "Smith mostra che la ricchezza cresce quando il lavoro si divide in parti specializzate; Barksdale aggiunge che quella stessa divisione — e il suo opposto, l'aggregazione — è di per sé il business. Divisione del lavoro e confezionamento del prodotto sono due giri di una stessa ruota.",
+   "es": "Smith muestra que la riqueza crece cuando el trabajo se divide en partes especializadas; Barksdale añade que esa misma división — y su reverso, la agrupación — es ya el negocio. División del trabajo y empaquetado de su producto son dos giros de una misma rueda.",
+   "la": "Dividere et iungere: una rota, duae conversiones."
+  }
+ },
+ {
+  "ids": [
+   "v153",
+   "m46"
+  ],
+  "th": "money",
+  "br": {
+   "en": "Burg makes it personal: your worth is the value you give beyond what you take. O'Reilly scales it to the firm: a platform lives only while it leaves more behind than it extracts. The same rule governs a career and an economy.",
+   "it": "Burg lo rende personale: il tuo valore è ciò che dai oltre a ciò che prendi. O'Reilly lo porta all'impresa: una piattaforma vive solo finché lascia più di quanto estrae. La stessa regola governa una carriera e un'economia.",
+   "es": "Burg lo hace personal: tu valía es el valor que das más allá de lo que tomas. O'Reilly lo lleva a la empresa: una plataforma vive solo mientras deja más de lo que extrae. La misma regla rige una carrera y una economía.",
+   "la": "Da plus quam capis, sive homo sive societas."
+  }
+ },
+ {
+  "ids": [
+   "a131",
+   "v93"
+  ],
+  "th": "money",
+  "br": {
+   "en": "Malthus sees appetite forever outrunning a supply that only adds; Matsushita answers that engineering can make a good as abundant and cheap as tap water. Scarcity as iron law meets abundance as a problem to be solved — the wager of the modern economy.",
+   "it": "Malthus vede l'appetito superare per sempre un'offerta che solo somma; Matsushita risponde che l'ingegno può rendere un bene abbondante ed economico come l'acqua del rubinetto. La scarsità come legge ferrea incontra l'abbondanza come problema da risolvere — la scommessa dell'economia moderna.",
+   "es": "Malthus ve el apetito superando por siempre a una oferta que solo suma; Matsushita responde que la ingeniería puede hacer un bien tan abundante y barato como el agua del grifo. La escasez como ley férrea se encuentra con la abundancia como problema a resolver — la apuesta de la economía moderna.",
+   "la": "Penuria lex an copia opus? Haec aetatis quaestio."
+  }
+ },
+ {
+  "ids": [
+   "a132",
+   "v63"
+  ],
+  "th": "building",
+  "br": {
+   "en": "Say names the entrepreneur as the one who moves resources to higher-value uses; Schumpeter shows that same figure destroying the old order to make room for the new. One reallocates, the other disrupts — two readings of who drives an economy forward.",
+   "it": "Say nomina l'imprenditore come colui che sposta le risorse verso usi di maggior valore; Schumpeter mostra la stessa figura distruggere il vecchio ordine per far posto al nuovo. Uno rialloca, l'altro distrugge — due letture di chi spinge avanti un'economia.",
+   "es": "Say nombra al emprendedor como quien lleva los recursos a usos de mayor valor; Schumpeter muestra a esa misma figura destruyendo el viejo orden para abrir paso al nuevo. Uno reasigna, el otro disrumpe — dos lecturas de quién impulsa una economía.",
+   "la": "Alter transfert, alter evertit: idem auctor."
+  }
+ },
+ {
+  "ids": [
+   "a133",
+   "v09",
+   "m39"
+  ],
+  "th": "leadership",
+  "br": {
+   "en": "Hamilton puts execution in one accountable hand; Horowitz shows that hand must change its mode when the stakes turn to war; Willink insists the ownership is total — the single decider carries the whole blame. Energy, tempo and accountability, concentrated in one command.",
+   "it": "Hamilton mette l'esecuzione in una sola mano responsabile; Horowitz mostra che quella mano deve cambiare modo quando la posta diventa guerra; Willink insiste che la responsabilità è totale — chi decide da solo porta tutta la colpa. Energia, ritmo e responsabilità, concentrati in un unico comando.",
+   "es": "Hamilton pone la ejecución en una sola mano responsable; Horowitz muestra que esa mano debe cambiar de modo cuando lo que está en juego es la guerra; Willink insiste en que la responsabilidad es total — quien decide solo carga toda la culpa. Energía, ritmo y responsabilidad, concentrados en un único mando.",
+   "la": "Unus agit, unus mutat modum, unus culpam fert."
+  }
+ },
+ {
+  "ids": [
+   "m77",
+   "a107"
+  ],
+  "th": "persuasion",
+  "br": {
+   "en": "Aristotle names the three proofs of speech — character, emotion, argument. Pease shows that two of them travel largely through the body, read before a single word is weighed. The oldest account of persuasion meets the modern catalogue of its silent half.",
+   "it": "Aristotele nomina le tre prove del discorso — carattere, emozione, argomento. Pease mostra che due di esse viaggiano in gran parte attraverso il corpo, lette prima che una sola parola sia pesata. Il più antico resoconto della persuasione incontra il catalogo moderno della sua metà silenziosa.",
+   "es": "Aristóteles nombra las tres pruebas del discurso — carácter, emoción, argumento. Pease muestra que dos de ellas viajan en gran parte por el cuerpo, leídas antes de sopesar una sola palabra. El relato más antiguo de la persuasión se encuentra con el catálogo moderno de su mitad silenciosa.",
+   "la": "Mores et motus corpore, non verbis, produntur."
+  }
+ },
+ {
+  "ids": [
+   "m78",
+   "a05"
+  ],
+  "th": "character",
+  "br": {
+   "en": "Epictetus draws the line between what is up to us and what is not; Canfield turns the same insight into arithmetic — the event is given, the response is ours, the outcome follows. Twenty centuries apart, one counsel: govern the part you hold.",
+   "it": "Epitteto traccia la linea tra ciò che dipende da noi e ciò che non dipende; Canfield trasforma la stessa intuizione in aritmetica — l'evento è dato, la risposta è nostra, l'esito segue. A venti secoli di distanza, un solo consiglio: governa la parte che è tua.",
+   "es": "Epicteto traza la línea entre lo que depende de nosotros y lo que no; Canfield convierte la misma idea en aritmética — el suceso está dado, la respuesta es nuestra, el resultado sigue. A veinte siglos de distancia, un solo consejo: gobierna la parte que es tuya.",
+   "la": "Quod in nobis est rege; cetera eveniant."
+  }
+ },
+ {
+  "ids": [
+   "m79",
+   "a63"
+  ],
+  "th": "focus",
+  "br": {
+   "en": "Yamamoto's samurai resolves within seven breaths; Robbins counts down from five — both fix a short window after which decision rots into delay. The warrior and the modern coach agree that hesitation, not difficulty, is what most often stops the act.",
+   "it": "Il samurai di Yamamoto decide nello spazio di sette respiri; Robbins conta alla rovescia da cinque — entrambi fissano una breve finestra oltre la quale la decisione marcisce in rinvio. Il guerriero e la coach moderna concordano: è l'esitazione, non la difficoltà, a fermare più spesso l'atto.",
+   "es": "El samurái de Yamamoto resuelve en el espacio de siete respiraciones; Robbins cuenta hacia atrás desde cinco — ambos fijan una ventana breve tras la cual la decisión se pudre en demora. El guerrero y la coach moderna coinciden: es la vacilación, no la dificultad, lo que más a menudo detiene el acto.",
+   "la": "Non labor sed mora rem saepe prohibet."
+  }
  }
 ]

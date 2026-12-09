@@ -1,0 +1,248 @@
+[
+  {
+    "id": "v151",
+    "t": "barksdale",
+    "era": "1995",
+    "src": "On bundling and unbundling, Netscape roadshow, 1995",
+    "h": "There are two ways to make money: bundle and unbundle.",
+    "b": "Every business profits either by combining separate goods into one offer that is simpler to buy, or by breaking a bundle apart and selling the valuable piece on its own. Technology keeps reopening the choice: what one generation packages for convenience, the next splits for price or focus. Ask which move the market now rewards, and make it before a rival does.",
+    "d": "List the parts of your offer. Decide whether customers would pay more for them combined into one purchase, or separated so they buy only what they actually use.",
+    "tg": ["strategy", "money"],
+    "v": true,
+    "source_url": "https://reallifemag.com/bundling-and-unbundling/",
+    "thinker": {
+      "n": "Jim Barksdale", "i": "JB", "r": "Internet executive, CEO of Netscape", "w": "v", "y": "b. 1943",
+      "roles": {"it": "Dirigente di Internet, CEO di Netscape", "es": "Directivo de internet, CEO de Netscape", "la": "Praefectus interretialis"}
+    },
+    "tr": {
+      "it": ["Due modi per fare soldi: aggregare e disaggregare.", "Ogni impresa guadagna in due modi: unendo beni separati in un'offerta più semplice da comprare, oppure smontando un pacchetto e vendendo da solo il pezzo di valore. La tecnologia riapre di continuo la scelta: ciò che una generazione impacchetta per comodità, la successiva lo separa per prezzo o per fuoco. Chiediti quale mossa il mercato oggi premia, e falla prima di un rivale.", "Elenca le parti della tua offerta. Decidi se i clienti pagherebbero di più per averle unite in un solo acquisto, o separate così da comprare solo ciò che usano davvero.", "Sull'aggregare e disaggregare l'offerta, Netscape, 1995"],
+      "es": ["Dos maneras de ganar dinero: agrupar y desagrupar.", "Toda empresa gana de dos formas: combinando bienes separados en una oferta más simple de comprar, o desmontando un paquete para vender por separado la pieza valiosa. La tecnología reabre sin cesar la elección: lo que una generación empaqueta por comodidad, la siguiente lo separa por precio o por foco. Pregunta qué movimiento premia hoy el mercado, y hazlo antes que un rival.", "Enumera las partes de tu oferta. Decide si los clientes pagarían más por tenerlas unidas en una sola compra, o separadas para comprar solo lo que de verdad usan.", "Sobre agrupar y desagrupar la oferta, Netscape, 1995"],
+      "la": ["Duae lucri viae: iungere et dissolvere."]
+    },
+    "duo": {"ids": ["v151", "a20"], "th": "strategy",
+      "br": {"en": "Smith shows wealth grows when work is broken into specialised parts; Barksdale adds that the same splitting — and its reverse, bundling — is itself the business. Division of labour and the packaging of its output are two turns of one wheel.", "it": "Smith mostra che la ricchezza cresce quando il lavoro si divide in parti specializzate; Barksdale aggiunge che quella stessa divisione — e il suo opposto, l'aggregazione — è di per sé il business. Divisione del lavoro e confezionamento del prodotto sono due giri di una stessa ruota.", "es": "Smith muestra que la riqueza crece cuando el trabajo se divide en partes especializadas; Barksdale añade que esa misma división — y su reverso, la agrupación — es ya el negocio. División del trabajo y empaquetado de su producto son dos giros de una misma rueda.", "la": "Dividere et iungere: una rota, duae conversiones."}},
+    "added": "2026-12-09T08:00:00Z",
+    "batch": "2026-12-09-01"
+  },
+  {
+    "id": "v152",
+    "t": "dorsey",
+    "era": "2016",
+    "src": "On Twitter's 140-character limit, 2016",
+    "h": "A tight constraint is a creative gift, not a cage.",
+    "b": "Defending Twitter's 140-character limit, Dorsey called it a beautiful constraint: shrink the canvas and people grow more inventive, faster and clearer. A hard boundary removes the paralysis of infinite options and forces every word to earn its place. The discipline that feels like a restriction is often exactly what gives a product its voice and its sense of speed.",
+    "d": "Pick one real limit for your next piece of work — a word count, a budget, a deadline — and treat it as part of the design rather than an obstacle to escape.",
+    "tg": ["building", "focus"],
+    "v": true,
+    "source_url": "https://www.inverse.com/article/13038-jack-dorsey-on-twitter-s-140-character-limit-it-s-staying",
+    "thinker": {
+      "n": "Jack Dorsey", "i": "JD", "r": "Co-founder of Twitter and Square", "w": "v", "y": "b. 1976",
+      "roles": {"it": "Cofondatore di Twitter e Square", "es": "Cofundador de Twitter y Square", "la": "Conditor societatum interretialium"}
+    },
+    "tr": {
+      "it": ["Un vincolo stretto è un dono creativo, non una gabbia.", "Difendendo il limite dei 140 caratteri di Twitter, Dorsey lo definì un bel vincolo: rimpicciolisci la tela e la gente diventa più inventiva, rapida e chiara. Un confine netto toglie la paralisi delle infinite opzioni e costringe ogni parola a meritarsi il posto. La disciplina che sembra una restrizione è spesso proprio ciò che dà a un prodotto la sua voce e il suo ritmo.", "Scegli un limite reale per il tuo prossimo lavoro — un numero di parole, un budget, una scadenza — e trattalo come parte del progetto, non come un ostacolo da aggirare.", "Sul limite dei 140 caratteri di Twitter, 2016"],
+      "es": ["Una restricción estrecha es un regalo creativo, no una jaula.", "Al defender el límite de 140 caracteres de Twitter, Dorsey lo llamó una bella restricción: reduce el lienzo y la gente se vuelve más inventiva, rápida y clara. Un límite firme quita la parálisis de las opciones infinitas y obliga a cada palabra a ganarse su sitio. La disciplina que parece una restricción suele ser justo lo que da a un producto su voz y su sentido de velocidad.", "Elige un límite real para tu próximo trabajo — un número de palabras, un presupuesto, un plazo — y trátalo como parte del diseño, no como un obstáculo que evitar.", "Sobre el límite de 140 caracteres de Twitter, 2016"],
+      "la": ["Limes artus ingenium acuit."]
+    },
+    "added": "2026-12-09T08:00:00Z",
+    "batch": "2026-12-09-01"
+  },
+  {
+    "id": "v153",
+    "t": "oreilly",
+    "era": "2017",
+    "src": "WTF? What's the Future and Why It's Up to Us, 2017",
+    "h": "Create more value than you capture.",
+    "b": "O'Reilly argues that a durable company leaves more value with its customers, partners and society than it takes for itself. Platforms thrive while the ecosystem around them grows richer, and decay the moment they start extracting more than they give. Capturing a fair slice is healthy; capturing most of the value you helped create hollows out the very ground you stand on.",
+    "d": "Estimate the value your product creates for a user against the price you charge. If you are capturing most of it, widen the gap in the customer's favour.",
+    "tg": ["money", "building"],
+    "v": true,
+    "source_url": "https://www.goodreads.com/book/show/32491665-wtf",
+    "thinker": {
+      "n": "Tim O'Reilly", "i": "TO", "r": "Technology publisher, founder of O'Reilly Media", "w": "v", "y": "b. 1954",
+      "roles": {"it": "Editore tecnologico, fondatore di O'Reilly Media", "es": "Editor tecnológico, fundador de O'Reilly Media", "la": "Editor librorum technicorum"}
+    },
+    "tr": {
+      "it": ["Crea più valore di quanto ne trattieni.", "O'Reilly sostiene che un'azienda duratura lascia più valore ai suoi clienti, partner e alla società di quanto ne prenda per sé. Le piattaforme prosperano mentre l'ecosistema intorno si arricchisce, e decadono nel momento in cui iniziano a estrarre più di quanto danno. Trattenere una fetta giusta è sano; trattenere gran parte del valore che hai contribuito a creare erode il terreno su cui poggi.", "Stima il valore che il tuo prodotto crea per un utente rispetto al prezzo che chiedi. Se ne trattieni la maggior parte, allarga il divario a favore del cliente.", "WTF? What's the Future and Why It's Up to Us, 2017"],
+      "es": ["Crea más valor del que capturas.", "O'Reilly sostiene que una empresa duradera deja más valor a sus clientes, socios y a la sociedad del que toma para sí. Las plataformas prosperan mientras el ecosistema a su alrededor se enriquece, y decaen en cuanto empiezan a extraer más de lo que aportan. Capturar una parte justa es sano; capturar la mayor parte del valor que ayudaste a crear vacía el suelo que pisas.", "Estima el valor que tu producto crea para un usuario frente al precio que cobras. Si capturas la mayor parte, ensancha la brecha a favor del cliente.", "WTF? What's the Future and Why It's Up to Us, 2017"],
+      "la": ["Plus crea quam capis."]
+    },
+    "duo": {"ids": ["v153", "m46"], "th": "money",
+      "br": {"en": "Burg makes it personal: your worth is the value you give beyond what you take. O'Reilly scales it to the firm: a platform lives only while it leaves more behind than it extracts. The same rule governs a career and an economy.", "it": "Burg lo rende personale: il tuo valore è ciò che dai oltre a ciò che prendi. O'Reilly lo porta all'impresa: una piattaforma vive solo finché lascia più di quanto estrae. La stessa regola governa una carriera e un'economia.", "es": "Burg lo hace personal: tu valía es el valor que das más allá de lo que tomas. O'Reilly lo lleva a la empresa: una plataforma vive solo mientras deja más de lo que extrae. La misma regla rige una carrera y una economía.", "la": "Da plus quam capis, sive homo sive societas."}},
+    "added": "2026-12-09T08:00:00Z",
+    "batch": "2026-12-09-01"
+  },
+  {
+    "id": "v154",
+    "t": "brianarthur",
+    "era": "1994",
+    "src": "Increasing Returns and Path Dependence in the Economy, 1994",
+    "h": "In technology markets, early leads compound and lock in.",
+    "b": "Arthur showed that where adoption makes a product more valuable — more users, more complements, more skill invested — small early advantages feed on themselves. The market tips toward one standard and locks in, and the winner need not be the best option, only the one that got ahead at the right moment. Position and timing, not pure merit, often decide which technology endures.",
+    "d": "In a market with network or learning effects, spend to win early share while it still compounds; once a standard locks in, late quality rarely dislodges it.",
+    "tg": ["strategy", "risk"],
+    "v": true,
+    "source_url": "https://press.umich.edu/Books/I/Increasing-Returns-and-Path-Dependence-in-the-Economy2",
+    "thinker": {
+      "n": "W. Brian Arthur", "i": "BA", "r": "Economist of technology and complexity", "w": "v", "y": "b. 1945",
+      "roles": {"it": "Economista della tecnologia e della complessità", "es": "Economista de la tecnología y la complejidad", "la": "Oeconomus technologiae"}
+    },
+    "tr": {
+      "it": ["Nei mercati tecnologici i vantaggi iniziali si cumulano e si bloccano.", "Arthur ha mostrato che dove l'adozione rende un prodotto più prezioso — più utenti, più complementi, più competenza investita — i piccoli vantaggi iniziali si alimentano da soli. Il mercato pende verso un unico standard e si blocca, e il vincitore non deve essere l'opzione migliore, solo quella avanti al momento giusto. Posizione e tempismo, non il merito puro, spesso decidono quale tecnologia resta.", "In un mercato con effetti di rete o di apprendimento, investi per conquistare quota iniziale finché si cumula; una volta che uno standard si blocca, la qualità tardiva raramente lo scalza.", "Increasing Returns and Path Dependence in the Economy, 1994"],
+      "es": ["En los mercados tecnológicos, las ventajas tempranas se acumulan y se fijan.", "Arthur mostró que donde la adopción hace más valioso a un producto — más usuarios, más complementos, más destreza invertida — las pequeñas ventajas tempranas se retroalimentan. El mercado se inclina hacia un único estándar y se fija, y el ganador no tiene que ser la mejor opción, solo la que se adelantó en el momento justo. Posición y oportunidad, no el mérito puro, suelen decidir qué tecnología perdura.", "En un mercado con efectos de red o de aprendizaje, invierte para ganar cuota temprana mientras se acumula; una vez que un estándar se fija, la calidad tardía rara vez lo desplaza.", "Increasing Returns and Path Dependence in the Economy, 1994"],
+      "la": ["Parva initia crescendo dominantur."]
+    },
+    "added": "2026-12-09T08:00:00Z",
+    "batch": "2026-12-09-01"
+  },
+  {
+    "id": "a131",
+    "t": "malthus",
+    "era": "1798",
+    "src": "An Essay on the Principle of Population, 1798",
+    "h": "Demand compounds; supply only adds — so pressure builds.",
+    "b": "Malthus observed that population, left unchecked, multiplies while the food to feed it merely increases step by step. Exponential want pressing on linear supply makes shortage the normal state, not the exception. His grim demography proved too narrow for an inventive age, yet the shape of the argument endures wherever a compounding appetite outruns a resource that grows only by addition.",
+    "d": "Find where a demand in your world compounds while its supply grows only linearly — attention, energy, skilled people — and plan for the squeeze before it arrives.",
+    "tg": ["money", "risk"],
+    "v": true,
+    "source_url": "https://www.econlib.org/library/Malthus/malPop.html",
+    "thinker": {
+      "n": "Thomas Malthus", "i": "TM", "r": "Economist and demographer", "w": "a", "y": "1766-1834",
+      "roles": {"it": "Economista e demografo", "es": "Economista y demógrafo", "la": "Oeconomus et demographus"}
+    },
+    "tr": {
+      "it": ["La domanda si moltiplica; l'offerta solo somma — così cresce la pressione.", "Malthus osservò che la popolazione, lasciata libera, si moltiplica mentre il cibo per nutrirla cresce soltanto a passi. Un bisogno esponenziale che preme su un'offerta lineare rende la scarsità lo stato normale, non l'eccezione. La sua cupa demografia si rivelò troppo angusta per un'epoca inventiva, eppure la forma dell'argomento resta ovunque un appetito che si cumula superi una risorsa che cresce solo per addizione.", "Trova dove una domanda del tuo mondo si moltiplica mentre la sua offerta cresce solo in modo lineare — attenzione, energia, persone competenti — e prepara la stretta prima che arrivi.", "Saggio sul principio di popolazione, 1798"],
+      "es": ["La demanda se multiplica; la oferta solo suma — así crece la presión.", "Malthus observó que la población, sin freno, se multiplica mientras el alimento para sostenerla solo crece a pasos. Una necesidad exponencial que presiona sobre una oferta lineal hace de la escasez el estado normal, no la excepción. Su sombría demografía resultó demasiado estrecha para una era inventiva, pero la forma del argumento perdura allí donde un apetito que se acumula supera a un recurso que crece solo por adición.", "Halla dónde una demanda de tu mundo se multiplica mientras su oferta solo crece de forma lineal — atención, energía, gente capaz — y prevé el apretón antes de que llegue.", "Ensayo sobre el principio de la población, 1798"],
+      "la": ["Appetitus multiplicat; copia tantum addit."]
+    },
+    "duo": {"ids": ["a131", "v93"], "th": "money",
+      "br": {"en": "Malthus sees appetite forever outrunning a supply that only adds; Matsushita answers that engineering can make a good as abundant and cheap as tap water. Scarcity as iron law meets abundance as a problem to be solved — the wager of the modern economy.", "it": "Malthus vede l'appetito superare per sempre un'offerta che solo somma; Matsushita risponde che l'ingegno può rendere un bene abbondante ed economico come l'acqua del rubinetto. La scarsità come legge ferrea incontra l'abbondanza come problema da risolvere — la scommessa dell'economia moderna.", "es": "Malthus ve el apetito superando por siempre a una oferta que solo suma; Matsushita responde que la ingeniería puede hacer un bien tan abundante y barato como el agua del grifo. La escasez como ley férrea se encuentra con la abundancia como problema a resolver — la apuesta de la economía moderna.", "la": "Penuria lex an copia opus? Haec aetatis quaestio."}},
+    "added": "2026-12-09T08:00:00Z",
+    "batch": "2026-12-09-01"
+  },
+  {
+    "id": "a132",
+    "t": "say",
+    "era": "1803",
+    "src": "A Treatise on Political Economy, 1803",
+    "h": "The entrepreneur moves resources to where they yield most.",
+    "b": "Say gave the entrepreneur a name and a job: the one who shifts land, labour and capital out of lower-value uses and into higher ones, bearing the risk of being wrong. Production, in his account, does not happen by itself; someone must judge where effort is worth more and redirect it there. That act of reallocation, repeated across an economy, is what creates wealth.",
+    "d": "Look at your own time and capital as an entrepreneur would: name the lowest-value use you are funding, and move those resources to a clearly higher one.",
+    "tg": ["building", "strategy"],
+    "v": true,
+    "source_url": "https://www.econlib.org/library/Say/sayT.html",
+    "thinker": {
+      "n": "Jean-Baptiste Say", "i": "JS", "r": "Classical economist", "w": "a", "y": "1767-1832",
+      "roles": {"it": "Economista classico", "es": "Economista clásico", "la": "Oeconomus classicus"}
+    },
+    "tr": {
+      "it": ["L'imprenditore sposta le risorse dove rendono di più.", "Say diede all'imprenditore un nome e un compito: colui che sposta terra, lavoro e capitale da usi di minor valore verso usi maggiori, assumendosi il rischio di sbagliare. La produzione, nel suo racconto, non avviene da sé; qualcuno deve giudicare dove lo sforzo vale di più e indirizzarlo lì. Quell'atto di riallocazione, ripetuto in tutta un'economia, è ciò che crea ricchezza.", "Guarda al tuo tempo e capitale come farebbe un imprenditore: individua l'uso di minor valore che stai finanziando e sposta quelle risorse verso uno chiaramente superiore.", "Trattato di economia politica, 1803"],
+      "es": ["El emprendedor lleva los recursos adonde más rinden.", "Say dio al emprendedor un nombre y un oficio: el que traslada tierra, trabajo y capital de usos de menor valor a otros mayores, cargando con el riesgo de equivocarse. La producción, en su relato, no ocurre sola; alguien debe juzgar dónde vale más el esfuerzo y dirigirlo allí. Ese acto de reasignación, repetido en toda una economía, es lo que crea riqueza.", "Mira tu propio tiempo y capital como lo haría un emprendedor: nombra el uso de menor valor que estás financiando y mueve esos recursos a uno claramente superior.", "Tratado de economía política, 1803"],
+      "la": ["Auctor res ad maiorem usum transfert."]
+    },
+    "duo": {"ids": ["a132", "v63"], "th": "building",
+      "br": {"en": "Say names the entrepreneur as the one who moves resources to higher-value uses; Schumpeter shows that same figure destroying the old order to make room for the new. One reallocates, the other disrupts — two readings of who drives an economy forward.", "it": "Say nomina l'imprenditore come colui che sposta le risorse verso usi di maggior valore; Schumpeter mostra la stessa figura distruggere il vecchio ordine per far posto al nuovo. Uno rialloca, l'altro distrugge — due letture di chi spinge avanti un'economia.", "es": "Say nombra al emprendedor como quien lleva los recursos a usos de mayor valor; Schumpeter muestra a esa misma figura destruyendo el viejo orden para abrir paso al nuevo. Uno reasigna, el otro disrumpe — dos lecturas de quién impulsa una economía.", "la": "Alter transfert, alter evertit: idem auctor."}},
+    "added": "2026-12-09T08:00:00Z",
+    "batch": "2026-12-09-01"
+  },
+  {
+    "id": "a133",
+    "t": "hamilton",
+    "era": "1788",
+    "src": "The Federalist No. 70, 1788",
+    "h": "Good government needs energy, and energy needs one decider.",
+    "b": "Hamilton argued that a feeble executive produces feeble government, and that the first ingredient of energy is unity: put the power to act in one person who can move with vigour and speed. Split command among equals and you get delay, blame-shifting and timidity just when decision is most needed. Deliberation belongs to the many; execution, he held, belongs to one accountable hand.",
+    "d": "For work that has stalled, separate the deliberating body from the deciding one: name a single accountable owner empowered to act once the debate is done.",
+    "tg": ["power", "leadership"],
+    "v": true,
+    "source_url": "https://billofrightsinstitute.org/primary-sources/federalist-no-70/",
+    "thinker": {
+      "n": "Alexander Hamilton", "i": "AH", "r": "Statesman, first U.S. Treasury Secretary", "w": "a", "y": "1755-1804",
+      "roles": {"it": "Statista, primo Segretario al Tesoro degli Stati Uniti", "es": "Estadista, primer secretario del Tesoro de EE. UU.", "la": "Vir rei publicae, aerarii praefectus"}
+    },
+    "tr": {
+      "it": ["Il buon governo ha bisogno di energia, e l'energia di un solo decisore.", "Hamilton sostenne che un esecutivo debole produce un governo debole, e che il primo ingrediente dell'energia è l'unità: metti il potere di agire in una sola persona capace di muoversi con vigore e rapidità. Dividi il comando tra pari e avrai ritardo, scaricabarile e timidezza proprio quando serve decidere. La deliberazione spetta ai molti; l'esecuzione, riteneva, a una sola mano responsabile.", "Per un lavoro bloccato, separa l'organo che delibera da quello che decide: nomina un unico responsabile, con l'autorità di agire una volta chiuso il dibattito.", "Il Federalista n. 70, 1788"],
+      "es": ["El buen gobierno necesita energía, y la energía un solo decisor.", "Hamilton sostuvo que un ejecutivo débil produce un gobierno débil, y que el primer ingrediente de la energía es la unidad: pon el poder de actuar en una sola persona capaz de moverse con vigor y rapidez. Divide el mando entre iguales y tendrás demora, traspaso de culpas y timidez justo cuando más hace falta decidir. La deliberación es de los muchos; la ejecución, sostenía, de una sola mano responsable.", "Para un trabajo estancado, separa el órgano que delibera del que decide: nombra a un único responsable, con autoridad para actuar una vez cerrado el debate.", "El Federalista n.º 70, 1788"],
+      "la": ["Boni regiminis vigor unam manum poscit."]
+    },
+    "duo": {"ids": ["a133", "v09", "m39"], "th": "leadership",
+      "br": {"en": "Hamilton puts execution in one accountable hand; Horowitz shows that hand must change its mode when the stakes turn to war; Willink insists the ownership is total — the single decider carries the whole blame. Energy, tempo and accountability, concentrated in one command.", "it": "Hamilton mette l'esecuzione in una sola mano responsabile; Horowitz mostra che quella mano deve cambiare modo quando la posta diventa guerra; Willink insiste che la responsabilità è totale — chi decide da solo porta tutta la colpa. Energia, ritmo e responsabilità, concentrati in un unico comando.", "es": "Hamilton pone la ejecución en una sola mano responsable; Horowitz muestra que esa mano debe cambiar de modo cuando lo que está en juego es la guerra; Willink insiste en que la responsabilidad es total — quien decide solo carga toda la culpa. Energía, ritmo y responsabilidad, concentrados en un único mando.", "la": "Unus agit, unus mutat modum, unus culpam fert."}},
+    "added": "2026-12-09T08:00:00Z",
+    "batch": "2026-12-09-01"
+  },
+  {
+    "id": "m77",
+    "t": "pease",
+    "era": "2004",
+    "src": "The Definitive Book of Body Language, 2004",
+    "h": "The body speaks before the words do — learn to read it.",
+    "b": "Pease catalogued how posture, gesture, distance and the face carry meaning that often contradicts or overrides what is said. Listeners judge sincerity and status from these signals, usually without noticing, and a mismatch between word and body breeds distrust. Reading the other person's cues, and aligning your own, decides much of how a message actually lands.",
+    "d": "In your next important conversation, watch for a gap between what the other person says and how they hold themselves — and check that your own posture matches your words.",
+    "tg": ["persuasion"],
+    "v": true,
+    "source_url": "https://en.wikipedia.org/wiki/Body_Language_(book)",
+    "thinker": {
+      "n": "Allan Pease", "i": "AP", "r": "Author and expert on body language", "w": "m", "y": "b. 1952",
+      "roles": {"it": "Autore ed esperto di linguaggio del corpo", "es": "Autor y experto en lenguaje corporal", "la": "Scriptor de corporis sermone"}
+    },
+    "tr": {
+      "it": ["Il corpo parla prima delle parole — impara a leggerlo.", "Pease ha catalogato come postura, gesto, distanza e volto portino un significato che spesso contraddice o prevale su ciò che si dice. Chi ascolta giudica sincerità e status da questi segnali, di solito senza accorgersene, e uno scarto tra parola e corpo genera diffidenza. Leggere i segnali dell'altro, e allineare i propri, decide gran parte di come un messaggio arriva davvero.", "Nella prossima conversazione importante, osserva lo scarto tra ciò che l'altro dice e come si tiene — e controlla che la tua postura concordi con le tue parole.", "The Definitive Book of Body Language, 2004"],
+      "es": ["El cuerpo habla antes que las palabras — aprende a leerlo.", "Pease catalogó cómo la postura, el gesto, la distancia y el rostro portan un significado que a menudo contradice o se impone a lo que se dice. Quien escucha juzga la sinceridad y el estatus por estas señales, casi siempre sin advertirlo, y un desajuste entre palabra y cuerpo genera desconfianza. Leer las señales del otro, y alinear las propias, decide gran parte de cómo llega de verdad un mensaje.", "En tu próxima conversación importante, observa la brecha entre lo que el otro dice y cómo se sostiene — y comprueba que tu postura concuerde con tus palabras.", "The Definitive Book of Body Language, 2004"],
+      "la": ["Corpus ante verba loquitur."]
+    },
+    "duo": {"ids": ["m77", "a107"], "th": "persuasion",
+      "br": {"en": "Aristotle names the three proofs of speech — character, emotion, argument. Pease shows that two of them travel largely through the body, read before a single word is weighed. The oldest account of persuasion meets the modern catalogue of its silent half.", "it": "Aristotele nomina le tre prove del discorso — carattere, emozione, argomento. Pease mostra che due di esse viaggiano in gran parte attraverso il corpo, lette prima che una sola parola sia pesata. Il più antico resoconto della persuasione incontra il catalogo moderno della sua metà silenziosa.", "es": "Aristóteles nombra las tres pruebas del discurso — carácter, emoción, argumento. Pease muestra que dos de ellas viajan en gran parte por el cuerpo, leídas antes de sopesar una sola palabra. El relato más antiguo de la persuasión se encuentra con el catálogo moderno de su mitad silenciosa.", "la": "Mores et motus corpore, non verbis, produntur."}},
+    "added": "2026-12-09T08:00:00Z",
+    "batch": "2026-12-09-01"
+  },
+  {
+    "id": "m78",
+    "t": "canfield",
+    "era": "2005",
+    "src": "The Success Principles, 2005",
+    "h": "Outcome equals the event plus your response to it.",
+    "b": "Canfield's first principle is total responsibility, captured in a formula: Event plus Response equals Outcome. You rarely control the events, but the response is yours, and it is the response that bends the result. Blaming circumstance surrenders the one lever you actually hold; owning your reaction — even to what you did not choose — is where any change in outcome has to begin.",
+    "d": "Take one situation you have been blaming on circumstances. Write the event, then list three responses still open to you, and choose the one that improves the outcome.",
+    "tg": ["character"],
+    "v": true,
+    "source_url": "https://jackcanfield.com/images/stories/the-success-principles-2-chapters.pdf",
+    "thinker": {
+      "n": "Jack Canfield", "i": "JC", "r": "Author and success coach", "w": "m", "y": "b. 1944",
+      "roles": {"it": "Autore e coach del successo", "es": "Autor y coach del éxito", "la": "Scriptor et magister prosperitatis"}
+    },
+    "tr": {
+      "it": ["Il risultato è l'evento più la tua risposta a esso.", "Il primo principio di Canfield è la responsabilità totale, racchiusa in una formula: Evento più Risposta uguale Risultato. Raramente controlli gli eventi, ma la risposta è tua, ed è la risposta a piegare l'esito. Dare la colpa alle circostanze significa cedere l'unica leva che davvero possiedi; farsi carico della propria reazione — anche a ciò che non hai scelto — è il punto da cui ogni cambiamento di risultato deve partire.", "Prendi una situazione che stai attribuendo alle circostanze. Scrivi l'evento, poi elenca tre risposte ancora aperte e scegli quella che migliora l'esito.", "The Success Principles, 2005"],
+      "es": ["El resultado es el suceso más tu respuesta a él.", "El primer principio de Canfield es la responsabilidad total, resumida en una fórmula: Suceso más Respuesta igual Resultado. Rara vez controlas los sucesos, pero la respuesta es tuya, y es la respuesta la que tuerce el resultado. Culpar a la circunstancia es ceder la única palanca que de verdad tienes; hacerte cargo de tu reacción — incluso ante lo que no elegiste — es donde todo cambio de resultado debe empezar.", "Toma una situación que estés culpando a las circunstancias. Escribe el suceso, luego enumera tres respuestas aún abiertas y elige la que mejora el resultado.", "The Success Principles, 2005"],
+      "la": ["Eventus et responsum exitum faciunt."]
+    },
+    "duo": {"ids": ["m78", "a05"], "th": "character",
+      "br": {"en": "Epictetus draws the line between what is up to us and what is not; Canfield turns the same insight into arithmetic — the event is given, the response is ours, the outcome follows. Twenty centuries apart, one counsel: govern the part you hold.", "it": "Epitteto traccia la linea tra ciò che dipende da noi e ciò che non dipende; Canfield trasforma la stessa intuizione in aritmetica — l'evento è dato, la risposta è nostra, l'esito segue. A venti secoli di distanza, un solo consiglio: governa la parte che è tua.", "es": "Epicteto traza la línea entre lo que depende de nosotros y lo que no; Canfield convierte la misma idea en aritmética — el suceso está dado, la respuesta es nuestra, el resultado sigue. A veinte siglos de distancia, un solo consejo: gobierna la parte que es tuya.", "la": "Quod in nobis est rege; cetera eveniant."}},
+    "added": "2026-12-09T08:00:00Z",
+    "batch": "2026-12-09-01"
+  },
+  {
+    "id": "m79",
+    "t": "melrobbins",
+    "era": "2017",
+    "src": "The 5 Second Rule, 2017",
+    "h": "Count five, then move, before hesitation kills the impulse.",
+    "b": "Robbins noticed that the instinct to act survives only seconds before the brain talks you out of it. Her remedy is a starting ritual: the moment you feel the push toward something you know you should do, count backward five-four-three-two-one and physically move. The countdown interrupts the hesitation and hands control back to intention before doubt can reassert itself.",
+    "d": "Next time you feel the pull to do something you keep avoiding, count 5-4-3-2-1 and take one physical action within those five seconds — stand, dial, open the file.",
+    "tg": ["focus", "character"],
+    "v": true,
+    "source_url": "https://www.goodreads.com/book/show/31670875-the-5-second-rule",
+    "thinker": {
+      "n": "Mel Robbins", "i": "MR", "r": "Author and speaker on behaviour change", "w": "m", "y": "b. 1968",
+      "roles": {"it": "Autrice e oratrice sul cambiamento del comportamento", "es": "Autora y oradora sobre el cambio de conducta", "la": "Scriptrix de moribus mutandis"}
+    },
+    "tr": {
+      "it": ["Conta fino a cinque e muoviti, prima che l'esitazione uccida lo slancio.", "Robbins ha notato che l'istinto di agire sopravvive solo pochi secondi prima che il cervello ti dissuada. Il suo rimedio è un rito d'avvio: nel momento in cui senti la spinta verso qualcosa che sai di dover fare, conta all'indietro cinque-quattro-tre-due-uno e muoviti fisicamente. Il conto alla rovescia interrompe l'esitazione e restituisce il controllo all'intenzione prima che il dubbio riprenda il sopravvento.", "La prossima volta che senti la spinta a fare qualcosa che continui a evitare, conta 5-4-3-2-1 e compi un'azione fisica entro quei cinque secondi — alzati, chiama, apri il file.", "The 5 Second Rule, 2017"],
+      "es": ["Cuenta hasta cinco y muévete, antes de que la duda mate el impulso.", "Robbins notó que el instinto de actuar sobrevive solo unos segundos antes de que el cerebro te disuada. Su remedio es un ritual de arranque: en cuanto sientes el empujón hacia algo que sabes que debes hacer, cuenta hacia atrás cinco-cuatro-tres-dos-uno y muévete físicamente. La cuenta atrás interrumpe la vacilación y devuelve el control a la intención antes de que la duda vuelva a imponerse.", "La próxima vez que sientas el tirón de hacer algo que sigues evitando, cuenta 5-4-3-2-1 y realiza una acción física dentro de esos cinco segundos — levántate, llama, abre el archivo.", "The 5 Second Rule, 2017"],
+      "la": ["Quinque numera, deinde age."]
+    },
+    "duo": {"ids": ["m79", "a63"], "th": "focus",
+      "br": {"en": "Yamamoto's samurai resolves within seven breaths; Robbins counts down from five — both fix a short window after which decision rots into delay. The warrior and the modern coach agree that hesitation, not difficulty, is what most often stops the act.", "it": "Il samurai di Yamamoto decide nello spazio di sette respiri; Robbins conta alla rovescia da cinque — entrambi fissano una breve finestra oltre la quale la decisione marcisce in rinvio. Il guerriero e la coach moderna concordano: è l'esitazione, non la difficoltà, a fermare più spesso l'atto.", "es": "El samurái de Yamamoto resuelve en el espacio de siete respiraciones; Robbins cuenta hacia atrás desde cinco — ambos fijan una ventana breve tras la cual la decisión se pudre en demora. El guerrero y la coach moderna coinciden: es la vacilación, no la dificultad, lo que más a menudo detiene el acto.", "la": "Non labor sed mora rem saepe prohibet."}},
+    "added": "2026-12-09T08:00:00Z",
+    "batch": "2026-12-09-01"
+  }
+]

@@ -939,5 +939,36 @@
    "m76": "https://www.goodreads.com/book/show/73127.Secrets_of_Power_Negotiating"
   },
   "note": "4 Valley management theorists, 3 Ancients, 3 Masters; 3 dialogues incl. all-wing conflict trio"
+ },
+ {
+  "at": "2026-12-09T22:07:23Z",
+  "batch": "2026-12-09-01",
+  "by": "lyceum-curator",
+  "ids": [
+   "v151",
+   "v152",
+   "v153",
+   "v154",
+   "a131",
+   "a132",
+   "a133",
+   "m77",
+   "m78",
+   "m79"
+  ],
+  "verified": 10,
+  "sources": {
+   "v151": "https://reallifemag.com/bundling-and-unbundling/",
+   "v152": "https://www.inverse.com/article/13038-jack-dorsey-on-twitter-s-140-character-limit-it-s-staying",
+   "v153": "https://www.goodreads.com/book/show/32491665-wtf",
+   "v154": "https://press.umich.edu/Books/I/Increasing-Returns-and-Path-Dependence-in-the-Economy2",
+   "a131": "https://www.econlib.org/library/Malthus/malPop.html",
+   "a132": "https://www.econlib.org/library/Say/sayT.html",
+   "a133": "https://billofrightsinstitute.org/primary-sources/federalist-no-70/",
+   "m77": "https://en.wikipedia.org/wiki/Body_Language_(book)",
+   "m78": "https://jackcanfield.com/images/stories/the-success-principles-2-chapters.pdf",
+   "m79": "https://www.goodreads.com/book/show/31670875-the-5-second-rule"
+  },
+  "note": "4 Valley, 3 Ancients, 3 Masters; 8 dialogues incl. one tri-wing; 10/10 verified"
  }
 ]

@@ -4075,5 +4075,135 @@
    "es": "Formador de negociación",
    "la": "Negotiationis magister"
   }
+ },
+ "barksdale": {
+  "n": "Jim Barksdale",
+  "i": "JB",
+  "r": "Internet executive, CEO of Netscape",
+  "w": "v",
+  "y": "b. 1943",
+  "names": {},
+  "roles": {
+   "it": "Dirigente di Internet, CEO di Netscape",
+   "es": "Directivo de internet, CEO de Netscape",
+   "la": "Praefectus interretialis"
+  }
+ },
+ "dorsey": {
+  "n": "Jack Dorsey",
+  "i": "JD",
+  "r": "Co-founder of Twitter and Square",
+  "w": "v",
+  "y": "b. 1976",
+  "names": {},
+  "roles": {
+   "it": "Cofondatore di Twitter e Square",
+   "es": "Cofundador de Twitter y Square",
+   "la": "Conditor societatum interretialium"
+  }
+ },
+ "oreilly": {
+  "n": "Tim O'Reilly",
+  "i": "TO",
+  "r": "Technology publisher, founder of O'Reilly Media",
+  "w": "v",
+  "y": "b. 1954",
+  "names": {},
+  "roles": {
+   "it": "Editore tecnologico, fondatore di O'Reilly Media",
+   "es": "Editor tecnológico, fundador de O'Reilly Media",
+   "la": "Editor librorum technicorum"
+  }
+ },
+ "brianarthur": {
+  "n": "W. Brian Arthur",
+  "i": "BA",
+  "r": "Economist of technology and complexity",
+  "w": "v",
+  "y": "b. 1945",
+  "names": {},
+  "roles": {
+   "it": "Economista della tecnologia e della complessità",
+   "es": "Economista de la tecnología y la complejidad",
+   "la": "Oeconomus technologiae"
+  }
+ },
+ "malthus": {
+  "n": "Thomas Malthus",
+  "i": "TM",
+  "r": "Economist and demographer",
+  "w": "a",
+  "y": "1766-1834",
+  "names": {},
+  "roles": {
+   "it": "Economista e demografo",
+   "es": "Economista y demógrafo",
+   "la": "Oeconomus et demographus"
+  }
+ },
+ "say": {
+  "n": "Jean-Baptiste Say",
+  "i": "JS",
+  "r": "Classical economist",
+  "w": "a",
+  "y": "1767-1832",
+  "names": {},
+  "roles": {
+   "it": "Economista classico",
+   "es": "Economista clásico",
+   "la": "Oeconomus classicus"
+  }
+ },
+ "hamilton": {
+  "n": "Alexander Hamilton",
+  "i": "AH",
+  "r": "Statesman, first U.S. Treasury Secretary",
+  "w": "a",
+  "y": "1755-1804",
+  "names": {},
+  "roles": {
+   "it": "Statista, primo Segretario al Tesoro degli Stati Uniti",
+   "es": "Estadista, primer secretario del Tesoro de EE. UU.",
+   "la": "Vir rei publicae, aerarii praefectus"
+  }
+ },
+ "pease": {
+  "n": "Allan Pease",
+  "i": "AP",
+  "r": "Author and expert on body language",
+  "w": "m",
+  "y": "b. 1952",
+  "names": {},
+  "roles": {
+   "it": "Autore ed esperto di linguaggio del corpo",
+   "es": "Autor y experto en lenguaje corporal",
+   "la": "Scriptor de corporis sermone"
+  }
+ },
+ "canfield": {
+  "n": "Jack Canfield",
+  "i": "JC",
+  "r": "Author and success coach",
+  "w": "m",
+  "y": "b. 1944",
+  "names": {},
+  "roles": {
+   "it": "Autore e coach del successo",
+   "es": "Autor y coach del éxito",
+   "la": "Scriptor et magister prosperitatis"
+  }
+ },
+ "melrobbins": {
+  "n": "Mel Robbins",
+  "i": "MR",
+  "r": "Author and speaker on behaviour change",
+  "w": "m",
+  "y": "b. 1968",
+  "names": {},
+  "roles": {
+   "it": "Autrice e oratrice sul cambiamento del comportamento",
+   "es": "Autora y oradora sobre el cambio de conducta",
+   "la": "Scriptrix de moribus mutandis"
+  }
  }
 }
