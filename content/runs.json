@@ -970,5 +970,36 @@
    "m79": "https://www.goodreads.com/book/show/31670875-the-5-second-rule"
   },
   "note": "4 Valley, 3 Ancients, 3 Masters; 8 dialogues incl. one tri-wing; 10/10 verified"
+ },
+ {
+  "at": "2026-12-10T23:47:37Z",
+  "batch": "2026-12-10-01",
+  "by": "lyceum-curator",
+  "ids": [
+   "v155",
+   "v156",
+   "v157",
+   "v158",
+   "a134",
+   "a135",
+   "a136",
+   "m80",
+   "m81",
+   "m82"
+  ],
+  "verified": 10,
+  "sources": {
+   "v155": "https://en.wikipedia.org/wiki/Philip_Arthur_Fisher",
+   "v156": "https://en.wikipedia.org/wiki/Masaaki_Imai",
+   "v157": "https://www.london.edu/think/the-shamrock-organisation",
+   "v158": "https://en.wikipedia.org/wiki/Peopleware:_Productive_Projects_and_Teams",
+   "a134": "https://en.wikipedia.org/wiki/Summa_de_arithmetica",
+   "a135": "https://www.ebsco.com/research-starters/literature-and-writing/letters-his-son-lord-chesterfield",
+   "a136": "https://www.gutenberg.org/ebooks/4238",
+   "m80": "https://barrypopik.com/blog/dont_sell_the_steak_sell_the_sizzle",
+   "m81": "https://en.wikipedia.org/wiki/Learned_optimism",
+   "m82": "https://www.oreilly.com/library/view/crucial-conversations/9780071771320"
+  },
+  "note": "4 Valley, 3 Ancients, 3 Masters; all new thinkers off-roster; trio Chesterfield-Edmondson-Patterson"
  }
 ]

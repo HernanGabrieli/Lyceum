@@ -1569,5 +1569,45 @@
    "es": "El samurái de Yamamoto resuelve en el espacio de siete respiraciones; Robbins cuenta hacia atrás desde cinco — ambos fijan una ventana breve tras la cual la decisión se pudre en demora. El guerrero y la coach moderna coinciden: es la vacilación, no la dificultad, lo que más a menudo detiene el acto.",
    "la": "Non labor sed mora rem saepe prohibet."
   }
+ },
+ {
+  "ids": [
+   "a134",
+   "v155"
+  ],
+  "th": "money",
+  "br": {
+   "en": "Pacioli taught merchants to trust nothing that the balanced books did not show; Fisher answered, four and a half centuries later, that the books show only the past. Keep both: the ledger for discipline, the conversations for direction.",
+   "it": "Pacioli insegnava ai mercanti a non fidarsi di nulla che i libri in pareggio non mostrassero; Fisher rispose, quattro secoli e mezzo dopo, che i libri mostrano solo il passato. Tienili entrambi: il registro per la disciplina, le conversazioni per la direzione.",
+   "es": "Pacioli enseñaba a los mercaderes a no fiarse de nada que los libros cuadrados no mostraran; Fisher respondió, cuatro siglos y medio después, que los libros solo muestran el pasado. Conserva ambos: el libro mayor para la disciplina, las conversaciones para el rumbo.",
+   "la": "Rationes praeterita docent; homines futura."
+  }
+ },
+ {
+  "ids": [
+   "a136",
+   "v156"
+  ],
+  "th": "building",
+  "br": {
+   "en": "Babbage split work so that the costly skill is bought only where it is needed; Imai asked every worker in that divided process to improve it. The tension is useful: design the division from above, then let the people inside it redesign it from below.",
+   "it": "Babbage divideva il lavoro per comprare l'abilità costosa solo dove serve; Imai chiese a ogni lavoratore di quel processo diviso di migliorarlo. La tensione è utile: disegna la divisione dall'alto, poi lascia che chi vi lavora la ridisegni dal basso.",
+   "es": "Babbage dividía el trabajo para comprar la habilidad cara solo donde hace falta; Imai pidió a cada trabajador de ese proceso dividido que lo mejorase. La tensión es útil: diseña la división desde arriba y deja que quienes trabajan en ella la rediseñen desde abajo.",
+   "la": "Divide desuper, emenda infra."
+  }
+ },
+ {
+  "ids": [
+   "a135",
+   "v68",
+   "m82"
+  ],
+  "th": "leadership",
+  "br": {
+   "en": "Chesterfield kept the substance firm and the manner gentle; Edmondson showed that teams learn only when speaking up is safe; Patterson turned both into a drill for the tense meeting. Across three centuries the lesson holds: safety in the room is what lets a hard point land.",
+   "it": "Chesterfield teneva ferma la sostanza e gentili i modi; Edmondson mostrò che le squadre imparano solo quando parlare è sicuro; Patterson trasformò entrambe le cose in un esercizio per la riunione tesa. In tre secoli la lezione regge: la sicurezza nella stanza è ciò che fa arrivare un punto difficile.",
+   "es": "Chesterfield mantenía firme el fondo y suaves las formas; Edmondson mostró que los equipos aprenden solo cuando hablar es seguro; Patterson convirtió ambas cosas en un ejercicio para la reunión tensa. En tres siglos la lección se mantiene: la seguridad en la sala es lo que permite que un punto difícil llegue.",
+   "la": "Ubi tuto dicitur, dura verba audiuntur."
+  }
  }
 ]

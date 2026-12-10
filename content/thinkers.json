@@ -4205,5 +4205,137 @@
    "es": "Autora y oradora sobre el cambio de conducta",
    "la": "Scriptrix de moribus mutandis"
   }
+ },
+ "fisher": {
+  "n": "Philip A. Fisher",
+  "i": "PF",
+  "r": "Growth investor and author",
+  "w": "v",
+  "y": "1907–2004",
+  "names": {},
+  "roles": {
+   "it": "Investitore growth e autore",
+   "es": "Inversor de crecimiento y autor",
+   "la": "Pecuniae collocator et scriptor"
+  }
+ },
+ "imai": {
+  "n": "Masaaki Imai",
+  "i": "MI",
+  "r": "Management consultant, founder of the Kaizen Institute",
+  "w": "v",
+  "y": "1930–2023",
+  "names": {},
+  "roles": {
+   "it": "Consulente di direzione, fondatore del Kaizen Institute",
+   "es": "Consultor de dirección, fundador del Kaizen Institute",
+   "la": "Consiliarius negotiorum"
+  }
+ },
+ "handy": {
+  "n": "Charles Handy",
+  "i": "CH",
+  "r": "Management thinker and social philosopher",
+  "w": "v",
+  "y": "1932–2024",
+  "names": {},
+  "roles": {
+   "it": "Pensatore del management e filosofo sociale",
+   "es": "Pensador de la gestión y filósofo social",
+   "la": "Philosophus rerum civilium"
+  }
+ },
+ "demarco": {
+  "n": "Tom DeMarco",
+  "i": "TD",
+  "r": "Software engineer and management author",
+  "w": "v",
+  "y": "b. 1940",
+  "names": {},
+  "roles": {
+   "it": "Ingegnere del software e autore di management",
+   "es": "Ingeniero de software y autor de gestión",
+   "la": "Machinarum programmator et scriptor"
+  }
+ },
+ "pacioli": {
+  "n": "Luca Pacioli",
+  "i": "LP",
+  "r": "Franciscan friar and mathematician",
+  "w": "a",
+  "y": "c. 1447–1517",
+  "names": {},
+  "roles": {
+   "it": "Frate francescano e matematico",
+   "es": "Fraile franciscano y matemático",
+   "la": "Frater minor et mathematicus"
+  }
+ },
+ "chesterfield": {
+  "n": "Lord Chesterfield",
+  "i": "LC",
+  "r": "Statesman, diplomat and letter writer",
+  "w": "a",
+  "y": "1694–1773",
+  "names": {
+   "la": "Comes Chesterfieldiensis"
+  },
+  "roles": {
+   "it": "Statista, diplomatico e autore di lettere",
+   "es": "Estadista, diplomático y autor de cartas",
+   "la": "Vir publicus, legatus, epistularum scriptor"
+  }
+ },
+ "babbage": {
+  "n": "Charles Babbage",
+  "i": "CB",
+  "r": "Mathematician, inventor and economist of manufacturing",
+  "w": "a",
+  "y": "1791–1871",
+  "names": {},
+  "roles": {
+   "it": "Matematico, inventore ed economista della manifattura",
+   "es": "Matemático, inventor y economista de la manufactura",
+   "la": "Mathematicus et machinarum inventor"
+  }
+ },
+ "wheeler": {
+  "n": "Elmer Wheeler",
+  "i": "EW",
+  "r": "Sales trainer, founder of the Tested Selling Institute",
+  "w": "m",
+  "y": "1903–1968",
+  "names": {},
+  "roles": {
+   "it": "Formatore di vendita, fondatore del Tested Selling Institute",
+   "es": "Formador de ventas, fundador del Tested Selling Institute",
+   "la": "Magister vendendi"
+  }
+ },
+ "seligman": {
+  "n": "Martin Seligman",
+  "i": "MS",
+  "r": "Psychologist, founder of positive psychology",
+  "w": "m",
+  "y": "b. 1942",
+  "names": {},
+  "roles": {
+   "it": "Psicologo, fondatore della psicologia positiva",
+   "es": "Psicólogo, fundador de la psicología positiva",
+   "la": "Psychologus"
+  }
+ },
+ "patterson": {
+  "n": "Kerry Patterson",
+  "i": "KP",
+  "r": "Communication trainer and author",
+  "w": "m",
+  "y": "1946–2020",
+  "names": {},
+  "roles": {
+   "it": "Formatore di comunicazione e autore",
+   "es": "Formador en comunicación y autor",
+   "la": "Magister colloquendi"
+  }
  }
 }

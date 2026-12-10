@@ -1,0 +1,264 @@
+[
+  {
+    "id": "v155",
+    "t": "fisher",
+    "era": "1958",
+    "src": "Common Stocks and Uncommon Profits, 1958",
+    "h": "Before you buy a business, ask the people around it, not only its reports.",
+    "b": "Fisher argued that the financial statements show what a company was, while customers, suppliers, competitors and former employees know what it is becoming. He called this gathering of informal evidence scuttlebutt. Views from many independent sides converge on a reliable picture of management quality, product strength and research depth. Investors who skip it buy numbers and miss the business behind them.",
+    "d": "Before your next investment or acquisition, interview three customers, one supplier and one former employee, and write down where their picture differs from the reports.",
+    "tg": ["money", "risk"],
+    "v": true,
+    "source_url": "https://en.wikipedia.org/wiki/Philip_Arthur_Fisher",
+    "note": "Second source: Wiley reissue (Harper & Brothers, 1958) and valueresearchonline.com on the scuttlebutt chapter.",
+    "thinker": {
+      "n": "Philip A. Fisher", "i": "PF", "r": "Growth investor and author", "w": "v", "y": "1907–2004",
+      "roles": {"it": "Investitore growth e autore", "es": "Inversor de crecimiento y autor", "la": "Pecuniae collocator et scriptor"}
+    },
+    "tr": {
+      "it": ["Prima di comprare un'azienda, interroga chi le sta intorno, non solo i suoi bilanci.", "Fisher sosteneva che i bilanci mostrano ciò che un'azienda è stata, mentre clienti, fornitori, concorrenti ed ex dipendenti sanno ciò che sta diventando. Chiamava questa raccolta di indizi informali scuttlebutt, le voci di banchina. Molti punti di vista indipendenti convergono su un quadro affidabile della qualità del management, della forza dei prodotti e della ricerca. Chi la salta compra numeri e perde l'azienda che c'è dietro.", "Prima del prossimo investimento o acquisizione, intervista tre clienti, un fornitore e un ex dipendente, e annota dove il loro quadro diverge dai bilanci.", "Common Stocks and Uncommon Profits, 1958"],
+      "es": ["Antes de comprar una empresa, pregunta a quienes la rodean, no solo a sus informes.", "Fisher sostenía que los estados financieros muestran lo que una empresa fue, mientras que clientes, proveedores, competidores y antiguos empleados saben en qué se está convirtiendo. Llamó a esta recogida de pruebas informales scuttlebutt, los rumores del muelle. Muchas miradas independientes convergen en una imagen fiable de la calidad de la dirección, la fuerza del producto y la investigación. Quien la omite compra cifras y pierde el negocio que hay detrás.", "Antes de tu próxima inversión o adquisición, entrevista a tres clientes, un proveedor y un antiguo empleado, y anota dónde su imagen difiere de los informes.", "Acciones ordinarias y beneficios extraordinarios, 1958"],
+      "la": ["Antequam negotium emas, circumstantes interroga, non solas rationes."]
+    },
+    "duo": {"ids": ["a134", "v155"], "th": "money",
+      "br": {
+        "en": "Pacioli taught merchants to trust nothing that the balanced books did not show; Fisher answered, four and a half centuries later, that the books show only the past. Keep both: the ledger for discipline, the conversations for direction.",
+        "it": "Pacioli insegnava ai mercanti a non fidarsi di nulla che i libri in pareggio non mostrassero; Fisher rispose, quattro secoli e mezzo dopo, che i libri mostrano solo il passato. Tienili entrambi: il registro per la disciplina, le conversazioni per la direzione.",
+        "es": "Pacioli enseñaba a los mercaderes a no fiarse de nada que los libros cuadrados no mostraran; Fisher respondió, cuatro siglos y medio después, que los libros solo muestran el pasado. Conserva ambos: el libro mayor para la disciplina, las conversaciones para el rumbo.",
+        "la": "Rationes praeterita docent; homines futura."
+      }},
+    "added": "2026-12-10T08:00:00Z",
+    "batch": "2026-12-10-01"
+  },
+  {
+    "id": "v156",
+    "t": "imai",
+    "era": "1986",
+    "src": "Kaizen: The Key to Japan's Competitive Success, 1986",
+    "h": "Small improvements by everyone, every day, outrun the occasional great leap.",
+    "b": "Imai contrasted Western management, which waits for large innovations funded from the top, with kaizen: continuous, low-cost improvement owned by every worker at the place where value is made. Each change is modest, but they compound and rarely need capital. Innovation without kaizen decays after launch, because standards slip once the project team leaves. Kaizen keeps the gain and builds on it.",
+    "d": "Ask each team to bring one small improvement to its own process this week, adopt the best ones at once and record them as the new standard.",
+    "tg": ["building", "focus"],
+    "v": true,
+    "source_url": "https://en.wikipedia.org/wiki/Masaaki_Imai",
+    "note": "Second source: Kirkus Reviews and university library catalogues (Random House Business Division, 1986).",
+    "thinker": {
+      "n": "Masaaki Imai", "i": "MI", "r": "Management consultant, founder of the Kaizen Institute", "w": "v", "y": "1930–2023",
+      "roles": {"it": "Consulente di direzione, fondatore del Kaizen Institute", "es": "Consultor de dirección, fundador del Kaizen Institute", "la": "Consiliarius negotiorum"}
+    },
+    "tr": {
+      "it": ["Piccoli miglioramenti di tutti, ogni giorno, superano il raro grande balzo.", "Imai contrapponeva la gestione occidentale, che attende grandi innovazioni finanziate dall'alto, al kaizen: un miglioramento continuo e a basso costo, affidato a ogni lavoratore nel luogo in cui si crea valore. Ogni cambiamento è modesto, ma i cambiamenti si sommano e raramente richiedono capitale. L'innovazione senza kaizen decade dopo il lancio, perché gli standard scivolano quando il gruppo di progetto se ne va. Il kaizen conserva il guadagno e vi costruisce sopra.", "Chiedi a ogni squadra di portare questa settimana un piccolo miglioramento al proprio processo, adotta subito i migliori e registrali come nuovo standard.", "Kaizen. La chiave del successo competitivo giapponese, 1986"],
+      "es": ["Pequeñas mejoras de todos, cada día, superan al raro gran salto.", "Imai contrapuso la gestión occidental, que espera grandes innovaciones financiadas desde arriba, al kaizen: una mejora continua y de bajo coste, en manos de cada trabajador allí donde se crea valor. Cada cambio es modesto, pero se acumulan y rara vez necesitan capital. La innovación sin kaizen decae tras el lanzamiento, porque los estándares se relajan cuando el equipo del proyecto se marcha. El kaizen conserva la ganancia y construye sobre ella.", "Pide a cada equipo que aporte esta semana una pequeña mejora a su propio proceso, adopta enseguida las mejores y regístralas como nuevo estándar.", "Kaizen. La clave de la ventaja competitiva japonesa, 1986"],
+      "la": ["Parva cotidie ab omnibus emendata magnum saltum superant."]
+    },
+    "duo": {"ids": ["a136", "v156"], "th": "building",
+      "br": {
+        "en": "Babbage split work so that the costly skill is bought only where it is needed; Imai asked every worker in that divided process to improve it. The tension is useful: design the division from above, then let the people inside it redesign it from below.",
+        "it": "Babbage divideva il lavoro per comprare l'abilità costosa solo dove serve; Imai chiese a ogni lavoratore di quel processo diviso di migliorarlo. La tensione è utile: disegna la divisione dall'alto, poi lascia che chi vi lavora la ridisegni dal basso.",
+        "es": "Babbage dividía el trabajo para comprar la habilidad cara solo donde hace falta; Imai pidió a cada trabajador de ese proceso dividido que lo mejorase. La tensión es útil: diseña la división desde arriba y deja que quienes trabajan en ella la rediseñen desde abajo.",
+        "la": "Divide desuper, emenda infra."
+      }},
+    "added": "2026-12-10T08:00:00Z",
+    "batch": "2026-12-10-01"
+  },
+  {
+    "id": "v157",
+    "t": "handy",
+    "era": "1989",
+    "src": "The Age of Unreason, 1989",
+    "h": "Run the firm as a shamrock: a small core, a contract fringe and a flexible workforce.",
+    "b": "Handy observed that organisations were shrinking their permanent staff to a core of professionals and managers who hold the essential knowledge. Specialised work moves to a contractual fringe paid for results, and peaks are met by a flexible, part-time workforce. Each leaf needs a different deal and different loyalty. Firms that manage all three as if they were the core overpay some people and lose the commitment of others.",
+    "d": "Map your people onto the three leaves, then check whether each group's contract, pay and information match the role it actually plays.",
+    "tg": ["building", "strategy"],
+    "v": true,
+    "source_url": "https://www.london.edu/think/the-shamrock-organisation",
+    "note": "London Business School on the shamrock organisation; Wikipedia (Charles Handy) confirms The Age of Unreason, 1989.",
+    "thinker": {
+      "n": "Charles Handy", "i": "CH", "r": "Management thinker and social philosopher", "w": "v", "y": "1932–2024",
+      "roles": {"it": "Pensatore del management e filosofo sociale", "es": "Pensador de la gestión y filósofo social", "la": "Philosophus rerum civilium"}
+    },
+    "tr": {
+      "it": ["Gestisci l'impresa come un trifoglio: un nucleo piccolo, una frangia a contratto e una forza lavoro flessibile.", "Handy osservava che le organizzazioni riducevano il personale stabile a un nucleo di professionisti e manager che custodiscono il sapere essenziale. Il lavoro specialistico passa a una frangia contrattuale pagata sui risultati, e i picchi sono coperti da una forza lavoro flessibile e part-time. Ogni foglia richiede un patto diverso e una lealtà diversa. Le imprese che gestiscono tutte e tre come se fossero il nucleo pagano troppo alcuni e perdono l'impegno di altri.", "Distribuisci le tue persone sulle tre foglie, poi verifica se contratto, retribuzione e informazioni di ciascun gruppo corrispondono al ruolo che svolge davvero.", "L'epoca dell'irrazionalità, 1989"],
+      "es": ["Dirige la empresa como un trébol: un núcleo pequeño, una franja contratada y una plantilla flexible.", "Handy observó que las organizaciones reducían su plantilla fija a un núcleo de profesionales y directivos que guardan el conocimiento esencial. El trabajo especializado pasa a una franja contractual pagada por resultados, y los picos se cubren con una plantilla flexible y a tiempo parcial. Cada hoja necesita un trato distinto y una lealtad distinta. Las empresas que gestionan las tres como si fueran el núcleo pagan de más a unos y pierden el compromiso de otros.", "Sitúa a tu gente en las tres hojas y comprueba si el contrato, el sueldo y la información de cada grupo encajan con el papel que realmente cumple.", "La era de la irracionalidad, 1989"],
+      "la": ["Rege societatem ut trifolium: nucleum parvum, conductos, operas mobiles."]
+    },
+    "added": "2026-12-10T08:00:00Z",
+    "batch": "2026-12-10-01"
+  },
+  {
+    "id": "v158",
+    "t": "demarco",
+    "era": "1987",
+    "src": "Peopleware: Productive Projects and Teams, 1987 (with Timothy Lister)",
+    "h": "Most project failures are sociological, not technological.",
+    "b": "DeMarco and Lister studied software projects and found that few failed for technical reasons. They failed through poor communication, high turnover, noisy offices that break concentration and teams that never jelled. Managers still reach for tools and methods because those are easier to change than working conditions. The larger and cheaper gains lie in quiet space, stable teams and protected time.",
+    "d": "On your most troubled project, list the last three delays and mark each as technical or human; fix the human ones first.",
+    "tg": ["leadership", "building"],
+    "v": true,
+    "source_url": "https://en.wikipedia.org/wiki/Peopleware:_Productive_Projects_and_Teams",
+    "note": "Second source: publisher excerpt on InformIT (Addison-Wesley).",
+    "thinker": {
+      "n": "Tom DeMarco", "i": "TD", "r": "Software engineer and management author", "w": "v", "y": "b. 1940",
+      "roles": {"it": "Ingegnere del software e autore di management", "es": "Ingeniero de software y autor de gestión", "la": "Machinarum programmator et scriptor"}
+    },
+    "tr": {
+      "it": ["La maggior parte dei progetti fallisce per ragioni sociologiche, non tecnologiche.", "DeMarco e Lister studiarono progetti software e scoprirono che pochi fallivano per motivi tecnici. Fallivano per comunicazione scarsa, alto ricambio del personale, uffici rumorosi che spezzano la concentrazione e squadre che non si amalgamavano mai. I manager ricorrono comunque a strumenti e metodi, perché sono più facili da cambiare delle condizioni di lavoro. I guadagni più grandi ed economici stanno nel silenzio, nelle squadre stabili e nel tempo protetto.", "Sul tuo progetto più in difficoltà elenca gli ultimi tre ritardi e segna ciascuno come tecnico o umano; risolvi prima quelli umani.", "Peopleware. Progetti e team produttivi, 1987 (con Timothy Lister)"],
+      "es": ["La mayoría de los proyectos fracasan por razones sociológicas, no tecnológicas.", "DeMarco y Lister estudiaron proyectos de software y vieron que pocos fracasaban por motivos técnicos. Fracasaban por mala comunicación, alta rotación, oficinas ruidosas que rompen la concentración y equipos que nunca llegaban a cuajar. Los directivos siguen recurriendo a herramientas y métodos porque son más fáciles de cambiar que las condiciones de trabajo. Las ganancias mayores y más baratas están en el silencio, los equipos estables y el tiempo protegido.", "En tu proyecto más problemático, enumera los tres últimos retrasos y marca cada uno como técnico o humano; resuelve primero los humanos.", "Peopleware. Proyectos y equipos productivos, 1987 (con Timothy Lister)"],
+      "la": ["Incepta plerumque hominum vitio, non machinarum, cadunt."]
+    },
+    "added": "2026-12-10T08:00:00Z",
+    "batch": "2026-12-10-01"
+  },
+  {
+    "id": "a134",
+    "t": "pacioli",
+    "era": "1494",
+    "src": "Summa de arithmetica, geometria, proportioni et proportionalita, 1494",
+    "h": "Record every transaction twice, and the books will tell you when something is wrong.",
+    "b": "Pacioli set down the Venetian method that merchants already used: every entry appears as a debit in one account and a credit in another, so the totals must balance. The check is built into the method; an error or a theft shows up as a difference. His treatise spread the practice across Europe and made a firm's position legible to owners, partners and lenders alike.",
+    "d": "Pick one figure your team reports each month and trace it to a second, independent record; investigate any gap before you sign off.",
+    "tg": ["money", "risk"],
+    "v": true,
+    "source_url": "https://en.wikipedia.org/wiki/Summa_de_arithmetica",
+    "note": "Second source: National Library of Scotland, ICAS Pacioli collection.",
+    "thinker": {
+      "n": "Luca Pacioli", "i": "LP", "r": "Franciscan friar and mathematician", "w": "a", "y": "c. 1447–1517",
+      "roles": {"it": "Frate francescano e matematico", "es": "Fraile franciscano y matemático", "la": "Frater minor et mathematicus"}
+    },
+    "tr": {
+      "it": ["Registra ogni operazione due volte, e i libri ti diranno quando qualcosa non torna.", "Pacioli mise per iscritto il metodo veneziano già in uso tra i mercanti: ogni registrazione compare come dare in un conto e come avere in un altro, così i totali devono pareggiare. Il controllo è incorporato nel metodo: un errore o un furto emergono come differenza. Il suo trattato diffuse la pratica in Europa e rese leggibile la posizione di un'impresa a soci, proprietari e finanziatori.", "Scegli una cifra che la tua squadra riporta ogni mese e ricostruiscila da una seconda registrazione indipendente; indaga ogni scarto prima di approvare.", "Summa de arithmetica, geometria, proportioni et proportionalita, 1494"],
+      "es": ["Registra cada operación dos veces, y los libros te dirán cuándo algo falla.", "Pacioli puso por escrito el método veneciano que los mercaderes ya usaban: cada asiento aparece como débito en una cuenta y como crédito en otra, de modo que los totales deben cuadrar. El control está dentro del método: un error o un robo aparecen como diferencia. Su tratado difundió la práctica por Europa e hizo legible la situación de una empresa para dueños, socios y prestamistas.", "Elige una cifra que tu equipo reporte cada mes y rastréala hasta un segundo registro independiente; investiga cualquier diferencia antes de aprobar.", "Summa de arithmetica, geometria, proportioni et proportionalita, 1494"],
+      "la": ["Omnem rem bis inscribe, et rationes errorem prodent."]
+    },
+    "added": "2026-12-10T08:00:00Z",
+    "batch": "2026-12-10-01"
+  },
+  {
+    "id": "a135",
+    "t": "chesterfield",
+    "era": "1774",
+    "src": "Letters to His Son, 1774",
+    "h": "Be gentle in manner and firm in substance.",
+    "b": "In letters to his son, Chesterfield argued that firmness alone breeds resistance and gentleness alone invites contempt. The combination he named with the Latin phrase suaviter in modo, fortiter in re lets a person hold an unwelcome position without making an enemy of the listener. Courtesy lowers the defences; resolve keeps the point intact. Most failed requests lack one half or the other.",
+    "d": "Before your next hard request, write the one point you will not give up, then three courteous ways to open the conversation.",
+    "tg": ["persuasion", "character"],
+    "v": true,
+    "source_url": "https://www.ebsco.com/research-starters/literature-and-writing/letters-his-son-lord-chesterfield",
+    "note": "EBSCO confirms publication in 1774; the letter titled 'Suaviter in modo, fortiter in re' appears in The Best Letters of Lord Chesterfield (archive.org).",
+    "thinker": {
+      "n": "Lord Chesterfield", "i": "LC", "r": "Statesman, diplomat and letter writer", "w": "a", "y": "1694–1773",
+      "names": {"la": "Comes Chesterfieldiensis"},
+      "roles": {"it": "Statista, diplomatico e autore di lettere", "es": "Estadista, diplomático y autor de cartas", "la": "Vir publicus, legatus, epistularum scriptor"}
+    },
+    "tr": {
+      "it": ["Sii gentile nei modi e fermo nella sostanza.", "Nelle lettere al figlio, Chesterfield sosteneva che la sola fermezza genera resistenza e la sola gentilezza invita al disprezzo. L'unione delle due, che chiamava con la formula latina suaviter in modo, fortiter in re, permette di sostenere una posizione sgradita senza farsi un nemico di chi ascolta. La cortesia abbassa le difese; la risolutezza mantiene intatto il punto. La maggior parte delle richieste fallite manca dell'una o dell'altra metà.", "Prima della tua prossima richiesta difficile, scrivi l'unico punto a cui non rinuncerai, poi tre modi cortesi di aprire la conversazione.", "Lettere al figlio, 1774"],
+      "es": ["Sé suave en las formas y firme en el fondo.", "En las cartas a su hijo, Chesterfield sostenía que la firmeza sola provoca resistencia y la suavidad sola invita al desprecio. La combinación, que nombraba con la fórmula latina suaviter in modo, fortiter in re, permite sostener una posición incómoda sin convertir al oyente en enemigo. La cortesía baja las defensas; la resolución mantiene intacto el argumento. La mayoría de las peticiones fallidas carecen de una mitad o de la otra.", "Antes de tu próxima petición difícil, escribe el único punto al que no renunciarás y luego tres maneras corteses de abrir la conversación.", "Cartas a su hijo, 1774"],
+      "la": ["Suaviter in modo, fortiter in re."]
+    },
+    "added": "2026-12-10T08:00:00Z",
+    "batch": "2026-12-10-01"
+  },
+  {
+    "id": "a136",
+    "t": "babbage",
+    "era": "1832",
+    "src": "On the Economy of Machinery and Manufactures, 1832",
+    "h": "Divide the work so you pay for each skill only where it is needed.",
+    "b": "Babbage added a cost argument to the case for division of labour. When one skilled worker does a whole job, the firm pays a skilled wage even for the simple steps. Split the job, and each part can go to someone with exactly the skill it requires, at the matching price. The saving grows with the gap between the hardest and easiest parts of the work.",
+    "d": "Take your most expensive specialist's week, list the tasks that need less skill than they have, and move two of them elsewhere.",
+    "tg": ["building", "money"],
+    "v": true,
+    "source_url": "https://www.gutenberg.org/ebooks/4238",
+    "note": "Primary text on Project Gutenberg (preface dated 8 June 1832); University of Exeter Babbage project on the division-of-labour argument.",
+    "thinker": {
+      "n": "Charles Babbage", "i": "CB", "r": "Mathematician, inventor and economist of manufacturing", "w": "a", "y": "1791–1871",
+      "roles": {"it": "Matematico, inventore ed economista della manifattura", "es": "Matemático, inventor y economista de la manufactura", "la": "Mathematicus et machinarum inventor"}
+    },
+    "tr": {
+      "it": ["Dividi il lavoro in modo da pagare ogni abilità solo dove serve.", "Babbage aggiunse un argomento di costo alla tesi della divisione del lavoro. Quando un solo lavoratore esperto svolge un intero compito, l'impresa paga un salario da esperto anche per i passaggi semplici. Dividi il compito, e ogni parte può andare a chi ha esattamente l'abilità richiesta, al prezzo corrispondente. Il risparmio cresce con la distanza tra la parte più difficile e quella più facile del lavoro.", "Prendi la settimana del tuo specialista più costoso, elenca i compiti che richiedono meno abilità di quella che possiede e spostane due altrove.", "Sull'economia delle macchine e delle manifatture, 1832"],
+      "es": ["Divide el trabajo para pagar cada habilidad solo donde hace falta.", "Babbage añadió un argumento de coste a la defensa de la división del trabajo. Cuando un solo trabajador experto hace una tarea entera, la empresa paga salario de experto incluso por los pasos sencillos. Divide la tarea, y cada parte puede ir a quien tiene exactamente la habilidad que exige, al precio correspondiente. El ahorro crece con la distancia entre la parte más difícil y la más fácil del trabajo.", "Toma la semana de tu especialista más caro, enumera las tareas que exigen menos habilidad de la que tiene y traslada dos a otra persona.", "Sobre la economía de la maquinaria y las manufacturas, 1832"],
+      "la": ["Opus divide, ut quamque artem tantum ubi opus est emas."]
+    },
+    "added": "2026-12-10T08:00:00Z",
+    "batch": "2026-12-10-01"
+  },
+  {
+    "id": "m80",
+    "t": "wheeler",
+    "era": "1937",
+    "src": "Tested Sentences That Sell, 1937",
+    "h": "Sell the sizzle: lead with the sensation the buyer wants, not the specification.",
+    "b": "Wheeler tested selling phrases on shoppers and found that people respond first to what they will feel, taste or gain, and only then to the facts of the product. The product still matters, but the sense of benefit opens the sale. His rule was to find the few words that make that benefit vivid, test them, and drop the rest.",
+    "d": "Rewrite the first sentence of your current pitch so it names what the buyer will experience, then test both versions on five prospects.",
+    "tg": ["persuasion"],
+    "v": true,
+    "source_url": "https://barrypopik.com/blog/dont_sell_the_steak_sell_the_sizzle",
+    "note": "Barry Popik traces the maxim to Wheeler and the Tested Selling Institute in 1937 (Time item); second source: AWAI profile of Elmer Wheeler.",
+    "thinker": {
+      "n": "Elmer Wheeler", "i": "EW", "r": "Sales trainer, founder of the Tested Selling Institute", "w": "m", "y": "1903–1968",
+      "roles": {"it": "Formatore di vendita, fondatore del Tested Selling Institute", "es": "Formador de ventas, fundador del Tested Selling Institute", "la": "Magister vendendi"}
+    },
+    "tr": {
+      "it": ["Vendi lo sfrigolio: parti dalla sensazione che il cliente desidera, non dalla scheda tecnica.", "Wheeler sperimentò frasi di vendita sui clienti e scoprì che le persone reagiscono prima a ciò che proveranno, gusteranno o otterranno, e solo dopo ai dati del prodotto. Il prodotto conta ancora, ma è la percezione del beneficio ad aprire la vendita. La sua regola era trovare le poche parole che rendono vivo quel beneficio, metterle alla prova e scartare il resto.", "Riscrivi la prima frase della tua proposta attuale perché nomini ciò che il cliente proverà, poi prova entrambe le versioni su cinque potenziali clienti.", "Tested Sentences That Sell, 1937"],
+      "es": ["Vende el chisporroteo: empieza por la sensación que el comprador desea, no por la ficha técnica.", "Wheeler probó frases de venta con compradores y descubrió que la gente responde primero a lo que sentirá, saboreará o ganará, y solo después a los datos del producto. El producto sigue importando, pero la sensación de beneficio abre la venta. Su regla era encontrar las pocas palabras que hacen vivo ese beneficio, probarlas y descartar el resto.", "Reescribe la primera frase de tu propuesta actual para que nombre lo que vivirá el comprador, y prueba ambas versiones con cinco clientes potenciales.", "Tested Sentences That Sell, 1937"],
+      "la": ["Non carnem vende, sed sonitum sartaginis."]
+    },
+    "added": "2026-12-10T08:00:00Z",
+    "batch": "2026-12-10-01"
+  },
+  {
+    "id": "m81",
+    "t": "seligman",
+    "era": "1990",
+    "src": "Learned Optimism, 1990",
+    "h": "How you explain a setback predicts whether you keep going.",
+    "b": "Seligman found that people differ in explanatory style: pessimists read a failure as permanent, pervasive and personal, optimists as temporary, specific and external. In his study of newly hired life insurance agents, the optimists sold more and quit less often than the pessimists. The style is learned, so it can be retrained by disputing the automatic explanation with evidence.",
+    "d": "After your next rejection, write your first explanation of it, then list the facts that show it is temporary and limited to this case.",
+    "tg": ["character", "risk"],
+    "v": true,
+    "source_url": "https://en.wikipedia.org/wiki/Learned_optimism",
+    "note": "Second source: Seligman and Schulman, Journal of Personality and Social Psychology, 1986 (agents study), reported in the book.",
+    "thinker": {
+      "n": "Martin Seligman", "i": "MS", "r": "Psychologist, founder of positive psychology", "w": "m", "y": "b. 1942",
+      "roles": {"it": "Psicologo, fondatore della psicologia positiva", "es": "Psicólogo, fundador de la psicología positiva", "la": "Psychologus"}
+    },
+    "tr": {
+      "it": ["Il modo in cui spieghi una sconfitta predice se andrai avanti.", "Seligman scoprì che le persone differiscono nello stile esplicativo: i pessimisti leggono un fallimento come permanente, pervasivo e personale, gli ottimisti come temporaneo, specifico ed esterno. Nel suo studio su agenti assicurativi appena assunti, gli ottimisti vendevano di più e lasciavano meno spesso dei pessimisti. Lo stile si apprende, quindi si può riallenare contestando con i fatti la spiegazione automatica.", "Dopo il prossimo rifiuto, scrivi la tua prima spiegazione, poi elenca i fatti che mostrano che è temporaneo e limitato a questo caso.", "Imparare l'ottimismo, 1990"],
+      "es": ["Cómo explicas un revés predice si seguirás adelante.", "Seligman descubrió que las personas difieren en su estilo explicativo: los pesimistas leen un fracaso como permanente, generalizado y personal; los optimistas, como temporal, específico y externo. En su estudio con agentes de seguros recién contratados, los optimistas vendían más y abandonaban menos que los pesimistas. El estilo se aprende, así que puede reentrenarse rebatiendo con pruebas la explicación automática.", "Tras tu próximo rechazo, escribe tu primera explicación y luego enumera los hechos que muestran que es temporal y limitado a este caso.", "Aprenda optimismo, 1990"],
+      "la": ["Ut casum explicas, ita perseveras."]
+    },
+    "added": "2026-12-10T08:00:00Z",
+    "batch": "2026-12-10-01"
+  },
+  {
+    "id": "m82",
+    "t": "patterson",
+    "era": "2002",
+    "src": "Crucial Conversations, 2002 (with Grenny, McMillan and Switzler)",
+    "h": "When stakes are high, enlarge the pool of shared meaning before you push.",
+    "b": "Patterson and his co-authors observed that in high-stakes talks people drift into silence or into force, and both shrink the information on the table. Better decisions come from a larger pool of shared meaning, which grows only when everyone feels safe to add to it. When someone goes quiet or turns aggressive, step out of the content and restore safety first.",
+    "d": "In your next tense meeting, when someone falls silent or raises their voice, pause the topic and state what you do and do not intend.",
+    "tg": ["persuasion", "leadership"],
+    "v": true,
+    "source_url": "https://www.oreilly.com/library/view/crucial-conversations/9780071771320",
+    "note": "Publisher listing (McGraw-Hill, 2nd ed. 2011); first edition copyright 2002 confirmed by MindTools and the University of Michigan HR model sheet.",
+    "thinker": {
+      "n": "Kerry Patterson", "i": "KP", "r": "Communication trainer and author", "w": "m", "y": "1946–2020",
+      "roles": {"it": "Formatore di comunicazione e autore", "es": "Formador en comunicación y autor", "la": "Magister colloquendi"}
+    },
+    "tr": {
+      "it": ["Quando la posta è alta, allarga il bacino di significato condiviso prima di spingere.", "Patterson e i coautori osservarono che nelle conversazioni ad alta posta le persone scivolano nel silenzio o nella forza, e in entrambi i casi le informazioni sul tavolo si riducono. Le decisioni migliori nascono da un bacino più ampio di significato condiviso, che cresce solo quando ognuno si sente sicuro di contribuirvi. Quando qualcuno tace o diventa aggressivo, esci dal merito e ristabilisci prima la sicurezza.", "Nella prossima riunione tesa, quando qualcuno ammutolisce o alza la voce, sospendi il tema e dichiara che cosa intendi e che cosa non intendi fare.", "Conversazioni cruciali, 2002 (con Grenny, McMillan e Switzler)"],
+      "es": ["Cuando hay mucho en juego, amplía el fondo de significado compartido antes de presionar.", "Patterson y sus coautores observaron que en las conversaciones de alto riesgo la gente cae en el silencio o en la fuerza, y ambos reducen la información sobre la mesa. Las mejores decisiones nacen de un fondo más amplio de significado compartido, que solo crece cuando todos se sienten seguros para aportar. Cuando alguien calla o se vuelve agresivo, sal del contenido y restablece primero la seguridad.", "En tu próxima reunión tensa, cuando alguien enmudezca o alce la voz, detén el tema y di qué pretendes y qué no pretendes.", "Conversaciones cruciales, 2002 (con Grenny, McMillan y Switzler)"],
+      "la": ["Ubi multum agitur, prius sensum communem auge quam urgeas."]
+    },
+    "duo": {"ids": ["a135", "v68", "m82"], "th": "leadership",
+      "br": {
+        "en": "Chesterfield kept the substance firm and the manner gentle; Edmondson showed that teams learn only when speaking up is safe; Patterson turned both into a drill for the tense meeting. Across three centuries the lesson holds: safety in the room is what lets a hard point land.",
+        "it": "Chesterfield teneva ferma la sostanza e gentili i modi; Edmondson mostrò che le squadre imparano solo quando parlare è sicuro; Patterson trasformò entrambe le cose in un esercizio per la riunione tesa. In tre secoli la lezione regge: la sicurezza nella stanza è ciò che fa arrivare un punto difficile.",
+        "es": "Chesterfield mantenía firme el fondo y suaves las formas; Edmondson mostró que los equipos aprenden solo cuando hablar es seguro; Patterson convirtió ambas cosas en un ejercicio para la reunión tensa. En tres siglos la lección se mantiene: la seguridad en la sala es lo que permite que un punto difícil llegue.",
+        "la": "Ubi tuto dicitur, dura verba audiuntur."
+      }},
+    "added": "2026-12-10T08:00:00Z",
+    "batch": "2026-12-10-01"
+  }
+]
