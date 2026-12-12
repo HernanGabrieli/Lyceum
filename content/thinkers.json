@@ -4471,5 +4471,130 @@
    "es": "Escritora y editora",
    "la": "Scriptrix et editrix"
   }
+ },
+ "hammer": {
+  "n": "Michael Hammer",
+  "i": "MH",
+  "r": "Computer scientist and management consultant",
+  "w": "v",
+  "y": "1948–2008",
+  "names": {},
+  "roles": {
+   "it": "Informatico e consulente di direzione",
+   "es": "Informático y consultor de dirección",
+   "la": "Artis computandi doctor et consiliarius"
+  }
+ },
+ "shingo": {
+  "n": "Shigeo Shingo",
+  "i": "SS",
+  "r": "Industrial engineer of the Toyota Production System",
+  "w": "v",
+  "y": "1909–1990",
+  "names": {},
+  "roles": {
+   "it": "Ingegnere industriale del Toyota Production System",
+   "es": "Ingeniero industrial del Sistema de Producción Toyota",
+   "la": "Machinator officinarum"
+  }
+ },
+ "riestrout": {
+  "n": "Al Ries and Jack Trout",
+  "i": "RT",
+  "r": "Marketing strategists",
+  "w": "v",
+  "y": "1926–2022; 1935–2017",
+  "names": {},
+  "roles": {
+   "it": "Strateghi di marketing",
+   "es": "Estrategas de marketing",
+   "la": "Mercaturae consiliarii"
+  }
+ },
+ "fayol": {
+  "n": "Henri Fayol",
+  "i": "HF",
+  "r": "Mining engineer and management theorist",
+  "w": "v",
+  "y": "1841–1925",
+  "names": {},
+  "roles": {
+   "it": "Ingegnere minerario e teorico della direzione",
+   "es": "Ingeniero de minas y teórico de la administración",
+   "la": "Metallorum machinator et administrationis theoreticus"
+  }
+ },
+ "frontinus": {
+  "n": "Sextus Julius Frontinus",
+  "i": "SF",
+  "r": "Roman general and water commissioner",
+  "w": "a",
+  "y": "c. 40–103 AD",
+  "names": {
+   "it": "Sesto Giulio Frontino",
+   "es": "Sexto Julio Frontino",
+   "la": "Sextus Iulius Frontinus"
+  },
+  "roles": {
+   "it": "Generale romano e sovrintendente alle acque",
+   "es": "General romano y comisario de las aguas",
+   "la": "Dux Romanus et curator aquarum"
+  }
+ },
+ "frederick": {
+  "n": "Frederick the Great",
+  "i": "FG",
+  "r": "King of Prussia",
+  "w": "a",
+  "y": "1712–1786",
+  "names": {
+   "it": "Federico il Grande",
+   "es": "Federico el Grande",
+   "la": "Fridericus Magnus"
+  },
+  "roles": {
+   "it": "Re di Prussia",
+   "es": "Rey de Prusia",
+   "la": "Rex Borussiae"
+  }
+ },
+ "csikszentmihalyi": {
+  "n": "Mihaly Csikszentmihalyi",
+  "i": "MC",
+  "r": "Psychologist",
+  "w": "m",
+  "y": "1934–2021",
+  "names": {},
+  "roles": {
+   "it": "Psicologo",
+   "es": "Psicólogo",
+   "la": "Psychologus"
+  }
+ },
+ "millerheiman": {
+  "n": "Robert B. Miller and Stephen E. Heiman",
+  "i": "MH",
+  "r": "Sales strategists",
+  "w": "m",
+  "y": "fl. 1980s",
+  "names": {},
+  "roles": {
+   "it": "Strateghi di vendita",
+   "es": "Estrategas de ventas",
+   "la": "Venditionis consiliarii"
+  }
+ },
+ "kiyosaki": {
+  "n": "Robert Kiyosaki",
+  "i": "RK",
+  "r": "Investor and personal-finance author",
+  "w": "m",
+  "y": "b. 1947",
+  "names": {},
+  "roles": {
+   "it": "Investitore e autore di finanza personale",
+   "es": "Inversor y autor de finanzas personales",
+   "la": "Rei familiaris scriptor"
+  }
  }
 }

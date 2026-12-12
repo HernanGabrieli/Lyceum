@@ -1649,5 +1649,45 @@
    "es": "Cantillon puso precio a la incertidumbre, oficio del empresario y fuente del beneficio; Brande vio que la mayoría nunca acepta ese oficio, porque el miedo a fracasar decide por ella. Leídos juntos: calcula el riesgo en frío y luego actúa sin dejar que el miedo reabra la decisión.",
    "la": "Periculum metire, deinde sine metu age."
   }
+ },
+ {
+  "ids": [
+   "a140",
+   "v163"
+  ],
+  "th": "building",
+  "br": {
+   "en": "Frontinus would not reform Rome's water until he had measured every line himself; Hammer told managers to erase processes rather than speed them up. The tension is useful: redesign without a survey repeats old errors in new form, and a survey without redesign only documents the waste. Measure first, then be willing to start over.",
+   "it": "Frontino non volle riformare le acque di Roma finché non ebbe misurato di persona ogni condotta; Hammer chiedeva ai manager di cancellare i processi invece di accelerarli. La tensione è utile: riprogettare senza rilievo ripete i vecchi errori in forma nuova, e un rilievo senza riprogettazione si limita a documentare lo spreco. Prima misura, poi sii pronto a ricominciare.",
+   "es": "Frontino no quiso reformar las aguas de Roma hasta haber medido en persona cada conducción; Hammer pedía a los directivos borrar los procesos en lugar de acelerarlos. La tensión es útil: rediseñar sin inspección repite los viejos errores con forma nueva, y una inspección sin rediseño solo documenta el despilfarro. Primero mide, luego atrévete a empezar de nuevo.",
+   "la": "Prius metire, deinde de novo construe."
+  }
+ },
+ {
+  "ids": [
+   "a141",
+   "v166",
+   "m39"
+  ],
+  "th": "leadership",
+  "br": {
+   "en": "Frederick called the sovereign the first servant of the state; Fayol made responsibility the counterpart of every grant of authority; Willink asks the leader to own every result, including the team's failures. Across three centuries the claim is the same: the higher the rank, the larger the account owed.",
+   "it": "Federico chiamava il sovrano primo servitore dello Stato; Fayol faceva della responsabilità il complemento di ogni autorità concessa; Willink chiede al leader di farsi carico di ogni risultato, compresi gli errori del team. In tre secoli la tesi non cambia: più alto il rango, più grande il conto da rendere.",
+   "es": "Federico llamaba al soberano primer servidor del Estado; Fayol hacía de la responsabilidad la contrapartida de toda autoridad concedida; Willink pide al líder asumir cada resultado, incluidos los fallos del equipo. En tres siglos la tesis no cambia: cuanto más alto el rango, mayor la cuenta que rendir.",
+   "la": "Quo altior gradus, eo maior ratio reddenda."
+  }
+ },
+ {
+  "ids": [
+   "a142",
+   "m86"
+  ],
+  "th": "focus",
+  "br": {
+   "en": "Cook Ding's knife stays sharp because he follows the joints; Csikszentmihalyi finds absorption where challenge fits skill. Both describe effortless performance as the product of long practice and close attention, not of force. When work feels like hacking at bone, change the approach before you push harder.",
+   "it": "Il coltello del cuoco Ding resta affilato perché segue le articolazioni; Csikszentmihalyi trova l'assorbimento dove la sfida si adatta all'abilità. Entrambi descrivono la prestazione senza sforzo come frutto di lunga pratica e attenzione, non della forza. Quando il lavoro somiglia a colpire l'osso, cambia approccio prima di spingere di più.",
+   "es": "El cuchillo del cocinero Ding sigue afilado porque sigue las articulaciones; Csikszentmihalyi encuentra la absorción donde el reto se ajusta a la habilidad. Ambos describen el rendimiento sin esfuerzo como fruto de larga práctica y atención, no de la fuerza. Cuando el trabajo se parezca a golpear el hueso, cambia de enfoque antes de empujar más.",
+   "la": "Non vi, sed arte et attentione."
+  }
  }
 ]

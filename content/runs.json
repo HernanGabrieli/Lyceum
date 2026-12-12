@@ -1032,5 +1032,36 @@
    "m85": "https://www.penguinrandomhouse.com/books/314005/wake-up-and-live-by-dorothea-brande/9781101620618/"
   },
   "note": "4 Valley, 3 Ancients, 3 Masters; trio on persuasion (Whately, Barnard, Heath); 10 verified"
+ },
+ {
+  "at": "2026-12-12T22:59:24Z",
+  "batch": "2026-12-12-02",
+  "by": "lyceum-curator",
+  "ids": [
+   "v163",
+   "v164",
+   "v165",
+   "v166",
+   "a140",
+   "a141",
+   "a142",
+   "m86",
+   "m87",
+   "m88"
+  ],
+  "verified": 10,
+  "sources": {
+   "v163": "https://folk.idi.ntnu.no/thomasos/paper/hammer_reengineering.pdf",
+   "v164": "https://www.routledge.com/Zero-Quality-Control-Source-Inspection-and-the-Poka-yoke-System/Shingo/p/book/9780915299072",
+   "v165": "https://search.worldcat.org/title/Positioning-:-the-battle-for-your-mind/oclc/6487734",
+   "v166": "https://en.wikipedia.org/wiki/Henri_Fayol",
+   "a140": "https://en.wikipedia.org/wiki/De_aquaeductu",
+   "a141": "https://frederick.mml.ox.ac.uk/item3",
+   "a142": "https://ctext.org/zhuangzi/nourishing-the-lord-of-life",
+   "m86": "https://en.wikipedia.org/wiki/Flow_(psychology)",
+   "m87": "https://www.librarything.com/work/107991",
+   "m88": "https://richdad.com/?p=6563"
+  },
+  "note": "Hammer, Shingo, Ries & Trout, Fayol, Frontinus, Frederick II, Zhuangzi, Csikszentmihalyi, Miller & Heiman, Kiyosaki; trio a141+v166+m39"
  }
 ]

@@ -13185,5 +13185,354 @@
   },
   "added": "2026-12-12T08:00:00Z",
   "batch": "2026-12-12-01"
+ },
+ {
+  "id": "v163",
+  "t": "hammer",
+  "era": "1990",
+  "src": "Reengineering Work: Don't Automate, Obliterate, Harvard Business Review, 1990",
+  "h": "Do not automate a broken process; erase it and redesign from the outcome.",
+  "b": "Hammer argued that years of spending on information technology had mostly speeded up work that should not exist. Paperwork, handoffs and checks had grown around old constraints that technology had already removed. Automating them locks the waste in. The real gains come from starting with the result the customer needs, asking which steps still serve it, and rebuilding the process around those alone.",
+  "d": "Pick one process you plan to digitise. Before buying anything, list every step and strike those that exist only because of a constraint that has disappeared.",
+  "tg": [
+   "building",
+   "strategy"
+  ],
+  "v": true,
+  "source_url": "https://folk.idi.ntnu.no/thomasos/paper/hammer_reengineering.pdf",
+  "note": "Reprint of the HBR article (July-August 1990). Second source: Wikipedia, Business process re-engineering; the book with James Champy followed in 1993.",
+  "tr": {
+   "it": [
+    "Non automatizzare un processo guasto: cancellalo e riprogettalo a partire dal risultato.",
+    "Hammer sosteneva che anni di spesa in tecnologia dell'informazione avevano soprattutto accelerato lavoro che non avrebbe dovuto esistere. Pratiche, passaggi di mano e controlli erano cresciuti attorno a vincoli che la tecnologia aveva già eliminato. Automatizzarli significa rendere lo spreco permanente. I veri guadagni nascono dal partire dal risultato di cui il cliente ha bisogno, chiedersi quali passaggi lo servono ancora e ricostruire il processo solo attorno a quelli.",
+    "Scegli un processo che intendi digitalizzare. Prima di comprare qualsiasi cosa, elenca ogni passaggio e cancella quelli che esistono solo per un vincolo ormai scomparso.",
+    "Reengineering Work: Don't Automate, Obliterate, Harvard Business Review, 1990"
+   ],
+   "es": [
+    "No automatices un proceso roto: bórralo y rediséñalo a partir del resultado.",
+    "Hammer sostenía que años de gasto en tecnología de la información habían servido sobre todo para acelerar trabajo que no debería existir. Papeleo, traspasos y controles habían crecido en torno a restricciones que la tecnología ya había eliminado. Automatizarlos consolida el despilfarro. Las ganancias reales llegan al partir del resultado que necesita el cliente, preguntar qué pasos lo sirven todavía y reconstruir el proceso solo en torno a ellos.",
+    "Elige un proceso que pienses digitalizar. Antes de comprar nada, enumera cada paso y tacha los que existen solo por una restricción que ya ha desaparecido.",
+    "Reengineering Work: Don't Automate, Obliterate, Harvard Business Review, 1990"
+   ],
+   "la": [
+    "Noli opus vitiosum accelerare; dele et de novo construe."
+   ]
+  },
+  "added": "2026-12-12T12:00:00Z",
+  "batch": "2026-12-12-02"
+ },
+ {
+  "id": "v164",
+  "t": "shingo",
+  "era": "1986",
+  "src": "Zero Quality Control: Source Inspection and the Poka-yoke System, 1986",
+  "h": "Design the error out of the process instead of inspecting defects out of the product.",
+  "b": "Shingo held that inspection at the end of the line only sorts defects that have already been made. Defects begin as human errors, and errors are inevitable; defects are not. Simple mistake-proofing devices, such as a fixture that accepts a part only one way or a stop when a step is skipped, catch the error at its source. Quality then stops depending on vigilance.",
+  "d": "Take the mistake your team repeated most this quarter and add one physical or digital check that makes it impossible, not merely discouraged.",
+  "tg": [
+   "building",
+   "risk"
+  ],
+  "v": true,
+  "source_url": "https://www.routledge.com/Zero-Quality-Control-Source-Inspection-and-the-Poka-yoke-System/Shingo/p/book/9780915299072",
+  "note": "Publisher page (Productivity Press, 1986; 112 shop-floor poka-yoke examples). Second source: Wikipedia, Poka-yoke.",
+  "tr": {
+   "it": [
+    "Elimina l'errore dal processo invece di scartare i difetti dal prodotto.",
+    "Shingo sosteneva che il controllo a fine linea si limita a separare difetti già prodotti. I difetti nascono da errori umani, e gli errori sono inevitabili; i difetti no. Semplici dispositivi a prova di errore, come un supporto che accetta un pezzo in un solo verso o un arresto quando si salta un passaggio, intercettano l'errore alla fonte. La qualità smette allora di dipendere dalla vigilanza.",
+    "Prendi l'errore che il tuo team ha ripetuto di più in questo trimestre e aggiungi un controllo, fisico o digitale, che lo renda impossibile e non solo sconsigliato.",
+    "Zero Quality Control: Source Inspection and the Poka-yoke System, 1986"
+   ],
+   "es": [
+    "Elimina el error del proceso en lugar de descartar defectos del producto.",
+    "Shingo sostenía que la inspección al final de la línea solo separa defectos ya fabricados. Los defectos nacen de errores humanos, y los errores son inevitables; los defectos no. Dispositivos sencillos a prueba de errores, como un soporte que acepta una pieza en un solo sentido o una parada cuando se omite un paso, detienen el error en su origen. La calidad deja entonces de depender de la vigilancia.",
+    "Toma el error que tu equipo más repitió este trimestre y añade un control, físico o digital, que lo haga imposible y no solo desaconsejado.",
+    "Zero Quality Control: Source Inspection and the Poka-yoke System, 1986"
+   ],
+   "la": [
+    "Errorem in opere tolle, non vitium in fine quaere."
+   ]
+  },
+  "added": "2026-12-12T12:00:00Z",
+  "batch": "2026-12-12-02"
+ },
+ {
+  "id": "v165",
+  "t": "riestrout",
+  "era": "1981",
+  "src": "Positioning: The Battle for Your Mind, 1981",
+  "h": "Positioning happens in the buyer's mind, and the first to arrive there keeps the place.",
+  "b": "Ries and Trout argued that an overcommunicated society protects itself by simplifying: the mind keeps a short ladder for each category and accepts new information only when it fits what is already there. Being first into a mind is worth more than being better later. A follower wins not by claiming superiority but by finding an empty position, or by defining itself plainly against the leader.",
+  "d": "Ask five customers which name comes to mind first in your category. If it is not yours, look for an empty position you can occupy first instead of claiming to be better.",
+  "tg": [
+   "persuasion",
+   "strategy"
+  ],
+  "v": true,
+  "source_url": "https://search.worldcat.org/title/Positioning-:-the-battle-for-your-mind/oclc/6487734",
+  "note": "Library catalogue record (McGraw-Hill, 1981). Second source: Wikipedia, Trout & Ries (Advertising Age series 1972, book 1981).",
+  "tr": {
+   "it": [
+    "Il posizionamento avviene nella mente dell'acquirente, e chi vi arriva per primo conserva il posto.",
+    "Ries e Trout sostenevano che una società sovraccarica di comunicazione si difende semplificando: la mente tiene una breve scala per ogni categoria e accetta nuove informazioni solo se si accordano con ciò che già contiene. Entrare per primi in una mente vale più che essere migliori in seguito. Chi segue vince non proclamandosi superiore, ma trovando una posizione libera o definendosi apertamente rispetto al leader.",
+    "Chiedi a cinque clienti quale nome viene loro in mente per primo nella tua categoria. Se non è il tuo, cerca una posizione libera da occupare per primo invece di dirti migliore.",
+    "Positioning: The Battle for Your Mind, 1981"
+   ],
+   "es": [
+    "El posicionamiento ocurre en la mente del comprador, y quien llega primero conserva el lugar.",
+    "Ries y Trout sostenían que una sociedad saturada de comunicación se protege simplificando: la mente guarda una escalera corta para cada categoría y solo acepta información nueva cuando encaja con lo que ya contiene. Llegar primero a una mente vale más que ser mejor después. El seguidor no gana proclamándose superior, sino encontrando una posición libre o definiéndose claramente frente al líder.",
+    "Pregunta a cinco clientes qué nombre les viene primero a la mente en tu categoría. Si no es el tuyo, busca una posición libre que puedas ocupar primero en lugar de decir que eres mejor.",
+    "Posicionamiento: la batalla por su mente, 1981"
+   ],
+   "la": [
+    "Qui primus mentem occupat, locum tenet."
+   ]
+  },
+  "added": "2026-12-12T12:00:00Z",
+  "batch": "2026-12-12-02"
+ },
+ {
+  "id": "v166",
+  "t": "fayol",
+  "era": "1916",
+  "src": "General and Industrial Management, 1916",
+  "h": "Authority and responsibility must travel together; either one alone breaks the organisation.",
+  "b": "Fayol, who ran a large French mining company, treated management as a function that can be taught rather than a gift, and set out principles for it. One of the first: responsibility is the natural counterpart of authority. Power to command without accountability invites abuse; accountability without power breeds frustration. Real authority, he added, also needs personal standing: judgement, experience and moral qualities, not rank alone.",
+  "d": "List the three outcomes you hold each direct report accountable for. For each, check that they control the budget, the decision or the people needed to deliver it.",
+  "tg": [
+   "leadership",
+   "power"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/Henri_Fayol",
+  "note": "French edition 1916, English 1949. Second source: Wikiquote, Henri Fayol (responsibility as the corollary and essential counterpart of authority).",
+  "tr": {
+   "it": [
+    "Autorità e responsabilità devono viaggiare insieme; l'una senza l'altra spezza l'organizzazione.",
+    "Fayol, che dirigeva una grande società mineraria francese, trattava la direzione come una funzione che si può insegnare e non come un dono, e ne fissò i principi. Uno dei primi: la responsabilità è il complemento naturale dell'autorità. Il potere di comandare senza rendere conto invita all'abuso; rendere conto senza potere genera frustrazione. L'autorità vera, aggiungeva, richiede anche prestigio personale: giudizio, esperienza e qualità morali, non il solo grado.",
+    "Elenca i tre risultati di cui ritieni responsabile ciascun collaboratore diretto. Per ognuno, verifica che controlli il budget, la decisione o le persone necessarie per ottenerlo.",
+    "Amministrazione industriale e generale, 1916"
+   ],
+   "es": [
+    "Autoridad y responsabilidad deben ir juntas; una sin la otra rompe la organización.",
+    "Fayol, que dirigía una gran compañía minera francesa, trató la administración como una función que se puede enseñar y no como un don, y fijó principios para ella. Uno de los primeros: la responsabilidad es la contrapartida natural de la autoridad. El poder de mandar sin rendir cuentas invita al abuso; rendir cuentas sin poder genera frustración. La autoridad real, añadía, exige también prestigio personal: juicio, experiencia y cualidades morales, no solo el rango.",
+    "Enumera los tres resultados de los que haces responsable a cada colaborador directo. Para cada uno, comprueba que controle el presupuesto, la decisión o las personas necesarias para lograrlo.",
+    "Administración industrial y general, 1916"
+   ],
+   "la": [
+    "Imperium et officium simul dantur."
+   ]
+  },
+  "added": "2026-12-12T12:00:00Z",
+  "batch": "2026-12-12-02"
+ },
+ {
+  "id": "a140",
+  "t": "frontinus",
+  "era": "c. 98 AD",
+  "src": "De aquaeductu (On the Water Supply of Rome), c. 98 AD",
+  "h": "Inspect the system yourself before you manage it; the records will not match the pipes.",
+  "b": "Appointed water commissioner of Rome under Nerva, Frontinus refused to rely on his staff and compiled his own account of every aqueduct. Comparing intakes with deliveries, he found that the registers did not match what actually flowed: water was lost to leaks and diverted through illicit pipes laid by the service's own workers. He reformed the system only after the gap was documented.",
+  "d": "In your first month on any new responsibility, trace one key number from its source to the report yourself, and note every point where the figures disagree.",
+  "tg": [
+   "leadership",
+   "building"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/De_aquaeductu",
+  "note": "Second source: LacusCurtius (penelope.uchicago.edu), Bennett translation of De aquis; appointed curator aquarum 97 AD (some sources 96).",
+  "tr": {
+   "it": [
+    "Ispeziona il sistema di persona prima di gestirlo; i registri non corrisponderanno ai tubi.",
+    "Nominato sovrintendente alle acque di Roma sotto Nerva, Frontino rifiutò di affidarsi al suo personale e compilò un proprio resoconto di ogni acquedotto. Confrontando le portate in entrata con le consegne, scoprì che i registri non corrispondevano a ciò che scorreva davvero: l'acqua si perdeva in falle e veniva deviata da condotte abusive posate dagli stessi addetti del servizio. Riformò il sistema solo dopo aver documentato lo scarto.",
+    "Nel primo mese di ogni nuova responsabilità, segui di persona un numero chiave dalla fonte al rapporto e annota ogni punto in cui le cifre non coincidono.",
+    "Gli acquedotti di Roma, c. 98 d.C."
+   ],
+   "es": [
+    "Inspecciona el sistema en persona antes de gestionarlo; los registros no coincidirán con las tuberías.",
+    "Nombrado comisario de las aguas de Roma bajo Nerva, Frontino se negó a depender de su personal y redactó su propio informe de cada acueducto. Al comparar los caudales de entrada con las entregas, descubrió que los registros no coincidían con lo que realmente fluía: el agua se perdía en fugas y se desviaba por tuberías ilegales colocadas por los propios operarios del servicio. Reformó el sistema solo después de documentar la diferencia.",
+    "En tu primer mes en cualquier nueva responsabilidad, sigue en persona una cifra clave desde su origen hasta el informe y anota cada punto en que los números no coinciden.",
+    "Los acueductos de Roma, c. 98 d. C."
+   ],
+   "la": [
+    "Ipse inspice antequam regas."
+   ]
+  },
+  "added": "2026-12-12T12:00:00Z",
+  "batch": "2026-12-12-02"
+ },
+ {
+  "id": "a141",
+  "t": "frederick",
+  "era": "1740",
+  "src": "Anti-Machiavel, 1740",
+  "h": "Rank is a duty: the ruler is the first servant of the state.",
+  "b": "Writing against Machiavelli's Prince, the young Frederick of Prussia argued that a sovereign is not the absolute master of his people but their first servant, bound to work for their welfare and answerable for it. Historians note that the idea also served him, justifying a monarch who decided everything in person. Either way it recast office as obligation: the higher the rank, the larger the debt of work and account.",
+  "d": "Write down three concrete things your role owes the people who report to you, and check at the end of this week whether you delivered each.",
+  "tg": [
+   "leadership",
+   "power"
+  ],
+  "v": true,
+  "source_url": "https://frederick.mml.ox.ac.uk/item3",
+  "note": "University of Oxford Frederick the Great project, Anti-Machiavel (1739-40, published 1740). Second source: Cambridge Historical Journal article on philosophy and political agency in Frederick II's writings.",
+  "tr": {
+   "it": [
+    "Il rango è un dovere: il sovrano è il primo servitore dello Stato.",
+    "Scrivendo contro il Principe di Machiavelli, il giovane Federico di Prussia sosteneva che il sovrano non è il padrone assoluto del suo popolo ma il suo primo servitore, tenuto a lavorare per il suo benessere e a risponderne. Gli storici notano che l'idea serviva anche a lui, giustificando un monarca che decideva tutto di persona. In ogni caso trasformava la carica in obbligo: più alto il rango, più grande il debito di lavoro e di rendiconto.",
+    "Scrivi tre cose concrete che il tuo ruolo deve alle persone che ti riportano e verifica alla fine di questa settimana se le hai mantenute tutte.",
+    "L'Anti-Machiavelli, 1740"
+   ],
+   "es": [
+    "El rango es un deber: el soberano es el primer servidor del Estado.",
+    "Escribiendo contra El príncipe de Maquiavelo, el joven Federico de Prusia sostenía que el soberano no es el amo absoluto de su pueblo sino su primer servidor, obligado a trabajar por su bienestar y a responder de él. Los historiadores señalan que la idea también le servía, pues justificaba a un monarca que lo decidía todo en persona. En cualquier caso convertía el cargo en obligación: cuanto más alto el rango, mayor la deuda de trabajo y de rendición de cuentas.",
+    "Escribe tres cosas concretas que tu puesto debe a las personas que dependen de ti y comprueba al final de esta semana si cumpliste cada una.",
+    "Antimaquiavelo, 1740"
+   ],
+   "la": [
+    "Princeps primus civitatis minister est."
+   ]
+  },
+  "added": "2026-12-12T12:00:00Z",
+  "batch": "2026-12-12-02"
+ },
+ {
+  "id": "a142",
+  "t": "zhuangzi",
+  "era": "c. 4th c. BC",
+  "src": "Zhuangzi, 'Nourishing the Lord of Life', c. 4th century BC",
+  "h": "Mastery follows the grain of the work instead of forcing it.",
+  "b": "Zhuangzi tells of Cook Ding, who carves an ox so smoothly that his lord is amazed. Ordinary cooks hack at bone and need a new knife every month; good cooks cut and replace theirs every year. Ding's blade is nineteen years old and still sharp, because he guides it through the natural spaces between the joints. At a hard knot he slows, looks closely and moves with care.",
+  "d": "Before forcing a stuck task, spend ten minutes mapping exactly where it resists, then work through the gaps around that point rather than against it.",
+  "tg": [
+   "focus",
+   "character"
+  ],
+  "v": true,
+  "source_url": "https://ctext.org/zhuangzi/nourishing-the-lord-of-life",
+  "note": "Chinese Text Project, chapter 3 (Yang Sheng Zhu) with translation. Second source: Early China (Cambridge), article on Butcher Ding and nourishing life in the commentaries.",
+  "tr": {
+   "it": [
+    "La maestria segue la venatura del lavoro invece di forzarla.",
+    "Zhuangzi racconta del cuoco Ding, che squarta un bue con tale scioltezza da stupire il suo signore. I cuochi comuni colpiscono le ossa e cambiano coltello ogni mese; quelli bravi tagliano e lo cambiano ogni anno. La lama di Ding ha diciannove anni ed è ancora affilata, perché egli la guida negli spazi naturali tra le articolazioni. Davanti a un nodo duro rallenta, osserva da vicino e procede con cura.",
+    "Prima di forzare un compito bloccato, dedica dieci minuti a individuare esattamente dove resiste, poi lavora negli spazi attorno a quel punto invece che contro di esso.",
+    "Zhuangzi, 'Nutrire il principio della vita', IV secolo a.C. circa"
+   ],
+   "es": [
+    "La maestría sigue la veta del trabajo en lugar de forzarla.",
+    "Zhuangzi cuenta la historia del cocinero Ding, que despieza un buey con tanta soltura que asombra a su señor. Los cocineros corrientes golpean el hueso y cambian de cuchillo cada mes; los buenos cortan y lo cambian cada año. La hoja de Ding tiene diecinueve años y sigue afilada, porque la guía por los espacios naturales entre las articulaciones. Ante un nudo duro, frena, mira de cerca y avanza con cuidado.",
+    "Antes de forzar una tarea atascada, dedica diez minutos a localizar exactamente dónde se resiste y luego trabaja por los huecos alrededor de ese punto, no contra él.",
+    "Zhuangzi, 'Lo esencial para nutrir la vida', c. siglo IV a. C."
+   ],
+   "la": [
+    "Artifex non vi secat, sed per iuncturas."
+   ]
+  },
+  "added": "2026-12-12T12:00:00Z",
+  "batch": "2026-12-12-02"
+ },
+ {
+  "id": "m86",
+  "t": "csikszentmihalyi",
+  "era": "1990",
+  "src": "Flow: The Psychology of Optimal Experience, 1990",
+  "h": "Absorption comes when the challenge just stretches the skill and the feedback is immediate.",
+  "b": "Csikszentmihalyi studied people at their most engaged, from artists to athletes, and found a common state he called flow. It appears when goals are clear, feedback is immediate and the challenge slightly exceeds current skill. A task that is too easy breeds boredom; one that is too hard breeds anxiety. Because the conditions can be designed, enjoyment at work depends less on temperament than on how tasks are set.",
+  "d": "Reshape one routine task this week: give it a clear target, a way to see progress within minutes, and a difficulty just above what feels comfortable.",
+  "tg": [
+   "focus",
+   "character"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/Flow_(psychology)",
+  "note": "Second source: PMC review articles on flow (challenge-skill balance, clear goals, unambiguous feedback; Csikszentmihalyi 1975, 1990).",
+  "tr": {
+   "it": [
+    "L'assorbimento nasce quando la sfida supera di poco l'abilità e il riscontro è immediato.",
+    "Csikszentmihalyi studiò le persone nei momenti di massimo coinvolgimento, dagli artisti agli atleti, e trovò uno stato comune che chiamò flow. Si presenta quando gli obiettivi sono chiari, il riscontro è immediato e la sfida supera di poco l'abilità attuale. Un compito troppo facile genera noia; uno troppo difficile genera ansia. Poiché le condizioni si possono progettare, il piacere nel lavoro dipende meno dal temperamento che da come i compiti sono impostati.",
+    "Ridisegna questa settimana un compito di routine: dagli un obiettivo chiaro, un modo per vedere i progressi in pochi minuti e una difficoltà appena sopra il livello comodo.",
+    "Flow. Psicologia dell'esperienza ottimale, 1990"
+   ],
+   "es": [
+    "La absorción llega cuando el reto supera apenas la habilidad y la respuesta es inmediata.",
+    "Csikszentmihalyi estudió a personas en su momento de mayor implicación, de artistas a atletas, y encontró un estado común al que llamó flujo. Aparece cuando las metas son claras, la respuesta es inmediata y el reto supera ligeramente la habilidad actual. Una tarea demasiado fácil genera aburrimiento; una demasiado difícil, ansiedad. Como las condiciones se pueden diseñar, el disfrute en el trabajo depende menos del temperamento que de cómo se plantean las tareas.",
+    "Rediseña esta semana una tarea rutinaria: dale un objetivo claro, una forma de ver el progreso en pocos minutos y una dificultad justo por encima de lo cómodo.",
+    "Fluir (Flow): una psicología de la felicidad, 1990"
+   ],
+   "la": [
+    "Ubi opus artem paulum superat, animus totus adest."
+   ]
+  },
+  "added": "2026-12-12T12:00:00Z",
+  "batch": "2026-12-12-02"
+ },
+ {
+  "id": "m87",
+  "t": "millerheiman",
+  "era": "1985",
+  "src": "Strategic Selling, 1985",
+  "h": "A complex sale has several buyers; map every one before you pitch to any.",
+  "b": "Miller and Heiman observed that large deals are rarely lost to a rival's product; they are lost to a buyer the seller never met. Every such sale has distinct buying influences: the economic buyer who releases the money, the users who live with the result, the technical buyers who can veto, and ideally a coach inside who wants you to win. Each judges by different criteria.",
+  "d": "For your largest open deal, write the name behind each of the four roles. Every blank is the risk to address this week.",
+  "tg": [
+   "persuasion",
+   "strategy"
+  ],
+  "v": true,
+  "source_url": "https://www.librarything.com/work/107991",
+  "note": "Catalogue entry for the book and its 1998 revision, The New Strategic Selling. Second source: Umbrex summary of the framework (Miller and Heiman, 1985); one secondary text dates the first edition 1987.",
+  "tr": {
+   "it": [
+    "Una vendita complessa ha più acquirenti; mappali tutti prima di presentare a uno solo.",
+    "Miller e Heiman osservavano che le grandi trattative raramente si perdono per il prodotto di un concorrente; si perdono per un acquirente che il venditore non ha mai incontrato. Ogni vendita di questo tipo ha influenze d'acquisto distinte: l'acquirente economico che sblocca il denaro, gli utenti che vivono con il risultato, gli acquirenti tecnici che possono porre il veto e, idealmente, un coach interno che vuole la tua vittoria. Ognuno giudica con criteri diversi.",
+    "Per la tua trattativa aperta più grande, scrivi il nome dietro ciascuno dei quattro ruoli. Ogni casella vuota è il rischio da affrontare questa settimana.",
+    "Strategic Selling, 1985"
+   ],
+   "es": [
+    "Una venta compleja tiene varios compradores; identifícalos a todos antes de presentar a cualquiera.",
+    "Miller y Heiman observaron que los grandes acuerdos rara vez se pierden por el producto de un rival; se pierden por un comprador al que el vendedor nunca conoció. Cada venta de este tipo tiene influencias de compra distintas: el comprador económico que libera el dinero, los usuarios que convivirán con el resultado, los compradores técnicos que pueden vetar e, idealmente, un coach interno que quiere que ganes. Cada uno juzga con criterios diferentes.",
+    "En tu mayor operación abierta, escribe el nombre detrás de cada uno de los cuatro roles. Cada casilla vacía es el riesgo que abordar esta semana.",
+    "La venta estratégica, 1985"
+   ],
+   "la": [
+    "Multi emunt; omnes cognosce antequam loquaris."
+   ]
+  },
+  "added": "2026-12-12T12:00:00Z",
+  "batch": "2026-12-12-02"
+ },
+ {
+  "id": "m88",
+  "t": "kiyosaki",
+  "era": "1997",
+  "src": "Rich Dad Poor Dad, 1997",
+  "h": "An asset puts money in your pocket; a liability takes it out.",
+  "b": "Kiyosaki argued that many people stay short of money because they buy liabilities they believe are assets. His test is cash flow, not the accounting label: what you own either pays you every month or costs you. By that test a large home is often a liability, with taxes, upkeep and interest. Wealth grows when spare income goes first into things that pay.",
+  "d": "List what you own and mark each item by its monthly cash flow, in or out. Direct your next raise to one item that pays you.",
+  "tg": [
+   "money"
+  ],
+  "v": true,
+  "source_url": "https://richdad.com/?p=6563",
+  "note": "Author's site on assets vs liabilities (book 1997). Second source: GradeSaver glossary for Rich Dad Poor Dad. The definitions depart from standard accounting and are disputed by critics.",
+  "tr": {
+   "it": [
+    "Un'attività ti mette denaro in tasca; una passività te lo toglie.",
+    "Kiyosaki sosteneva che molte persone restano a corto di denaro perché comprano passività credendole attività. Il suo criterio è il flusso di cassa, non l'etichetta contabile: ciò che possiedi o ti paga ogni mese o ti costa. Con questo criterio una casa grande è spesso una passività, tra tasse, manutenzione e interessi. La ricchezza cresce quando il reddito in eccesso va prima in ciò che rende.",
+    "Elenca ciò che possiedi e segna per ogni voce il flusso di cassa mensile, in entrata o in uscita. Destina il prossimo aumento a una voce che ti paga.",
+    "Padre ricco padre povero, 1997"
+   ],
+   "es": [
+    "Un activo te pone dinero en el bolsillo; un pasivo te lo quita.",
+    "Kiyosaki sostenía que mucha gente anda corta de dinero porque compra pasivos creyendo que son activos. Su criterio es el flujo de caja, no la etiqueta contable: lo que posees o te paga cada mes o te cuesta. Con ese criterio una casa grande suele ser un pasivo, entre impuestos, mantenimiento e intereses. La riqueza crece cuando el ingreso sobrante va primero a lo que rinde.",
+    "Haz una lista de lo que posees y marca en cada partida su flujo de caja mensual, de entrada o de salida. Destina tu próximo aumento a una partida que te pague.",
+    "Padre rico, padre pobre, 1997"
+   ],
+   "la": [
+    "Bona pecuniam afferunt; onera auferunt."
+   ]
+  },
+  "added": "2026-12-12T12:00:00Z",
+  "batch": "2026-12-12-02"
  }
 ]
