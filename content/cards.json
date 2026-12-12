@@ -12837,5 +12837,353 @@
   },
   "added": "2026-12-10T08:00:00Z",
   "batch": "2026-12-10-01"
+ },
+ {
+  "id": "v159",
+  "t": "barnard",
+  "era": "1938",
+  "src": "The Functions of the Executive, 1938",
+  "h": "Authority is granted by the person who receives the order, not by the one who gives it.",
+  "b": "Barnard, a telephone executive, argued that an order carries authority only when the recipient accepts it. Acceptance requires that the order is understood, fits the purpose of the organisation, suits the recipient's interests and can be carried out. Routine instructions pass within a zone of indifference; anything outside it is quietly resisted. Managers who rely on rank alone discover how little of their command is actually obeyed.",
+  "d": "Before your next significant instruction, check four things: will it be understood, does it fit our purpose, can people accept it, and can they actually do it?",
+  "tg": [
+   "leadership",
+   "power"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/The_Functions_of_the_Executive",
+  "note": "Second source: SAGE Encyclopedia of Management Theory entry on the book (acceptance theory, zone of indifference, ch. XII).",
+  "tr": {
+   "it": [
+    "L'autorità la concede chi riceve l'ordine, non chi lo impartisce.",
+    "Barnard, dirigente di una compagnia telefonica, sosteneva che un ordine ha autorità solo quando chi lo riceve lo accetta. L'accettazione richiede che l'ordine sia compreso, coerente con lo scopo dell'organizzazione, compatibile con gli interessi di chi lo riceve ed eseguibile. Le istruzioni di routine passano dentro una zona di indifferenza; tutto ciò che ne esce incontra una resistenza silenziosa. Il manager che si affida al solo grado scopre quanto poco dei suoi comandi venga davvero eseguito.",
+    "Prima della prossima istruzione importante, verifica quattro cose: sarà capita, è coerente con il nostro scopo, le persone possono accettarla, e possono davvero eseguirla?",
+    "Le funzioni del dirigente, 1938"
+   ],
+   "es": [
+    "La autoridad la concede quien recibe la orden, no quien la da.",
+    "Barnard, directivo de una compañía telefónica, sostenía que una orden tiene autoridad solo cuando quien la recibe la acepta. La aceptación exige que la orden se entienda, encaje con el propósito de la organización, sea compatible con los intereses de quien la recibe y pueda cumplirse. Las instrucciones rutinarias pasan dentro de una zona de indiferencia; todo lo que queda fuera encuentra una resistencia silenciosa. El directivo que confía solo en el rango descubre cuán poco de lo que manda se cumple de verdad.",
+    "Antes de tu próxima instrucción importante, comprueba cuatro cosas: ¿se entenderá, encaja con nuestro propósito, la gente puede aceptarla y puede realmente cumplirla?",
+    "Las funciones del ejecutivo, 1938"
+   ],
+   "la": [
+    "Auctoritatem dat qui iussum accipit, non qui iubet."
+   ]
+  },
+  "added": "2026-12-12T08:00:00Z",
+  "batch": "2026-12-12-01"
+ },
+ {
+  "id": "v160",
+  "t": "schein",
+  "era": "2013",
+  "src": "Humble Inquiry, 2013",
+  "h": "Leaders who tell by habit stop hearing what the organisation knows.",
+  "b": "Schein observed that managers are rewarded for knowing and telling, so asking feels like a loss of status. Telling, however, closes the conversation and signals that the other person's view is not needed. Humble inquiry means asking questions to which you do not know the answer, out of genuine interest. It builds the trust that lets bad news and better ideas travel upward before they become costly.",
+  "d": "In your next three one-to-one meetings, open with a question you cannot answer yourself, and speak only after the other person has finished.",
+  "tg": [
+   "leadership",
+   "character"
+  ],
+  "v": true,
+  "source_url": "https://www.powells.com/book/humble-inquiry-the-gentle-art-of-asking-instead-of-telling-9781609949815",
+  "note": "Second source: Berrett-Koehler publisher page and excerpt (first edition San Francisco, 2013; second edition with Peter A. Schein, 2021).",
+  "tr": {
+   "it": [
+    "Il leader che per abitudine dice smette di sentire ciò che l'organizzazione sa.",
+    "Schein osservava che i manager sono premiati per sapere e per dire, così chiedere sembra una perdita di status. Dire, però, chiude la conversazione e segnala che il punto di vista dell'altro non serve. L'indagine umile consiste nel porre domande di cui non si conosce la risposta, per interesse sincero. Costruisce la fiducia che permette alle cattive notizie e alle idee migliori di salire prima che diventino costose.",
+    "Nei prossimi tre colloqui individuali, apri con una domanda a cui non sai rispondere e parla solo dopo che l'altro ha finito.",
+    "Humble Inquiry, 2013"
+   ],
+   "es": [
+    "El líder que por costumbre dice deja de oír lo que la organización sabe.",
+    "Schein observó que a los directivos se les premia por saber y por decir, así que preguntar parece una pérdida de estatus. Decir, sin embargo, cierra la conversación e indica que el punto de vista del otro no hace falta. La indagación humilde consiste en hacer preguntas cuya respuesta no se conoce, por interés genuino. Construye la confianza que permite que las malas noticias y las mejores ideas suban antes de volverse costosas.",
+    "En tus próximas tres reuniones individuales, empieza con una pregunta que no sepas responder y habla solo cuando el otro haya terminado.",
+    "Humble Inquiry, 2013"
+   ],
+   "la": [
+    "Qui semper praecipit, quod alii sciunt non audit."
+   ]
+  },
+  "added": "2026-12-12T08:00:00Z",
+  "batch": "2026-12-12-01"
+ },
+ {
+  "id": "v161",
+  "t": "ohmae",
+  "era": "1982",
+  "src": "The Mind of the Strategist, 1982",
+  "h": "Strategy is found where customer, company and competitor meet.",
+  "b": "Ohmae, a strategy consultant in Tokyo, described strategy as a triangle of three players: the customer, the corporation and its competitors. A plan that studies only one corner fails. Advantage exists where the company serves a customer need better than any rival, using strengths that rival cannot easily match. The strategist's work is to locate that intersection and concentrate resources there, rather than spread them evenly.",
+  "d": "For your main product, write down the customer's top need, your strongest capability and your rival's; invest where the first two meet and the third is weak.",
+  "tg": [
+   "strategy"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/3Cs_model",
+  "note": "Second source: Mind Tools article on Ohmae's 3Cs (strategic triangle, The Mind of the Strategist, 1982 English edition).",
+  "tr": {
+   "it": [
+    "La strategia si trova dove cliente, azienda e concorrente si incontrano.",
+    "Ohmae, consulente di strategia a Tokyo, descriveva la strategia come un triangolo di tre attori: il cliente, l'azienda e i suoi concorrenti. Un piano che studia un solo vertice fallisce. Il vantaggio esiste dove l'azienda serve un bisogno del cliente meglio di qualsiasi rivale, con punti di forza che il rivale non può copiare facilmente. Il lavoro dello stratega è trovare quell'incrocio e concentrarvi le risorse, invece di distribuirle in parti uguali.",
+    "Per il tuo prodotto principale, annota il primo bisogno del cliente, la tua capacità più forte e quella del rivale; investi dove le prime due si incontrano e la terza è debole.",
+    "The Mind of the Strategist, 1982"
+   ],
+   "es": [
+    "La estrategia se encuentra donde cliente, empresa y competidor se cruzan.",
+    "Ohmae, consultor de estrategia en Tokio, describía la estrategia como un triángulo de tres actores: el cliente, la empresa y sus competidores. Un plan que estudia un solo vértice fracasa. La ventaja existe donde la empresa atiende una necesidad del cliente mejor que cualquier rival, con fortalezas que el rival no puede copiar con facilidad. El trabajo del estratega es localizar ese cruce y concentrar allí los recursos, en lugar de repartirlos por igual.",
+    "Para tu producto principal, anota la primera necesidad del cliente, tu capacidad más fuerte y la del rival; invierte donde las dos primeras coinciden y la tercera es débil.",
+    "La mente del estratega, 1982"
+   ],
+   "la": [
+    "Consilium invenitur ubi emptor, societas et aemulus concurrunt."
+   ]
+  },
+  "added": "2026-12-12T08:00:00Z",
+  "batch": "2026-12-12-01"
+ },
+ {
+  "id": "v162",
+  "t": "bossidycharan",
+  "era": "2002",
+  "src": "Execution: The Discipline of Getting Things Done, 2002",
+  "h": "Strategies fail in execution, and execution is the leader's own job.",
+  "b": "Bossidy, a chief executive, and Charan, an adviser to boards, argued that most strategies fail not because they are wrong but because they are never carried out. Execution is a discipline that links three processes: choosing the people, setting the strategy and running operations. Leaders who delegate it as detail lose touch with reality. Those who run the three processes personally, and follow up relentlessly, turn plans into results.",
+  "d": "Take your top strategic goal and name its owner, its next milestone and the review date; then attend that review yourself.",
+  "tg": [
+   "strategy",
+   "focus"
+  ],
+  "v": true,
+  "source_url": "https://penguin.co.uk/books/366869/execution-by-larry-bossidy-and-ram-charan/9781407009155",
+  "note": "Second source: publisher synopsis on Blackwell's and Emerald review (2002): people, strategy and operations as the three core processes.",
+  "tr": {
+   "it": [
+    "Le strategie falliscono nell'esecuzione, e l'esecuzione è compito del leader in persona.",
+    "Bossidy, amministratore delegato, e Charan, consulente di consigli d'amministrazione, sostenevano che la maggior parte delle strategie fallisce non perché sia sbagliata, ma perché non viene mai attuata. L'esecuzione è una disciplina che collega tre processi: scegliere le persone, fissare la strategia e gestire le operazioni. Il leader che la delega come un dettaglio perde il contatto con la realtà. Chi guida i tre processi in persona, e verifica senza sosta, trasforma i piani in risultati.",
+    "Prendi il tuo primo obiettivo strategico e indica il responsabile, la prossima tappa e la data di verifica; poi partecipa tu stesso a quella verifica.",
+    "Execution. La disciplina del fare, 2002"
+   ],
+   "es": [
+    "Las estrategias fracasan en la ejecución, y la ejecución es tarea del propio líder.",
+    "Bossidy, consejero delegado, y Charan, asesor de consejos de administración, sostenían que la mayoría de las estrategias fracasa no porque sea errónea, sino porque nunca se lleva a cabo. La ejecución es una disciplina que une tres procesos: elegir a las personas, fijar la estrategia y dirigir las operaciones. El líder que la delega como un detalle pierde el contacto con la realidad. Quien dirige los tres procesos en persona, y hace un seguimiento implacable, convierte los planes en resultados.",
+    "Toma tu primer objetivo estratégico y nombra a su responsable, su próximo hito y la fecha de revisión; después asiste tú mismo a esa revisión.",
+    "El arte de la ejecución en los negocios, 2002"
+   ],
+   "la": [
+    "Consilia in agendo pereunt; agere ducis est."
+   ]
+  },
+  "added": "2026-12-12T08:00:00Z",
+  "batch": "2026-12-12-01"
+ },
+ {
+  "id": "a137",
+  "t": "whately",
+  "era": "1828",
+  "src": "Elements of Rhetoric, 1828",
+  "h": "Whoever proposes the change carries the burden of proof.",
+  "b": "Whately, an Oxford logician, observed that in every dispute one side holds the presumption: its position stands until it is disproved. Existing arrangements usually enjoy it, so whoever proposes to change them must make the case. An advocate who forgets this argues as if both sides started level, and loses. One who knows it either carries the full burden willingly or reframes the question so that the presumption falls to their side.",
+  "d": "Before pitching a change, write down which side your audience presumes is right, and prepare the evidence that overturns that presumption first.",
+  "tg": [
+   "persuasion",
+   "strategy"
+  ],
+  "v": true,
+  "source_url": "https://philarchive.org/archive/GODATO-3",
+  "note": "Second source: Tennessee Communication Association journal (libjournals.mtsu.edu) on Whately's presumption and burden of proof; first edition Oxford, W. Baxter, 1828.",
+  "tr": {
+   "it": [
+    "Chi propone il cambiamento porta l'onere della prova.",
+    "Whately, logico di Oxford, osservava che in ogni disputa una parte gode della presunzione: la sua posizione regge finché non viene smentita. Di solito ne godono gli assetti esistenti, quindi chi propone di cambiarli deve dimostrarlo. L'oratore che lo dimentica argomenta come se le due parti partissero alla pari, e perde. Chi lo sa si assume volentieri tutto l'onere, oppure riformula la questione perché la presunzione passi dalla sua parte.",
+    "Prima di proporre un cambiamento, annota quale parte il tuo pubblico presume abbia ragione e prepara per prime le prove che rovesciano quella presunzione.",
+    "Elementi di retorica, 1828"
+   ],
+   "es": [
+    "Quien propone el cambio carga con la prueba.",
+    "Whately, lógico de Oxford, observó que en toda disputa una de las partes goza de la presunción: su posición se sostiene hasta que se refuta. Normalmente la disfrutan los arreglos existentes, así que quien propone cambiarlos debe demostrarlo. El orador que lo olvida argumenta como si ambas partes partieran igualadas, y pierde. Quien lo sabe asume de buen grado toda la carga o replantea la cuestión para que la presunción caiga de su lado.",
+    "Antes de proponer un cambio, anota qué parte presume tu público que tiene razón y prepara primero las pruebas que derriban esa presunción.",
+    "Elementos de retórica, 1828"
+   ],
+   "la": [
+    "Qui mutationem proponit, onus probandi fert."
+   ]
+  },
+  "added": "2026-12-12T08:00:00Z",
+  "batch": "2026-12-12-01"
+ },
+ {
+  "id": "a138",
+  "t": "benedict",
+  "era": "c. 530",
+  "src": "Rule of Saint Benedict, ch. 3, c. 530",
+  "h": "On what matters most, consult everyone, the youngest included, then decide alone.",
+  "b": "Benedict's rule for monasteries required the abbot to summon the whole community whenever an important matter arose, because insight is often given to the youngest. Members were to speak with humility and without obstinacy; the abbot then weighed the advice and decided alone, bearing responsibility for the choice. The procedure separates hearing from deciding: broad counsel widens what the leader sees, while a single decision-maker keeps accountability clear.",
+  "d": "On your next major decision, ask the most junior person involved for their view first, then decide yourself and explain your reasons.",
+  "tg": [
+   "leadership",
+   "character"
+  ],
+  "v": true,
+  "source_url": "https://www.ccel.org/ccel/benedict/rule.v.html",
+  "note": "Second source: Project Gutenberg edition of St. Benedict's Rule for Monasteries (1948 translation), chapter 3.",
+  "tr": {
+   "it": [
+    "Su ciò che conta di più, consulta tutti, anche i più giovani, poi decidi da solo.",
+    "La regola di Benedetto per i monasteri imponeva all'abate di convocare tutta la comunità ogni volta che sorgeva una questione importante, perché spesso l'intuizione è data ai più giovani. I monaci dovevano parlare con umiltà e senza ostinazione; l'abate poi soppesava i consigli e decideva da solo, assumendosi la responsabilità della scelta. Il metodo separa l'ascolto dalla decisione: il consiglio ampio allarga ciò che il capo vede, mentre un solo decisore mantiene chiara la responsabilità.",
+    "Per la prossima decisione importante, chiedi per primo il parere della persona più giovane coinvolta, poi decidi tu e spiega le tue ragioni.",
+    "Regola di san Benedetto, cap. 3, 530 ca."
+   ],
+   "es": [
+    "En lo que más importa, consulta a todos, también a los más jóvenes, y luego decide solo.",
+    "La regla de Benito para los monasterios obligaba al abad a convocar a toda la comunidad cuando surgía un asunto importante, porque a menudo la intuición se da a los más jóvenes. Los monjes debían hablar con humildad y sin obstinación; el abad sopesaba después los consejos y decidía solo, asumiendo la responsabilidad de la elección. El método separa escuchar de decidir: el consejo amplio ensancha lo que el líder ve, mientras un único decisor mantiene clara la responsabilidad.",
+    "En tu próxima decisión importante, pide primero la opinión de la persona más joven implicada, luego decide tú y explica tus razones.",
+    "Regla de san Benito, cap. 3, c. 530"
+   ],
+   "la": [
+    "De rebus maximis omnes consule, etiam iuniores, deinde solus decerne."
+   ]
+  },
+  "added": "2026-12-12T08:00:00Z",
+  "batch": "2026-12-12-01"
+ },
+ {
+  "id": "a139",
+  "t": "cantillon",
+  "era": "1755",
+  "src": "Essay on the Nature of Trade in General, 1755",
+  "h": "The entrepreneur earns by bearing the uncertainty that others refuse.",
+  "b": "Cantillon divided society into those with fixed incomes and those who live on uncertain returns. The entrepreneur buys inputs at known prices to sell later at prices no one can know in advance. Profit is the reward for carrying that uncertainty; losses and bankruptcy are its price. A firm that tries to remove all uncertainty also removes the source of its returns; the skill lies in choosing which uncertainty to carry.",
+  "d": "List the main uncertainties in your business; for each, decide whether you are paid to carry it or should pass it on by contract or insurance.",
+  "tg": [
+   "risk",
+   "money"
+  ],
+  "v": true,
+  "source_url": "https://www.econlib.org/library/NPDBooks/Cantillon/cntNT.html",
+  "note": "Second source: Mises Institute, An Austrian Perspective on the History of Economic Thought, ch. 12 (entrepreneur as bearer of uncertainty; Essai written c. 1730, published 1755).",
+  "tr": {
+   "it": [
+    "L'imprenditore guadagna perché sopporta l'incertezza che gli altri rifiutano.",
+    "Cantillon divideva la società tra chi ha redditi fissi e chi vive di ricavi incerti. L'imprenditore compra i fattori a prezzi noti per rivendere più tardi a prezzi che nessuno può conoscere in anticipo. Il profitto è il compenso per sopportare quell'incertezza; perdite e fallimento ne sono il prezzo. L'impresa che cerca di eliminare ogni incertezza elimina anche la fonte dei suoi guadagni; l'abilità sta nello scegliere quale incertezza portare.",
+    "Elenca le principali incertezze della tua attività; per ciascuna, decidi se sei pagato per sopportarla o se devi trasferirla con un contratto o un'assicurazione.",
+    "Saggio sulla natura del commercio in generale, 1755"
+   ],
+   "es": [
+    "El empresario gana porque soporta la incertidumbre que otros rechazan.",
+    "Cantillon dividía la sociedad entre quienes tienen ingresos fijos y quienes viven de rendimientos inciertos. El empresario compra los insumos a precios conocidos para vender después a precios que nadie puede conocer de antemano. El beneficio es la recompensa por cargar con esa incertidumbre; las pérdidas y la quiebra son su precio. La empresa que intenta eliminar toda incertidumbre elimina también la fuente de sus ganancias; la habilidad está en elegir qué incertidumbre asumir.",
+    "Enumera las principales incertidumbres de tu negocio; para cada una, decide si te pagan por soportarla o si debes trasladarla mediante un contrato o un seguro.",
+    "Ensayo sobre la naturaleza del comercio en general, 1755"
+   ],
+   "la": [
+    "Lucrum est merces incerti suscepti."
+   ]
+  },
+  "added": "2026-12-12T08:00:00Z",
+  "batch": "2026-12-12-01"
+ },
+ {
+  "id": "m83",
+  "t": "heath",
+  "era": "2007",
+  "src": "Made to Stick, 2007",
+  "h": "Once you know something, you cannot remember what it was like not to know it.",
+  "b": "The Heath brothers built their book around the curse of knowledge. In a Stanford experiment, people tapping the rhythm of well-known songs expected listeners to name half of them; listeners named about one in forty. Experts face the same gap: they speak in abstractions that are full of meaning to them and empty to everyone else. Concrete examples, stories and a simple core message close it.",
+  "d": "Test your next key message on someone outside the project; if they cannot repeat it in one sentence, replace the abstraction with an example.",
+  "tg": [
+   "persuasion"
+  ],
+  "v": true,
+  "source_url": "https://www.npr.org/transcripts/7486659",
+  "note": "Second source: Stanford Magazine, 'Getting Attention' (tappers and listeners, curse of knowledge, Made to Stick, Random House 2007).",
+  "tr": {
+   "it": [
+    "Quando sai qualcosa, non ricordi più com'era non saperla.",
+    "I fratelli Heath hanno costruito il loro libro attorno alla maledizione della conoscenza. In un esperimento a Stanford, chi batteva il ritmo di canzoni note si aspettava che gli ascoltatori ne riconoscessero metà; gli ascoltatori ne indovinarono circa una su quaranta. Gli esperti vivono lo stesso divario: parlano per astrazioni piene di senso per loro e vuote per tutti gli altri. Esempi concreti, storie e un messaggio centrale semplice lo colmano.",
+    "Prova il tuo prossimo messaggio chiave su qualcuno estraneo al progetto; se non sa ripeterlo in una frase, sostituisci l'astrazione con un esempio.",
+    "Made to Stick, 2007"
+   ],
+   "es": [
+    "Cuando sabes algo, ya no recuerdas cómo era no saberlo.",
+    "Los hermanos Heath construyeron su libro en torno a la maldición del conocimiento. En un experimento en Stanford, quienes golpeaban con los nudillos el ritmo de canciones conocidas esperaban que los oyentes acertaran la mitad; los oyentes acertaron una de cada cuarenta. Los expertos sufren la misma brecha: hablan con abstracciones llenas de sentido para ellos y vacías para los demás. Ejemplos concretos, historias y un mensaje central sencillo la cierran.",
+    "Prueba tu próximo mensaje clave con alguien ajeno al proyecto; si no puede repetirlo en una frase, cambia la abstracción por un ejemplo.",
+    "Ideas que pegan, 2007"
+   ],
+   "la": [
+    "Qui scit, nescire non meminit."
+   ]
+  },
+  "added": "2026-12-12T08:00:00Z",
+  "batch": "2026-12-12-01"
+ },
+ {
+  "id": "m84",
+  "t": "konrath",
+  "era": "2010",
+  "src": "SNAP Selling, 2010",
+  "h": "Busy buyers decide in seconds whether you are worth their attention.",
+  "b": "Konrath described today's buyers as frazzled: overloaded, short of time and quick to delete anything that adds complexity. They decide almost instantly whether a seller deserves a meeting. Her rules follow from that: keep it simple, be invaluable, stay aligned with the buyer's goals and connect to a priority they already have. A seller who adds friction is ignored however good the product; one who saves effort gets heard.",
+  "d": "Rewrite your next outreach so it fits on a phone screen, names one goal the buyer already has and asks for one small next step.",
+  "tg": [
+   "persuasion",
+   "focus"
+  ],
+  "v": true,
+  "source_url": "https://www.penguinrandomhouse.com/books/306388/snap-selling-by-jill-konrath/9781591844709/",
+  "note": "Second source: HubSpot sales blog on SNAP (Simple, iNvaluable, Aligned, Priority); Portfolio, 2010.",
+  "tr": {
+   "it": [
+    "L'acquirente sotto pressione decide in pochi secondi se meriti la sua attenzione.",
+    "Konrath descriveva gli acquirenti di oggi come esausti: sovraccarichi, a corto di tempo e pronti a cestinare tutto ciò che aggiunge complessità. Decidono quasi all'istante se un venditore merita un incontro. Le sue regole ne derivano: essere semplici, diventare indispensabili, restare allineati agli obiettivi dell'acquirente e agganciarsi a una priorità che ha già. Chi aggiunge attrito viene ignorato, per quanto buono sia il prodotto; chi fa risparmiare fatica viene ascoltato.",
+    "Riscrivi il tuo prossimo messaggio di contatto perché stia nello schermo di un telefono, citi un obiettivo che l'acquirente ha già e chieda un solo piccolo passo successivo.",
+    "SNAP Selling, 2010"
+   ],
+   "es": [
+    "El comprador saturado decide en segundos si mereces su atención.",
+    "Konrath describía a los compradores de hoy como agobiados: sobrecargados, escasos de tiempo y rápidos en borrar todo lo que añade complejidad. Deciden casi al instante si un vendedor merece una reunión. Sus reglas se derivan de ello: ser sencillo, volverse imprescindible, mantenerse alineado con los objetivos del comprador y conectar con una prioridad que ya tiene. Quien añade fricción es ignorado, por bueno que sea el producto; quien ahorra esfuerzo es escuchado.",
+    "Reescribe tu próximo mensaje de contacto para que quepa en la pantalla de un teléfono, nombre un objetivo que el comprador ya tiene y pida un solo paso pequeño.",
+    "SNAP Selling, 2010"
+   ],
+   "la": [
+    "Emptor occupatus statim iudicat an te audiat."
+   ]
+  },
+  "added": "2026-12-12T08:00:00Z",
+  "batch": "2026-12-12-01"
+ },
+ {
+  "id": "m85",
+  "t": "brande",
+  "era": "1936",
+  "src": "Wake Up and Live!, 1936",
+  "h": "Act as if failure were impossible, and fear stops making your choices.",
+  "b": "Brande argued that most people are held back less by lack of talent than by an unconscious will to fail: they avoid effort that might expose them, and call the avoidance prudence. Her remedy was behavioural, not mystical. For a set period, act as if failure were impossible, and the energy spent on self-protection becomes available for the work. Results then supply the confidence that waiting never would.",
+  "d": "Choose one task you have postponed for fear of doing it badly, and for one week work on it daily as if success were certain.",
+  "tg": [
+   "character",
+   "risk"
+  ],
+  "v": true,
+  "source_url": "https://www.penguinrandomhouse.com/books/314005/wake-up-and-live-by-dorothea-brande/9781101620618/",
+  "note": "Second source: The Theosophical Forum, August 1937, review naming the formula as the book's keynote; first published 1936.",
+  "tr": {
+   "it": [
+    "Agisci come se fallire fosse impossibile, e la paura smette di scegliere per te.",
+    "Brande sosteneva che la maggior parte delle persone è frenata meno dalla mancanza di talento che da un'inconscia volontà di fallire: evita gli sforzi che potrebbero esporla e chiama prudenza questa fuga. Il suo rimedio era pratico, non mistico. Per un periodo stabilito, agisci come se fallire fosse impossibile, e l'energia spesa a proteggerti diventa disponibile per il lavoro. I risultati danno poi la fiducia che l'attesa non darebbe mai.",
+    "Scegli un compito che rimandi per paura di farlo male e per una settimana lavoraci ogni giorno come se il successo fosse certo.",
+    "Svegliati e vivi!, 1936"
+   ],
+   "es": [
+    "Actúa como si fracasar fuera imposible, y el miedo deja de elegir por ti.",
+    "Brande sostenía que a la mayoría de las personas la frena menos la falta de talento que una voluntad inconsciente de fracasar: evitan el esfuerzo que podría exponerlas y llaman prudencia a esa huida. Su remedio era práctico, no místico. Durante un periodo fijado, actúa como si fracasar fuera imposible, y la energía gastada en protegerte queda libre para el trabajo. Los resultados aportan después la confianza que la espera nunca daría.",
+    "Elige una tarea que aplazas por miedo a hacerla mal y durante una semana trabaja en ella cada día como si el éxito fuera seguro.",
+    "¡Despierta y vive!, 1936"
+   ],
+   "la": [
+    "Age quasi cadere non possis."
+   ]
+  },
+  "added": "2026-12-12T08:00:00Z",
+  "batch": "2026-12-12-01"
  }
 ]

@@ -4337,5 +4337,139 @@
    "es": "Formador en comunicación y autor",
    "la": "Magister colloquendi"
   }
+ },
+ "barnard": {
+  "n": "Chester I. Barnard",
+  "i": "CB",
+  "r": "Telephone executive and organisation theorist",
+  "w": "v",
+  "y": "1886–1961",
+  "names": {},
+  "roles": {
+   "it": "Dirigente telefonico e teorico dell'organizzazione",
+   "es": "Directivo telefónico y teórico de la organización",
+   "la": "Rector societatis et ordinationis theoreticus"
+  }
+ },
+ "schein": {
+  "n": "Edgar H. Schein",
+  "i": "ES",
+  "r": "Organisational psychologist, MIT Sloan professor",
+  "w": "v",
+  "y": "1928–2023",
+  "names": {},
+  "roles": {
+   "it": "Psicologo delle organizzazioni, professore alla MIT Sloan",
+   "es": "Psicólogo organizacional, profesor en MIT Sloan",
+   "la": "Psychologus ordinationum et professor"
+  }
+ },
+ "ohmae": {
+  "n": "Kenichi Ohmae",
+  "i": "KO",
+  "r": "Strategy consultant and author",
+  "w": "v",
+  "y": "b. 1943",
+  "names": {},
+  "roles": {
+   "it": "Consulente di strategia e autore",
+   "es": "Consultor de estrategia y autor",
+   "la": "Consiliarius rationum et scriptor"
+  }
+ },
+ "bossidycharan": {
+  "n": "Larry Bossidy & Ram Charan",
+  "i": "BC",
+  "r": "Chief executive and board adviser",
+  "w": "v",
+  "y": "b. 1935 · b. 1939",
+  "names": {},
+  "roles": {
+   "it": "Amministratore delegato e consulente di consigli d'amministrazione",
+   "es": "Consejero delegado y asesor de consejos de administración",
+   "la": "Praeses societatis et consiliarius"
+  }
+ },
+ "whately": {
+  "n": "Richard Whately",
+  "i": "RW",
+  "r": "Logician and Archbishop of Dublin",
+  "w": "a",
+  "y": "1787–1863",
+  "names": {},
+  "roles": {
+   "it": "Logico e arcivescovo di Dublino",
+   "es": "Lógico y arzobispo de Dublín",
+   "la": "Dialecticus et archiepiscopus Eblanensis"
+  }
+ },
+ "benedict": {
+  "n": "Benedict of Nursia",
+  "i": "BN",
+  "r": "Monk and author of a monastic rule",
+  "w": "a",
+  "y": "c. 480–547",
+  "names": {
+   "it": "Benedetto da Norcia",
+   "es": "Benito de Nursia",
+   "la": "Benedictus Nursinus"
+  },
+  "roles": {
+   "it": "Monaco e autore di una regola monastica",
+   "es": "Monje y autor de una regla monástica",
+   "la": "Monachus et regulae auctor"
+  }
+ },
+ "cantillon": {
+  "n": "Richard Cantillon",
+  "i": "RC",
+  "r": "Banker and economist",
+  "w": "a",
+  "y": "c. 1680–1734",
+  "names": {},
+  "roles": {
+   "it": "Banchiere ed economista",
+   "es": "Banquero y economista",
+   "la": "Argentarius et oeconomus"
+  }
+ },
+ "heath": {
+  "n": "Chip Heath & Dan Heath",
+  "i": "CH",
+  "r": "Authors on communication and change",
+  "w": "m",
+  "y": "b. 1963 · b. 1973",
+  "names": {},
+  "roles": {
+   "it": "Autori di comunicazione e cambiamento",
+   "es": "Autores sobre comunicación y cambio",
+   "la": "Scriptores de communicatione et mutatione"
+  }
+ },
+ "konrath": {
+  "n": "Jill Konrath",
+  "i": "JK",
+  "r": "Sales strategist and author",
+  "w": "m",
+  "y": "fl. 2000s",
+  "names": {},
+  "roles": {
+   "it": "Stratega di vendita e autrice",
+   "es": "Estratega de ventas y autora",
+   "la": "Venditionis magistra et scriptrix"
+  }
+ },
+ "brande": {
+  "n": "Dorothea Brande",
+  "i": "DB",
+  "r": "Writer and editor",
+  "w": "m",
+  "y": "1893–1948",
+  "names": {},
+  "roles": {
+   "it": "Scrittrice e redattrice",
+   "es": "Escritora y editora",
+   "la": "Scriptrix et editrix"
+  }
  }
 }

@@ -1001,5 +1001,36 @@
    "m82": "https://www.oreilly.com/library/view/crucial-conversations/9780071771320"
   },
   "note": "4 Valley, 3 Ancients, 3 Masters; all new thinkers off-roster; trio Chesterfield-Edmondson-Patterson"
+ },
+ {
+  "at": "2026-12-12T00:12:13Z",
+  "batch": "2026-12-12-01",
+  "by": "lyceum-curator",
+  "ids": [
+   "v159",
+   "v160",
+   "v161",
+   "v162",
+   "a137",
+   "a138",
+   "a139",
+   "m83",
+   "m84",
+   "m85"
+  ],
+  "verified": 10,
+  "sources": {
+   "v159": "https://en.wikipedia.org/wiki/The_Functions_of_the_Executive",
+   "v160": "https://www.powells.com/book/humble-inquiry-the-gentle-art-of-asking-instead-of-telling-9781609949815",
+   "v161": "https://en.wikipedia.org/wiki/3Cs_model",
+   "v162": "https://penguin.co.uk/books/366869/execution-by-larry-bossidy-and-ram-charan/9781407009155",
+   "a137": "https://philarchive.org/archive/GODATO-3",
+   "a138": "https://www.ccel.org/ccel/benedict/rule.v.html",
+   "a139": "https://www.econlib.org/library/NPDBooks/Cantillon/cntNT.html",
+   "m83": "https://www.npr.org/transcripts/7486659",
+   "m84": "https://www.penguinrandomhouse.com/books/306388/snap-selling-by-jill-konrath/9781591844709/",
+   "m85": "https://www.penguinrandomhouse.com/books/314005/wake-up-and-live-by-dorothea-brande/9781101620618/"
+  },
+  "note": "4 Valley, 3 Ancients, 3 Masters; trio on persuasion (Whately, Barnard, Heath); 10 verified"
  }
 ]
