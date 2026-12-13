@@ -1,0 +1,267 @@
+[
+  {
+    "id": "v167",
+    "t": "mayo",
+    "era": "1933",
+    "src": "The Human Problems of an Industrial Civilization, 1933",
+    "h": "Output follows the work group's norms and the attention it receives, not only pay and conditions.",
+    "b": "Mayo read the Hawthorne experiments as evidence that a factory runs on two organisations. Beside the formal chart of tasks and wages sits an informal one: groups that set their own pace, loyalties and standards. Output rose when workers were consulted and felt their group mattered, more than when lighting or rest breaks changed. Managers who ignore the informal group fight it without knowing it is there.",
+    "d": "Before changing incentives on a team, spend an hour learning its unwritten rules: who sets the pace, what counts as too much, and whose opinion the others follow.",
+    "tg": ["leadership"],
+    "v": true,
+    "source_url": "https://www.library.hbs.edu/hc/hawthorne/08.html",
+    "note": "Harvard Business School Baker Library, Hawthorne collection (1933, Macmillan). Second source: Wikipedia, Elton Mayo (informal organisation, Hawthorne basis).",
+    "thinker": {
+      "n": "Elton Mayo", "i": "EM", "r": "Organisational psychologist, Harvard Business School", "w": "v", "y": "1880–1949",
+      "roles": {"it": "Psicologo del lavoro, Harvard Business School", "es": "Psicólogo organizacional, Harvard Business School", "la": "Psychologus operis"}
+    },
+    "tr": {
+      "it": ["Il rendimento segue le norme del gruppo di lavoro e l'attenzione che riceve, non solo la paga e le condizioni.", "Mayo lesse gli esperimenti di Hawthorne come la prova che una fabbrica funziona su due organizzazioni. Accanto all'organigramma formale di compiti e salari ne esiste uno informale: gruppi che fissano il proprio ritmo, le proprie lealtà e i propri standard. Il rendimento saliva quando i lavoratori venivano consultati e sentivano che il loro gruppo contava, più che quando cambiavano l'illuminazione o le pause. Chi ignora il gruppo informale lo combatte senza sapere che esiste.", "Prima di cambiare gli incentivi di un team, dedica un'ora a capirne le regole non scritte: chi detta il ritmo, cosa è considerato troppo e quale opinione seguono gli altri.", "The Human Problems of an Industrial Civilization, 1933"],
+      "es": ["El rendimiento sigue las normas del grupo de trabajo y la atención que recibe, no solo el salario y las condiciones.", "Mayo interpretó los experimentos de Hawthorne como prueba de que una fábrica funciona con dos organizaciones. Junto al organigrama formal de tareas y salarios existe otro informal: grupos que fijan su propio ritmo, sus lealtades y sus estándares. El rendimiento subía cuando se consultaba a los trabajadores y sentían que su grupo importaba, más que cuando cambiaban la iluminación o los descansos. Quien ignora el grupo informal lo combate sin saber que existe.", "Antes de cambiar los incentivos de un equipo, dedica una hora a conocer sus reglas no escritas: quién marca el ritmo, qué se considera demasiado y a quién siguen los demás.", "The Human Problems of an Industrial Civilization, 1933"],
+      "la": ["Opus sequitur mores turbae, non solum mercedem."]
+    },
+    "added": "2026-12-13T12:00:00Z",
+    "batch": "2026-12-13-01"
+  },
+  {
+    "id": "v168",
+    "t": "reichheld",
+    "era": "1996",
+    "src": "The Loyalty Effect, 1996",
+    "h": "Loyal customers compound; a business that keeps them longer earns more from each one.",
+    "b": "Reichheld traced profit to the length of customer relationships. A customer kept for years costs less to serve, buys more, watches price less closely and brings others in, while the cost of acquiring them is paid only once. Firms that chase volume through constant churn pay that cost again and again. Retention, measured and managed, is therefore a growth strategy, not a service function.",
+    "d": "Calculate how many customers you lost last year and what replacing them cost. Put that figure next to the budget you spend on winning new ones.",
+    "tg": ["money", "strategy"],
+    "v": true,
+    "source_url": "https://www.bain.com/insights/books/the-loyalty-effect/",
+    "note": "Bain & Company book page (Harvard Business School Press, 1996, with Thomas Teal). Second source: Publishers Weekly review, ISBN 9780875844480. Precise retention-to-profit ratios are contested, so the card avoids them.",
+    "thinker": {
+      "n": "Frederick F. Reichheld", "i": "FR", "r": "Business strategist, Bain & Company", "w": "v", "y": "b. 1952",
+      "roles": {"it": "Stratega aziendale, Bain & Company", "es": "Estratega empresarial, Bain & Company", "la": "Consiliarius negotiorum"}
+    },
+    "tr": {
+      "it": ["I clienti fedeli si capitalizzano: un'impresa che li trattiene più a lungo guadagna di più da ciascuno.", "Reichheld ricondusse il profitto alla durata delle relazioni con i clienti. Un cliente trattenuto per anni costa meno da servire, compra di più, guarda meno al prezzo e porta altri clienti, mentre il costo per acquisirlo si paga una volta sola. Le imprese che inseguono il volume con un ricambio continuo pagano quel costo ancora e ancora. La fidelizzazione, misurata e gestita, è quindi una strategia di crescita, non una funzione di servizio.", "Calcola quanti clienti hai perso l'anno scorso e quanto è costato sostituirli. Metti quella cifra accanto al budget che spendi per conquistarne di nuovi.", "The Loyalty Effect, 1996"],
+      "es": ["Los clientes leales se capitalizan: una empresa que los conserva más tiempo gana más con cada uno.", "Reichheld vinculó el beneficio a la duración de las relaciones con los clientes. Un cliente conservado durante años cuesta menos de atender, compra más, vigila menos el precio y atrae a otros, mientras que el coste de captarlo se paga una sola vez. Las empresas que persiguen volumen con una rotación constante pagan ese coste una y otra vez. La retención, medida y gestionada, es por tanto una estrategia de crecimiento, no una función de servicio.", "Calcula cuántos clientes perdiste el año pasado y cuánto costó sustituirlos. Pon esa cifra junto al presupuesto que dedicas a captar clientes nuevos.", "The Loyalty Effect, 1996"],
+      "la": ["Fides clientium crescit sicut faenus."]
+    },
+    "added": "2026-12-13T12:00:00Z",
+    "batch": "2026-12-13-01"
+  },
+  {
+    "id": "v169",
+    "t": "vonhippel",
+    "era": "2005",
+    "src": "Democratizing Innovation, 2005",
+    "h": "The next product is often already built, crudely, by the users ahead of the trend.",
+    "b": "Von Hippel found that many important innovations start with users, not manufacturers. Lead users face a need months or years before the market does and gain enough from solving it that they build their own fix. Their prototypes are rough but tested in real use. A firm that searches for them, instead of surveying average customers, finds both the need and an early design.",
+    "d": "Identify five customers who push your product hardest or have modified it. Visit them, study what they built, and ask what they had to work around.",
+    "tg": ["building", "strategy"],
+    "v": true,
+    "source_url": "https://web.mit.edu/evhippel/www/books/DI/DemocInn.pdf",
+    "note": "Full text on the author's MIT site (MIT Press, 2005; chapter 2 on lead users). Second source: Wikipedia, Eric von Hippel (term coined 1986).",
+    "thinker": {
+      "n": "Eric von Hippel", "i": "EH", "r": "Economist of innovation, MIT Sloan", "w": "v", "y": "b. 1941",
+      "roles": {"it": "Economista dell'innovazione, MIT Sloan", "es": "Economista de la innovación, MIT Sloan", "la": "Oeconomista novarum rerum"}
+    },
+    "tr": {
+      "it": ["Il prossimo prodotto spesso esiste già, in forma grezza, nelle mani degli utenti in anticipo sulla tendenza.", "Von Hippel scoprì che molte innovazioni importanti nascono dagli utenti, non dai produttori. Gli utenti pilota affrontano un bisogno mesi o anni prima del mercato e ne traggono abbastanza vantaggio da costruirsi da soli la soluzione. I loro prototipi sono grezzi ma collaudati nell'uso reale. Un'impresa che li cerca, invece di sondare il cliente medio, trova insieme il bisogno e un primo progetto.", "Individua cinque clienti che spingono il tuo prodotto al limite o lo hanno modificato. Visitali, studia ciò che hanno costruito e chiedi che cosa hanno dovuto aggirare.", "Democratizing Innovation, 2005"],
+      "es": ["El próximo producto a menudo ya existe, en bruto, en manos de los usuarios que van por delante de la tendencia.", "Von Hippel descubrió que muchas innovaciones importantes nacen de los usuarios, no de los fabricantes. Los usuarios líderes afrontan una necesidad meses o años antes que el mercado y ganan lo suficiente resolviéndola como para fabricarse su propia solución. Sus prototipos son toscos pero probados en el uso real. Una empresa que los busca, en lugar de encuestar al cliente medio, encuentra a la vez la necesidad y un primer diseño.", "Identifica a cinco clientes que exigen al máximo tu producto o lo han modificado. Visítalos, estudia lo que construyeron y pregunta qué tuvieron que sortear.", "Democratizing Innovation, 2005"],
+      "la": ["Utentes primi novas res fabricant."]
+    },
+    "added": "2026-12-13T12:00:00Z",
+    "batch": "2026-12-13-01"
+  },
+  {
+    "id": "v170",
+    "t": "kotler",
+    "era": "1969",
+    "src": "Broadening the Concept of Marketing (with Sidney Levy), Journal of Marketing, 1969",
+    "h": "Every organisation markets, whether or not it uses the word.",
+    "b": "Kotler and Levy argued in 1969 that marketing was not confined to soap and cars. Hospitals, universities, museums, charities, political candidates and causes all have publics whose support they must win, offers they must design and messages they must deliver. Calling the activity by another name does not make it optional; it only makes it amateur. The same discipline of understanding needs applies wherever consent is sought.",
+    "d": "Name the public your unit depends on most, inside or outside the company, and write one paragraph on what it needs from you and what it actually hears.",
+    "tg": ["persuasion", "strategy"],
+    "v": true,
+    "source_url": "https://www.kellogg.northwestern.edu/academics-research/research/detail/1969/broadening-the-concept-of-marketing",
+    "note": "Kellogg School faculty research record (Journal of Marketing 33:1, January 1969). Second source: University of Arizona experts record and AMA, The friendship that changed marketing forever.",
+    "thinker": {
+      "n": "Philip Kotler", "i": "PK", "r": "Marketing theorist, Kellogg School of Management", "w": "v", "y": "b. 1931",
+      "roles": {"it": "Teorico del marketing, Kellogg School of Management", "es": "Teórico del marketing, Kellogg School of Management", "la": "Doctor artis mercatoriae"}
+    },
+    "tr": {
+      "it": ["Ogni organizzazione fa marketing, che usi o no questa parola.", "Kotler e Levy sostennero nel 1969 che il marketing non si limitava a saponi e automobili. Ospedali, università, musei, enti benefici, candidati politici e cause hanno tutti un pubblico di cui conquistare il sostegno, offerte da progettare e messaggi da trasmettere. Chiamare l'attività con un altro nome non la rende facoltativa; la rende solo dilettantesca. La stessa disciplina nel capire i bisogni vale ovunque si cerchi consenso.", "Indica il pubblico da cui la tua unità dipende di più, dentro o fuori l'azienda, e scrivi un paragrafo su ciò di cui ha bisogno da te e su ciò che sente davvero.", "Broadening the Concept of Marketing (con Sidney Levy), Journal of Marketing, 1969"],
+      "es": ["Toda organización hace marketing, use o no esa palabra.", "Kotler y Levy sostuvieron en 1969 que el marketing no se limitaba al jabón y los coches. Hospitales, universidades, museos, organizaciones benéficas, candidatos políticos y causas tienen públicos cuyo apoyo deben ganar, ofertas que diseñar y mensajes que transmitir. Llamar a la actividad de otro modo no la vuelve opcional; solo la vuelve amateur. La misma disciplina de entender necesidades sirve dondequiera que se busque consentimiento.", "Nombra el público del que más depende tu unidad, dentro o fuera de la empresa, y escribe un párrafo sobre lo que necesita de ti y lo que realmente oye.", "Broadening the Concept of Marketing (con Sidney Levy), Journal of Marketing, 1969"],
+      "la": ["Omnis ordo favorem quaerit, sive id nominat sive non."]
+    },
+    "added": "2026-12-13T12:00:00Z",
+    "batch": "2026-12-13-01"
+  },
+  {
+    "id": "a143",
+    "t": "qcicero",
+    "era": "64 BC",
+    "src": "Commentariolum Petitionis (Handbook on Canvassing), 64 BC",
+    "h": "A campaign is won by multiplying friendships and making each voter feel personally known.",
+    "b": "The handbook on canvassing addressed to Marcus Cicero in 64 BC treats an election as a network to be built. A new man without noble ancestors must enlist friends of every rank, learn names, stay visible in the forum, and leave every visitor feeling attended to. Rivals are to be described plainly, promises given warmly. Reputation, in this view, is manufactured daily through personal contact.",
+    "d": "List the twenty people whose support decides your next initiative. Note when you last spoke with each, and arrange the overdue conversations this week.",
+    "tg": ["persuasion", "power"],
+    "v": true,
+    "source_url": "https://en.wikipedia.org/wiki/Commentariolum_Petitionis",
+    "note": "Wikipedia, Commentariolum Petitionis; second source: Oxford Faculty of Classics, Quintus Cicero's Commentariolum. Authorship by Quintus is traditional but disputed.",
+    "thinker": {
+      "n": "Quintus Tullius Cicero", "i": "QC", "r": "Roman statesman and soldier, brother of Marcus Cicero", "w": "a", "y": "102–43 BC",
+      "names": {"it": "Quinto Tullio Cicerone", "es": "Quinto Tulio Cicerón", "la": "Quintus Tullius Cicero"},
+      "roles": {"it": "Politico e soldato romano, fratello di Marco Cicerone", "es": "Político y militar romano, hermano de Marco Cicerón", "la": "Vir publicus Romanus, frater Marci Ciceronis"}
+    },
+    "tr": {
+      "it": ["Una campagna si vince moltiplicando le amicizie e facendo sentire ogni elettore conosciuto di persona.", "Il manuale sulla campagna elettorale indirizzato a Marco Cicerone nel 64 a.C. tratta un'elezione come una rete da costruire. Un uomo nuovo senza antenati nobili deve arruolare amici di ogni ceto, imparare i nomi, restare visibile nel foro e congedare ogni visitatore con la sensazione di essere stato ascoltato. I rivali vanno descritti senza giri di parole, le promesse fatte con calore. La reputazione, in questa visione, si fabbrica ogni giorno con il contatto personale.", "Elenca le venti persone il cui sostegno decide la tua prossima iniziativa. Annota quando hai parlato l'ultima volta con ciascuna e fissa questa settimana le conversazioni arretrate.", "Commentariolum Petitionis (Manualetto del candidato), 64 a.C."],
+      "es": ["Una campaña se gana multiplicando amistades y haciendo que cada votante se sienta conocido en persona.", "El manual de campaña dirigido a Marco Cicerón en el 64 a. C. trata una elección como una red que hay que construir. Un hombre nuevo sin antepasados nobles debe sumar amigos de todos los rangos, aprender nombres, dejarse ver en el foro y despedir a cada visitante con la sensación de haber sido atendido. A los rivales se los describe con claridad; las promesas se hacen con calidez. La reputación, en esta visión, se fabrica a diario con el contacto personal.", "Haz una lista de las veinte personas cuyo apoyo decide tu próxima iniciativa. Anota cuándo hablaste por última vez con cada una y agenda esta semana las conversaciones pendientes.", "Commentariolum Petitionis (Breviario de campaña electoral), 64 a. C."],
+      "la": ["Amicitias multiplica; quisque civis se cognitum sentiat."]
+    },
+    "duo": {"ids": ["a143", "v170", "m90"], "th": "persuasion",
+      "br": {
+        "en": "Quintus Cicero's handbook treated a Roman candidate as something to be marketed through friendships and visibility; Kotler and Levy argued that every organisation markets, whether it admits it or not; Ogilvy insisted the promise sit where people actually look. Two thousand years apart, the lesson is one: consent is earned on purpose, and the first impression carries most of the load.",
+        "it": "Il manuale di Quinto Cicerone trattava un candidato romano come qualcosa da promuovere con amicizie e visibilità; Kotler e Levy sostennero che ogni organizzazione fa marketing, che lo ammetta o no; Ogilvy pretendeva che la promessa stesse dove la gente guarda davvero. A duemila anni di distanza la lezione è una: il consenso si conquista di proposito, e la prima impressione porta quasi tutto il peso.",
+        "es": "El manual de Quinto Cicerón trataba a un candidato romano como algo que promocionar mediante amistades y visibilidad; Kotler y Levy sostuvieron que toda organización hace marketing, lo admita o no; Ogilvy exigía que la promesa estuviera donde la gente mira de verdad. Con dos mil años de distancia, la lección es una: el consentimiento se gana a propósito, y la primera impresión carga con casi todo el peso.",
+        "la": "Consensus consilio paratur; prima species plurimum valet."
+      }
+    },
+    "added": "2026-12-13T12:00:00Z",
+    "batch": "2026-12-13-01"
+  },
+  {
+    "id": "a144",
+    "t": "cmackay",
+    "era": "1841",
+    "src": "Extraordinary Popular Delusions and the Madness of Crowds, 1841",
+    "h": "Crowds go mad together and recover their senses slowly, one person at a time.",
+    "b": "Mackay collected the South Sea Bubble, the Mississippi scheme and the Dutch tulip craze as cases of the same disorder. A rising price recruits believers, the believers raise the price, and doubt looks like foolishness until the turn. Then the collapse is sudden and the recovery individual and slow. Historians now question some of his details, but the pattern of contagion still recurs.",
+    "d": "Before joining a market everyone is rushing into, write down what would have to be true for the price to be fair, and ask who is selling to you.",
+    "tg": ["risk", "money"],
+    "v": true,
+    "source_url": "https://www.econlib.org/library/Mackay/macEx.html",
+    "note": "Library of Economics and Liberty full text (first published 1841 as Memoirs of Extraordinary Popular Delusions). Second source: Wikipedia, Extraordinary Popular Delusions and the Madness of Crowds.",
+    "thinker": {
+      "n": "Charles Mackay", "i": "CM", "r": "Scottish journalist and historian of manias", "w": "a", "y": "1814–1889",
+      "roles": {"it": "Giornalista scozzese e storico delle manie collettive", "es": "Periodista escocés e historiador de las manías colectivas", "la": "Scriptor Scotus, historicus insaniarum"}
+    },
+    "tr": {
+      "it": ["Le folle impazziscono insieme e rinsaviscono lentamente, una persona alla volta.", "Mackay raccolse la bolla dei Mari del Sud, lo schema del Mississippi e la febbre olandese dei tulipani come casi dello stesso disturbo. Un prezzo che sale recluta credenti, i credenti fanno salire il prezzo e il dubbio sembra stoltezza fino alla svolta. Poi il crollo è improvviso e la guarigione individuale e lenta. Gli storici oggi contestano alcuni suoi dettagli, ma lo schema del contagio si ripete ancora.", "Prima di entrare in un mercato in cui tutti si precipitano, scrivi che cosa dovrebbe essere vero perché il prezzo sia giusto e chiediti chi ti sta vendendo.", "Extraordinary Popular Delusions and the Madness of Crowds, 1841"],
+      "es": ["Las multitudes enloquecen juntas y recuperan el juicio despacio, una persona cada vez.", "Mackay reunió la burbuja de los Mares del Sur, el plan del Misisipi y la fiebre holandesa de los tulipanes como casos del mismo trastorno. Un precio al alza recluta creyentes, los creyentes suben el precio y la duda parece necedad hasta el giro. Entonces el desplome es súbito y la recuperación, individual y lenta. Los historiadores discuten hoy algunos de sus detalles, pero el patrón del contagio sigue repitiéndose.", "Antes de entrar en un mercado al que todos se lanzan, escribe qué tendría que ser cierto para que el precio fuera justo y pregúntate quién te está vendiendo.", "Extraordinary Popular Delusions and the Madness of Crowds, 1841"],
+      "la": ["Turbae simul insaniunt, singuli tarde resipiscunt."]
+    },
+    "duo": {"ids": ["a144", "v107"], "th": "risk",
+      "br": {
+        "en": "Mackay chronicled how crowds bid prices to madness and come back to their senses one by one; Buffett turned the pattern into a rule: be fearful when others are greedy. The historian describes the contagion, the investor profits from standing outside it. Knowing the pattern is not enough; you need a rule written down before the mania starts.",
+        "it": "Mackay raccontò come le folle spingano i prezzi fino alla follia e rinsaviscano uno alla volta; Buffett trasformò lo schema in una regola: avere paura quando gli altri sono avidi. Lo storico descrive il contagio, l'investitore guadagna restandone fuori. Conoscere lo schema non basta; serve una regola scritta prima che la mania cominci.",
+        "es": "Mackay relató cómo las multitudes llevan los precios hasta la locura y recuperan el juicio uno a uno; Buffett convirtió el patrón en una regla: tener miedo cuando los demás son codiciosos. El historiador describe el contagio, el inversor gana quedándose fuera. Conocer el patrón no basta; hace falta una regla escrita antes de que empiece la manía.",
+        "la": "Insaniam turbae nosce, sed regulam ante scribe."
+      }
+    },
+    "added": "2026-12-13T12:00:00Z",
+    "batch": "2026-12-13-01"
+  },
+  {
+    "id": "a145",
+    "t": "alberti",
+    "era": "c. 1433–1440",
+    "src": "I libri della famiglia, c. 1433–1440",
+    "h": "Husband your time as carefully as your money; of the two, it is harder to recover.",
+    "b": "In the third book of his dialogues on the family, Alberti has the old merchant Giannozzo explain masserizia: not hoarding but using well what you own. He extends it from goods to the body, the mind and, above all, time. Wealth lost can be rebuilt; an hour wasted cannot. A household, like a firm, prospers when its scarcest resource is allocated deliberately.",
+    "d": "Each morning, decide in writing how your best three hours will be spent before the day's requests arrive, and check at night where they actually went.",
+    "tg": ["focus", "money"],
+    "v": true,
+    "source_url": "https://revistas.ucm.es/index.php/CFIT/en/article/view/44178",
+    "note": "Cuadernos de Filología Italiana (Complutense), The command of time in Alberti's Momus, I Libri della Famiglia and Intercenales. Second source: Brewminate essay on Book 3 (Giannozzo's masserizia of mind, body and especially time).",
+    "thinker": {
+      "n": "Leon Battista Alberti", "i": "LA", "r": "Renaissance humanist, architect and writer", "w": "a", "y": "1404–1472",
+      "roles": {"it": "Umanista, architetto e scrittore del Rinascimento", "es": "Humanista, arquitecto y escritor del Renacimiento", "la": "Humanista, architectus et scriptor"}
+    },
+    "tr": {
+      "it": ["Amministra il tempo con la stessa cura del denaro; dei due, è il più difficile da recuperare.", "Nel terzo libro dei suoi dialoghi sulla famiglia, Alberti fa spiegare al vecchio mercante Giannozzo la masserizia: non accumulare, ma usare bene ciò che si possiede. Egli la estende dai beni al corpo, all'animo e soprattutto al tempo. La ricchezza perduta si può ricostruire; un'ora sprecata no. Una casa, come un'impresa, prospera quando la sua risorsa più scarsa viene assegnata con deliberazione.", "Ogni mattina, decidi per iscritto come impiegherai le tue tre ore migliori prima che arrivino le richieste del giorno, e la sera verifica dove sono andate davvero.", "I libri della famiglia, c. 1433–1440"],
+      "es": ["Administra el tiempo con el mismo cuidado que el dinero; de los dos, es el más difícil de recuperar.", "En el tercer libro de sus diálogos sobre la familia, Alberti pone en boca del viejo mercader Giannozzo la masserizia: no acumular, sino usar bien lo que se posee. La extiende de los bienes al cuerpo, a la mente y, sobre todo, al tiempo. La riqueza perdida se puede reconstruir; una hora malgastada, no. Una casa, como una empresa, prospera cuando su recurso más escaso se asigna con deliberación.", "Cada mañana, decide por escrito cómo emplearás tus tres mejores horas antes de que lleguen las peticiones del día, y por la noche comprueba adónde fueron realmente.", "I libri della famiglia (Los libros de la familia), c. 1433–1440"],
+      "la": ["Tempus diligentius quam pecuniam serva."]
+    },
+    "added": "2026-12-13T12:00:00Z",
+    "batch": "2026-12-13-01"
+  },
+  {
+    "id": "m89",
+    "t": "chopkins",
+    "era": "1923",
+    "src": "Scientific Advertising, 1923",
+    "h": "Let measured returns, not opinion, decide which advertisement runs.",
+    "b": "Hopkins, a copywriter, treated advertising as salesmanship in print and insisted it be judged like a salesman: by sales. He keyed coupons to each version of an ad, ran small tests in a few towns, and compared cost per customer before spending nationally. Debates over taste ended when the returns came in. Most questions about a message can be answered cheaply by a test.",
+    "d": "Before your next campaign or pitch goes wide, send two versions to small matched groups and let the response, not the meeting, choose.",
+    "tg": ["persuasion", "building"],
+    "v": true,
+    "source_url": "https://en.wikipedia.org/wiki/Claude_C._Hopkins",
+    "note": "Wikipedia, Claude C. Hopkins (test campaigns, coupons, 1923). Second source: Holloway edition of Scientific Advertising (keyed returns, cost per customer).",
+    "thinker": {
+      "n": "Claude C. Hopkins", "i": "CH", "r": "Copywriter and pioneer of tested advertising", "w": "m", "y": "1866–1932",
+      "roles": {"it": "Copywriter e pioniere della pubblicità misurata", "es": "Redactor publicitario y pionero de la publicidad medida", "la": "Scriptor praeconiorum"}
+    },
+    "tr": {
+      "it": ["Siano i ritorni misurati, non le opinioni, a decidere quale annuncio va in pagina.", "Hopkins, copywriter, considerava la pubblicità una vendita a mezzo stampa e pretendeva che fosse giudicata come un venditore: dalle vendite. Assegnava un codice ai coupon di ogni versione di un annuncio, faceva piccoli test in poche città e confrontava il costo per cliente prima di spendere su scala nazionale. Le discussioni di gusto finivano quando arrivavano i ritorni. La maggior parte delle domande su un messaggio si risolve a poco prezzo con un test.", "Prima che la tua prossima campagna o presentazione esca su larga scala, invia due versioni a piccoli gruppi comparabili e lascia scegliere la risposta, non la riunione.", "Scientific Advertising, 1923"],
+      "es": ["Que decidan los resultados medidos, no las opiniones, qué anuncio se publica.", "Hopkins, redactor publicitario, veía la publicidad como venta impresa e insistía en juzgarla como a un vendedor: por las ventas. Codificaba los cupones de cada versión de un anuncio, hacía pruebas pequeñas en pocas ciudades y comparaba el coste por cliente antes de invertir a escala nacional. Los debates de gusto terminaban cuando llegaban los resultados. Casi todas las preguntas sobre un mensaje se responden de forma barata con una prueba.", "Antes de lanzar a gran escala tu próxima campaña o presentación, envía dos versiones a grupos pequeños comparables y deja que elija la respuesta, no la reunión.", "Scientific Advertising, 1923"],
+      "la": ["Numeri, non opiniones, iudicent."]
+    },
+    "duo": {"ids": ["m89", "v169"], "th": "building",
+      "br": {
+        "en": "Hopkins let keyed coupons settle what copywriters argued about; von Hippel found that the boldest users had often built the product before the firm did. Both move the decision out of the conference room and into evidence from the field: one measures how people respond, the other watches what they make. Use the first to choose a message, the second to choose what to build.",
+        "it": "Hopkins lasciava ai coupon codificati decidere ciò su cui i copywriter discutevano; von Hippel scoprì che gli utenti più audaci avevano spesso costruito il prodotto prima dell'impresa. Entrambi spostano la decisione dalla sala riunioni alle prove raccolte sul campo: uno misura come la gente risponde, l'altro osserva ciò che costruisce. Usa il primo per scegliere un messaggio, il secondo per scegliere che cosa costruire.",
+        "es": "Hopkins dejaba que los cupones codificados zanjaran lo que los redactores discutían; von Hippel descubrió que los usuarios más audaces a menudo habían construido el producto antes que la empresa. Ambos sacan la decisión de la sala de reuniones y la llevan a la evidencia del terreno: uno mide cómo responde la gente, el otro observa lo que fabrica. Usa el primero para elegir un mensaje, el segundo para elegir qué construir.",
+        "la": "Non in curia sed in agro iudicium quaere."
+      }
+    },
+    "added": "2026-12-13T12:00:00Z",
+    "batch": "2026-12-13-01"
+  },
+  {
+    "id": "m90",
+    "t": "ogilvy",
+    "era": "1963",
+    "src": "Confessions of an Advertising Man, 1963",
+    "h": "Most people read only the headline, so the promise must be there.",
+    "b": "Ogilvy, drawing on readership research, held that far more people read an advertisement's headline than its body copy. A headline that does not carry the benefit wastes most of the money spent. He favoured specific facts over superlatives, plain words over clever ones, and the product's name early. Readers who stop at the first line must still leave with a reason to buy.",
+    "d": "Rewrite the subject line or first sentence of your next proposal so that a reader who stops there still knows the benefit and who it is for.",
+    "tg": ["persuasion"],
+    "v": true,
+    "source_url": "https://en.wikipedia.org/wiki/Confessions_of_an_Advertising_Man",
+    "note": "Wikipedia, Confessions of an Advertising Man (Atheneum, August 1963; chapter How to Write Potent Copy). Second source: Time review, 1963, and the scanned 1963 edition on worldradiohistory.com.",
+    "thinker": {
+      "n": "David Ogilvy", "i": "DO", "r": "Advertising executive and copywriter", "w": "m", "y": "1911–1999",
+      "roles": {"it": "Pubblicitario e copywriter", "es": "Publicista y redactor publicitario", "la": "Praeco et scriptor praeconiorum"}
+    },
+    "tr": {
+      "it": ["Quasi tutti leggono solo il titolo, quindi la promessa deve stare lì.", "Ogilvy, basandosi sulle ricerche sui lettori, sosteneva che molte più persone leggono il titolo di un annuncio che il testo. Un titolo che non porta il beneficio spreca gran parte del denaro speso. Preferiva i fatti precisi ai superlativi, le parole semplici a quelle brillanti e il nome del prodotto in apertura. Chi si ferma alla prima riga deve comunque andarsene con un motivo per comprare.", "Riscrivi l'oggetto o la prima frase della tua prossima proposta in modo che chi si ferma lì sappia già il beneficio e a chi è destinato.", "Confessioni di un pubblicitario, 1963"],
+      "es": ["Casi todos leen solo el titular, así que la promesa debe estar ahí.", "Ogilvy, apoyándose en estudios de lectura, sostenía que muchas más personas leen el titular de un anuncio que su texto. Un titular que no lleva el beneficio desperdicia la mayor parte del dinero invertido. Prefería los datos concretos a los superlativos, las palabras sencillas a las ingeniosas y el nombre del producto al principio. Quien se detiene en la primera línea debe irse igualmente con una razón para comprar.", "Reescribe el asunto o la primera frase de tu próxima propuesta para que quien se detenga ahí sepa ya el beneficio y a quién va dirigida.", "Confesiones de un publicitario, 1963"],
+      "la": ["Plerique solum titulum legunt; ibi promitte."]
+    },
+    "added": "2026-12-13T12:00:00Z",
+    "batch": "2026-12-13-01"
+  },
+  {
+    "id": "m91",
+    "t": "fogg",
+    "era": "2019",
+    "src": "Tiny Habits: The Small Changes That Change Everything, 2019",
+    "h": "When a behaviour fails to happen, fix the ability or the prompt before blaming motivation.",
+    "b": "Fogg's model holds that a behaviour occurs when motivation, ability and a prompt meet at the same moment. Motivation is the least reliable of the three: it rises and falls. Making the action tiny and easy lowers the motivation needed, and attaching it to an existing routine supplies the prompt. Habits then grow from small, repeated successes rather than from willpower.",
+    "d": "Pick a habit your team keeps abandoning. Shrink it to a thirty-second version and anchor it to something already done daily, such as the morning meeting.",
+    "tg": ["character", "focus"],
+    "v": true,
+    "source_url": "https://books.google.com/books/about/Tiny_Habits.html?id=5TmbDwAAQBAJ",
+    "note": "Google Books (Houghton Mifflin Harcourt, published 31 December 2019; some catalogues list 2020). Second source: Stanford GSB Insights, Building habits (motivation, ability, prompt).",
+    "thinker": {
+      "n": "BJ Fogg", "i": "BF", "r": "Behaviour scientist, Stanford Behavior Design Lab", "w": "m", "y": "b. 1963",
+      "roles": {"it": "Scienziato del comportamento, Stanford Behavior Design Lab", "es": "Científico del comportamiento, Stanford Behavior Design Lab", "la": "Investigator morum"}
+    },
+    "tr": {
+      "it": ["Quando un comportamento non avviene, correggi la facilità o lo stimolo prima di incolpare la motivazione.", "Il modello di Fogg sostiene che un comportamento si verifica quando motivazione, capacità e uno stimolo si incontrano nello stesso momento. La motivazione è la meno affidabile delle tre: sale e scende. Rendere l'azione minuscola e facile riduce la motivazione necessaria, e agganciarla a una routine esistente fornisce lo stimolo. Le abitudini crescono allora da piccoli successi ripetuti più che dalla forza di volontà.", "Scegli un'abitudine che il tuo team continua ad abbandonare. Riducila a una versione di trenta secondi e agganciala a qualcosa che si fa già ogni giorno, come la riunione del mattino.", "Tiny Habits: The Small Changes That Change Everything, 2019"],
+      "es": ["Cuando una conducta no ocurre, corrige la facilidad o el detonante antes de culpar a la motivación.", "El modelo de Fogg sostiene que una conducta ocurre cuando la motivación, la capacidad y un detonante coinciden en el mismo momento. La motivación es la menos fiable de las tres: sube y baja. Hacer la acción diminuta y fácil reduce la motivación necesaria, y anclarla a una rutina existente aporta el detonante. Los hábitos crecen entonces a partir de pequeños éxitos repetidos, no de la fuerza de voluntad.", "Elige un hábito que tu equipo abandona una y otra vez. Redúcelo a una versión de treinta segundos y ánclalo a algo que ya se hace a diario, como la reunión de la mañana.", "Tiny Habits: The Small Changes That Change Everything, 2019"],
+      "la": ["Si actio deficit, facilitatem et signum muta, non voluntatem."]
+    },
+    "added": "2026-12-13T12:00:00Z",
+    "batch": "2026-12-13-01"
+  }
+]

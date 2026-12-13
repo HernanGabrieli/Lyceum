@@ -4596,5 +4596,139 @@
    "es": "Inversor y autor de finanzas personales",
    "la": "Rei familiaris scriptor"
   }
+ },
+ "mayo": {
+  "n": "Elton Mayo",
+  "i": "EM",
+  "r": "Organisational psychologist, Harvard Business School",
+  "w": "v",
+  "y": "1880–1949",
+  "names": {},
+  "roles": {
+   "it": "Psicologo del lavoro, Harvard Business School",
+   "es": "Psicólogo organizacional, Harvard Business School",
+   "la": "Psychologus operis"
+  }
+ },
+ "reichheld": {
+  "n": "Frederick F. Reichheld",
+  "i": "FR",
+  "r": "Business strategist, Bain & Company",
+  "w": "v",
+  "y": "b. 1952",
+  "names": {},
+  "roles": {
+   "it": "Stratega aziendale, Bain & Company",
+   "es": "Estratega empresarial, Bain & Company",
+   "la": "Consiliarius negotiorum"
+  }
+ },
+ "vonhippel": {
+  "n": "Eric von Hippel",
+  "i": "EH",
+  "r": "Economist of innovation, MIT Sloan",
+  "w": "v",
+  "y": "b. 1941",
+  "names": {},
+  "roles": {
+   "it": "Economista dell'innovazione, MIT Sloan",
+   "es": "Economista de la innovación, MIT Sloan",
+   "la": "Oeconomista novarum rerum"
+  }
+ },
+ "kotler": {
+  "n": "Philip Kotler",
+  "i": "PK",
+  "r": "Marketing theorist, Kellogg School of Management",
+  "w": "v",
+  "y": "b. 1931",
+  "names": {},
+  "roles": {
+   "it": "Teorico del marketing, Kellogg School of Management",
+   "es": "Teórico del marketing, Kellogg School of Management",
+   "la": "Doctor artis mercatoriae"
+  }
+ },
+ "qcicero": {
+  "n": "Quintus Tullius Cicero",
+  "i": "QC",
+  "r": "Roman statesman and soldier, brother of Marcus Cicero",
+  "w": "a",
+  "y": "102–43 BC",
+  "names": {
+   "it": "Quinto Tullio Cicerone",
+   "es": "Quinto Tulio Cicerón",
+   "la": "Quintus Tullius Cicero"
+  },
+  "roles": {
+   "it": "Politico e soldato romano, fratello di Marco Cicerone",
+   "es": "Político y militar romano, hermano de Marco Cicerón",
+   "la": "Vir publicus Romanus, frater Marci Ciceronis"
+  }
+ },
+ "cmackay": {
+  "n": "Charles Mackay",
+  "i": "CM",
+  "r": "Scottish journalist and historian of manias",
+  "w": "a",
+  "y": "1814–1889",
+  "names": {},
+  "roles": {
+   "it": "Giornalista scozzese e storico delle manie collettive",
+   "es": "Periodista escocés e historiador de las manías colectivas",
+   "la": "Scriptor Scotus, historicus insaniarum"
+  }
+ },
+ "alberti": {
+  "n": "Leon Battista Alberti",
+  "i": "LA",
+  "r": "Renaissance humanist, architect and writer",
+  "w": "a",
+  "y": "1404–1472",
+  "names": {},
+  "roles": {
+   "it": "Umanista, architetto e scrittore del Rinascimento",
+   "es": "Humanista, arquitecto y escritor del Renacimiento",
+   "la": "Humanista, architectus et scriptor"
+  }
+ },
+ "chopkins": {
+  "n": "Claude C. Hopkins",
+  "i": "CH",
+  "r": "Copywriter and pioneer of tested advertising",
+  "w": "m",
+  "y": "1866–1932",
+  "names": {},
+  "roles": {
+   "it": "Copywriter e pioniere della pubblicità misurata",
+   "es": "Redactor publicitario y pionero de la publicidad medida",
+   "la": "Scriptor praeconiorum"
+  }
+ },
+ "ogilvy": {
+  "n": "David Ogilvy",
+  "i": "DO",
+  "r": "Advertising executive and copywriter",
+  "w": "m",
+  "y": "1911–1999",
+  "names": {},
+  "roles": {
+   "it": "Pubblicitario e copywriter",
+   "es": "Publicista y redactor publicitario",
+   "la": "Praeco et scriptor praeconiorum"
+  }
+ },
+ "fogg": {
+  "n": "BJ Fogg",
+  "i": "BF",
+  "r": "Behaviour scientist, Stanford Behavior Design Lab",
+  "w": "m",
+  "y": "b. 1963",
+  "names": {},
+  "roles": {
+   "it": "Scienziato del comportamento, Stanford Behavior Design Lab",
+   "es": "Científico del comportamiento, Stanford Behavior Design Lab",
+   "la": "Investigator morum"
+  }
  }
 }

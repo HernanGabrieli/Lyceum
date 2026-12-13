@@ -1063,5 +1063,36 @@
    "m88": "https://richdad.com/?p=6563"
   },
   "note": "Hammer, Shingo, Ries & Trout, Fayol, Frontinus, Frederick II, Zhuangzi, Csikszentmihalyi, Miller & Heiman, Kiyosaki; trio a141+v166+m39"
+ },
+ {
+  "at": "2026-12-13T22:38:38Z",
+  "batch": "2026-12-13-01",
+  "by": "lyceum-curator",
+  "ids": [
+   "v167",
+   "v168",
+   "v169",
+   "v170",
+   "a143",
+   "a144",
+   "a145",
+   "m89",
+   "m90",
+   "m91"
+  ],
+  "verified": 10,
+  "sources": {
+   "v167": "https://www.library.hbs.edu/hc/hawthorne/08.html",
+   "v168": "https://www.bain.com/insights/books/the-loyalty-effect/",
+   "v169": "https://web.mit.edu/evhippel/www/books/DI/DemocInn.pdf",
+   "v170": "https://www.kellogg.northwestern.edu/academics-research/research/detail/1969/broadening-the-concept-of-marketing",
+   "a143": "https://en.wikipedia.org/wiki/Commentariolum_Petitionis",
+   "a144": "https://www.econlib.org/library/Mackay/macEx.html",
+   "a145": "https://revistas.ucm.es/index.php/CFIT/en/article/view/44178",
+   "m89": "https://en.wikipedia.org/wiki/Claude_C._Hopkins",
+   "m90": "https://en.wikipedia.org/wiki/Confessions_of_an_Advertising_Man",
+   "m91": "https://books.google.com/books/about/Tiny_Habits.html?id=5TmbDwAAQBAJ"
+  },
+  "note": "4 Valley, 3 Ancients, 3 Masters; trio on persuasion (Q. Cicero, Kotler, Ogilvy); all 10 verified"
  }
 ]

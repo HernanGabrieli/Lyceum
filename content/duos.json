@@ -1689,5 +1689,45 @@
    "es": "El cuchillo del cocinero Ding sigue afilado porque sigue las articulaciones; Csikszentmihalyi encuentra la absorción donde el reto se ajusta a la habilidad. Ambos describen el rendimiento sin esfuerzo como fruto de larga práctica y atención, no de la fuerza. Cuando el trabajo se parezca a golpear el hueso, cambia de enfoque antes de empujar más.",
    "la": "Non vi, sed arte et attentione."
   }
+ },
+ {
+  "ids": [
+   "a143",
+   "v170",
+   "m90"
+  ],
+  "th": "persuasion",
+  "br": {
+   "en": "Quintus Cicero's handbook treated a Roman candidate as something to be marketed through friendships and visibility; Kotler and Levy argued that every organisation markets, whether it admits it or not; Ogilvy insisted the promise sit where people actually look. Two thousand years apart, the lesson is one: consent is earned on purpose, and the first impression carries most of the load.",
+   "it": "Il manuale di Quinto Cicerone trattava un candidato romano come qualcosa da promuovere con amicizie e visibilità; Kotler e Levy sostennero che ogni organizzazione fa marketing, che lo ammetta o no; Ogilvy pretendeva che la promessa stesse dove la gente guarda davvero. A duemila anni di distanza la lezione è una: il consenso si conquista di proposito, e la prima impressione porta quasi tutto il peso.",
+   "es": "El manual de Quinto Cicerón trataba a un candidato romano como algo que promocionar mediante amistades y visibilidad; Kotler y Levy sostuvieron que toda organización hace marketing, lo admita o no; Ogilvy exigía que la promesa estuviera donde la gente mira de verdad. Con dos mil años de distancia, la lección es una: el consentimiento se gana a propósito, y la primera impresión carga con casi todo el peso.",
+   "la": "Consensus consilio paratur; prima species plurimum valet."
+  }
+ },
+ {
+  "ids": [
+   "a144",
+   "v107"
+  ],
+  "th": "risk",
+  "br": {
+   "en": "Mackay chronicled how crowds bid prices to madness and come back to their senses one by one; Buffett turned the pattern into a rule: be fearful when others are greedy. The historian describes the contagion, the investor profits from standing outside it. Knowing the pattern is not enough; you need a rule written down before the mania starts.",
+   "it": "Mackay raccontò come le folle spingano i prezzi fino alla follia e rinsaviscano uno alla volta; Buffett trasformò lo schema in una regola: avere paura quando gli altri sono avidi. Lo storico descrive il contagio, l'investitore guadagna restandone fuori. Conoscere lo schema non basta; serve una regola scritta prima che la mania cominci.",
+   "es": "Mackay relató cómo las multitudes llevan los precios hasta la locura y recuperan el juicio uno a uno; Buffett convirtió el patrón en una regla: tener miedo cuando los demás son codiciosos. El historiador describe el contagio, el inversor gana quedándose fuera. Conocer el patrón no basta; hace falta una regla escrita antes de que empiece la manía.",
+   "la": "Insaniam turbae nosce, sed regulam ante scribe."
+  }
+ },
+ {
+  "ids": [
+   "m89",
+   "v169"
+  ],
+  "th": "building",
+  "br": {
+   "en": "Hopkins let keyed coupons settle what copywriters argued about; von Hippel found that the boldest users had often built the product before the firm did. Both move the decision out of the conference room and into evidence from the field: one measures how people respond, the other watches what they make. Use the first to choose a message, the second to choose what to build.",
+   "it": "Hopkins lasciava ai coupon codificati decidere ciò su cui i copywriter discutevano; von Hippel scoprì che gli utenti più audaci avevano spesso costruito il prodotto prima dell'impresa. Entrambi spostano la decisione dalla sala riunioni alle prove raccolte sul campo: uno misura come la gente risponde, l'altro osserva ciò che costruisce. Usa il primo per scegliere un messaggio, il secondo per scegliere che cosa costruire.",
+   "es": "Hopkins dejaba que los cupones codificados zanjaran lo que los redactores discutían; von Hippel descubrió que los usuarios más audaces a menudo habían construido el producto antes que la empresa. Ambos sacan la decisión de la sala de reuniones y la llevan a la evidencia del terreno: uno mide cómo responde la gente, el otro observa lo que fabrica. Usa el primero para elegir un mensaje, el segundo para elegir qué construir.",
+   "la": "Non in curia sed in agro iudicium quaere."
+  }
  }
 ]
