@@ -1729,5 +1729,45 @@
    "es": "Hopkins dejaba que los cupones codificados zanjaran lo que los redactores discutían; von Hippel descubrió que los usuarios más audaces a menudo habían construido el producto antes que la empresa. Ambos sacan la decisión de la sala de reuniones y la llevan a la evidencia del terreno: uno mide cómo responde la gente, el otro observa lo que fabrica. Usa el primero para elegir un mensaje, el segundo para elegir qué construir.",
    "la": "Non in curia sed in agro iudicium quaere."
   }
+ },
+ {
+  "ids": [
+   "a147",
+   "v91"
+  ],
+  "th": "risk",
+  "br": {
+   "en": "The general and the founder find the same limit: expansion consumes the very resources that made it possible, and the reversal comes after the peak, not before.",
+   "it": "Il generale e il fondatore trovano lo stesso limite: l'espansione consuma proprio le risorse che l'hanno resa possibile, e il rovescio arriva dopo il culmine, non prima.",
+   "es": "El general y el fundador encuentran el mismo límite: la expansión consume los mismos recursos que la hicieron posible, y el revés llega después de la cima, no antes.",
+   "la": "Incrementum vires suas consumit."
+  }
+ },
+ {
+  "ids": [
+   "a148",
+   "v172",
+   "m93"
+  ],
+  "th": "leadership",
+  "br": {
+   "en": "The historian, the owner and the author converge: a team holds together through shared purpose and trust, and comes apart under suspicion and control.",
+   "it": "Lo storico, l'imprenditore e l'autore convergono: un gruppo resta unito grazie a scopo condiviso e fiducia, e si sfalda sotto sospetto e controllo.",
+   "es": "El historiador, el empresario y el autor convergen: un equipo se mantiene unido por el propósito compartido y la confianza, y se deshace bajo la sospecha y el control.",
+   "la": "Fides et commune propositum coetum tenent."
+  }
+ },
+ {
+  "ids": [
+   "m94",
+   "a64"
+  ],
+  "th": "persuasion",
+  "br": {
+   "en": "The cardinal negotiated without pause; the professor shows what to bring to every round: the other side's own rules, quoted back with courtesy.",
+   "it": "Il cardinale negoziava senza sosta; il professore mostra cosa portare a ogni giro: le regole dell'altra parte, ricordate con cortesia.",
+   "es": "El cardenal negociaba sin pausa; el profesor muestra qué llevar a cada ronda: las propias reglas de la otra parte, recordadas con cortesía.",
+   "la": "Semper pacisci, suis legibus."
+  }
  }
 ]

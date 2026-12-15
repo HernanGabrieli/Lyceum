@@ -1094,5 +1094,36 @@
    "m91": "https://books.google.com/books/about/Tiny_Habits.html?id=5TmbDwAAQBAJ"
   },
   "note": "4 Valley, 3 Ancients, 3 Masters; trio on persuasion (Q. Cicero, Kotler, Ogilvy); all 10 verified"
+ },
+ {
+  "at": "2026-12-15T03:12:29Z",
+  "batch": "2026-12-15-01",
+  "by": "lyceum-curator",
+  "ids": [
+   "v171",
+   "v172",
+   "v173",
+   "v174",
+   "a146",
+   "a147",
+   "a148",
+   "m92",
+   "m93",
+   "m94"
+  ],
+  "verified": 10,
+  "sources": {
+   "v171": "https://www.bcg.com/publications/2013/growth-business-unit-strategy-experience-curve-bcg-classics-revisited",
+   "v172": "https://en.wikipedia.org/wiki/Maverick_(book)",
+   "v173": "https://www.ibm.com/history/business-beliefs",
+   "v174": "https://www.simonandschuster.com/books/Juran-on-Leadership-For-Quality/J-M-Juran/9780743255776",
+   "a146": "https://en.wikipedia.org/wiki/The_Reason_of_State",
+   "a147": "https://gutenberg.org/files/1946/1946-h/1946-h.htm",
+   "a148": "https://www.gutenberg.org/files/7402/7402-h/7402-h.htm",
+   "m92": "https://www.marcialpons.es/libros/ikigai/9788479539221/",
+   "m93": "https://www.danpink.com/books/drive/",
+   "m94": "https://www.penguinrandomhouse.com/books/201661/getting-more-by-stuart-diamond/9780307716903/"
+  },
+  "note": "4 Valley, 3 Ancients, 3 Masters; trio Sallust-Semler-Pink on leadership; roster exhausted, new names chosen by wing"
  }
 ]

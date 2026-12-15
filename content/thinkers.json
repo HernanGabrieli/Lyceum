@@ -4730,5 +4730,113 @@
    "es": "Científico del comportamiento, Stanford Behavior Design Lab",
    "la": "Investigator morum"
   }
+ },
+ "henderson": {
+  "n": "Bruce Henderson",
+  "i": "BH",
+  "r": "Founder of the Boston Consulting Group",
+  "w": "v",
+  "y": "1915–1992",
+  "names": {},
+  "roles": {
+   "it": "Fondatore del Boston Consulting Group",
+   "es": "Fundador del Boston Consulting Group",
+   "la": "Societatis consultorum conditor"
+  }
+ },
+ "semler": {
+  "n": "Ricardo Semler",
+  "i": "RS",
+  "r": "Chief executive of Semco",
+  "w": "v",
+  "y": "b. 1959",
+  "names": {},
+  "roles": {
+   "it": "Amministratore delegato di Semco",
+   "es": "Consejero delegado de Semco",
+   "la": "Societatis Semco praeses"
+  }
+ },
+ "watsonjr": {
+  "n": "Thomas J. Watson Jr.",
+  "i": "TW",
+  "r": "Chief executive of IBM, 1952–1971",
+  "w": "v",
+  "y": "1914–1993",
+  "names": {},
+  "roles": {
+   "it": "Amministratore delegato di IBM, 1952–1971",
+   "es": "Consejero delegado de IBM, 1952–1971",
+   "la": "Societatis IBM praeses"
+  }
+ },
+ "juran": {
+  "n": "Joseph M. Juran",
+  "i": "JJ",
+  "r": "Quality management theorist",
+  "w": "v",
+  "y": "1904–2008",
+  "names": {},
+  "roles": {
+   "it": "Teorico della gestione della qualità",
+   "es": "Teórico de la gestión de la calidad",
+   "la": "Qualitatis administrandae doctor"
+  }
+ },
+ "botero": {
+  "n": "Giovanni Botero",
+  "i": "GB",
+  "r": "Political thinker and diplomat",
+  "w": "a",
+  "y": "c. 1544–1617",
+  "names": {},
+  "roles": {
+   "it": "Pensatore politico e diplomatico",
+   "es": "Pensador político y diplomático",
+   "la": "Rerum publicarum scriptor et legatus"
+  }
+ },
+ "sallust": {
+  "n": "Sallust",
+  "i": "SA",
+  "r": "Roman historian and senator",
+  "w": "a",
+  "y": "86–c. 35 BC",
+  "names": {
+   "it": "Sallustio",
+   "es": "Salustio",
+   "la": "Sallustius"
+  },
+  "roles": {
+   "it": "Storico e senatore romano",
+   "es": "Historiador y senador romano",
+   "la": "Historicus et senator Romanus"
+  }
+ },
+ "garciamiralles": {
+  "n": "Héctor García & Francesc Miralles",
+  "i": "GM",
+  "r": "Authors on purpose and Japanese culture",
+  "w": "m",
+  "y": "b. 1981 · b. 1968",
+  "names": {},
+  "roles": {
+   "it": "Autori su scopo di vita e cultura giapponese",
+   "es": "Autores sobre propósito vital y cultura japonesa",
+   "la": "Scriptores de vitae proposito"
+  }
+ },
+ "diamond": {
+  "n": "Stuart Diamond",
+  "i": "SD",
+  "r": "Negotiation teacher at Wharton",
+  "w": "m",
+  "y": "b. 1948",
+  "names": {},
+  "roles": {
+   "it": "Docente di negoziazione alla Wharton",
+   "es": "Profesor de negociación en Wharton",
+   "la": "Pactionis magister"
+  }
  }
 }
