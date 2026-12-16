@@ -1823,5 +1823,45 @@
    "es": "La estratega de decisiones fija la salida antes del inicio, el autor advierte contra jugar para el trimestre, el general seguía adelante una vez empezado. La perseverancia es virtud solo en un juego en el que vale la pena quedarse; decidir cuál es viene primero.",
    "la": "Prius elige ludum, deinde persevera."
   }
+ },
+ {
+  "ids": [
+   "a152",
+   "v179",
+   "m98"
+  ],
+  "th": "power",
+  "br": {
+   "en": "The sophist treats words as a force that can rule a mind; the professor shows that advancement follows power built deliberately, not merit alone; the negotiator teaches how to stay unmoved when that force is aimed at you. Power is used, earned and resisted.",
+   "it": "Il sofista tratta le parole come una forza capace di governare una mente; il professore mostra che la carriera segue il potere costruito con intenzione, non il solo merito; il negoziatore insegna a restare saldi quando quella forza è puntata contro di noi. Il potere si usa, si conquista e si resiste.",
+   "es": "El sofista trata las palabras como una fuerza capaz de gobernar una mente; el profesor muestra que el ascenso sigue al poder construido con intención, no al mérito solo; el negociador enseña a permanecer firme cuando esa fuerza apunta contra uno. El poder se usa, se gana y se resiste.",
+   "la": "Potentia verbis exercetur, consilio paratur, animo aequo sustinetur."
+  }
+ },
+ {
+  "ids": [
+   "a153",
+   "v182"
+  ],
+  "th": "strategy",
+  "br": {
+   "en": "The Victorian economist saw efficiency raise the consumption it was meant to cut; the modern economist sees profit targets erode the profit they chase. Both warn that in complex systems the direct route to a goal can produce its opposite.",
+   "it": "L'economista vittoriano vide l'efficienza aumentare il consumo che doveva ridurre; l'economista moderno vede gli obiettivi di profitto erodere il profitto che inseguono. Entrambi avvertono che nei sistemi complessi la via diretta verso un fine può produrre il suo contrario.",
+   "es": "El economista victoriano vio la eficiencia aumentar el consumo que debía reducir; el economista moderno ve los objetivos de beneficio erosionar el beneficio que persiguen. Ambos advierten que en los sistemas complejos el camino directo hacia una meta puede producir su contrario.",
+   "la": "Via recta saepe contrarium efficit."
+  }
+ },
+ {
+  "ids": [
+   "a154",
+   "m100"
+  ],
+  "th": "focus",
+  "br": {
+   "en": "The monk takes away the second arrow so the first gets full effort; the author asks which struggle you will accept so the effort lasts. Both place focus in a commitment made before the work, not in willpower summoned during it.",
+   "it": "Il monaco toglie la seconda freccia perché la prima riceva tutto l'impegno; l'autore chiede quale fatica sei disposto ad accettare perché l'impegno duri. Entrambi collocano la concentrazione in un impegno preso prima del lavoro, non nella forza di volontà evocata durante.",
+   "es": "El monje retira la segunda flecha para que la primera reciba todo el esfuerzo; el autor pregunta qué lucha estás dispuesto a aceptar para que el esfuerzo dure. Ambos sitúan la concentración en un compromiso previo al trabajo, no en la fuerza de voluntad invocada durante él.",
+   "la": "Attentio ex proposito ante opus nascitur."
+  }
  }
 ]

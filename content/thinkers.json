@@ -4916,5 +4916,135 @@
    "es": "Coach de liderazgo y autora",
    "la": "Magistra ducum et scriptrix"
   }
+ },
+ "pfeffer": {
+  "n": "Jeffrey Pfeffer",
+  "i": "JP",
+  "r": "Professor of organisational behaviour, Stanford",
+  "w": "v",
+  "y": "b. 1946",
+  "names": {},
+  "roles": {
+   "it": "Professore di comportamento organizzativo, Stanford",
+   "es": "Profesor de comportamiento organizacional, Stanford",
+   "la": "Professor de moribus ordinum, Stanford"
+  }
+ },
+ "march": {
+  "n": "James G. March",
+  "i": "JM",
+  "r": "Organisation theorist, Stanford",
+  "w": "v",
+  "y": "1928–2018",
+  "names": {},
+  "roles": {
+   "it": "Teorico dell'organizzazione, Stanford",
+   "es": "Teórico de la organización, Stanford",
+   "la": "Ordinum theoreticus, Stanford"
+  }
+ },
+ "heifetz": {
+  "n": "Ronald Heifetz",
+  "i": "RH",
+  "r": "Leadership scholar, Harvard Kennedy School",
+  "w": "v",
+  "y": "b. 1951",
+  "names": {},
+  "roles": {
+   "it": "Studioso di leadership, Harvard Kennedy School",
+   "es": "Estudioso del liderazgo, Harvard Kennedy School",
+   "la": "Ducatus investigator, Harvard"
+  }
+ },
+ "kay": {
+  "n": "John Kay",
+  "i": "JK",
+  "r": "Economist",
+  "w": "v",
+  "y": "b. 1948",
+  "names": {},
+  "roles": {
+   "it": "Economista",
+   "es": "Economista",
+   "la": "Oeconomus"
+  }
+ },
+ "gorgias": {
+  "n": "Gorgias",
+  "i": "Go",
+  "r": "Sophist and rhetorician",
+  "w": "a",
+  "y": "c. 483–375 BC",
+  "names": {},
+  "roles": {
+   "it": "Sofista e retore",
+   "es": "Sofista y rétor",
+   "la": "Sophista et rhetor"
+  }
+ },
+ "jevons": {
+  "n": "William Stanley Jevons",
+  "i": "WJ",
+  "r": "Economist and logician",
+  "w": "a",
+  "y": "1835–1882",
+  "names": {},
+  "roles": {
+   "it": "Economista e logico",
+   "es": "Economista y lógico",
+   "la": "Oeconomus et logicus"
+  }
+ },
+ "kenko": {
+  "n": "Yoshida Kenkō",
+  "i": "YK",
+  "r": "Poet and Buddhist monk",
+  "w": "a",
+  "y": "c. 1283–1352",
+  "names": {},
+  "roles": {
+   "it": "Poeta e monaco buddhista",
+   "es": "Poeta y monje budista",
+   "la": "Poeta et monachus Buddhista"
+  }
+ },
+ "ury": {
+  "n": "William Ury",
+  "i": "WU",
+  "r": "Negotiation scholar, Harvard Program on Negotiation",
+  "w": "m",
+  "y": "b. 1953",
+  "names": {},
+  "roles": {
+   "it": "Studioso di negoziazione, Harvard",
+   "es": "Experto en negociación, Harvard",
+   "la": "Pactionum investigator, Harvard"
+  }
+ },
+ "dixonmckenna": {
+  "n": "Matthew Dixon & Ted McKenna",
+  "i": "DM",
+  "r": "Sales researchers",
+  "w": "m",
+  "y": "fl. 2022",
+  "names": {},
+  "roles": {
+   "it": "Ricercatori sulla vendita",
+   "es": "Investigadores de ventas",
+   "la": "Vendendi investigatores"
+  }
+ },
+ "manson": {
+  "n": "Mark Manson",
+  "i": "MM",
+  "r": "Self-help author",
+  "w": "m",
+  "y": "b. 1984",
+  "names": {},
+  "roles": {
+   "it": "Autore di crescita personale",
+   "es": "Autor de autoayuda",
+   "la": "Scriptor de se ipso emendando"
+  }
  }
 }

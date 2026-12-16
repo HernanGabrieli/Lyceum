@@ -1156,5 +1156,36 @@
    "m97": "https://simonsinek.com/books/the-infinite-game/"
   },
   "note": "4 Valley, 3 Ancients, 3 Masters; two trios, two duos; 6 new thinkers outside the roster"
+ },
+ {
+  "at": "2026-12-16T17:51:20Z",
+  "batch": "2026-12-16-02",
+  "by": "lyceum-curator",
+  "ids": [
+   "v179",
+   "v180",
+   "v181",
+   "v182",
+   "a152",
+   "a153",
+   "a154",
+   "m98",
+   "m99",
+   "m100"
+  ],
+  "verified": 10,
+  "sources": {
+   "v179": "https://www.gsb.stanford.edu/faculty-research/books/power-why-some-people-have-it-others-dont",
+   "v180": "https://pubsonline.informs.org/doi/abs/10.1287/orsc.2.1.71",
+   "v181": "https://en.wikipedia.org/wiki/Ronald_Heifetz",
+   "v182": "https://en.wikipedia.org/wiki/Obliquity_(book)",
+   "a152": "https://www.sfu.ca/anewradermacher/Gorgias/gorgias--helen.html",
+   "a153": "https://en.wikipedia.org/wiki/The_Coal_Question",
+   "a154": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/yaruki/kokugo/documents/08k02yomukotokoten3.pdf",
+   "m98": "https://www.beyondintractability.org/bksum/ury-gettingpast",
+   "m99": "https://www.penguinrandomhouse.com/books/697165/the-jolt-effect-by-matthew-dixon-and-ted-mckenna/",
+   "m100": "https://en.wikipedia.org/wiki/The_Subtle_Art_of_Not_Giving_a_Fuck"
+  },
+  "note": "4v/3a/3m; roster exhausted, all 10 thinkers added off-roster; trio on power"
  }
 ]
