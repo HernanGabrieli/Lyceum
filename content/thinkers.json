@@ -4838,5 +4838,83 @@
    "es": "Profesor de negociación en Wharton",
    "la": "Pactionis magister"
   }
+ },
+ "ishikawa": {
+  "n": "Kaoru Ishikawa",
+  "i": "KI",
+  "r": "Quality engineer and professor",
+  "w": "v",
+  "y": "1915–1989",
+  "names": {},
+  "roles": {
+   "it": "Ingegnere della qualità e professore",
+   "es": "Ingeniero de calidad y profesor",
+   "la": "Qualitatis artifex et professor"
+  }
+ },
+ "sutherland": {
+  "n": "Jeff Sutherland",
+  "i": "JS",
+  "r": "Co-creator of Scrum",
+  "w": "v",
+  "y": "b. 1941",
+  "names": {},
+  "roles": {
+   "it": "Co-creatore di Scrum",
+   "es": "Cocreador de Scrum",
+   "la": "Scrum methodi coauctor"
+  }
+ },
+ "acton": {
+  "n": "Lord Acton",
+  "i": "LA",
+  "r": "Historian and liberal statesman",
+  "w": "a",
+  "y": "1834–1902",
+  "names": {},
+  "roles": {
+   "it": "Storico e politico liberale",
+   "es": "Historiador y político liberal",
+   "la": "Historicus et vir publicus"
+  }
+ },
+ "fnightingale": {
+  "n": "Florence Nightingale",
+  "i": "FN",
+  "r": "Nurse, statistician and health reformer",
+  "w": "a",
+  "y": "1820–1910",
+  "names": {},
+  "roles": {
+   "it": "Infermiera, statistica e riformatrice sanitaria",
+   "es": "Enfermera, estadística y reformadora sanitaria",
+   "la": "Aegrorum curatrix et numerorum perita"
+  }
+ },
+ "holiday": {
+  "n": "Ryan Holiday",
+  "i": "RH",
+  "r": "Author and media strategist",
+  "w": "m",
+  "y": "b. 1987",
+  "names": {},
+  "roles": {
+   "it": "Autore e stratega dei media",
+   "es": "Autor y estratega de medios",
+   "la": "Scriptor et consiliarius"
+  }
+ },
+ "susanscott": {
+  "n": "Susan Scott",
+  "i": "SS",
+  "r": "Leadership coach and author",
+  "w": "m",
+  "y": "fl. 2002",
+  "names": {},
+  "roles": {
+   "it": "Coach di leadership e autrice",
+   "es": "Coach de liderazgo y autora",
+   "la": "Magistra ducum et scriptrix"
+  }
  }
 }

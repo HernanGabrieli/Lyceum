@@ -1125,5 +1125,36 @@
    "m94": "https://www.penguinrandomhouse.com/books/201661/getting-more-by-stuart-diamond/9780307716903/"
   },
   "note": "4 Valley, 3 Ancients, 3 Masters; trio Sallust-Semler-Pink on leadership; roster exhausted, new names chosen by wing"
+ },
+ {
+  "at": "2026-12-16T02:51:20Z",
+  "batch": "2026-12-16-01",
+  "by": "lyceum-curator",
+  "ids": [
+   "v175",
+   "v176",
+   "v177",
+   "v178",
+   "a149",
+   "a150",
+   "a151",
+   "m95",
+   "m96",
+   "m97"
+  ],
+  "verified": 10,
+  "sources": {
+   "v175": "https://en.wikipedia.org/wiki/Kaoru_Ishikawa",
+   "v176": "https://www.penguinrandomhouse.com/books/537828/skin-in-the-game-by-nassim-nicholas-taleb/9780425284629/",
+   "v177": "https://knowledge.wharton.upenn.edu/article/its-not-you-its-your-goals-knowing-when-to-quit/",
+   "v178": "https://www.strategy-business.com/article/00301",
+   "a149": "https://oll.libertyfund.org/quote/lord-acton-writes-to-bishop-creighton-that-the-same-moral-standards-should-be-applied-to-all-men-political-and-religious-leaders-included-especially-since-power-tends-to-corrupt-and-absolute-power-corrupts-absolutely-1887",
+   "a150": "https://en.wikisource.org/wiki/Blaise_Pascal/The_Art_of_Persuasion",
+   "a151": "https://www.york.ac.uk/depts/maths/histstat/small.htm",
+   "m95": "https://www.penguinrandomhouse.com/books/318016/ego-is-the-enemy-by-ryan-holiday/9780698192157/",
+   "m96": "https://www.publishersweekly.com/978-0-670-03124-5",
+   "m97": "https://simonsinek.com/books/the-infinite-game/"
+  },
+  "note": "4 Valley, 3 Ancients, 3 Masters; two trios, two duos; 6 new thinkers outside the roster"
  }
 ]

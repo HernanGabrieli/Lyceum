@@ -1769,5 +1769,59 @@
    "es": "El cardenal negociaba sin pausa; el profesor muestra qué llevar a cada ronda: las propias reglas de la otra parte, recordadas con cortesía.",
    "la": "Semper pacisci, suis legibus."
   }
+ },
+ {
+  "ids": [
+   "a149",
+   "v176",
+   "m95"
+  ],
+  "th": "power",
+  "br": {
+   "en": "The historian sees power bend judgment from outside, the trader strips the decider of protection from loss, the author finds the same corruption within, after success. All three prescribe exposure: to scrutiny, to consequences, to teachers.",
+   "it": "Lo storico vede il potere piegare il giudizio dall'esterno, il trader toglie a chi decide la protezione dalle perdite, l'autore trova la stessa corruzione dentro di sé, dopo il successo. Tutti e tre prescrivono l'esposizione: al giudizio altrui, alle conseguenze, ai maestri.",
+   "es": "El historiador ve el poder torcer el juicio desde fuera, el operador quita a quien decide la protección frente a la pérdida, el autor encuentra la misma corrupción dentro, tras el éxito. Los tres prescriben exposición: al escrutinio, a las consecuencias, a los maestros.",
+   "la": "Potens se iudicio, damno et magistris exponat."
+  }
+ },
+ {
+  "ids": [
+   "a151",
+   "v175"
+  ],
+  "th": "building",
+  "br": {
+   "en": "The reformer drew the cost of neglect so officials could not look away; the engineer made the next process the judge of quality. Both repair a system by making its failures visible to the people who can act.",
+   "it": "La riformatrice disegnò il costo dell'incuria perché i funzionari non potessero distogliere lo sguardo; l'ingegnere fece del processo successivo il giudice della qualità. Entrambi riparano un sistema rendendo visibili i suoi difetti a chi può agire.",
+   "es": "La reformadora dibujó el coste del descuido para que los funcionarios no pudieran apartar la vista; el ingeniero hizo del proceso siguiente el juez de la calidad. Ambos reparan un sistema haciendo visibles sus fallos a quienes pueden actuar.",
+   "la": "Vitia conspicua fac, et emendabuntur."
+  }
+ },
+ {
+  "ids": [
+   "a150",
+   "m96"
+  ],
+  "th": "persuasion",
+  "br": {
+   "en": "The philosopher begins from what the listener already grants; the coach names the real issue without delay. Respect for the other's mind and candour about your own move people further than pressure does.",
+   "it": "Il filosofo parte da ciò che chi ascolta già concede; la coach nomina subito il vero problema. Rispetto per la mente altrui e franchezza sulla propria muovono le persone più della pressione.",
+   "es": "El filósofo parte de lo que el oyente ya concede; la coach nombra sin demora el problema real. El respeto por la mente ajena y la franqueza sobre la propia mueven a la gente más que la presión.",
+   "la": "Reverentia et candor plus movent quam vis."
+  }
+ },
+ {
+  "ids": [
+   "v177",
+   "m97",
+   "a93"
+  ],
+  "th": "strategy",
+  "br": {
+   "en": "The decision strategist fixes the exit before the start, the author warns against playing for the quarter, the general pressed on once begun. Persistence is a virtue only in a game worth staying in; deciding which game that is comes first.",
+   "it": "La stratega delle decisioni fissa l'uscita prima dell'inizio, l'autore mette in guardia dal giocare per il trimestre, il generale andava avanti una volta cominciato. La perseveranza è una virtù solo in un gioco in cui vale la pena restare; decidere quale sia viene prima.",
+   "es": "La estratega de decisiones fija la salida antes del inicio, el autor advierte contra jugar para el trimestre, el general seguía adelante una vez empezado. La perseverancia es virtud solo en un juego en el que vale la pena quedarse; decidir cuál es viene primero.",
+   "la": "Prius elige ludum, deinde persevera."
+  }
  }
 ]
