@@ -1187,5 +1187,36 @@
    "m100": "https://en.wikipedia.org/wiki/The_Subtle_Art_of_Not_Giving_a_Fuck"
   },
   "note": "4v/3a/3m; roster exhausted, all 10 thinkers added off-roster; trio on power"
+ },
+ {
+  "at": "2026-12-17T14:01:38Z",
+  "batch": "2026-12-17-01",
+  "by": "lyceum-curator",
+  "ids": [
+   "v183",
+   "v184",
+   "v185",
+   "v186",
+   "a155",
+   "a156",
+   "a157",
+   "m101",
+   "m102",
+   "m103"
+  ],
+  "verified": 10,
+  "sources": {
+   "v183": "https://en.wikipedia.org/wiki/Business_Model_Canvas",
+   "v184": "https://en.wikipedia.org/wiki/Cost_of_delay",
+   "v185": "https://en.wikipedia.org/wiki/Premortem",
+   "v186": "https://en.wikipedia.org/wiki/Philip_B._Crosby",
+   "a155": "https://en.wikipedia.org/wiki/Publilius_Syrus",
+   "a156": "https://topostext.org/work/253",
+   "a157": "https://muslimheritage.com/ibn-khaldun-taxation-relevance-today/",
+   "m101": "https://penguinrandomhouse.com/books/69000/what-got-you-here-wont-get-you-there-by-marshall-goldsmith-with-mark-reiter",
+   "m102": "https://libcat.library.tamu.edu/Record/in00001493523",
+   "m103": "https://stevenpressfield.com/woa-mini-course/part-3/"
+  },
+  "note": "4 Valley, 3 Ancients, 3 Masters; trio Plutarch-Goldsmith-Schein on leadership"
  }
 ]

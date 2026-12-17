@@ -1863,5 +1863,45 @@
    "es": "El monje retira la segunda flecha para que la primera reciba todo el esfuerzo; el autor pregunta qué lucha estás dispuesto a aceptar para que el esfuerzo dure. Ambos sitúan la concentración en un compromiso previo al trabajo, no en la fuerza de voluntad invocada durante él.",
    "la": "Attentio ex proposito ante opus nascitur."
   }
+ },
+ {
+  "ids": [
+   "a155",
+   "v185"
+  ],
+  "th": "risk",
+  "br": {
+   "en": "The Roman maxim-maker judges a plan by whether it can still be changed; the psychologist gives teams a way to find what must change before the plan meets reality. One keeps the route open, the other shows where it will need to bend.",
+   "it": "L'autore di massime romano giudica un piano dalla possibilità di cambiarlo ancora; lo psicologo offre ai team un modo per scoprire che cosa dovrà cambiare prima che il piano incontri la realtà. Uno tiene aperta la strada, l'altro mostra dove dovrà piegarsi.",
+   "es": "El autor de máximas romano juzga un plan por si aún puede cambiarse; el psicólogo da a los equipos un modo de descubrir qué deberá cambiar antes de que el plan choque con la realidad. Uno mantiene abierto el camino, el otro muestra dónde tendrá que torcerse.",
+   "la": "Consilium mutabile esse debet; quid mutandum sit, ante cladem quaere."
+  }
+ },
+ {
+  "ids": [
+   "a156",
+   "m101",
+   "v160"
+  ],
+  "th": "leadership",
+  "br": {
+   "en": "The biographer warns that power attracts flatterers who agree with everything; the coach shows that success hides the habits no one dares to name; the organisation theorist sees leaders who tell by habit stop hearing what their people know. All three put the leader's first risk in what goes unsaid.",
+   "it": "Il biografo avverte che il potere attira adulatori che approvano tutto; il coach mostra che il successo nasconde le abitudini che nessuno osa nominare; il teorico dell'organizzazione vede che i leader abituati a ordinare smettono di sentire ciò che la loro gente sa. Tutti e tre collocano il primo rischio del leader in ciò che resta taciuto.",
+   "es": "El biógrafo advierte que el poder atrae aduladores que lo aprueban todo; el coach muestra que el éxito oculta los hábitos que nadie se atreve a nombrar; el teórico de la organización ve que los líderes acostumbrados a mandar dejan de oír lo que su gente sabe. Los tres sitúan el primer riesgo del líder en lo que no se dice.",
+   "la": "Periculum ducis primum in eo est quod tacetur."
+  }
+ },
+ {
+  "ids": [
+   "a86",
+   "m103"
+  ],
+  "th": "focus",
+  "br": {
+   "en": "The Qing statesman built great work from plain daily diligence; the novelist names the inner resistance that diligence must beat each morning. One describes the method, the other the enemy it was made for.",
+   "it": "Lo statista Qing costruì grandi opere con la semplice diligenza quotidiana; il romanziere dà un nome alla resistenza interiore che quella diligenza deve vincere ogni mattina. Uno descrive il metodo, l'altro il nemico per cui è stato creato.",
+   "es": "El estadista Qing construyó grandes obras con la simple diligencia diaria; el novelista pone nombre a la resistencia interior que esa diligencia debe vencer cada mañana. Uno describe el método, el otro el enemigo para el que fue creado.",
+   "la": "Diligentia cotidiana hostem interiorem vincit."
+  }
  }
 ]

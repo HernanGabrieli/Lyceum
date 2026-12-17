@@ -5046,5 +5046,87 @@
    "es": "Autor de autoayuda",
    "la": "Scriptor de se ipso emendando"
   }
+ },
+ "osterwalder": {
+  "n": "Alexander Osterwalder",
+  "i": "AO",
+  "r": "Business theorist and entrepreneur",
+  "w": "v",
+  "y": "b. 1974",
+  "names": {},
+  "roles": {
+   "it": "Teorico d'impresa e imprenditore",
+   "es": "Teórico de la empresa y emprendedor",
+   "la": "Negotiorum theoreticus"
+  }
+ },
+ "reinertsen": {
+  "n": "Donald G. Reinertsen",
+  "i": "DR",
+  "r": "Product development theorist",
+  "w": "v",
+  "y": "contemporary",
+  "names": {},
+  "roles": {
+   "it": "Teorico dello sviluppo prodotto",
+   "es": "Teórico del desarrollo de producto",
+   "la": "Theoreticus operum novorum"
+  }
+ },
+ "gklein": {
+  "n": "Gary Klein",
+  "i": "GK",
+  "r": "Research psychologist of decision making",
+  "w": "v",
+  "y": "b. 1944",
+  "names": {},
+  "roles": {
+   "it": "Psicologo studioso delle decisioni",
+   "es": "Psicólogo investigador de la decisión",
+   "la": "Psychologus consiliorum"
+  }
+ },
+ "crosby": {
+  "n": "Philip B. Crosby",
+  "i": "PC",
+  "r": "Quality management theorist",
+  "w": "v",
+  "y": "1926–2001",
+  "names": {},
+  "roles": {
+   "it": "Teorico della gestione della qualità",
+   "es": "Teórico de la gestión de la calidad",
+   "la": "Theoreticus bonitatis operum"
+  }
+ },
+ "publilius": {
+  "n": "Publilius Syrus",
+  "i": "PS",
+  "r": "Roman writer of maxims and mimes",
+  "w": "a",
+  "y": "1st c. BC",
+  "names": {
+   "it": "Publilio Siro",
+   "es": "Publilio Siro",
+   "la": "Publilius Syrus"
+  },
+  "roles": {
+   "it": "Autore romano di massime e mimi",
+   "es": "Autor romano de máximas y mimos",
+   "la": "Sententiarum et mimorum scriptor"
+  }
+ },
+ "pressfield": {
+  "n": "Steven Pressfield",
+  "i": "SP",
+  "r": "Novelist and author on creative discipline",
+  "w": "m",
+  "y": "b. 1943",
+  "names": {},
+  "roles": {
+   "it": "Romanziere e autore sulla disciplina creativa",
+   "es": "Novelista y autor sobre la disciplina creativa",
+   "la": "Fabularum scriptor et disciplinae magister"
+  }
  }
 }
