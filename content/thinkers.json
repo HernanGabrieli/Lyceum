@@ -5128,5 +5128,124 @@
    "es": "Novelista y autor sobre la disciplina creativa",
    "la": "Fabularum scriptor et disciplinae magister"
   }
+ },
+ "rogers": {
+  "n": "Everett M. Rogers",
+  "i": "ER",
+  "r": "Communication scholar, theorist of the diffusion of innovations",
+  "w": "v",
+  "y": "1931–2004",
+  "names": {},
+  "roles": {
+   "it": "Studioso della comunicazione, teorico della diffusione delle innovazioni",
+   "es": "Estudioso de la comunicación, teórico de la difusión de innovaciones",
+   "la": "Novarum rerum propagationis investigator"
+  }
+ },
+ "nonaka": {
+  "n": "Ikujiro Nonaka",
+  "i": "IN",
+  "r": "Organisational theorist of knowledge creation",
+  "w": "v",
+  "y": "1935–2025",
+  "names": {},
+  "roles": {
+   "it": "Teorico dell'organizzazione e della creazione di conoscenza",
+   "es": "Teórico de la organización y de la creación de conocimiento",
+   "la": "Scientiae in societatibus gignendae investigator"
+  }
+ },
+ "kerr": {
+  "n": "Steven Kerr",
+  "i": "SK",
+  "r": "Management scholar and corporate learning executive",
+  "w": "v",
+  "y": "b. 1941",
+  "names": {},
+  "roles": {
+   "it": "Studioso di management e dirigente della formazione aziendale",
+   "es": "Estudioso de la gestión y directivo de formación corporativa",
+   "la": "Administrationis doctor"
+  }
+ },
+ "ackoff": {
+  "n": "Russell L. Ackoff",
+  "i": "RA",
+  "r": "Systems thinker and pioneer of operations research",
+  "w": "v",
+  "y": "1919–2009",
+  "names": {},
+  "roles": {
+   "it": "Pensatore sistemico e pioniere della ricerca operativa",
+   "es": "Pensador sistémico y pionero de la investigación operativa",
+   "la": "Systematum cogitator"
+  }
+ },
+ "descartes": {
+  "n": "René Descartes",
+  "i": "RD",
+  "r": "Philosopher and mathematician",
+  "w": "a",
+  "y": "1596–1650",
+  "names": {
+   "la": "Renatus Cartesius"
+  },
+  "roles": {
+   "it": "Filosofo e matematico",
+   "es": "Filósofo y matemático",
+   "la": "Philosophus et mathematicus"
+  }
+ },
+ "owen": {
+  "n": "Robert Owen",
+  "i": "RO",
+  "r": "Mill owner and social reformer",
+  "w": "a",
+  "y": "1771–1858",
+  "names": {},
+  "roles": {
+   "it": "Industriale tessile e riformatore sociale",
+   "es": "Industrial textil y reformador social",
+   "la": "Officinarum dominus et rei publicae emendator"
+  }
+ },
+ "goulston": {
+  "n": "Mark Goulston",
+  "i": "MG",
+  "r": "Psychiatrist and author on listening and influence",
+  "w": "m",
+  "y": "b. 1948",
+  "names": {},
+  "roles": {
+   "it": "Psichiatra e autore sull'ascolto e l'influenza",
+   "es": "Psiquiatra y autor sobre la escucha y la influencia",
+   "la": "Medicus animi, de auscultando scriptor"
+  }
+ },
+ "rosenberg": {
+  "n": "Marshall B. Rosenberg",
+  "i": "MR",
+  "r": "Psychologist, founder of Nonviolent Communication",
+  "w": "m",
+  "y": "1934–2015",
+  "names": {},
+  "roles": {
+   "it": "Psicologo, fondatore della Comunicazione Nonviolenta",
+   "es": "Psicólogo, fundador de la Comunicación No Violenta",
+   "la": "Psychologus, sermonis pacifici auctor"
+  }
+ },
+ "debono": {
+  "n": "Edward de Bono",
+  "i": "EB",
+  "r": "Physician and popularizer of thinking methods",
+  "w": "m",
+  "y": "1933–2021",
+  "names": {},
+  "roles": {
+   "it": "Medico e divulgatore di metodi di pensiero",
+   "es": "Médico y divulgador de métodos de pensamiento",
+   "la": "Medicus, artis cogitandi magister"
+  }
  }
 }

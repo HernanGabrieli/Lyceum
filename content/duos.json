@@ -1903,5 +1903,45 @@
    "es": "El estadista Qing construyó grandes obras con la simple diligencia diaria; el novelista pone nombre a la resistencia interior que esa diligencia debe vencer cada mañana. Uno describe el método, el otro el enemigo para el que fue creado.",
    "la": "Diligentia cotidiana hostem interiorem vincit."
   }
+ },
+ {
+  "ids": [
+   "a158",
+   "v190",
+   "m106"
+  ],
+  "th": "focus",
+  "br": {
+   "en": "Descartes splits a hard problem into ordered parts, Ackoff cuts the information to what a decision needs, de Bono makes a group think in one mode at a time: clear thinking starts by removing, not adding.",
+   "it": "Descartes divide un problema difficile in parti ordinate, Ackoff riduce le informazioni a ciò che serve a una decisione, de Bono fa pensare un gruppo in un solo modo alla volta: pensare chiaro comincia togliendo, non aggiungendo.",
+   "es": "Descartes divide un problema difícil en partes ordenadas, Ackoff reduce la información a lo que una decisión necesita, de Bono hace pensar a un grupo en un solo modo cada vez: pensar con claridad empieza quitando, no añadiendo.",
+   "la": "Clare cogitare est demere, non addere."
+  }
+ },
+ {
+  "ids": [
+   "a159",
+   "v189"
+  ],
+  "th": "leadership",
+  "br": {
+   "en": "Owen bets that people shaped by better circumstances work better; Kerr warns that people follow what the system pays for: either way, behaviour is designed by the conditions leaders set, not by their exhortations.",
+   "it": "Owen scommette che persone formate da circostanze migliori lavorino meglio; Kerr avverte che le persone seguono ciò che il sistema paga: in entrambi i casi il comportamento lo disegnano le condizioni fissate dai capi, non le loro esortazioni.",
+   "es": "Owen apuesta a que las personas formadas por mejores circunstancias trabajan mejor; Kerr advierte que la gente sigue lo que el sistema paga: en ambos casos la conducta la diseñan las condiciones que fijan los líderes, no sus exhortaciones.",
+   "la": "Mores hominum condiciones faciunt, non hortationes."
+  }
+ },
+ {
+  "ids": [
+   "a160",
+   "m104"
+  ],
+  "th": "persuasion",
+  "br": {
+   "en": "Smith shows that understanding another takes the effort of imagining their place; Goulston shows that nobody moves from resisting to agreeing until they feel that effort was made: influence begins with the work of seeing.",
+   "it": "Smith mostra che capire un altro richiede lo sforzo di immaginarsi al suo posto; Goulston mostra che nessuno passa dalla resistenza all'accordo finché non sente che quello sforzo è stato fatto: l'influenza comincia dal lavoro di vedere.",
+   "es": "Smith muestra que entender a otro exige el esfuerzo de imaginarse en su lugar; Goulston muestra que nadie pasa de resistirse a aceptar hasta sentir que ese esfuerzo se hizo: la influencia empieza por el trabajo de ver.",
+   "la": "Qui movere vult, prius videat."
+  }
  }
 ]

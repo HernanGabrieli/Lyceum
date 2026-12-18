@@ -15280,5 +15280,353 @@
   },
   "added": "2026-12-17T08:00:00Z",
   "batch": "2026-12-17-01"
+ },
+ {
+  "id": "v187",
+  "t": "rogers",
+  "era": "1962",
+  "src": "Diffusion of Innovations, 1962",
+  "h": "An innovation spreads faster when people can try it cheaply and see the results in others.",
+  "b": "Rogers studied how new practices travel through a population, from hybrid seed to medical drugs. Adoption speed depended less on technical merit than on perception: clear advantage over the old way, fit with existing habits, low complexity, the chance to experiment on a small scale and visible results. Products that hide their benefits or demand full commitment stall, however good they are.",
+  "d": "Take your slowest-selling offer and add one thing: a small trial a customer can run alone, or a visible result they can show a colleague.",
+  "tg": [
+   "building",
+   "strategy"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/Diffusion_of_innovations",
+  "note": "First edition 1962 confirmed; the five attributes also described by Newcastle University TheoryHub (open.ncl.ac.uk).",
+  "tr": {
+   "it": [
+    "Un'innovazione si diffonde più in fretta quando si può provare a poco costo e vederne i risultati negli altri.",
+    "Rogers studiò come le nuove pratiche si propagano in una popolazione, dalle sementi ibride ai farmaci. La velocità di adozione dipendeva meno dal merito tecnico che dalla percezione: vantaggio chiaro sul vecchio modo, compatibilità con le abitudini, bassa complessità, possibilità di sperimentare in piccolo e risultati visibili. I prodotti che nascondono i benefici o chiedono un impegno totale si fermano, per quanto validi.",
+    "Prendi l'offerta che vende più lentamente e aggiungi una cosa: una piccola prova che il cliente possa fare da solo, o un risultato visibile da mostrare a un collega.",
+    "Diffusion of Innovations, 1962"
+   ],
+   "es": [
+    "Una innovación se difunde más rápido cuando se puede probar a bajo coste y ver sus resultados en otros.",
+    "Rogers estudió cómo viajan las prácticas nuevas por una población, de las semillas híbridas a los fármacos. La velocidad de adopción dependía menos del mérito técnico que de la percepción: ventaja clara sobre lo anterior, encaje con los hábitos, poca complejidad, posibilidad de experimentar en pequeño y resultados visibles. Los productos que ocultan sus beneficios o exigen un compromiso total se estancan, por buenos que sean.",
+    "Toma la oferta que se vende más despacio y añade una cosa: una prueba pequeña que el cliente pueda hacer solo, o un resultado visible que pueda enseñar a un colega.",
+    "La difusión de las innovaciones, 1962"
+   ],
+   "la": [
+    "Res nova celerius serpit, si parvo temptari et in aliis cerni potest."
+   ]
+  },
+  "added": "2026-12-18T08:00:00Z",
+  "batch": "2026-12-18-01"
+ },
+ {
+  "id": "v188",
+  "t": "nonaka",
+  "era": "1995",
+  "src": "The Knowledge-Creating Company (with Hirotaka Takeuchi), 1995",
+  "h": "A firm's most valuable knowledge is tacit; it spreads through shared work and metaphor, not manuals.",
+  "b": "Nonaka and Takeuchi argued that Japanese firms innovated by converting knowledge between two forms. Tacit knowledge, the skill and intuition in people's hands, passes on through working side by side; metaphors and prototypes turn it into explicit concepts; those combine into systems, which people then absorb again through practice. A company that manages only documents captures the smallest and least original part of what it knows.",
+  "d": "Pair your most experienced specialist with a newcomer on one live task this week, and ask both to name in one image what they learned.",
+  "tg": [
+   "building",
+   "leadership"
+  ],
+  "v": true,
+  "source_url": "https://academic.oup.com/book/52097",
+  "note": "Oxford University Press, 1995; SECI model also described on Wikipedia and by Berkeley Haas.",
+  "tr": {
+   "it": [
+    "La conoscenza più preziosa di un'impresa è tacita: si diffonde con il lavoro condiviso e le metafore, non con i manuali.",
+    "Nonaka e Takeuchi sostennero che le imprese giapponesi innovavano convertendo la conoscenza tra due forme. Quella tacita, l'abilità e l'intuito nelle mani delle persone, passa lavorando fianco a fianco; metafore e prototipi la trasformano in concetti espliciti; questi si combinano in sistemi, che le persone riassorbono con la pratica. Un'azienda che gestisce solo documenti cattura la parte più piccola e meno originale di ciò che sa.",
+    "Affianca questa settimana il tuo specialista più esperto a un nuovo arrivato su un compito reale, e chiedi a entrambi di dire in un'immagine cosa hanno imparato.",
+    "The Knowledge-Creating Company (con Hirotaka Takeuchi), 1995"
+   ],
+   "es": [
+    "El conocimiento más valioso de una empresa es tácito: se difunde con el trabajo compartido y las metáforas, no con manuales.",
+    "Nonaka y Takeuchi sostuvieron que las empresas japonesas innovaban convirtiendo el conocimiento entre dos formas. El tácito, la destreza y la intuición en manos de las personas, se transmite trabajando codo con codo; metáforas y prototipos lo convierten en conceptos explícitos; estos se combinan en sistemas, que las personas vuelven a absorber con la práctica. Una empresa que solo gestiona documentos captura la parte más pequeña y menos original de lo que sabe.",
+    "Junta esta semana a tu especialista más experto con un recién llegado en una tarea real, y pide a ambos que digan en una imagen qué aprendieron.",
+    "La organización creadora de conocimiento (con Hirotaka Takeuchi), 1995"
+   ],
+   "la": [
+    "Optima societatis scientia tacita est: usu communi, non libellis, traditur."
+   ]
+  },
+  "added": "2026-12-18T08:00:00Z",
+  "batch": "2026-12-18-01"
+ },
+ {
+  "id": "v189",
+  "t": "kerr",
+  "era": "1975",
+  "src": "On the Folly of Rewarding A, While Hoping for B, 1975",
+  "h": "Organisations get the behaviour they reward, not the behaviour they hope for.",
+  "b": "Kerr collected cases from politics, medicine, war and business in which the reward system paid for one behaviour while leaders prayed for another: teamwork hoped for, individual targets paid; long-term growth preached, quarterly results bonused. People are not perverse; they read the incentives correctly. Exhortation cannot beat a pay plan, so a misaligned reward quietly defeats any stated strategy.",
+  "d": "List the three behaviours you most want this year, then check what your bonus, promotion and recognition rules actually pay for. Fix the first mismatch.",
+  "tg": [
+   "leadership",
+   "money"
+  ],
+  "v": true,
+  "source_url": "https://bibbase.org/network/publication/kerr-onthefollyofrewardingawhilehopingforb-1975",
+  "note": "Academy of Management Journal 18(4), 1975, pp. 769–783; reprinted as an Academy Classic in 1995.",
+  "tr": {
+   "it": [
+    "Le organizzazioni ottengono il comportamento che premiano, non quello che sperano.",
+    "Kerr raccolse casi dalla politica, dalla medicina, dalla guerra e dalle imprese in cui il sistema di ricompense pagava un comportamento mentre i capi ne auspicavano un altro: si spera nel lavoro di squadra, si pagano obiettivi individuali; si predica la crescita di lungo periodo, si premiano i risultati trimestrali. Le persone non sono perverse: leggono bene gli incentivi. L'esortazione non batte un piano retributivo, e una ricompensa disallineata sconfigge in silenzio qualunque strategia dichiarata.",
+    "Elenca i tre comportamenti che vuoi di più quest'anno, poi verifica cosa pagano davvero le regole su bonus, promozioni e riconoscimenti. Correggi la prima incoerenza.",
+    "On the Folly of Rewarding A, While Hoping for B, 1975"
+   ],
+   "es": [
+    "Las organizaciones obtienen la conducta que premian, no la que esperan.",
+    "Kerr reunió casos de la política, la medicina, la guerra y la empresa en los que el sistema de recompensas pagaba una conducta mientras los líderes deseaban otra: se espera trabajo en equipo y se pagan objetivos individuales; se predica el crecimiento a largo plazo y se premian los resultados trimestrales. Las personas no son perversas: leen bien los incentivos. La exhortación no vence a un plan de retribución, y una recompensa desalineada derrota en silencio cualquier estrategia declarada.",
+    "Enumera las tres conductas que más quieres este año y comprueba qué pagan de verdad tus reglas de bonus, ascensos y reconocimiento. Corrige el primer desajuste.",
+    "On the Folly of Rewarding A, While Hoping for B, 1975"
+   ],
+   "la": [
+    "Quod remuneraris, id accipis; non quod speras."
+   ]
+  },
+  "added": "2026-12-18T08:00:00Z",
+  "batch": "2026-12-18-01"
+ },
+ {
+  "id": "v190",
+  "t": "ackoff",
+  "era": "1967",
+  "src": "Management Misinformation Systems, 1967",
+  "h": "Managers suffer more from irrelevant information than from missing information; filter before you add.",
+  "b": "Ackoff examined the assumptions behind management information systems and found the first one false: managers rarely lack relevant data, they drown in data that does not matter. Adding reports raises the cost of finding what counts and lowers the chance it is read. The useful system filters and condenses, and is designed from the decisions a manager must take, not from the data that happens to exist.",
+  "d": "Pick the report you receive most often and cut it to the three numbers that change a decision you actually make. Stop the rest.",
+  "tg": [
+   "focus",
+   "strategy"
+  ],
+  "v": true,
+  "source_url": "https://ideas.repec.org/a/inm/ormnsc/v14y1967i4pb147-b156.html",
+  "note": "Management Science 14(4), December 1967, pp. B147–B156.",
+  "tr": {
+   "it": [
+    "I manager soffrono più per le informazioni irrilevanti che per quelle mancanti: filtra prima di aggiungere.",
+    "Ackoff esaminò i presupposti dei sistemi informativi direzionali e trovò falso il primo: ai manager raramente mancano dati rilevanti, annegano in dati che non contano. Aggiungere report aumenta il costo di trovare ciò che conta e riduce la probabilità che venga letto. Il sistema utile filtra e condensa, ed è progettato a partire dalle decisioni che il manager deve prendere, non dai dati che capita di avere.",
+    "Scegli il report che ricevi più spesso e riducilo ai tre numeri che cambiano una decisione che prendi davvero. Sospendi il resto.",
+    "Management Misinformation Systems, 1967"
+   ],
+   "es": [
+    "Los directivos sufren más por la información irrelevante que por la que falta: filtra antes de añadir.",
+    "Ackoff examinó los supuestos de los sistemas de información para la dirección y halló falso el primero: a los directivos rara vez les faltan datos relevantes, se ahogan en datos que no importan. Añadir informes encarece encontrar lo que cuenta y reduce la probabilidad de que se lea. El sistema útil filtra y condensa, y se diseña a partir de las decisiones que el directivo debe tomar, no de los datos que da la casualidad de tener.",
+    "Elige el informe que recibes más a menudo y redúcelo a las tres cifras que cambian una decisión que de verdad tomas. Suprime el resto.",
+    "Management Misinformation Systems, 1967"
+   ],
+   "la": [
+    "Rectores non inopia sed copia vana laborant: prius cerne, deinde adde."
+   ]
+  },
+  "added": "2026-12-18T08:00:00Z",
+  "batch": "2026-12-18-01"
+ },
+ {
+  "id": "a158",
+  "t": "descartes",
+  "era": "1637",
+  "src": "Discourse on the Method, 1637",
+  "h": "Split a hard problem into parts, solve the simplest first, then check that nothing is missing.",
+  "b": "Descartes reduced his method to four rules: accept nothing that is not evident, divide each difficulty into as many parts as needed, proceed in order from the simplest to the most complex, and review so completely that nothing is left out. The method turns an overwhelming question into a sequence of small ones, each answerable, and exposes the step where reasoning breaks.",
+  "d": "Write your hardest open problem at the top of a page, break it into sub-questions, and answer the easiest one today before touching the rest.",
+  "tg": [
+   "focus",
+   "strategy"
+  ],
+  "v": true,
+  "source_url": "https://mathshistory.st-andrews.ac.uk/Extras/Descartes_Method/",
+  "note": "Four rules in Part II of the Discourse; also Stanford Encyclopedia of Philosophy, Descartes' Method.",
+  "tr": {
+   "it": [
+    "Dividi un problema difficile in parti, risolvi prima la più semplice, poi verifica che non manchi nulla.",
+    "Descartes ridusse il suo metodo a quattro regole: non accettare nulla che non sia evidente, dividere ogni difficoltà in quante parti servono, procedere con ordine dal più semplice al più complesso, e rivedere tutto così a fondo da non tralasciare niente. Il metodo trasforma una domanda schiacciante in una serie di domande piccole, ciascuna risolvibile, e mostra il passaggio in cui il ragionamento cede.",
+    "Scrivi in cima a un foglio il tuo problema aperto più difficile, scomponilo in sotto-domande e rispondi oggi alla più facile prima di toccare le altre.",
+    "Discorso sul metodo, 1637"
+   ],
+   "es": [
+    "Divide un problema difícil en partes, resuelve primero la más sencilla y comprueba después que no falte nada.",
+    "Descartes redujo su método a cuatro reglas: no aceptar nada que no sea evidente, dividir cada dificultad en tantas partes como haga falta, avanzar con orden de lo más simple a lo más complejo y revisarlo todo tan a fondo que nada quede fuera. El método convierte una pregunta abrumadora en una serie de preguntas pequeñas, cada una resoluble, y muestra el paso en que el razonamiento falla.",
+    "Escribe en lo alto de una hoja tu problema abierto más difícil, divídelo en subpreguntas y responde hoy la más fácil antes de tocar las demás.",
+    "Discurso del método, 1637"
+   ],
+   "la": [
+    "Difficultatem in partes divide, a simplicissimis incipe, nihil omitte."
+   ]
+  },
+  "added": "2026-12-18T08:00:00Z",
+  "batch": "2026-12-18-01"
+ },
+ {
+  "id": "a159",
+  "t": "owen",
+  "era": "1813",
+  "src": "A New View of Society, 1813–16",
+  "h": "Care for your people as carefully as your machines; the return is higher.",
+  "b": "Running the New Lanark mills, Owen told fellow manufacturers that they maintained their machinery with great care yet neglected the people who worked it. He held that character is formed largely by circumstances, so better housing, schooling, shorter hours and fair treatment would produce steadier, more capable workers. He presented this not as charity but as an investment with a measurable pecuniary return.",
+  "d": "Compare this year's budget for equipment upkeep with what you spend on training and working conditions per person. Move one line towards the people.",
+  "tg": [
+   "leadership",
+   "money"
+  ],
+  "v": true,
+  "source_url": "https://www.marxists.org/reference/subject/economics/owen/society/intro.htm",
+  "note": "Essays issued 1813–16; the address to superintendents of manufactories prefaces the second essay. Context also on avalon.law.yale.edu.",
+  "tr": {
+   "it": [
+    "Cura le persone con la stessa attenzione delle macchine: il ritorno è maggiore.",
+    "Alla guida delle filande di New Lanark, Owen disse agli altri industriali che curavano con grande attenzione i macchinari ma trascuravano chi li faceva funzionare. Riteneva che il carattere si formi soprattutto dalle circostanze, quindi case migliori, istruzione, orari più brevi e un trattamento equo avrebbero dato lavoratori più stabili e capaci. Lo presentava non come carità ma come un investimento dal ritorno economico misurabile.",
+    "Confronta il budget di quest'anno per la manutenzione delle attrezzature con quanto spendi per persona in formazione e condizioni di lavoro. Sposta una voce verso le persone.",
+    "Una nuova visione della società, 1813–16"
+   ],
+   "es": [
+    "Cuida a tu gente con la misma atención que a tus máquinas: el rendimiento es mayor.",
+    "Al frente de las hilanderías de New Lanark, Owen dijo a otros fabricantes que mantenían la maquinaria con gran esmero pero descuidaban a quienes la manejaban. Sostenía que el carácter se forma sobre todo por las circunstancias, así que mejor vivienda, escuela, jornadas más cortas y un trato justo darían trabajadores más estables y capaces. No lo presentaba como caridad sino como una inversión con rendimiento económico medible.",
+    "Compara el presupuesto de este año para el mantenimiento de equipos con lo que gastas por persona en formación y condiciones de trabajo. Mueve una partida hacia las personas.",
+    "Una nueva visión de la sociedad, 1813–16"
+   ],
+   "la": [
+    "Homines cura ut machinas; fructus maior redit."
+   ]
+  },
+  "added": "2026-12-18T08:00:00Z",
+  "batch": "2026-12-18-01"
+ },
+ {
+  "id": "a160",
+  "t": "smith",
+  "era": "1759",
+  "src": "The Theory of Moral Sentiments, 1759",
+  "h": "We cannot feel what others feel; we understand them only by imagining ourselves in their place.",
+  "b": "Smith opened his moral philosophy with sympathy, but not as contagion. We have no direct access to another's sensations, he argued, so we build a fainter copy by imagining ourselves in their circumstances. Understanding is therefore an effort, not a reflex, and it fails when we skip the work of picturing the other's situation. People seek this fellow-feeling and reward those who supply it.",
+  "d": "Before your next difficult meeting, write three sentences describing the situation from the other person's side: their pressures, their risks, their boss.",
+  "tg": [
+   "character",
+   "persuasion"
+  ],
+  "v": true,
+  "source_url": "https://plato.stanford.edu/archives/fall2020/entries/smith-moral-political/",
+  "note": "Stanford Encyclopedia of Philosophy on Smith's projective sympathy (TMS 1759); confirmed by Wikipedia, The Theory of Moral Sentiments.",
+  "tr": {
+   "it": [
+    "Non possiamo sentire ciò che sentono gli altri: li capiamo solo immaginandoci al loro posto.",
+    "Smith aprì la sua filosofia morale con la simpatia, ma non come contagio. Non abbiamo accesso diretto alle sensazioni altrui, sosteneva, quindi ne costruiamo una copia più debole immaginandoci nelle loro circostanze. Capire è perciò uno sforzo, non un riflesso, e fallisce quando saltiamo il lavoro di raffigurarci la situazione dell'altro. Le persone cercano questa partecipazione e premiano chi la offre.",
+    "Prima della tua prossima riunione difficile, scrivi tre frasi che descrivano la situazione dal lato dell'altro: le sue pressioni, i suoi rischi, il suo capo.",
+    "Teoria dei sentimenti morali, 1759"
+   ],
+   "es": [
+    "No podemos sentir lo que sienten otros: solo los entendemos imaginándonos en su lugar.",
+    "Smith abrió su filosofía moral con la simpatía, pero no como contagio. No tenemos acceso directo a las sensaciones ajenas, sostenía, así que construimos una copia más débil imaginándonos en sus circunstancias. Entender es por tanto un esfuerzo, no un reflejo, y falla cuando nos saltamos el trabajo de representarnos la situación del otro. La gente busca esa comprensión y premia a quien la ofrece.",
+    "Antes de tu próxima reunión difícil, escribe tres frases que describan la situación desde el lado del otro: sus presiones, sus riesgos, su jefe.",
+    "La teoría de los sentimientos morales, 1759"
+   ],
+   "la": [
+    "Alterius sensus non sentimus; nos in eius locum fingendo intellegimus."
+   ]
+  },
+  "added": "2026-12-18T08:00:00Z",
+  "batch": "2026-12-18-01"
+ },
+ {
+  "id": "m104",
+  "t": "goulston",
+  "era": "2009",
+  "src": "Just Listen, 2009",
+  "h": "No one jumps from resisting to agreeing; move people one stage at a time.",
+  "b": "Goulston, a psychiatrist, describes persuasion as a cycle: from resisting to listening, to considering, to being willing, to doing, and then to being glad and continuing. Most pitches try to leap from the first stage to the fifth and provoke more resistance. The work is to find which stage the other person is in and help them take only the next step.",
+  "d": "Before your next pitch, decide which stage the other person is in, and set the meeting goal as the next stage only, not the close.",
+  "tg": [
+   "persuasion"
+  ],
+  "v": true,
+  "source_url": "https://www.oreilly.com/library/view/just-listen/9780814414033/",
+  "note": "AMACOM, 2009; Persuasion Cycle stages confirmed by an author excerpt on SmartBrief and by Readingraphics.",
+  "tr": {
+   "it": [
+    "Nessuno salta dalla resistenza all'accordo: accompagna le persone una fase alla volta.",
+    "Goulston, psichiatra, descrive la persuasione come un ciclo: dalla resistenza all'ascolto, alla considerazione, alla disponibilità, all'azione, e poi alla soddisfazione e alla continuità. La maggior parte delle proposte cerca di saltare dalla prima fase alla quinta e provoca più resistenza. Il lavoro è capire in quale fase si trova l'altro e aiutarlo a fare solo il passo successivo.",
+    "Prima della prossima proposta, decidi in quale fase si trova l'altro e fissa come obiettivo dell'incontro solo la fase successiva, non la chiusura.",
+    "Just Listen, 2009"
+   ],
+   "es": [
+    "Nadie salta de resistirse a aceptar: acompaña a la gente fase a fase.",
+    "Goulston, psiquiatra, describe la persuasión como un ciclo: de resistirse a escuchar, a considerar, a estar dispuesto, a actuar, y luego a alegrarse y continuar. La mayoría de las propuestas intenta saltar de la primera fase a la quinta y provoca más resistencia. El trabajo consiste en averiguar en qué fase está el otro y ayudarle a dar solo el paso siguiente.",
+    "Antes de tu próxima propuesta, decide en qué fase está el otro y fija como objetivo de la reunión solo la fase siguiente, no el cierre.",
+    "Escúchame, 2009"
+   ],
+   "la": [
+    "Nemo a repugnando ad assentiendum salit: gradatim ducito."
+   ]
+  },
+  "added": "2026-12-18T08:00:00Z",
+  "batch": "2026-12-18-01"
+ },
+ {
+  "id": "m105",
+  "t": "rosenberg",
+  "era": "1999",
+  "src": "Nonviolent Communication: A Language of Life, 1999",
+  "h": "State what you observed, not what you concluded, and the other side stops defending.",
+  "b": "Rosenberg's method has four steps: an observation, the feeling it caused, the need behind the feeling and a specific request. The first step does most of the work. A judgement such as calling someone careless invites a defence of character; a plain description of what happened, and when, can be checked and discussed. Mixing evaluation into observation turns every request into a perceived attack.",
+  "d": "Rewrite your next piece of criticism as one checkable fact, one need and one concrete request. Delete every adjective that judges the person.",
+  "tg": [
+   "persuasion",
+   "character"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/Nonviolent_Communication",
+  "note": "First published 1999 (PuddleDancer Press); the four components confirmed by Positive Psychology and a University of New Mexico course summary.",
+  "tr": {
+   "it": [
+    "Di' ciò che hai osservato, non ciò che hai concluso, e l'altro smette di difendersi.",
+    "Il metodo di Rosenberg ha quattro passi: un'osservazione, il sentimento che ha suscitato, il bisogno dietro il sentimento e una richiesta precisa. Il primo passo fa gran parte del lavoro. Un giudizio come dare a qualcuno del negligente invita a difendere il proprio carattere; una descrizione semplice di cosa è successo, e quando, si può verificare e discutere. Mescolare valutazione e osservazione trasforma ogni richiesta in un attacco percepito.",
+    "Riscrivi la tua prossima critica come un fatto verificabile, un bisogno e una richiesta concreta. Elimina ogni aggettivo che giudica la persona.",
+    "Le parole sono finestre (oppure muri), 1999"
+   ],
+   "es": [
+    "Di lo que observaste, no lo que concluiste, y el otro deja de defenderse.",
+    "El método de Rosenberg tiene cuatro pasos: una observación, el sentimiento que causó, la necesidad detrás del sentimiento y una petición concreta. El primer paso hace casi todo el trabajo. Un juicio como llamar descuidado a alguien invita a defender el carácter; una descripción sencilla de lo que pasó, y cuándo, se puede comprobar y discutir. Mezclar evaluación con observación convierte cada petición en un ataque percibido.",
+    "Reescribe tu próxima crítica como un hecho comprobable, una necesidad y una petición concreta. Borra todo adjetivo que juzgue a la persona.",
+    "Comunicación no violenta: un lenguaje de vida, 1999"
+   ],
+   "la": [
+    "Quod vidisti dic, non quod iudicasti; alter se defendere desinet."
+   ]
+  },
+  "added": "2026-12-18T08:00:00Z",
+  "batch": "2026-12-18-01"
+ },
+ {
+  "id": "m106",
+  "t": "debono",
+  "era": "1985",
+  "src": "Six Thinking Hats, 1985",
+  "h": "Have the whole group think in one mode at a time instead of arguing across modes.",
+  "b": "De Bono observed that meetings run as adversarial debate: one person states facts while another raises risks and a third pitches ideas, so each talks past the others. His six hats assign one mode at a time to everyone at once, such as facts, feelings, benefits, cautions, new ideas and process control. Parallel thinking replaces winning the argument with exploring the subject fully.",
+  "d": "In your next decision meeting, give ten minutes to risks only, then ten to benefits only, then ten to new options. Nobody switches early.",
+  "tg": [
+   "focus"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/Six_Thinking_Hats",
+  "note": "Little, Brown, 1985; parallel thinking also described by Atlassian and NHS library materials.",
+  "tr": {
+   "it": [
+    "Fai pensare tutto il gruppo in un solo modo alla volta, invece di discutere tra modi diversi.",
+    "De Bono osservò che le riunioni procedono come un dibattito tra avversari: uno espone i fatti, un altro solleva i rischi, un terzo propone idee, e ciascuno parla oltre gli altri. I suoi sei cappelli assegnano a tutti nello stesso momento un solo modo, come fatti, emozioni, benefici, cautele, idee nuove e controllo del processo. Il pensiero parallelo sostituisce il vincere la discussione con l'esplorare a fondo l'argomento.",
+    "Nella prossima riunione decisionale dedica dieci minuti solo ai rischi, poi dieci solo ai benefici, poi dieci alle nuove opzioni. Nessuno cambia prima.",
+    "Sei cappelli per pensare, 1985"
+   ],
+   "es": [
+    "Haz que todo el grupo piense en un solo modo cada vez, en lugar de discutir entre modos distintos.",
+    "De Bono observó que las reuniones funcionan como un debate entre adversarios: uno expone hechos, otro plantea riesgos y un tercero propone ideas, y cada uno habla sin escuchar a los demás. Sus seis sombreros asignan a todos a la vez un solo modo, como hechos, emociones, beneficios, cautelas, ideas nuevas y control del proceso. El pensamiento paralelo sustituye ganar la discusión por explorar el asunto a fondo.",
+    "En tu próxima reunión de decisión, dedica diez minutos solo a los riesgos, luego diez solo a los beneficios, luego diez a opciones nuevas. Nadie cambia antes.",
+    "Seis sombreros para pensar, 1985"
+   ],
+   "la": [
+    "Totus coetus uno modo simul cogitet, non diversis modis certet."
+   ]
+  },
+  "added": "2026-12-18T08:00:00Z",
+  "batch": "2026-12-18-01"
  }
 ]

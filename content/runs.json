@@ -1218,5 +1218,36 @@
    "m103": "https://stevenpressfield.com/woa-mini-course/part-3/"
   },
   "note": "4 Valley, 3 Ancients, 3 Masters; trio Plutarch-Goldsmith-Schein on leadership"
+ },
+ {
+  "at": "2026-12-18T13:40:48Z",
+  "batch": "2026-12-18-01",
+  "by": "lyceum-curator",
+  "ids": [
+   "v187",
+   "v188",
+   "v189",
+   "v190",
+   "a158",
+   "a159",
+   "a160",
+   "m104",
+   "m105",
+   "m106"
+  ],
+  "verified": 10,
+  "sources": {
+   "v187": "https://en.wikipedia.org/wiki/Diffusion_of_innovations",
+   "v188": "https://academic.oup.com/book/52097",
+   "v189": "https://bibbase.org/network/publication/kerr-onthefollyofrewardingawhilehopingforb-1975",
+   "v190": "https://ideas.repec.org/a/inm/ormnsc/v14y1967i4pb147-b156.html",
+   "a158": "https://mathshistory.st-andrews.ac.uk/Extras/Descartes_Method/",
+   "a159": "https://www.marxists.org/reference/subject/economics/owen/society/intro.htm",
+   "a160": "https://plato.stanford.edu/archives/fall2020/entries/smith-moral-political/",
+   "m104": "https://www.oreilly.com/library/view/just-listen/9780814414033/",
+   "m105": "https://en.wikipedia.org/wiki/Nonviolent_Communication",
+   "m106": "https://en.wikipedia.org/wiki/Six_Thinking_Hats"
+  },
+  "note": "4V/3A/3M; new: Rogers, Nonaka, Kerr, Ackoff, Descartes, Owen, Goulston, Rosenberg, de Bono; trio a158+v190+m106"
  }
 ]
