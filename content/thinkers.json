@@ -5247,5 +5247,122 @@
    "es": "Médico y divulgador de métodos de pensamiento",
    "la": "Medicus, artis cogitandi magister"
   }
+ },
+ "hirschman": {
+  "n": "Albert O. Hirschman",
+  "i": "AH",
+  "r": "Economist, theorist of organisational decline and development",
+  "w": "v",
+  "y": "1915–2012",
+  "names": {},
+  "roles": {
+   "it": "Economista, teorico del declino delle organizzazioni e dello sviluppo",
+   "es": "Economista, teórico del declive de las organizaciones y del desarrollo",
+   "la": "Oeconomista, de societatum declinatione scriptor"
+  }
+ },
+ "gmoore": {
+  "n": "Gordon Moore",
+  "i": "GM",
+  "r": "Chemist, co-founder of Intel",
+  "w": "v",
+  "y": "1929–2023",
+  "names": {},
+  "roles": {
+   "it": "Chimico, cofondatore di Intel",
+   "es": "Químico, cofundador de Intel",
+   "la": "Chemicus, Intel societatis conditor"
+  }
+ },
+ "tetlock": {
+  "n": "Philip E. Tetlock",
+  "i": "PT",
+  "r": "Political psychologist, scholar of forecasting and judgment",
+  "w": "v",
+  "y": "b. 1954",
+  "names": {},
+  "roles": {
+   "it": "Psicologo politico, studioso della previsione e del giudizio",
+   "es": "Psicólogo político, estudioso de la predicción y el juicio",
+   "la": "Psychologus, praedictionis et iudicii investigator"
+  }
+ },
+ "callieres": {
+  "n": "François de Callières",
+  "i": "FC",
+  "r": "Diplomat and writer on negotiation",
+  "w": "a",
+  "y": "1645–1717",
+  "names": {},
+  "roles": {
+   "it": "Diplomatico e scrittore sul negoziato",
+   "es": "Diplomático y escritor sobre la negociación",
+   "la": "Legatus et de pactionibus scriptor"
+  }
+ },
+ "marshall": {
+  "n": "Alfred Marshall",
+  "i": "AM",
+  "r": "Economist, founder of the Cambridge school",
+  "w": "a",
+  "y": "1842–1924",
+  "names": {},
+  "roles": {
+   "it": "Economista, fondatore della scuola di Cambridge",
+   "es": "Economista, fundador de la escuela de Cambridge",
+   "la": "Oeconomista, scholae Cantabrigiensis conditor"
+  }
+ },
+ "huarte": {
+  "n": "Juan Huarte de San Juan",
+  "i": "JH",
+  "r": "Physician and author on human aptitude",
+  "w": "a",
+  "y": "1529–1588",
+  "names": {},
+  "roles": {
+   "it": "Medico e autore sulle attitudini umane",
+   "es": "Médico y autor sobre las aptitudes humanas",
+   "la": "Medicus, de ingeniis hominum scriptor"
+  }
+ },
+ "shell": {
+  "n": "G. Richard Shell",
+  "i": "RS",
+  "r": "Wharton professor and author on negotiation",
+  "w": "m",
+  "y": "fl. 1999",
+  "names": {},
+  "roles": {
+   "it": "Professore alla Wharton e autore sul negoziato",
+   "es": "Profesor en Wharton y autor sobre negociación",
+   "la": "Professor et de pactionibus scriptor"
+  }
+ },
+ "fox": {
+  "n": "Jeffrey J. Fox",
+  "i": "JF",
+  "r": "Sales and marketing consultant and author",
+  "w": "m",
+  "y": "fl. 2000",
+  "names": {},
+  "roles": {
+   "it": "Consulente e autore di vendite e marketing",
+   "es": "Consultor y autor de ventas y marketing",
+   "la": "Venditionis consiliarius et scriptor"
+  }
+ },
+ "ross": {
+  "n": "Aaron Ross",
+  "i": "AR",
+  "r": "Sales process author and consultant",
+  "w": "m",
+  "y": "fl. 2011",
+  "names": {},
+  "roles": {
+   "it": "Autore e consulente di processi di vendita",
+   "es": "Autor y consultor de procesos de venta",
+   "la": "De venditionis ratione scriptor et consiliarius"
+  }
  }
 }

@@ -1943,5 +1943,46 @@
    "es": "Smith muestra que entender a otro exige el esfuerzo de imaginarse en su lugar; Goulston muestra que nadie pasa de resistirse a aceptar hasta sentir que ese esfuerzo se hizo: la influencia empieza por el trabajo de ver.",
    "la": "Qui movere vult, prius videat."
   }
+ },
+ {
+  "ids": [
+   "v191",
+   "a83",
+   "m96"
+  ],
+  "th": "leadership",
+  "br": {
+   "en": "Hirschman shows that silenced critics leave without a word, Taizong keeps his power sound by inviting dissent, Susan Scott locates the health of a relationship in its honest conversations: a leader who closes the channel for voice is left with only exits to read.",
+   "it": "Hirschman mostra che i critici messi a tacere se ne vanno senza una parola, Taizong mantiene sano il potere invitando il dissenso, Susan Scott misura la salute di una relazione dalle sue conversazioni sincere: il leader che chiude il canale della voce resta con le sole uscite da leggere.",
+   "es": "Hirschman muestra que los críticos silenciados se van sin decir nada, Taizong mantiene sano su poder invitando al disenso, Susan Scott sitúa la salud de una relación en sus conversaciones sinceras: el líder que cierra el canal de la voz se queda solo con las salidas para leer.",
+   "la": "Qui vocem claudit, solos discessus legit."
+  }
+ },
+ {
+  "ids": [
+   "v192",
+   "a153"
+  ],
+  "th": "strategy",
+  "br": {
+   "en": "Moore watched the cost of computing halve on a schedule; Jevons had shown that a resource made cheaper is used more, not less: the falling price is not a saving to bank but a market about to expand.",
+   "it": "Moore vide il costo del calcolo dimezzarsi a scadenza fissa; Jevons aveva mostrato che una risorsa resa più economica si usa di più, non di meno: il prezzo che scende non è un risparmio da incassare ma un mercato che sta per allargarsi.",
+   "es": "Moore vio el coste de la computación reducirse a la mitad con regularidad; Jevons había mostrado que un recurso abaratado se usa más, no menos: el precio que cae no es un ahorro que guardar sino un mercado a punto de crecer.",
+   "la": "Quod vilius fit, latius adhibetur."
+  }
+ },
+ {
+  "ids": [
+   "a161",
+   "m107",
+   "v148"
+  ],
+  "th": "persuasion",
+  "br": {
+   "en": "Callières makes good faith the negotiator's capital, Shell starts from knowing one's own bargaining style, Follett looks for the solution in which neither side has to give in: lasting agreements rest on trust and on reading oneself before reading the other.",
+   "it": "Callières fa della buona fede il capitale del negoziatore, Shell parte dal conoscere il proprio stile negoziale, Follett cerca la soluzione in cui nessuna delle parti deve cedere: gli accordi duraturi poggiano sulla fiducia e sul leggere se stessi prima dell'altro.",
+   "es": "Callières hace de la buena fe el capital del negociador, Shell parte de conocer el propio estilo negociador, Follett busca la solución en la que ninguna parte tiene que ceder: los acuerdos duraderos descansan en la confianza y en leerse a uno mismo antes que al otro.",
+   "la": "Pactio diuturna fide et sui cognitione nititur."
+  }
  }
 ]

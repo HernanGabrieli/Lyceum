@@ -15628,5 +15628,355 @@
   },
   "added": "2026-12-18T08:00:00Z",
   "batch": "2026-12-18-01"
+ },
+ {
+  "id": "v191",
+  "t": "hirschman",
+  "era": "1970",
+  "src": "Exit, Voice, and Loyalty, 1970",
+  "h": "When quality slips, people leave or complain; a firm that hears only the exits learns too late.",
+  "b": "Hirschman described two signals of decline. Exit is silent: customers and members simply leave, and the numbers fall. Voice is noisy: they protest and explain what went wrong. Loyalty delays exit and so gives voice time to work. An organisation that makes complaint hard loses first the demanding customers who could have told it most, and learns of the problem only from falling revenue.",
+  "d": "Interview three customers or employees who left this quarter, and open one easy channel where those still here can complain and get a reply within a week.",
+  "tg": [
+   "leadership",
+   "power"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/Exit,_Voice,_and_Loyalty",
+  "note": "Harvard University Press, 1970; confirmed also by Stanford CASBS and Texas A&M library catalogue.",
+  "tr": {
+   "it": [
+    "Quando la qualità cala, le persone se ne vanno o protestano; l'impresa che ascolta solo chi esce capisce troppo tardi.",
+    "Hirschman descrisse due segnali del declino. L'uscita è silenziosa: clienti e membri se ne vanno, e i numeri scendono. La voce è rumorosa: protestano e spiegano che cosa non va. La lealtà ritarda l'uscita e così dà tempo alla voce di agire. Un'organizzazione che rende difficile lamentarsi perde per primi i clienti più esigenti, quelli che avrebbero potuto dirle di più, e scopre il problema solo dai ricavi in calo.",
+    "Intervista tre clienti o dipendenti che se ne sono andati in questo trimestre, e apri un canale semplice dove chi resta possa lamentarsi e ricevere risposta entro una settimana.",
+    "Lealtà defezione protesta (Exit, Voice, and Loyalty), 1970"
+   ],
+   "es": [
+    "Cuando la calidad cae, la gente se va o protesta; la empresa que solo escucha las salidas se entera demasiado tarde.",
+    "Hirschman describió dos señales del declive. La salida es silenciosa: clientes y miembros simplemente se van, y las cifras caen. La voz es ruidosa: protestan y explican qué ha fallado. La lealtad retrasa la salida y así da tiempo a que la voz actúe. Una organización que dificulta las quejas pierde primero a los clientes más exigentes, los que más podían decirle, y descubre el problema solo por la caída de los ingresos.",
+    "Entrevista a tres clientes o empleados que se fueron este trimestre, y abre un canal sencillo donde quienes siguen puedan quejarse y recibir respuesta en una semana.",
+    "Salida, voz y lealtad, 1970"
+   ],
+   "la": [
+    "Qui querelas non audit, discessus tantum et sero cognoscit."
+   ]
+  },
+  "added": "2026-12-19T08:00:00Z",
+  "batch": "2026-12-19-01"
+ },
+ {
+  "id": "v192",
+  "t": "gmoore",
+  "era": "1965",
+  "src": "Cramming More Components onto Integrated Circuits, 1965",
+  "h": "When the cost of a component halves on schedule, plan for the product that price will make possible.",
+  "b": "In 1965 Moore plotted the number of components on a chip at minimum cost and saw it double each year. He projected about 65,000 by 1975 and foresaw home computers and portable communications. The forecast became a roadmap: the industry invested to keep the pace, and products designed for the chip two generations ahead tended to beat those designed for today's.",
+  "d": "Pick the costliest input in your product, project its price five years out on its current trend, and sketch the offer that price would allow.",
+  "tg": [
+   "strategy",
+   "building"
+  ],
+  "v": true,
+  "source_url": "https://www.computerhistory.org/siliconengine/moores-law-predicts-the-future-of-integrated-circuits/",
+  "note": "Electronics, vol. 38 no. 8, 19 April 1965; full text reprinted by the National Academies (2011) and archived by Carnegie Mellon.",
+  "tr": {
+   "it": [
+    "Quando il costo di un componente si dimezza a scadenza fissa, progetta il prodotto che quel prezzo renderà possibile.",
+    "Nel 1965 Moore tracciò il numero di componenti su un chip al costo minimo e vide che raddoppiava ogni anno. Ne previde circa 65.000 nel 1975 e anticipò computer domestici e comunicazioni portatili. La previsione divenne una tabella di marcia: l'industria investì per tenere il ritmo, e i prodotti pensati per il chip di due generazioni dopo tendevano a battere quelli pensati per il chip di oggi.",
+    "Scegli l'input più costoso del tuo prodotto, proietta il suo prezzo a cinque anni secondo il trend attuale e abbozza l'offerta che quel prezzo permetterebbe.",
+    "Cramming More Components onto Integrated Circuits, 1965"
+   ],
+   "es": [
+    "Cuando el coste de un componente se reduce a la mitad con regularidad, planifica el producto que ese precio hará posible.",
+    "En 1965 Moore representó el número de componentes en un chip al coste mínimo y vio que se duplicaba cada año. Proyectó unos 65.000 para 1975 y anticipó ordenadores domésticos y comunicaciones portátiles. La previsión se convirtió en hoja de ruta: la industria invirtió para mantener el ritmo, y los productos diseñados para el chip de dos generaciones después solían vencer a los diseñados para el de hoy.",
+    "Elige el insumo más caro de tu producto, proyecta su precio a cinco años según la tendencia actual y esboza la oferta que ese precio permitiría.",
+    "Cramming More Components onto Integrated Circuits, 1965"
+   ],
+   "la": [
+    "Cum pretium statis temporibus dimidiatur, rem quam id pretium sinet para."
+   ]
+  },
+  "added": "2026-12-19T08:00:00Z",
+  "batch": "2026-12-19-01"
+ },
+ {
+  "id": "v193",
+  "t": "tetlock",
+  "era": "2015",
+  "src": "Superforecasting (with Dan Gardner), 2015",
+  "h": "Good forecasters start from the base rate, then revise in small, frequent steps.",
+  "b": "Tetlock and Gardner described a forecasting tournament on world events in which a small group of amateurs, the superforecasters, outperformed year after year. They did not know more; they worked differently. They split each question into parts, started from how often such events usually happen, stated precise probabilities and revised them often, in small steps, as news arrived. Big theories held with confidence did worse.",
+  "d": "Before your next forecast, write the base rate for similar cases, state your estimate as a number, and revise it each week in small, recorded steps.",
+  "tg": [
+   "risk",
+   "focus"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/Superforecaster",
+  "note": "Crown, New York, 2015; incremental updating documented by Good Judgment and by Atanasov et al., OBHDP 2020.",
+  "tr": {
+   "it": [
+    "I buoni previsori partono dalla frequenza di base, poi correggono a piccoli passi frequenti.",
+    "Tetlock e Gardner descrissero un torneo di previsioni su eventi mondiali in cui un piccolo gruppo di dilettanti, i superprevisori, ottenne risultati migliori anno dopo anno. Non sapevano di più; lavoravano in un altro modo. Scomponevano ogni domanda in parti, partivano da quanto spesso eventi simili accadono, davano probabilità precise e le correggevano spesso, a piccoli passi, man mano che arrivavano notizie. Le grandi teorie sostenute con sicurezza fecero peggio.",
+    "Prima della tua prossima previsione, scrivi la frequenza di base per casi simili, esprimi la stima con un numero e correggila ogni settimana a piccoli passi annotati.",
+    "Superforecasting (con Dan Gardner), 2015"
+   ],
+   "es": [
+    "Los buenos pronosticadores parten de la frecuencia de base y luego corrigen en pasos pequeños y frecuentes.",
+    "Tetlock y Gardner describieron un torneo de pronósticos sobre acontecimientos mundiales en el que un pequeño grupo de aficionados, los superpronosticadores, obtuvo mejores resultados año tras año. No sabían más; trabajaban de otro modo. Dividían cada pregunta en partes, partían de la frecuencia con que suelen ocurrir hechos parecidos, daban probabilidades precisas y las corregían a menudo, en pasos pequeños, según llegaban noticias. Las grandes teorías sostenidas con aplomo lo hicieron peor.",
+    "Antes de tu próximo pronóstico, escribe la frecuencia de base de casos parecidos, expresa tu estimación con un número y corrígela cada semana en pasos pequeños y anotados.",
+    "Superpronosticadores (con Dan Gardner), 2015"
+   ],
+   "la": [
+    "A communi frequentia incipe, deinde paulatim et saepe sententiam muta."
+   ]
+  },
+  "added": "2026-12-19T08:00:00Z",
+  "batch": "2026-12-19-01"
+ },
+ {
+  "id": "v194",
+  "t": "drucker",
+  "era": "1985",
+  "src": "Innovation and Entrepreneurship, 1985",
+  "h": "The unexpected success is the richest and most neglected source of innovation.",
+  "b": "Drucker listed seven sources of innovative opportunity and put the unexpected first. A product selling to the wrong customers, a sideline outgrowing the core: managers tend to dismiss such results because they contradict the plan, or resent them because nobody planned them. Yet they are the cheapest signal that the market has changed. Innovation, he argued, is the discipline of looking for these surprises systematically.",
+  "d": "Ask each unit to report every month its biggest result that beat the plan, with one sentence on what it reveals about customers.",
+  "tg": [
+   "strategy",
+   "focus"
+  ],
+  "v": true,
+  "source_url": "https://fermatslibrary.com/s/the-discipline-of-innovation",
+  "note": "HBR article 'The Discipline of Innovation', adapted from Innovation and Entrepreneurship: Practice and Principles (Harper & Row, 1985).",
+  "tr": {
+   "it": [
+    "Il successo inatteso è la fonte di innovazione più ricca e più trascurata.",
+    "Drucker elencò sette fonti di opportunità innovative e mise l'inatteso al primo posto. Un prodotto che vende ai clienti sbagliati, un'attività secondaria che supera quella principale: i manager tendono a ignorare questi risultati perché contraddicono il piano, o a mal sopportarli perché nessuno li aveva previsti. Eppure sono il segnale più economico che il mercato è cambiato. L'innovazione, sosteneva, è la disciplina di cercare queste sorprese in modo sistematico.",
+    "Chiedi a ogni unità di riportare ogni mese il risultato che ha superato di più il piano, con una frase su ciò che rivela dei clienti.",
+    "Innovazione e imprenditorialità, 1985"
+   ],
+   "es": [
+    "El éxito inesperado es la fuente de innovación más rica y más descuidada.",
+    "Drucker enumeró siete fuentes de oportunidad innovadora y puso lo inesperado en primer lugar. Un producto que se vende a los clientes equivocados, una línea secundaria que supera a la principal: los directivos tienden a descartar esos resultados porque contradicen el plan, o a tolerarlos mal porque nadie los planeó. Sin embargo, son la señal más barata de que el mercado ha cambiado. La innovación, sostenía, es la disciplina de buscar esas sorpresas de forma sistemática.",
+    "Pide a cada unidad que informe cada mes de su resultado que más superó el plan, con una frase sobre lo que revela de los clientes.",
+    "La innovación y el empresario innovador, 1985"
+   ],
+   "la": [
+    "Successus inopinatus fons novarum rerum uberrimus et neglectissimus est."
+   ]
+  },
+  "added": "2026-12-19T08:00:00Z",
+  "batch": "2026-12-19-01"
+ },
+ {
+  "id": "a161",
+  "t": "callieres",
+  "era": "1716",
+  "src": "On the Manner of Negotiating with Princes, 1716",
+  "h": "In negotiation, a lie wins once and poisons every deal after it.",
+  "b": "Callières, an envoy of Louis XIV, wrote that deceit is the resource of narrow minds. A deception may win a point, but it leaves lasting distrust and a rival bent on revenge. The negotiator who deals openly builds a reputation for good faith that opens doors on the next mission. He also advised listening more than speaking, and thinking before replying.",
+  "d": "Before your next negotiation, list what you will not claim or promise, and visibly honour one commitment from the last deal before asking for anything.",
+  "tg": [
+   "persuasion",
+   "character"
+  ],
+  "v": true,
+  "source_url": "https://gutenberg.org/cache/epub/68987/pg68987-images.html",
+  "note": "Paris, Michel Brunet, 1716 (first edition); English translation 1716 and A. F. Whyte 1919; date also confirmed by Wellcome Collection catalogue.",
+  "tr": {
+   "it": [
+    "Nel negoziato, una menzogna vince una volta e avvelena ogni accordo successivo.",
+    "Callières, inviato di Luigi XIV, scrisse che l'inganno è la risorsa delle menti ristrette. Un inganno può far vincere un punto, ma lascia una sfiducia duratura e un avversario deciso a vendicarsi. Il negoziatore che agisce apertamente costruisce una reputazione di buona fede che gli apre le porte nella missione successiva. Consigliava anche di ascoltare più che parlare, e di pensare prima di rispondere.",
+    "Prima del tuo prossimo negoziato, elenca ciò che non affermerai né prometterai, e onora in modo visibile un impegno dell'ultimo accordo prima di chiedere qualcosa.",
+    "De la manière de négocier avec les souverains, 1716"
+   ],
+   "es": [
+    "En la negociación, una mentira gana una vez y envenena cada acuerdo posterior.",
+    "Callières, enviado de Luis XIV, escribió que el engaño es el recurso de las mentes estrechas. Un engaño puede ganar un punto, pero deja una desconfianza duradera y un rival decidido a vengarse. El negociador que actúa abiertamente construye una reputación de buena fe que le abre puertas en la misión siguiente. También aconsejaba escuchar más que hablar, y pensar antes de responder.",
+    "Antes de tu próxima negociación, anota lo que no afirmarás ni prometerás, y cumple a la vista un compromiso del último acuerdo antes de pedir nada.",
+    "De la manière de négocier avec les souverains, 1716"
+   ],
+   "la": [
+    "In pactione mendacium semel vincit, sed omnes posteras inficit."
+   ]
+  },
+  "added": "2026-12-19T08:00:00Z",
+  "batch": "2026-12-19-01"
+ },
+ {
+  "id": "a162",
+  "t": "marshall",
+  "era": "1890",
+  "src": "Principles of Economics, 1890",
+  "h": "Put a trade's firms in one place, and its skills spread through the district on their own.",
+  "b": "Marshall observed that specialised industries cluster in particular towns and asked why they stay. Concentration breeds a deep pool of skilled labour, local suppliers of tools and services, and a quick flow of ideas: an improvement made in one workshop is discussed and adopted by the next. These external economies benefit every firm in the district, including small ones that could never generate them alone.",
+  "d": "Map where the best people and suppliers in your field already cluster, and place your next team or office within easy reach of them.",
+  "tg": [
+   "building",
+   "strategy"
+  ],
+  "v": true,
+  "source_url": "https://www.marxists.org/reference/subject/economics/marshall/bk4ch10.htm",
+  "note": "Book IV, chapter X, 'The Concentration of Specialized Industries in Particular Localities'; University of Florence working paper confirms the chapter in the 1890 and 1891 editions.",
+  "tr": {
+   "it": [
+    "Riunisci le imprese di un mestiere in un solo luogo, e le sue competenze si diffondono da sole nel distretto.",
+    "Marshall osservò che le industrie specializzate si concentrano in certe città e si chiese perché vi restino. La concentrazione crea un ampio bacino di manodopera qualificata, fornitori locali di attrezzi e servizi e una rapida circolazione delle idee: un miglioramento fatto in un'officina viene discusso e adottato da quella accanto. Queste economie esterne giovano a ogni impresa del distretto, anche alle piccole che da sole non potrebbero mai generarle.",
+    "Individua dove si concentrano già le persone e i fornitori migliori del tuo settore, e colloca il tuo prossimo team o ufficio a portata di mano da loro.",
+    "Principles of Economics, 1890"
+   ],
+   "es": [
+    "Reúne las empresas de un oficio en un solo lugar, y sus habilidades se difunden solas por el distrito.",
+    "Marshall observó que las industrias especializadas se concentran en ciertas ciudades y se preguntó por qué permanecen allí. La concentración crea una amplia reserva de mano de obra cualificada, proveedores locales de herramientas y servicios y una circulación rápida de ideas: una mejora hecha en un taller se comenta y se adopta en el siguiente. Estas economías externas benefician a todas las empresas del distrito, incluidas las pequeñas que nunca podrían generarlas solas.",
+    "Localiza dónde se concentran ya las mejores personas y proveedores de tu sector, y sitúa tu próximo equipo u oficina a su alcance.",
+    "Principios de economía, 1890"
+   ],
+   "la": [
+    "Artifices uno loco congregati artem inter se sponte propagant."
+   ]
+  },
+  "added": "2026-12-19T08:00:00Z",
+  "batch": "2026-12-19-01"
+ },
+ {
+  "id": "a163",
+  "t": "huarte",
+  "era": "1575",
+  "src": "The Examination of Men's Wits (Examen de ingenios para las ciencias), 1575",
+  "h": "Match each person to the work their talent suits, and examine the talent before the training.",
+  "b": "Huarte, a Spanish physician, argued that people differ in their native aptitudes and that each kind of mind fits some disciplines and not others. A person set to the wrong profession struggles in vain, while the same effort in a suited one yields excellence. He urged that children's abilities be studied early, so that instruction could follow the talent rather than fight it.",
+  "d": "Before filling your next key role, test each candidate on a real sample of the work, and weigh that result above their credentials.",
+  "tg": [
+   "leadership",
+   "character"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/Juan_Huarte_de_San_Juan",
+  "note": "First edition Baeza, 1575, revised 1594; text and chapter titles in the Lemir edition (parnaseo.uv.es, ed. Suárez Figaredo).",
+  "tr": {
+   "it": [
+    "Assegna a ciascuno il lavoro adatto al suo talento, ed esamina il talento prima della formazione.",
+    "Huarte, medico spagnolo, sostenne che le persone differiscono nelle attitudini innate e che ogni tipo di mente è adatto ad alcune discipline e non ad altre. Chi è avviato alla professione sbagliata si affanna invano, mentre lo stesso sforzo in una professione adatta produce eccellenza. Raccomandava di studiare presto le capacità dei bambini, perché l'istruzione seguisse il talento invece di combatterlo.",
+    "Prima di coprire il prossimo ruolo chiave, metti alla prova ogni candidato su un campione reale del lavoro e dai a quel risultato più peso che ai titoli.",
+    "Examen de ingenios para las ciencias, 1575"
+   ],
+   "es": [
+    "Asigna a cada uno el trabajo que conviene a su talento, y examina el talento antes de la formación.",
+    "Huarte, médico español, sostuvo que las personas difieren en sus aptitudes naturales y que cada tipo de mente sirve para unas disciplinas y no para otras. Quien se dedica a la profesión equivocada se esfuerza en vano, mientras que el mismo esfuerzo en una adecuada produce excelencia. Recomendaba estudiar pronto las capacidades de los niños, para que la enseñanza siguiera al talento en lugar de combatirlo.",
+    "Antes de cubrir tu próximo puesto clave, pon a prueba a cada candidato con una muestra real del trabajo y dale a ese resultado más peso que a sus títulos.",
+    "Examen de ingenios para las ciencias, 1575"
+   ],
+   "la": [
+    "Cuique opus ingenio aptum da, et ingenium ante disciplinam explora."
+   ]
+  },
+  "added": "2026-12-19T08:00:00Z",
+  "batch": "2026-12-19-01"
+ },
+ {
+  "id": "m107",
+  "t": "shell",
+  "era": "1999",
+  "src": "Bargaining for Advantage, 1999",
+  "h": "Know your own bargaining style before you plan against someone else's.",
+  "b": "Shell, a Wharton professor, built his negotiation method on six foundations and put personal style first. Most people lean toward one of five styles: competing, collaborating, compromising, accommodating or avoiding. The lean is not a flaw; it is the default you fall back on under pressure. Negotiators who know their default can use its strengths deliberately and prepare for the situations where it fails.",
+  "d": "After your next negotiation, write down which of the five styles you used when pressure rose, and plan one move outside it for the next round.",
+  "tg": [
+   "persuasion",
+   "character"
+  ],
+  "v": true,
+  "source_url": "https://knowledge.wharton.upenn.edu/article/bargaining-for-advantage/",
+  "note": "Viking, New York, 1999; the five styles also described by the Program on Negotiation at Harvard Law School (pon.harvard.edu).",
+  "tr": {
+   "it": [
+    "Conosci il tuo stile negoziale prima di pianificare contro quello altrui.",
+    "Shell, professore alla Wharton, fondò il suo metodo di negoziazione su sei basi e mise al primo posto lo stile personale. Quasi tutti tendono verso uno di cinque stili: competere, collaborare, trovare un compromesso, accomodare o evitare. Questa inclinazione non è un difetto; è la risposta predefinita a cui si torna sotto pressione. Chi conosce la propria può usarne i punti di forza deliberatamente e prepararsi alle situazioni in cui fallisce.",
+    "Dopo il tuo prossimo negoziato, annota quale dei cinque stili hai usato quando è salita la pressione, e prepara una mossa fuori da quello per il round successivo.",
+    "Bargaining for Advantage, 1999"
+   ],
+   "es": [
+    "Conoce tu propio estilo negociador antes de planificar contra el del otro.",
+    "Shell, profesor de Wharton, basó su método de negociación en seis fundamentos y puso primero el estilo personal. Casi todos tendemos hacia uno de cinco estilos: competir, colaborar, transigir, complacer o evitar. Esa inclinación no es un defecto; es la respuesta por defecto a la que se vuelve bajo presión. Quien conoce la suya puede usar sus puntos fuertes deliberadamente y prepararse para las situaciones en que falla.",
+    "Después de tu próxima negociación, anota cuál de los cinco estilos usaste cuando subió la presión, y prepara una jugada fuera de él para la siguiente ronda.",
+    "Bargaining for Advantage, 1999"
+   ],
+   "la": [
+    "Tuam pacisci rationem nosce, antequam alienae occurras."
+   ]
+  },
+  "added": "2026-12-19T08:00:00Z",
+  "batch": "2026-12-19-01"
+ },
+ {
+  "id": "m108",
+  "t": "fox",
+  "era": "2000",
+  "src": "How to Become a Rainmaker, 2000",
+  "h": "Price objections fade when you show the buyer, in money, what your offer returns.",
+  "b": "Fox advised salespeople to translate every benefit into the customer's own numbers: the savings, the extra revenue, the cost of doing without. He called this dollarizing. A buyer who sees only a price compares it with rivals' prices; a buyer who sees a measured return compares it with the cost of inaction. The seller who cannot quantify value ends up negotiating on discount.",
+  "d": "For your main offer, calculate in money what one typical customer gains in a year, and open your next proposal with that number.",
+  "tg": [
+   "persuasion",
+   "money"
+  ],
+  "v": true,
+  "source_url": "https://www.hachettebookgroup.com/titles/jeffrey-j-fox/how-to-become-a-rainmaker/9780786865956/",
+  "note": "Hyperion, May 2000 (publisher page); dollarizing as Fox's method stated in the publisher's author note and in reader excerpts of the book.",
+  "tr": {
+   "it": [
+    "Le obiezioni sul prezzo svaniscono quando mostri al cliente, in denaro, quanto rende la tua offerta.",
+    "Fox consigliava ai venditori di tradurre ogni beneficio nei numeri del cliente: i risparmi, i ricavi in più, il costo di farne a meno. Lo chiamava dollarizzare. Un cliente che vede solo un prezzo lo confronta con i prezzi dei concorrenti; un cliente che vede un ritorno misurato lo confronta con il costo dell'inazione. Il venditore che non sa quantificare il valore finisce a trattare sullo sconto.",
+    "Per la tua offerta principale, calcola in denaro quanto guadagna in un anno un cliente tipico, e apri la tua prossima proposta con quel numero.",
+    "How to Become a Rainmaker, 2000"
+   ],
+   "es": [
+    "Las objeciones de precio se desvanecen cuando muestras al comprador, en dinero, lo que rinde tu oferta.",
+    "Fox aconsejaba a los vendedores traducir cada beneficio a los números del cliente: el ahorro, los ingresos adicionales, el coste de prescindir de ello. Lo llamaba dolarizar. Un comprador que solo ve un precio lo compara con los de la competencia; uno que ve un rendimiento medido lo compara con el coste de no hacer nada. El vendedor que no sabe cuantificar el valor acaba negociando descuentos.",
+    "Para tu oferta principal, calcula en dinero lo que gana en un año un cliente típico, y abre tu próxima propuesta con esa cifra.",
+    "How to Become a Rainmaker, 2000"
+   ],
+   "la": [
+    "Pretii querela evanescit, cum emptori fructum pecunia ostendis."
+   ]
+  },
+  "added": "2026-12-19T08:00:00Z",
+  "batch": "2026-12-19-01"
+ },
+ {
+  "id": "m109",
+  "t": "ross",
+  "era": "2011",
+  "src": "Predictable Revenue (with Marylou Tyler), 2011",
+  "h": "Split prospecting from closing, and revenue becomes something you can predict.",
+  "b": "Ross built an outbound prospecting team at a fast-growing software company and argued that one salesperson doing every job does each one badly. Prospecting, qualifying, closing and account care need different skills and rhythms; closers short of time stop prospecting, and the pipeline dries up in cycles. Dedicated roles with their own metrics make each stage visible, so growth depends on a process rather than on heroes.",
+  "d": "Measure how much of your closers' week goes to finding new prospects; once it passes a fifth, give that work to a dedicated role with its own targets.",
+  "tg": [
+   "building",
+   "money"
+  ],
+  "v": true,
+  "source_url": "https://forentrepreneurs.com/predictable-revenue",
+  "note": "Interview with Ross on role specialisation; 2011 co-authorship with Marylou Tyler confirmed by Badger Maps and Inc. summaries.",
+  "tr": {
+   "it": [
+    "Separa la ricerca di clienti dalla chiusura, e i ricavi diventano prevedibili.",
+    "Ross costruì un team di prospezione in uscita in un'azienda di software in forte crescita e sostenne che un venditore che fa ogni lavoro li fa tutti male. Prospezione, qualificazione, chiusura e cura dei clienti richiedono abilità e ritmi diversi; chi chiude, a corto di tempo, smette di cercare clienti e la pipeline si svuota a cicli. Ruoli dedicati con metriche proprie rendono visibile ogni fase, così la crescita dipende da un processo e non da eroi.",
+    "Misura quanta parte della settimana dei tuoi venditori va a cercare nuovi clienti; quando supera un quinto, affida quel lavoro a un ruolo dedicato con obiettivi propri.",
+    "Predictable Revenue (con Marylou Tyler), 2011"
+   ],
+   "es": [
+    "Separa la prospección del cierre, y los ingresos se vuelven previsibles.",
+    "Ross creó un equipo de prospección saliente en una empresa de software de rápido crecimiento y sostuvo que un vendedor que hace todos los trabajos los hace todos mal. Prospectar, calificar, cerrar y cuidar cuentas exigen habilidades y ritmos distintos; quien cierra, falto de tiempo, deja de prospectar y el embudo se seca a ciclos. Los roles dedicados con métricas propias hacen visible cada fase, de modo que el crecimiento depende de un proceso y no de héroes.",
+    "Mide qué parte de la semana de tus vendedores se va en buscar clientes nuevos; cuando supere una quinta parte, asigna ese trabajo a un rol dedicado con objetivos propios.",
+    "Predictable Revenue (con Marylou Tyler), 2011"
+   ],
+   "la": [
+    "Quaerere emptores a concludendo separa, et reditus praevideri potest."
+   ]
+  },
+  "added": "2026-12-19T08:00:00Z",
+  "batch": "2026-12-19-01"
  }
 ]

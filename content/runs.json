@@ -1249,5 +1249,36 @@
    "m106": "https://en.wikipedia.org/wiki/Six_Thinking_Hats"
   },
   "note": "4V/3A/3M; new: Rogers, Nonaka, Kerr, Ackoff, Descartes, Owen, Goulston, Rosenberg, de Bono; trio a158+v190+m106"
+ },
+ {
+  "at": "2026-12-19T13:00:40Z",
+  "batch": "2026-12-19-01",
+  "by": "lyceum-curator",
+  "ids": [
+   "v191",
+   "v192",
+   "v193",
+   "v194",
+   "a161",
+   "a162",
+   "a163",
+   "m107",
+   "m108",
+   "m109"
+  ],
+  "verified": 10,
+  "sources": {
+   "v191": "https://en.wikipedia.org/wiki/Exit,_Voice,_and_Loyalty",
+   "v192": "https://www.computerhistory.org/siliconengine/moores-law-predicts-the-future-of-integrated-circuits/",
+   "v193": "https://en.wikipedia.org/wiki/Superforecaster",
+   "v194": "https://fermatslibrary.com/s/the-discipline-of-innovation",
+   "a161": "https://gutenberg.org/cache/epub/68987/pg68987-images.html",
+   "a162": "https://www.marxists.org/reference/subject/economics/marshall/bk4ch10.htm",
+   "a163": "https://en.wikipedia.org/wiki/Juan_Huarte_de_San_Juan",
+   "m107": "https://knowledge.wharton.upenn.edu/article/bargaining-for-advantage/",
+   "m108": "https://www.hachettebookgroup.com/titles/jeffrey-j-fox/how-to-become-a-rainmaker/9780786865956/",
+   "m109": "https://forentrepreneurs.com/predictable-revenue"
+  },
+  "note": "Hirschman, G. Moore, Tetlock, Drucker; Callieres, Marshall, Huarte; Shell, Fox, Ross; 3 dialogues incl. two trios"
  }
 ]
