@@ -1280,5 +1280,36 @@
    "m109": "https://forentrepreneurs.com/predictable-revenue"
   },
   "note": "Hirschman, G. Moore, Tetlock, Drucker; Callieres, Marshall, Huarte; Shell, Fox, Ross; 3 dialogues incl. two trios"
+ },
+ {
+  "at": "2026-12-20T13:08:05Z",
+  "batch": "2026-12-20-01",
+  "by": "lyceum-curator",
+  "ids": [
+   "v195",
+   "v196",
+   "v197",
+   "v198",
+   "a164",
+   "a165",
+   "a166",
+   "m110",
+   "m111",
+   "m112"
+  ],
+  "verified": 10,
+  "sources": {
+   "v195": "https://en.wikipedia.org/wiki/Edith_Penrose",
+   "v196": "https://en.wikipedia.org/wiki/Rosabeth_Moss_Kanter",
+   "v197": "https://www.oreilly.com/library/view/extreme-programming-explained/0201616416/",
+   "v198": "https://www.strategy-business.com/blog/Ken-Iversons-Plain-Talk",
+   "a164": "https://www.gutenberg.org/files/14444/14444-h/14444-h.htm",
+   "a165": "https://en.wikipedia.org/wiki/Zeami_Motokiyo",
+   "a166": "https://en.wikipedia.org/wiki/Siyasatnama",
+   "m110": "https://tim.blog/fear-setting/",
+   "m111": "https://openlibrary.org/books/OL1086596M",
+   "m112": "https://en.wikipedia.org/wiki/Man%27s_Search_for_Meaning"
+  },
+  "note": "4 Valley, 3 Ancients, 3 Masters; roster exhausted, all 10 thinkers new and outside roster; trio a02+v197+m110"
  }
 ]

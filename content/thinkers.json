@@ -5364,5 +5364,135 @@
    "es": "Autor y consultor de procesos de venta",
    "la": "De venditionis ratione scriptor et consiliarius"
   }
+ },
+ "penrose": {
+  "n": "Edith Penrose",
+  "i": "EP",
+  "r": "Economist, theorist of the growth of the firm",
+  "w": "v",
+  "y": "1914–1996",
+  "names": {},
+  "roles": {
+   "it": "Economista, teorica della crescita dell'impresa",
+   "es": "Economista, teórica del crecimiento de la empresa",
+   "la": "Oeconomista"
+  }
+ },
+ "kanter": {
+  "n": "Rosabeth Moss Kanter",
+  "i": "RK",
+  "r": "Harvard Business School professor, scholar of change",
+  "w": "v",
+  "y": "b. 1943",
+  "names": {},
+  "roles": {
+   "it": "Docente alla Harvard Business School, studiosa del cambiamento",
+   "es": "Profesora de Harvard Business School, estudiosa del cambio",
+   "la": "Professor et mutationis investigatrix"
+  }
+ },
+ "kbeck": {
+  "n": "Kent Beck",
+  "i": "KB",
+  "r": "Software engineer, creator of Extreme Programming",
+  "w": "v",
+  "y": "b. 1961",
+  "names": {},
+  "roles": {
+   "it": "Ingegnere del software, creatore dell'Extreme Programming",
+   "es": "Ingeniero de software, creador de Extreme Programming",
+   "la": "Machinator programmatum"
+  }
+ },
+ "iverson": {
+  "n": "Ken Iverson",
+  "i": "KI",
+  "r": "Chief executive of Nucor, steelmaker",
+  "w": "v",
+  "y": "1925–2002",
+  "names": {},
+  "roles": {
+   "it": "Amministratore delegato di Nucor, siderurgico",
+   "es": "Consejero delegado de Nucor, siderúrgica",
+   "la": "Princeps societatis ferrariae"
+  }
+ },
+ "defoe": {
+  "n": "Daniel Defoe",
+  "i": "DD",
+  "r": "Writer, merchant and pamphleteer",
+  "w": "a",
+  "y": "c. 1660–1731",
+  "names": {},
+  "roles": {
+   "it": "Scrittore, mercante e pubblicista",
+   "es": "Escritor, comerciante y panfletista",
+   "la": "Scriptor et mercator"
+  }
+ },
+ "zeami": {
+  "n": "Zeami Motokiyo",
+  "i": "ZM",
+  "r": "Noh actor, playwright and theorist",
+  "w": "a",
+  "y": "c. 1363–c. 1443",
+  "names": {},
+  "roles": {
+   "it": "Attore, drammaturgo e teorico del teatro Nō",
+   "es": "Actor, dramaturgo y teórico del teatro Noh",
+   "la": "Histrio et scriptor fabularum"
+  }
+ },
+ "nizamalmulk": {
+  "n": "Nizam al-Mulk",
+  "i": "NM",
+  "r": "Vizier of the Seljuk Empire",
+  "w": "a",
+  "y": "1018–1092",
+  "names": {},
+  "roles": {
+   "it": "Visir dell'Impero selgiuchide",
+   "es": "Visir del Imperio selyúcida",
+   "la": "Vezirius Seliuchidarum"
+  }
+ },
+ "ferriss": {
+  "n": "Tim Ferriss",
+  "i": "TF",
+  "r": "Author and podcaster on productivity and self-experimentation",
+  "w": "m",
+  "y": "b. 1977",
+  "names": {},
+  "roles": {
+   "it": "Autore e podcaster su produttività e autosperimentazione",
+   "es": "Autor y podcaster sobre productividad y autoexperimentación",
+   "la": "Scriptor de industria"
+  }
+ },
+ "bosworth": {
+  "n": "Michael Bosworth",
+  "i": "MB",
+  "r": "Sales trainer, founder of Solution Selling",
+  "w": "m",
+  "y": "b. 1947",
+  "names": {},
+  "roles": {
+   "it": "Formatore di vendita, fondatore di Solution Selling",
+   "es": "Formador de ventas, fundador de Solution Selling",
+   "la": "Magister venditionis"
+  }
+ },
+ "frankl": {
+  "n": "Viktor Frankl",
+  "i": "VF",
+  "r": "Psychiatrist, author on meaning and attitude",
+  "w": "m",
+  "y": "1905–1997",
+  "names": {},
+  "roles": {
+   "it": "Psichiatra, autore sul senso e sull'atteggiamento",
+   "es": "Psiquiatra, autor sobre el sentido y la actitud",
+   "la": "Medicus animi"
+  }
  }
 }

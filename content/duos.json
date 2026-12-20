@@ -1984,5 +1984,45 @@
    "es": "Callières hace de la buena fe el capital del negociador, Shell parte de conocer el propio estilo negociador, Follett busca la solución en la que ninguna parte tiene que ceder: los acuerdos duraderos descansan en la confianza y en leerse a uno mismo antes que al otro.",
    "la": "Pactio diuturna fide et sui cognitione nititur."
   }
+ },
+ {
+  "ids": [
+   "a166",
+   "v198"
+  ],
+  "th": "leadership",
+  "br": {
+   "en": "Nizam al-Mulk adds independent sources so the truth reaches the throne; Iverson removes the layers that distort it. One adds channels, the other subtracts filters.",
+   "it": "Nizam al-Mulk aggiunge fonti indipendenti perché la verità arrivi al trono; Iverson toglie i livelli che la deformano. L'uno aggiunge canali, l'altro elimina filtri.",
+   "es": "Nizam al-Mulk añade fuentes independientes para que la verdad llegue al trono; Iverson quita los niveles que la deforman. Uno suma canales, el otro resta filtros.",
+   "la": "Nizam al-Mulk fontes addit, Iverson gradus tollit: uterque veritatem ad summum perducit."
+  }
+ },
+ {
+  "ids": [
+   "a02",
+   "v197",
+   "m110"
+  ],
+  "th": "risk",
+  "br": {
+   "en": "Seneca rehearses misfortune to blunt it; Beck keeps each bet small so a wrong one costs little; Ferriss writes the worst case down and weighs it against the price of standing still.",
+   "it": "Seneca prova in anticipo la sventura per smussarla; Beck tiene piccola ogni scommessa perché un errore costi poco; Ferriss mette per iscritto il caso peggiore e lo confronta con il prezzo dell'immobilità.",
+   "es": "Séneca ensaya la desgracia para mitigarla; Beck mantiene pequeña cada apuesta para que un error cueste poco; Ferriss escribe el peor caso y lo compara con el precio de quedarse quieto.",
+   "la": "Seneca mala praemeditatur, Beck pericula parva facit, Ferriss pessimum scribit et moram aestimat."
+  }
+ },
+ {
+  "ids": [
+   "a165",
+   "m111"
+  ],
+  "th": "persuasion",
+  "br": {
+   "en": "Zeami reads the house before choosing the piece; Bosworth lets the buyer describe the solution before naming the product. Both win by starting from the other side of the room.",
+   "it": "Zeami legge la sala prima di scegliere il pezzo; Bosworth lascia che l'acquirente descriva la soluzione prima di nominare il prodotto. Entrambi vincono partendo dall'altro lato della stanza.",
+   "es": "Zeami lee la sala antes de elegir la pieza; Bosworth deja que el comprador describa la solución antes de nombrar el producto. Ambos ganan empezando desde el otro lado de la sala.",
+   "la": "Zeami spectatores legit, Bosworth emptorem loqui sinit: uterque ab altera parte incipit."
+  }
  }
 ]

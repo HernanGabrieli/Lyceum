@@ -15978,5 +15978,355 @@
   },
   "added": "2026-12-19T08:00:00Z",
   "batch": "2026-12-19-01"
+ },
+ {
+  "id": "v195",
+  "t": "penrose",
+  "era": "1959",
+  "src": "The Theory of the Growth of the Firm, 1959",
+  "h": "A firm grows only as fast as its managers can absorb new work.",
+  "b": "Penrose argued that the binding limit on growth is neither capital nor demand but the experienced managers who know how the firm works. Every new venture consumes their attention, and newcomers need time before they add capacity. Push expansion beyond that pace and coordination fails, costs rise and quality slips. Firms that grow steadily build management capacity alongside the business, and spare capacity becomes the seed of the next move.",
+  "d": "Before approving a new initiative, name the experienced manager who will carry it and what they will stop doing to make room for it.",
+  "tg": [
+   "building",
+   "strategy"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/Edith_Penrose",
+  "note": "Second source: SOAS eprint on Penrose's influence (managerial limit to the rate of growth).",
+  "tr": {
+   "it": [
+    "Un'impresa cresce solo alla velocità con cui i suoi manager assorbono nuovo lavoro.",
+    "Penrose sosteneva che il vero limite alla crescita non è il capitale né la domanda, ma i manager esperti che conoscono il funzionamento dell'impresa. Ogni nuova iniziativa consuma la loro attenzione, e i nuovi arrivati hanno bisogno di tempo prima di aggiungere capacità. Se l'espansione supera quel ritmo, il coordinamento salta, i costi salgono e la qualità cala. Le imprese che crescono con costanza sviluppano la capacità manageriale insieme al business, e la capacità in eccesso diventa il seme della mossa successiva.",
+    "Prima di approvare una nuova iniziativa, indica il manager esperto che la porterà avanti e che cosa smetterà di fare per farle spazio.",
+    "The Theory of the Growth of the Firm, 1959"
+   ],
+   "es": [
+    "Una empresa crece solo tan rápido como sus directivos pueden absorber trabajo nuevo.",
+    "Penrose sostenía que el límite real del crecimiento no es el capital ni la demanda, sino los directivos experimentados que saben cómo funciona la empresa. Cada nueva iniciativa consume su atención, y los recién llegados necesitan tiempo antes de aportar capacidad. Si la expansión supera ese ritmo, la coordinación falla, los costes suben y la calidad cae. Las empresas que crecen de forma sostenida desarrollan la capacidad directiva junto con el negocio, y la capacidad sobrante se convierte en la semilla del siguiente movimiento.",
+    "Antes de aprobar una nueva iniciativa, nombra al directivo experimentado que la llevará y qué dejará de hacer para hacerle sitio.",
+    "The Theory of the Growth of the Firm, 1959"
+   ],
+   "la": [
+    "Firma tantum crescit quantum rectores eius novum opus capere possunt."
+   ]
+  },
+  "added": "2026-12-20T08:00:00Z",
+  "batch": "2026-12-20-01"
+ },
+ {
+  "id": "v196",
+  "t": "kanter",
+  "era": "1983",
+  "src": "The Change Masters, 1983",
+  "h": "Innovation thrives where problems may cross the boxes of the organization chart.",
+  "b": "Studying large American companies, Kanter contrasted segmentalist organizations, which split every problem into compartments guarded by their owners, with integrative ones that let people pull resources and allies from across units. In the first, new ideas die between departments; in the second, middle managers can assemble coalitions and run experiments. Structure, more than talent, decides how much change a company can produce.",
+  "d": "Pick one stalled cross-department problem, give a single owner authority to borrow people from each unit for six weeks, and review the result.",
+  "tg": [
+   "leadership",
+   "building"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/Rosabeth_Moss_Kanter",
+  "note": "Second source: Michigan State University library catalogue (Simon and Schuster, 1983); integrative vs segmentalist per EBSCO research starter.",
+  "tr": {
+   "it": [
+    "L'innovazione prospera dove i problemi possono attraversare le caselle dell'organigramma.",
+    "Studiando grandi aziende americane, Kanter contrapponeva le organizzazioni segmentaliste, che dividono ogni problema in compartimenti presidiati dai loro titolari, a quelle integrative, che permettono di attingere risorse e alleati da tutte le unità. Nelle prime le idee nuove muoiono tra un reparto e l'altro; nelle seconde i quadri intermedi possono formare coalizioni e condurre esperimenti. È la struttura, più del talento, a decidere quanto cambiamento un'azienda sa produrre.",
+    "Scegli un problema bloccato tra più reparti, dai a un unico responsabile l'autorità di prendere persone da ogni unità per sei settimane e valuta il risultato.",
+    "The Change Masters, 1983"
+   ],
+   "es": [
+    "La innovación prospera donde los problemas pueden cruzar las casillas del organigrama.",
+    "Estudiando grandes empresas estadounidenses, Kanter contraponía las organizaciones segmentalistas, que dividen cada problema en compartimentos custodiados por sus dueños, a las integradoras, que permiten reunir recursos y aliados de todas las unidades. En las primeras, las ideas nuevas mueren entre departamentos; en las segundas, los mandos intermedios pueden formar coaliciones y hacer experimentos. La estructura, más que el talento, decide cuánto cambio puede producir una empresa.",
+    "Elige un problema estancado entre varios departamentos, da a un único responsable autoridad para tomar personas de cada unidad durante seis semanas y revisa el resultado.",
+    "The Change Masters, 1983"
+   ],
+   "la": [
+    "Res novae florent ubi quaestiones fines officiorum transire licet."
+   ]
+  },
+  "added": "2026-12-20T08:00:00Z",
+  "batch": "2026-12-20-01"
+ },
+ {
+  "id": "v197",
+  "t": "kbeck",
+  "era": "1999",
+  "src": "Extreme Programming Explained: Embrace Change, 1999",
+  "h": "Release small and often, and change stops being expensive.",
+  "b": "Beck challenged the assumption that late changes in software must be costly. With short release cycles, automated tests and continuous integration, a team gets feedback from real users in weeks rather than years. Each small release limits the damage a wrong guess can do and turns requirements into something learned rather than predicted. Project risk is managed by shrinking the distance between a decision and its evidence.",
+  "d": "Cut your next deliverable into a version users can try within two weeks, and schedule the review of their response before the work begins.",
+  "tg": [
+   "risk",
+   "building"
+  ],
+  "v": true,
+  "source_url": "https://www.oreilly.com/library/view/extreme-programming-explained/0201616416/",
+  "note": "Second source: WorldCat record (Addison-Wesley, 1999); small releases listed among core practices.",
+  "tr": {
+   "it": [
+    "Rilascia in piccolo e spesso, e il cambiamento smette di costare caro.",
+    "Beck contestava l'idea che le modifiche tardive al software debbano essere costose. Con cicli di rilascio brevi, test automatici e integrazione continua, un team riceve il riscontro di utenti reali in settimane anziché in anni. Ogni piccolo rilascio limita il danno di un'ipotesi sbagliata e trasforma i requisiti in qualcosa che si impara invece di prevederlo. Il rischio di un progetto si governa accorciando la distanza tra una decisione e la sua prova.",
+    "Riduci il prossimo deliverable a una versione che gli utenti possano provare entro due settimane, e fissa la revisione della loro risposta prima di iniziare.",
+    "Extreme Programming Explained: Embrace Change, 1999"
+   ],
+   "es": [
+    "Entrega en pequeño y a menudo, y el cambio deja de ser caro.",
+    "Beck cuestionó la idea de que los cambios tardíos en el software tengan que ser costosos. Con ciclos de entrega cortos, pruebas automáticas e integración continua, un equipo recibe la respuesta de usuarios reales en semanas y no en años. Cada entrega pequeña limita el daño de una suposición equivocada y convierte los requisitos en algo que se aprende en lugar de predecirse. El riesgo de un proyecto se gestiona acortando la distancia entre una decisión y su evidencia.",
+    "Recorta tu próximo entregable a una versión que los usuarios puedan probar en dos semanas, y agenda la revisión de su respuesta antes de empezar.",
+    "Extreme Programming Explained: Embrace Change, 1999"
+   ],
+   "la": [
+    "Parva et crebra trade, et mutatio cara esse desinit."
+   ]
+  },
+  "added": "2026-12-20T08:00:00Z",
+  "batch": "2026-12-20-01"
+ },
+ {
+  "id": "v198",
+  "t": "iverson",
+  "era": "1997",
+  "src": "Plain Talk: Lessons from a Business Maverick, 1997",
+  "h": "Few layers carry truer news, and shared stakes replace supervision.",
+  "b": "At Nucor, Iverson kept only four layers of management between the chief executive and the furnace floor, and a headquarters of a few dozen people, even as revenue approached billions. Much of each worker's pay depended on the measured output of their group, so plant teams had both the information and the motive to improve. Fewer layers meant faster, undistorted news; shared stakes meant less need for supervision.",
+  "d": "Count the layers between you and the front line, and for one decision this week hear the facts directly from someone doing the work.",
+  "tg": [
+   "leadership",
+   "money"
+  ],
+  "v": true,
+  "source_url": "https://www.strategy-business.com/blog/Ken-Iversons-Plain-Talk",
+  "note": "Second source: Wiley catalogue (Plain Talk, with Tom Varian, 1997); four layers also reported by IndustryWeek, 1997.",
+  "tr": {
+   "it": [
+    "Pochi livelli portano notizie più vere, e un interesse condiviso sostituisce la supervisione.",
+    "In Nucor, Iverson mantenne solo quattro livelli di management tra l'amministratore delegato e il reparto forni, e una sede centrale di poche decine di persone, anche quando il fatturato si avvicinava ai miliardi. Buona parte della retribuzione dipendeva dalla produzione misurata del proprio gruppo, così le squadre di stabilimento avevano sia le informazioni sia il motivo per migliorare. Meno livelli significavano notizie più rapide e non distorte; un interesse condiviso riduceva il bisogno di supervisione.",
+    "Conta i livelli tra te e la prima linea, e per una decisione di questa settimana ascolta i fatti direttamente da chi fa il lavoro.",
+    "Plain Talk: Lessons from a Business Maverick, 1997"
+   ],
+   "es": [
+    "Pocos niveles traen noticias más veraces, y el interés compartido sustituye a la supervisión.",
+    "En Nucor, Iverson mantuvo solo cuatro niveles de dirección entre el consejero delegado y la planta de hornos, y una sede central de pocas decenas de personas, incluso cuando la facturación rozaba los miles de millones. Buena parte de la paga dependía de la producción medida del propio grupo, de modo que los equipos de planta tenían la información y el motivo para mejorar. Menos niveles significaban noticias más rápidas y sin distorsión; el interés compartido reducía la necesidad de supervisión.",
+    "Cuenta los niveles entre tú y la primera línea, y para una decisión de esta semana escucha los hechos directamente de quien hace el trabajo.",
+    "Plain Talk: Lessons from a Business Maverick, 1997"
+   ],
+   "la": [
+    "Pauci gradus veriora nuntiant, et commune lucrum custodiam supplet."
+   ]
+  },
+  "added": "2026-12-20T08:00:00Z",
+  "batch": "2026-12-20-01"
+ },
+ {
+  "id": "a164",
+  "t": "defoe",
+  "era": "1726",
+  "src": "The Complete English Tradesman, 1726",
+  "h": "A trader's credit rests on honesty and punctual payment, and dies of overreach.",
+  "b": "Defoe wrote for shopkeepers and merchants, and he treated credit as their most valuable and most fragile asset. It is built only by honest dealing and by paying bills on the day promised; it is lost through rumour, expensive living or taking more credit than the business can carry. A tradesman with good credit trades on other people's confidence, so he must guard it before profit.",
+  "d": "List every payment you have promised this month, settle first the one most at risk of slipping, and warn the creditor before any delay.",
+  "tg": [
+   "money",
+   "character"
+  ],
+  "v": true,
+  "source_url": "https://www.gutenberg.org/files/14444/14444-h/14444-h.htm",
+  "note": "Second source: Lehigh University Libraries exhibit (published 1726); contents list credit supported by honesty and too much credit among causes of ruin.",
+  "tr": {
+   "it": [
+    "Il credito di un commerciante poggia su onestà e puntualità nei pagamenti, e muore per eccesso.",
+    "Defoe scriveva per bottegai e mercanti, e trattava il credito come il loro bene più prezioso e più fragile. Si costruisce solo con l'onestà negli affari e pagando i conti nel giorno promesso; si perde per le voci, per un tenore di vita dispendioso o prendendo più credito di quanto l'attività possa reggere. Un commerciante con buon credito lavora sulla fiducia altrui, perciò deve custodirla prima del profitto.",
+    "Elenca ogni pagamento promesso questo mese, salda per primo quello più a rischio di slittare e avvisa il creditore prima di qualsiasi ritardo.",
+    "The Complete English Tradesman, 1726"
+   ],
+   "es": [
+    "El crédito de un comerciante descansa en la honradez y la puntualidad en los pagos, y muere por exceso.",
+    "Defoe escribía para tenderos y mercaderes, y trataba el crédito como su activo más valioso y más frágil. Solo se construye con trato honrado y pagando las cuentas el día prometido; se pierde por rumores, por una vida dispendiosa o por tomar más crédito del que el negocio puede soportar. Un comerciante con buen crédito trabaja con la confianza ajena, así que debe protegerla antes que el beneficio.",
+    "Haz la lista de cada pago prometido este mes, salda primero el que más riesgo tiene de retrasarse y avisa al acreedor antes de cualquier demora.",
+    "The Complete English Tradesman, 1726"
+   ],
+   "la": [
+    "Fides mercatoris honestate et solutione stat, nimia cupiditate perit."
+   ]
+  },
+  "added": "2026-12-20T08:00:00Z",
+  "batch": "2026-12-20-01"
+ },
+ {
+  "id": "a165",
+  "t": "zeami",
+  "era": "c. 1400",
+  "src": "Fūshikaden (Style and the Flower), c. 1400–1418",
+  "h": "The flower is what feels new to this audience, on this day.",
+  "b": "Zeami taught Noh actors that a performance charms only when spectators feel they are seeing something for the first time. Because every effect fades with repetition, the actor must keep a wide repertoire and choose the piece and the manner that suit the hour, the place and the mood of the house. Success depends less on the actor's favourite skill than on reading the people in front of him.",
+  "d": "Before your next presentation, ask who will be in the room and what they have already heard, then drop the part they will find familiar.",
+  "tg": [
+   "persuasion",
+   "strategy"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/Zeami_Motokiyo",
+  "note": "Second source: Japan Times review of Zeami's treatises (the flower as making a familiar role feel new); dates 1400–1418 per Wikipedia.",
+  "tr": {
+   "it": [
+    "Il fiore è ciò che appare nuovo a questo pubblico, in questo giorno.",
+    "Zeami insegnava agli attori del Nō che una rappresentazione incanta solo quando gli spettatori sentono di vedere qualcosa per la prima volta. Poiché ogni effetto si consuma con la ripetizione, l'attore deve possedere un repertorio ampio e scegliere il pezzo e il modo adatti all'ora, al luogo e all'umore della sala. Il successo dipende meno dall'abilità preferita dell'attore che dalla sua capacità di leggere le persone che ha davanti.",
+    "Prima della prossima presentazione, chiedi chi sarà in sala e che cosa ha già sentito, poi elimina la parte che troverà familiare.",
+    "Fūshikaden (Lo stile e il fiore), c. 1400–1418"
+   ],
+   "es": [
+    "La flor es lo que parece nuevo a este público, en este día.",
+    "Zeami enseñaba a los actores del Noh que una representación cautiva solo cuando los espectadores sienten que ven algo por primera vez. Como todo efecto se gasta con la repetición, el actor debe tener un repertorio amplio y elegir la pieza y la manera que convienen a la hora, al lugar y al ánimo de la sala. El éxito depende menos de la habilidad favorita del actor que de saber leer a las personas que tiene delante.",
+    "Antes de tu próxima presentación, pregunta quién estará en la sala y qué ha oído ya, y quita la parte que le resultará familiar.",
+    "Fūshikaden (El estilo y la flor), c. 1400–1418"
+   ],
+   "la": [
+    "Flos est quod huic spectatori hodie novum videtur."
+   ]
+  },
+  "added": "2026-12-20T08:00:00Z",
+  "batch": "2026-12-20-01"
+ },
+ {
+  "id": "a166",
+  "t": "nizamalmulk",
+  "era": "c. 1091",
+  "src": "Siyasatnama (The Book of Government), c. 1091",
+  "h": "A ruler who relies only on official reports learns of trouble last.",
+  "b": "Nizam al-Mulk, vizier of the Seljuk sultans, advised rulers to keep independent channels of information across the realm: travellers and informers who reported on governors, officials and borders. Officials filter what reaches the top, and abuses by the powerful hurt the weak long before they appear in any report. A ruler with his own sources can check oppression early and keep justice credible.",
+  "d": "Set up one regular channel that reaches you without passing through the managers involved, such as customer calls, site visits or an open complaints line.",
+  "tg": [
+   "power",
+   "leadership"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/Siyasatnama",
+  "note": "Second source: Encyclopaedia Iranica entry on Siyar al-muluk (role of spies and informers); chapter on spies in the Milestone Documents translation.",
+  "tr": {
+   "it": [
+    "Un sovrano che si fida solo dei rapporti ufficiali viene a sapere dei guai per ultimo.",
+    "Nizam al-Mulk, visir dei sultani selgiuchidi, consigliava ai sovrani di mantenere canali d'informazione indipendenti in tutto il regno: viaggiatori e informatori che riferivano su governatori, funzionari e confini. I funzionari filtrano ciò che arriva in alto, e gli abusi dei potenti colpiscono i deboli molto prima di comparire in un rapporto. Un sovrano con fonti proprie può fermare l'oppressione per tempo e mantenere credibile la giustizia.",
+    "Crea un canale regolare che ti raggiunga senza passare dai manager coinvolti, come chiamate ai clienti, visite sul campo o una linea aperta per i reclami.",
+    "Siyasatnama (Il libro del governo), c. 1091"
+   ],
+   "es": [
+    "Un gobernante que solo se fía de los informes oficiales se entera de los problemas el último.",
+    "Nizam al-Mulk, visir de los sultanes selyúcidas, aconsejaba a los gobernantes mantener canales de información independientes en todo el reino: viajeros e informantes que daban cuenta de gobernadores, funcionarios y fronteras. Los funcionarios filtran lo que llega arriba, y los abusos de los poderosos dañan a los débiles mucho antes de aparecer en un informe. Un gobernante con fuentes propias puede frenar la opresión a tiempo y mantener creíble la justicia.",
+    "Crea un canal regular que te llegue sin pasar por los directivos implicados, como llamadas a clientes, visitas sobre el terreno o una línea abierta de quejas.",
+    "Siyasatnama (El libro del gobierno), c. 1091"
+   ],
+   "la": [
+    "Rex qui solis nuntiis publicis credit mala ultimus cognoscit."
+   ]
+  },
+  "added": "2026-12-20T08:00:00Z",
+  "batch": "2026-12-20-01"
+ },
+ {
+  "id": "m110",
+  "t": "ferriss",
+  "era": "2007",
+  "src": "The 4-Hour Workweek, 2007",
+  "h": "Define the worst case in writing, then price the cost of doing nothing.",
+  "b": "Ferriss proposed fear-setting as an antidote to paralysis. Write down the worst realistic outcome of the move you keep avoiding, how likely it is and how you would repair it; most nightmares turn out temporary and fixable. Then write what inaction will cost in six months, a year and three years. Fear stays vague and the status quo looks free; on paper the comparison usually reverses.",
+  "d": "Take one decision you keep postponing and fill one page: worst case, how to prevent it, how to repair it, and the cost of waiting a year.",
+  "tg": [
+   "risk",
+   "focus"
+  ],
+  "v": true,
+  "source_url": "https://tim.blog/fear-setting/",
+  "note": "Chapter 'Dodging Bullets: Fear-Setting and Escaping Paralysis' in the 2007 book, confirmed by the archive.org copy and table-of-contents listings.",
+  "tr": {
+   "it": [
+    "Definisci per iscritto il caso peggiore, poi dai un prezzo al non fare nulla.",
+    "Ferriss proponeva il fear-setting come antidoto alla paralisi. Scrivi il peggior esito realistico della mossa che continui a evitare, quanto è probabile e come lo ripareresti; la maggior parte degli incubi si rivela temporanea e rimediabile. Poi scrivi quanto costerà l'inazione tra sei mesi, un anno e tre anni. La paura resta vaga e lo status quo sembra gratuito; sulla carta il confronto di solito si ribalta.",
+    "Prendi una decisione che continui a rimandare e riempi una pagina: caso peggiore, come prevenirlo, come ripararlo e il costo di aspettare un anno.",
+    "The 4-Hour Workweek, 2007"
+   ],
+   "es": [
+    "Define por escrito el peor caso y luego ponle precio a no hacer nada.",
+    "Ferriss propuso el fear-setting como antídoto contra la parálisis. Escribe el peor resultado realista del paso que sigues evitando, qué probabilidad tiene y cómo lo repararías; la mayoría de las pesadillas resultan temporales y remediables. Después escribe lo que costará la inacción dentro de seis meses, un año y tres años. El miedo sigue siendo vago y el statu quo parece gratis; sobre el papel, la comparación suele invertirse.",
+    "Toma una decisión que sigues aplazando y llena una página: peor caso, cómo prevenirlo, cómo repararlo y el coste de esperar un año.",
+    "The 4-Hour Workweek (La semana laboral de 4 horas), 2007"
+   ],
+   "la": [
+    "Pessimum scribe, deinde quanti constet nihil agere aestima."
+   ]
+  },
+  "added": "2026-12-20T08:00:00Z",
+  "batch": "2026-12-20-01"
+ },
+ {
+  "id": "m111",
+  "t": "bosworth",
+  "era": "1994",
+  "src": "Solution Selling: Creating Buyers in Difficult Selling Markets, 1994",
+  "h": "Buyers act on their own vision of the solution, not on the seller's pitch.",
+  "b": "Bosworth observed that most prospects carry latent problems they have not yet admitted, so presenting features to them wastes the call. The seller first asks questions that let the buyer acknowledge the problem and its cost, then helps the buyer picture how they would solve it with specific capabilities. A vision the buyer has described in their own words becomes a reason to buy that they defend internally.",
+  "d": "In your next sales call, present nothing until the buyer has described, in their own words, how they would use a solution.",
+  "tg": [
+   "persuasion",
+   "money"
+  ],
+  "v": true,
+  "source_url": "https://openlibrary.org/books/OL1086596M",
+  "note": "McGraw-Hill hardcover dated September 1994 (Open Library, Blackwell's); some library records give 1995 (Irwin). Latent pain to buying vision per getAbstract summary.",
+  "tr": {
+   "it": [
+    "Gli acquirenti agiscono in base alla propria visione della soluzione, non al discorso del venditore.",
+    "Bosworth osservava che la maggior parte dei potenziali clienti ha problemi latenti che non ha ancora ammesso, quindi presentare loro caratteristiche spreca l'incontro. Il venditore prima pone domande che permettono all'acquirente di riconoscere il problema e il suo costo, poi lo aiuta a immaginare come lo risolverebbe con capacità specifiche. Una visione che l'acquirente ha descritto con parole sue diventa un motivo d'acquisto che difenderà al proprio interno.",
+    "Nella prossima visita di vendita non presentare nulla finché l'acquirente non ha descritto, con parole sue, come userebbe una soluzione.",
+    "Solution Selling: Creating Buyers in Difficult Selling Markets, 1994"
+   ],
+   "es": [
+    "Los compradores actúan según su propia visión de la solución, no según el discurso del vendedor.",
+    "Bosworth observaba que la mayoría de los clientes potenciales tienen problemas latentes que todavía no han admitido, así que presentarles características desperdicia la reunión. El vendedor primero hace preguntas que permiten al comprador reconocer el problema y su coste, y luego le ayuda a imaginar cómo lo resolvería con capacidades concretas. Una visión que el comprador ha descrito con sus propias palabras se convierte en un motivo de compra que defenderá dentro de su organización.",
+    "En tu próxima visita de ventas no presentes nada hasta que el comprador haya descrito, con sus propias palabras, cómo usaría una solución.",
+    "Solution Selling: Creating Buyers in Difficult Selling Markets, 1994"
+   ],
+   "la": [
+    "Emptores suam solutionis imaginem sequuntur, non orationem venditoris."
+   ]
+  },
+  "added": "2026-12-20T08:00:00Z",
+  "batch": "2026-12-20-01"
+ },
+ {
+  "id": "m112",
+  "t": "frankl",
+  "era": "1946",
+  "src": "Man's Search for Meaning, 1946",
+  "h": "People endure almost anything when they know what they are enduring it for.",
+  "b": "Frankl, a psychiatrist who survived the Nazi camps, observed that prisoners stripped of everything still decided how they would meet their situation. Those who held on to a purpose, a task to finish or a person waiting for them, endured better than those who had lost it. He concluded that meaning is found in work, in love and in the attitude taken toward suffering that cannot be avoided.",
+  "d": "Tell each person on a hard project which concrete result, and for whom, their work this month makes possible.",
+  "tg": [
+   "character",
+   "focus"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/Man%27s_Search_for_Meaning",
+  "note": "Second source: PBS 'The Question of God' page on Frankl (freedom to choose one's attitude). English translation first appeared in 1959.",
+  "tr": {
+   "it": [
+    "Le persone sopportano quasi tutto quando sanno per che cosa lo stanno sopportando.",
+    "Frankl, psichiatra sopravvissuto ai campi nazisti, osservò che i prigionieri privati di tutto decidevano ancora come affrontare la propria situazione. Chi conservava uno scopo, un compito da portare a termine o una persona che lo aspettava, resisteva meglio di chi lo aveva perso. Ne concluse che il senso si trova nel lavoro, nell'amore e nell'atteggiamento assunto verso una sofferenza che non si può evitare.",
+    "Di' a ogni persona impegnata in un progetto difficile quale risultato concreto, e per chi, rende possibile il suo lavoro di questo mese.",
+    "Man's Search for Meaning (Uno psicologo nei lager), 1946"
+   ],
+   "es": [
+    "Las personas soportan casi todo cuando saben para qué lo están soportando.",
+    "Frankl, psiquiatra superviviente de los campos nazis, observó que los prisioneros despojados de todo seguían decidiendo cómo afrontar su situación. Quienes conservaban un propósito, una tarea por terminar o una persona que los esperaba, resistían mejor que quienes lo habían perdido. Concluyó que el sentido se encuentra en el trabajo, en el amor y en la actitud que se adopta ante un sufrimiento inevitable.",
+    "Di a cada persona de un proyecto difícil qué resultado concreto, y para quién, hace posible su trabajo de este mes.",
+    "Man's Search for Meaning (El hombre en busca de sentido), 1946"
+   ],
+   "la": [
+    "Homines fere omnia ferunt, si sciunt cur ferant."
+   ]
+  },
+  "added": "2026-12-20T08:00:00Z",
+  "batch": "2026-12-20-01"
  }
 ]
