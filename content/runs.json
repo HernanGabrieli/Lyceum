@@ -1311,5 +1311,36 @@
    "m112": "https://en.wikipedia.org/wiki/Man%27s_Search_for_Meaning"
   },
   "note": "4 Valley, 3 Ancients, 3 Masters; roster exhausted, all 10 thinkers new and outside roster; trio a02+v197+m110"
+ },
+ {
+  "at": "2026-12-21T16:39:47Z",
+  "batch": "2026-12-21-01",
+  "by": "lyceum-curator",
+  "ids": [
+   "v199",
+   "v200",
+   "v201",
+   "v202",
+   "a167",
+   "a168",
+   "a169",
+   "m113",
+   "m114",
+   "m115"
+  ],
+  "verified": 10,
+  "sources": {
+   "v199": "https://www.strategy-business.com/article/17421",
+   "v200": "https://thesystemsthinker.com/scenario-based-planning-managing-by-foresight/",
+   "v201": "https://en.wikipedia.org/wiki/Robert_Townsend_(author)",
+   "v202": "https://en.wikipedia.org/wiki/The_Fortune_at_the_Bottom_of_the_Pyramid",
+   "a167": "https://www.gutenberg.org/cache/epub/26159/pg26159-images.html",
+   "a168": "https://en.wikipedia.org/wiki/The_English_Constitution",
+   "a169": "https://en.wikipedia.org/wiki/The_Art_of_Being_Right",
+   "m113": "https://www.franklincovey.com/books/the-speed-of-trust",
+   "m114": "https://sacred-texts.com/nth/tgr/tgr12.htm",
+   "m115": "https://www.penguinrandomhouse.com/books/110805/what-they-dont-teach-you-at-harvard-business-school-by-mark-h-mccormack/9780553345834"
+  },
+  "note": "4 Valley, 3 Ancients, 3 Masters; roster exhausted, all new thinkers off-roster; trio Carlyle-Covey-Lutke on trust"
  }
 ]

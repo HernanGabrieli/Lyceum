@@ -16328,5 +16328,355 @@
   },
   "added": "2026-12-20T08:00:00Z",
   "batch": "2026-12-20-01"
+ },
+ {
+  "id": "v199",
+  "t": "degeus",
+  "era": "1997",
+  "src": "The Living Company, 1997",
+  "h": "Companies that outlive their founders behave like communities that learn, not machines that extract.",
+  "b": "Leading a Shell study of firms older than Shell itself, de Geus found that the long-lived ones shared four traits: they sensed changes in their environment early, held a strong common identity, tolerated experiments at the margins and financed themselves conservatively. Cash in reserve bought them time to adapt; tolerance supplied options. Firms run only to maximise short-term returns tended to die young.",
+  "d": "Ask what your firm would do if its main market fell by a third next year, and check whether its cash and side experiments could carry it.",
+  "tg": [
+   "building",
+   "risk"
+  ],
+  "v": true,
+  "source_url": "https://www.strategy-business.com/article/17421",
+  "note": "Second source: Hachette UK listing of The Living Company; four traits per strategy+business review and interview.",
+  "tr": {
+   "it": [
+    "Le aziende che sopravvivono ai fondatori si comportano come comunità che imparano, non come macchine che estraggono.",
+    "Guidando uno studio Shell sulle imprese più antiche della stessa Shell, de Geus scoprì che quelle longeve condividevano quattro tratti: coglievano presto i cambiamenti dell'ambiente, avevano una forte identità comune, tolleravano esperimenti ai margini e si finanziavano in modo prudente. La liquidità di riserva comprava il tempo per adattarsi; la tolleranza forniva opzioni. Le imprese gestite solo per massimizzare i rendimenti di breve periodo tendevano a morire giovani.",
+    "Chiediti che cosa farebbe la tua azienda se il suo mercato principale calasse di un terzo l'anno prossimo, e verifica se la cassa e gli esperimenti collaterali basterebbero a sostenerla.",
+    "The Living Company, 1997"
+   ],
+   "es": [
+    "Las empresas que sobreviven a sus fundadores se comportan como comunidades que aprenden, no como máquinas que extraen.",
+    "Al frente de un estudio de Shell sobre empresas más antiguas que la propia Shell, de Geus descubrió que las longevas compartían cuatro rasgos: detectaban pronto los cambios del entorno, tenían una fuerte identidad común, toleraban experimentos en los márgenes y se financiaban con prudencia. La caja de reserva les compraba tiempo para adaptarse; la tolerancia les daba opciones. Las empresas dirigidas solo a maximizar el rendimiento a corto plazo tendían a morir jóvenes.",
+    "Pregúntate qué haría tu empresa si su mercado principal cayera un tercio el año próximo, y comprueba si su caja y sus experimentos laterales bastarían para sostenerla.",
+    "The Living Company, 1997"
+   ],
+   "la": [
+    "Societates longaevae discunt ut civitates, non ut machinae."
+   ]
+  },
+  "added": "2026-12-21T08:00:00Z",
+  "batch": "2026-12-21-01"
+ },
+ {
+  "id": "v200",
+  "t": "wack",
+  "era": "1985",
+  "src": "Scenarios: Uncharted Waters Ahead, Harvard Business Review, 1985",
+  "h": "Scenarios are worth drawing only if they change how managers see, not what they forecast.",
+  "b": "At Shell, Wack learned that scenarios offered as alternative forecasts changed nothing: managers filed them and kept their old picture of the world. Scenarios began to matter when they separated predetermined elements, already in motion, from true uncertainties, and forced decision-makers to rebuild their mental model. A company that has rehearsed a different world recognises it sooner when it arrives, and moves first.",
+  "d": "List three trends already in motion that will reach your market within five years, then ask which current assumption each one would break.",
+  "tg": [
+   "risk",
+   "strategy"
+  ],
+  "v": true,
+  "source_url": "https://thesystemsthinker.com/scenario-based-planning-managing-by-foresight/",
+  "note": "Second source: Emerald, Journal of Management Development profile citing HBR Sept–Oct 1985.",
+  "tr": {
+   "it": [
+    "Gli scenari valgono la pena solo se cambiano il modo in cui i manager vedono, non ciò che prevedono.",
+    "In Shell, Wack capì che gli scenari presentati come previsioni alternative non cambiavano nulla: i manager li archiviavano e conservavano la loro vecchia immagine del mondo. Gli scenari cominciarono a contare quando distinsero gli elementi predeterminati, già in movimento, dalle vere incertezze, costringendo chi decide a ricostruire il proprio modello mentale. Un'azienda che ha provato un mondo diverso lo riconosce prima quando arriva, e si muove per prima.",
+    "Elenca tre tendenze già in atto che raggiungeranno il tuo mercato entro cinque anni, poi chiediti quale ipotesi attuale ciascuna di esse smentirebbe.",
+    "Scenarios: Uncharted Waters Ahead, Harvard Business Review, 1985"
+   ],
+   "es": [
+    "Los escenarios solo merecen la pena si cambian cómo ven los directivos, no lo que pronostican.",
+    "En Shell, Wack aprendió que los escenarios presentados como pronósticos alternativos no cambiaban nada: los directivos los archivaban y conservaban su vieja imagen del mundo. Los escenarios empezaron a importar cuando separaron los elementos predeterminados, ya en marcha, de las verdaderas incertidumbres, y obligaron a quienes deciden a reconstruir su modelo mental. Una empresa que ha ensayado un mundo distinto lo reconoce antes cuando llega, y se mueve primero.",
+    "Enumera tres tendencias ya en marcha que llegarán a tu mercado en cinco años y pregúntate qué supuesto actual rompería cada una.",
+    "Scenarios: Uncharted Waters Ahead, Harvard Business Review, 1985"
+   ],
+   "la": [
+    "Imagines futurorum mentem mutare debent, non fata praedicere."
+   ]
+  },
+  "added": "2026-12-21T08:00:00Z",
+  "batch": "2026-12-21-01"
+ },
+ {
+  "id": "v201",
+  "t": "townsend",
+  "era": "1970",
+  "src": "Up the Organization, 1970",
+  "h": "Phone your own company as a customer; that is the organisation your buyers actually meet.",
+  "b": "Townsend, who ran Avis during its turnaround, warned that executives see their company through reports and deferential staff, never as a customer does. His remedy was blunt: call your own offices without giving your name, ask for help and note what happens. Unanswered phones, transfers and indifference reveal more than a dashboard. Leaders who never meet the front line end up managing a company that exists only on paper.",
+  "d": "This week, call or write to your own customer service without saying who you are, and time how long it takes to solve a simple request.",
+  "tg": [
+   "leadership",
+   "building"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/Robert_Townsend_(author)",
+  "note": "Second source: Kirkus review (1970); the call-yourself-up advice per commemorative-edition excerpt (e-bookshelf.de).",
+  "tr": {
+   "it": [
+    "Telefona alla tua azienda come un cliente: è quella l'organizzazione che incontrano i tuoi clienti.",
+    "Townsend, che guidò Avis durante il suo rilancio, avvertiva che i dirigenti vedono l'azienda attraverso i report e collaboratori deferenti, mai come la vede un cliente. Il suo rimedio era brusco: chiama i tuoi uffici senza dire il tuo nome, chiedi aiuto e annota che cosa succede. Telefoni senza risposta, trasferimenti e indifferenza rivelano più di un cruscotto. I leader che non incontrano mai la prima linea finiscono per gestire un'azienda che esiste solo sulla carta.",
+    "Questa settimana chiama o scrivi al tuo servizio clienti senza dire chi sei, e misura quanto tempo serve per risolvere una richiesta semplice.",
+    "Up the Organization, 1970"
+   ],
+   "es": [
+    "Llama a tu propia empresa como cliente: esa es la organización que conocen tus compradores.",
+    "Townsend, que dirigió Avis durante su recuperación, advertía que los directivos ven su empresa a través de informes y de colaboradores deferentes, nunca como la ve un cliente. Su remedio era directo: llama a tus oficinas sin dar tu nombre, pide ayuda y anota lo que ocurre. Teléfonos sin respuesta, transferencias e indiferencia revelan más que un cuadro de mando. Los líderes que nunca tocan la primera línea acaban dirigiendo una empresa que solo existe en el papel.",
+    "Esta semana, llama o escribe a tu propio servicio de atención sin decir quién eres, y mide cuánto tardan en resolver una petición sencilla.",
+    "Up the Organization, 1970"
+   ],
+   "la": [
+    "Societatem tuam ipse ut emptor voca."
+   ]
+  },
+  "added": "2026-12-21T08:00:00Z",
+  "batch": "2026-12-21-01"
+ },
+ {
+  "id": "v202",
+  "t": "prahalad",
+  "era": "2004",
+  "src": "The Fortune at the Bottom of the Pyramid, 2004",
+  "h": "The world's poorest billions are a market, if price, package and distribution are redesigned for them.",
+  "b": "Prahalad argued that firms ignore the world's poor because they assume low incomes mean no demand. Pooled, that demand is vast, but it rewards a different design: single-use packs, shared access, local distribution, and prices set first with costs engineered down to meet them. Companies that learn to profit at those price points gain innovations that later travel back up to richer markets.",
+  "d": "Pick one product and design a version for a customer with a tenth of your current buyer's budget; note what you had to remove or share.",
+  "tg": [
+   "money",
+   "strategy"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/The_Fortune_at_the_Bottom_of_the_Pyramid",
+  "note": "Second source: Knowledge at Wharton review (Wharton School Publishing, 2004).",
+  "tr": {
+   "it": [
+    "I miliardi più poveri del mondo sono un mercato, se prezzo, confezione e distribuzione vengono ripensati per loro.",
+    "Prahalad sosteneva che le imprese ignorano i poveri del mondo perché presumono che redditi bassi significhino assenza di domanda. Sommata, quella domanda è enorme, ma premia un disegno diverso: confezioni monouso, accesso condiviso, distribuzione locale e prezzi fissati per primi, con i costi ridotti fino a rispettarli. Le aziende che imparano a guadagnare a quei prezzi ottengono innovazioni che poi risalgono verso i mercati più ricchi.",
+    "Scegli un prodotto e progettane una versione per un cliente con un decimo del budget del tuo acquirente attuale; annota che cosa hai dovuto togliere o condividere.",
+    "The Fortune at the Bottom of the Pyramid, 2004"
+   ],
+   "es": [
+    "Los miles de millones más pobres del mundo son un mercado, si precio, envase y distribución se rediseñan para ellos.",
+    "Prahalad sostenía que las empresas ignoran a los pobres del mundo porque suponen que ingresos bajos significan falta de demanda. Sumada, esa demanda es enorme, pero premia otro diseño: envases monodosis, acceso compartido, distribución local y precios fijados primero, con los costes rebajados hasta cumplirlos. Las empresas que aprenden a ganar dinero a esos precios obtienen innovaciones que luego suben hacia los mercados más ricos.",
+    "Elige un producto y diseña una versión para un cliente con una décima parte del presupuesto de tu comprador actual; anota qué tuviste que quitar o compartir.",
+    "The Fortune at the Bottom of the Pyramid, 2004"
+   ],
+   "la": [
+    "Pauperes quoque forum sunt, si pretium et merces mutantur."
+   ]
+  },
+  "added": "2026-12-21T08:00:00Z",
+  "batch": "2026-12-21-01"
+ },
+ {
+  "id": "a167",
+  "t": "carlyle",
+  "era": "1843",
+  "src": "Past and Present, 1843",
+  "h": "Wages alone do not bind people to a common enterprise.",
+  "b": "Writing amid the hunger of industrial England, Carlyle attacked the belief that cash payment was the only tie between employer and worker. A mill owner who owes his hands nothing beyond their wage, he argued, will receive nothing beyond the minimum in return. He called for working leaders who accept duties toward the people under them, and saw in that obligation the basis of loyalty and order.",
+  "d": "Name one thing your team receives from you that is not in the contract, such as training, attention or protection; if you cannot, start one.",
+  "tg": [
+   "leadership",
+   "money"
+  ],
+  "v": true,
+  "source_url": "https://www.gutenberg.org/cache/epub/26159/pg26159-images.html",
+  "note": "Second source: Wikipedia, Past and Present (book), April 1843; the passage is in Book III, ch. 9.",
+  "tr": {
+   "it": [
+    "Il solo salario non lega le persone a un'impresa comune.",
+    "Scrivendo nella fame dell'Inghilterra industriale, Carlyle attaccava l'idea che il pagamento in denaro fosse l'unico legame tra padrone e lavoratore. Un proprietario di filanda che non deve ai suoi operai nulla oltre al salario, sosteneva, non riceverà in cambio nulla oltre al minimo. Invocava capi operosi che accettassero doveri verso chi lavora sotto di loro, e vedeva in quell'obbligo il fondamento della lealtà e dell'ordine.",
+    "Indica una cosa che il tuo team riceve da te e che non è nel contratto, come formazione, attenzione o protezione; se non la trovi, comincia a darla.",
+    "Passato e presente, 1843"
+   ],
+   "es": [
+    "El salario por sí solo no une a las personas en una empresa común.",
+    "Escribiendo en plena hambre de la Inglaterra industrial, Carlyle atacó la idea de que el pago en dinero fuera el único vínculo entre patrón y trabajador. Un dueño de fábrica que no debe a sus obreros nada más que el salario, argumentaba, no recibirá a cambio nada más que el mínimo. Pedía jefes trabajadores que aceptaran deberes hacia quienes estaban a su cargo, y veía en esa obligación la base de la lealtad y el orden.",
+    "Nombra algo que tu equipo recibe de ti y que no está en el contrato, como formación, atención o protección; si no lo encuentras, empieza a darlo.",
+    "Pasado y presente, 1843"
+   ],
+   "la": [
+    "Merces sola homines non coniungit."
+   ]
+  },
+  "added": "2026-12-21T08:00:00Z",
+  "batch": "2026-12-21-01"
+ },
+ {
+  "id": "a168",
+  "t": "bagehot",
+  "era": "1867",
+  "src": "The English Constitution, 1867",
+  "h": "Every institution has a dignified part that earns loyalty and an efficient part that does the work.",
+  "b": "Bagehot explained British government by splitting it in two. The monarchy and the Lords drew public reverence; the cabinet and the Commons actually decided. The dignified parts gathered authority, and the efficient parts spent it. Reformers who abolish ceremony to save time can drain the legitimacy the working parts depend on, while leaders who keep only ceremony end up with an impressive shell that decides nothing.",
+  "d": "Map your organisation's rituals against its real decision forums; for each ritual, name the decision it lends authority to, and drop those that lend none.",
+  "tg": [
+   "power",
+   "strategy"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/The_English_Constitution",
+  "note": "Second source: Standard Ebooks text of chapter 1 (dignified and efficient parts).",
+  "tr": {
+   "it": [
+    "Ogni istituzione ha una parte solenne che conquista lealtà e una parte efficiente che fa il lavoro.",
+    "Bagehot spiegava il governo britannico dividendolo in due. La monarchia e i Lord suscitavano la reverenza del pubblico; il gabinetto e i Comuni decidevano davvero. Le parti solenni raccoglievano l'autorità, quelle efficienti la spendevano. I riformatori che aboliscono il cerimoniale per risparmiare tempo possono prosciugare la legittimità da cui dipendono le parti operative, mentre i capi che conservano solo il cerimoniale si ritrovano con un guscio imponente che non decide nulla.",
+    "Confronta i rituali della tua organizzazione con i suoi veri luoghi di decisione; per ogni rituale, indica a quale decisione presta autorità, ed elimina quelli che non ne prestano a nessuna.",
+    "La Costituzione inglese, 1867"
+   ],
+   "es": [
+    "Toda institución tiene una parte solemne que gana lealtad y una parte eficiente que hace el trabajo.",
+    "Bagehot explicaba el gobierno británico dividiéndolo en dos. La monarquía y los Lores despertaban la reverencia del público; el gabinete y los Comunes decidían de verdad. Las partes solemnes reunían la autoridad y las eficientes la gastaban. Los reformadores que suprimen la ceremonia para ahorrar tiempo pueden agotar la legitimidad de la que dependen las partes operativas, y los líderes que conservan solo la ceremonia acaban con un caparazón imponente que no decide nada.",
+    "Compara los rituales de tu organización con sus verdaderos foros de decisión; para cada ritual, nombra la decisión a la que presta autoridad y elimina los que no prestan ninguna.",
+    "La Constitución inglesa, 1867"
+   ],
+   "la": [
+    "Omnis res publica partem dignam et partem efficientem habet."
+   ]
+  },
+  "added": "2026-12-21T08:00:00Z",
+  "batch": "2026-12-21-01"
+ },
+ {
+  "id": "a169",
+  "t": "schopenhauer",
+  "era": "c. 1831",
+  "src": "The Art of Being Right (Eristic Dialectic), c. 1831",
+  "h": "Most people argue to win, not to find the truth; learn the tricks so they stop working on you.",
+  "b": "Schopenhauer observed that vanity makes people defend a position long after they suspect it is wrong. In a manuscript published only after his death, he catalogued thirty-eight stratagems for winning a dispute regardless of the truth: stretching the opponent's claim, shifting the meaning of terms, provoking anger, appealing to authority. His aim was defensive. Whoever can name a trick as it is played is no longer moved by it.",
+  "d": "In your next contested meeting, note each time a claim is stretched beyond what was said, and restate the original claim before replying.",
+  "tg": [
+   "persuasion",
+   "character"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/The_Art_of_Being_Right",
+  "note": "Second source: Spanish edition (El arte de tener razón, elboomeran.com PDF): manuscript dated 1830–31, first printed 1864.",
+  "tr": {
+   "it": [
+    "Quasi tutti discutono per vincere, non per trovare il vero; impara i trucchi perché smettano di funzionare su di te.",
+    "Schopenhauer osservava che la vanità spinge a difendere una posizione molto dopo aver sospettato che sia sbagliata. In un manoscritto pubblicato solo dopo la sua morte catalogò trentotto stratagemmi per vincere una disputa a prescindere dalla verità: allargare la tesi dell'avversario, spostare il significato dei termini, provocare la rabbia, appellarsi all'autorità. Il suo scopo era difensivo. Chi sa dare un nome a un trucco mentre viene giocato non ne è più mosso.",
+    "Nella prossima riunione contesa, annota ogni volta che una tesi viene allargata oltre ciò che è stato detto, e riformula la tesi originale prima di rispondere.",
+    "L'arte di ottenere ragione, c. 1831"
+   ],
+   "es": [
+    "Casi todos discuten para ganar, no para hallar la verdad; aprende los trucos para que dejen de funcionar contigo.",
+    "Schopenhauer observó que la vanidad lleva a defender una postura mucho después de sospechar que es errónea. En un manuscrito publicado solo tras su muerte catalogó treinta y ocho estratagemas para ganar una disputa al margen de la verdad: ampliar la tesis del adversario, desplazar el sentido de los términos, provocar la ira, apelar a la autoridad. Su propósito era defensivo. Quien sabe nombrar un truco mientras se juega ya no se deja mover por él.",
+    "En tu próxima reunión disputada, anota cada vez que una tesis se estira más allá de lo dicho, y reformula la tesis original antes de responder.",
+    "El arte de tener razón, c. 1831"
+   ],
+   "la": [
+    "Plerique vincere, non verum invenire, disputant."
+   ]
+  },
+  "added": "2026-12-21T08:00:00Z",
+  "batch": "2026-12-21-01"
+ },
+ {
+  "id": "m113",
+  "t": "mrcovey",
+  "era": "2006",
+  "src": "The Speed of Trust, 2006",
+  "h": "Trust is an economic variable: when it falls, speed drops and cost rises.",
+  "b": "Stephen M. R. Covey argued that the usual business formula leaves out a multiplier. Strategy times execution yields results only in proportion to trust. Where trust is low, every deal needs more checking, more lawyers and more meetings, a tax paid on each transaction. Where trust is high, the same work moves faster and costs less, a dividend. Credibility, built from character and competence, sets the rate.",
+  "d": "Pick one process that requires repeated approvals, estimate the hours it consumes each month, and test removing one check for a trusted team.",
+  "tg": [
+   "money",
+   "leadership"
+  ],
+  "v": true,
+  "source_url": "https://www.franklincovey.com/books/the-speed-of-trust",
+  "note": "Second source: Barnes & Noble listing (2006); low-trust tax and high-trust dividend per the author's article reprinted by SHRM.",
+  "tr": {
+   "it": [
+    "La fiducia è una variabile economica: quando cala, la velocità scende e i costi salgono.",
+    "Stephen M. R. Covey sosteneva che la formula abituale degli affari dimentica un moltiplicatore. Strategia per esecuzione dà risultati solo in proporzione alla fiducia. Dove la fiducia è bassa, ogni accordo richiede più controlli, più avvocati e più riunioni, una tassa pagata su ogni transazione. Dove è alta, lo stesso lavoro procede più in fretta e costa meno, un dividendo. La credibilità, fatta di carattere e competenza, fissa il tasso.",
+    "Scegli un processo che richiede approvazioni ripetute, stima quante ore consuma ogni mese e prova a togliere un controllo per un team di cui ti fidi.",
+    "The Speed of Trust, 2006"
+   ],
+   "es": [
+    "La confianza es una variable económica: cuando cae, la velocidad baja y el coste sube.",
+    "Stephen M. R. Covey sostenía que la fórmula habitual de los negocios olvida un multiplicador. Estrategia por ejecución da resultados solo en proporción a la confianza. Donde la confianza es baja, cada acuerdo exige más controles, más abogados y más reuniones, un impuesto pagado en cada transacción. Donde es alta, el mismo trabajo avanza más rápido y cuesta menos, un dividendo. La credibilidad, hecha de carácter y competencia, fija la tasa.",
+    "Elige un proceso que exija aprobaciones repetidas, calcula cuántas horas consume al mes y prueba a quitar un control para un equipo de confianza.",
+    "The Speed of Trust, 2006"
+   ],
+   "la": [
+    "Ubi fides cadit, tarditas et sumptus crescunt."
+   ]
+  },
+  "added": "2026-12-21T08:00:00Z",
+  "batch": "2026-12-21-01"
+ },
+ {
+  "id": "m114",
+  "t": "nhill",
+  "era": "1937",
+  "src": "Think and Grow Rich, 1937",
+  "h": "No one builds alone: gather a small group that lends you knowledge and effort toward one aim.",
+  "b": "Hill called it the Master Mind: two or more people who coordinate knowledge and effort toward a definite purpose, in a spirit of harmony. He credited the idea to Andrew Carnegie, whose fortune he attributed to the advisers around him. The economic gain is plain, since each member borrows the others' experience; the less visible gain is the energy and nerve a committed group sustains.",
+  "d": "Name three people whose skills cover your weakest areas, propose a monthly hour together on one shared goal, and keep it for a quarter.",
+  "tg": [
+   "building",
+   "focus"
+  ],
+  "v": true,
+  "source_url": "https://sacred-texts.com/nth/tgr/tgr12.htm",
+  "note": "Second source: archive.org copy of the 1937 edition (copyright page 1937); Master Mind is chapter 10, the ninth step.",
+  "tr": {
+   "it": [
+    "Nessuno costruisce da solo: riunisci un piccolo gruppo che ti presti conoscenze e impegno verso un unico scopo.",
+    "Hill lo chiamava Master Mind: due o più persone che coordinano conoscenze e impegno verso uno scopo definito, in spirito di armonia. Attribuiva l'idea ad Andrew Carnegie, la cui fortuna riconduceva ai consiglieri di cui si circondava. Il guadagno economico è evidente, perché ciascuno prende in prestito l'esperienza degli altri; quello meno visibile è l'energia e il coraggio che un gruppo impegnato sa sostenere.",
+    "Individua tre persone le cui competenze coprono i tuoi punti più deboli, proponi un'ora al mese insieme su un obiettivo comune e mantienila per un trimestre.",
+    "Pensa e arricchisci te stesso, 1937"
+   ],
+   "es": [
+    "Nadie construye solo: reúne un grupo pequeño que te preste conocimiento y esfuerzo hacia un único fin.",
+    "Hill lo llamaba Master Mind, la mente maestra: dos o más personas que coordinan conocimiento y esfuerzo hacia un propósito definido, con espíritu de armonía. Atribuía la idea a Andrew Carnegie, cuya fortuna atribuía a los consejeros que lo rodeaban. La ganancia económica es evidente, porque cada miembro toma prestada la experiencia de los demás; la menos visible es la energía y el temple que sostiene un grupo comprometido.",
+    "Nombra a tres personas cuyas habilidades cubran tus áreas más débiles, propón una hora al mes juntos sobre un objetivo común y mantenla durante un trimestre.",
+    "Piense y hágase rico, 1937"
+   ],
+   "la": [
+    "Nemo solus aedificat; consilium sociorum quaere."
+   ]
+  },
+  "added": "2026-12-21T08:00:00Z",
+  "batch": "2026-12-21-01"
+ },
+ {
+  "id": "m115",
+  "t": "mccormack",
+  "era": "1984",
+  "src": "What They Don't Teach You at Harvard Business School, 1984",
+  "h": "Read people before you sell to them: talk less and watch more.",
+  "b": "McCormack, who built a sports management firm by negotiating for athletes, held that the decisive business skill is reading people, and that no classroom teaches it. First impressions carry information but need testing. The more you talk, the less you notice; silence invites the other side to reveal priorities, pressures and limits. A seller who listens and observes enters the negotiation knowing what the buyer will not say.",
+  "d": "In your next sales meeting, speak for no more than a third of the time, and afterwards write down three things you observed about the buyer.",
+  "tg": [
+   "persuasion",
+   "power"
+  ],
+  "v": true,
+  "source_url": "https://www.penguinrandomhouse.com/books/110805/what-they-dont-teach-you-at-harvard-business-school-by-mark-h-mccormack/9780553345834",
+  "note": "Second source: Wikipedia (Mark McCormack), 1984; reading people and talking less per summaries.com one-page summary.",
+  "tr": {
+   "it": [
+    "Leggi le persone prima di vendere loro: parla meno e osserva di più.",
+    "McCormack, che costruì un'agenzia di management sportivo negoziando per gli atleti, riteneva che la competenza decisiva negli affari fosse leggere le persone, e che nessuna aula la insegnasse. Le prime impressioni contengono informazioni ma vanno verificate. Più parli, meno noti; il silenzio invita l'altra parte a rivelare priorità, pressioni e limiti. Il venditore che ascolta e osserva entra nella trattativa sapendo ciò che l'acquirente non dirà.",
+    "Nella prossima riunione di vendita parla per non più di un terzo del tempo, e poi annota tre cose che hai osservato sull'acquirente.",
+    "What They Don't Teach You at Harvard Business School, 1984"
+   ],
+   "es": [
+    "Lee a las personas antes de venderles: habla menos y observa más.",
+    "McCormack, que levantó una agencia de gestión deportiva negociando para atletas, sostenía que la habilidad decisiva en los negocios es leer a las personas, y que ninguna aula la enseña. Las primeras impresiones contienen información, pero hay que ponerlas a prueba. Cuanto más hablas, menos notas; el silencio invita a la otra parte a revelar prioridades, presiones y límites. El vendedor que escucha y observa entra en la negociación sabiendo lo que el comprador no dirá.",
+    "En tu próxima reunión de ventas, habla como máximo un tercio del tiempo y después anota tres cosas que observaste del comprador.",
+    "What They Don't Teach You at Harvard Business School, 1984"
+   ],
+   "la": [
+    "Hominem lege antequam vendas: minus loquere, plus specta."
+   ]
+  },
+  "added": "2026-12-21T08:00:00Z",
+  "batch": "2026-12-21-01"
  }
 ]

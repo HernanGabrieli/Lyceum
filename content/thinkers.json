@@ -5494,5 +5494,96 @@
    "es": "Psiquiatra, autor sobre el sentido y la actitud",
    "la": "Medicus animi"
   }
+ },
+ "degeus": {
+  "n": "Arie de Geus",
+  "i": "AG",
+  "r": "Shell planning head, theorist of the learning organisation",
+  "w": "v",
+  "y": "1930–2019",
+  "names": {},
+  "roles": {
+   "it": "Responsabile della pianificazione Shell, teorico dell'organizzazione che apprende",
+   "es": "Jefe de planificación de Shell, teórico de la organización que aprende",
+   "la": "Consiliorum rector et magister"
+  }
+ },
+ "wack": {
+  "n": "Pierre Wack",
+  "i": "PW",
+  "r": "Shell planner, pioneer of scenario planning",
+  "w": "v",
+  "y": "1922–1997",
+  "names": {},
+  "roles": {
+   "it": "Pianificatore Shell, pioniere della pianificazione per scenari",
+   "es": "Planificador de Shell, pionero de la planificación por escenarios",
+   "la": "Rerum futurarum descriptor"
+  }
+ },
+ "townsend": {
+  "n": "Robert Townsend",
+  "i": "RT",
+  "r": "President of Avis, author on management",
+  "w": "v",
+  "y": "1920–1998",
+  "names": {},
+  "roles": {
+   "it": "Presidente di Avis, autore di management",
+   "es": "Presidente de Avis, autor sobre gestión",
+   "la": "Praeses societatis et scriptor"
+  }
+ },
+ "prahalad": {
+  "n": "C. K. Prahalad",
+  "i": "CP",
+  "r": "Business strategist, University of Michigan professor",
+  "w": "v",
+  "y": "1941–2010",
+  "names": {},
+  "roles": {
+   "it": "Stratega d'impresa, docente all'Università del Michigan",
+   "es": "Estratega empresarial, profesor de la Universidad de Míchigan",
+   "la": "Professor et negotiorum consiliarius"
+  }
+ },
+ "carlyle": {
+  "n": "Thomas Carlyle",
+  "i": "TC",
+  "r": "Historian and social critic",
+  "w": "a",
+  "y": "1795–1881",
+  "names": {},
+  "roles": {
+   "it": "Storico e critico sociale",
+   "es": "Historiador y crítico social",
+   "la": "Historicus et morum censor"
+  }
+ },
+ "mrcovey": {
+  "n": "Stephen M. R. Covey",
+  "i": "SC",
+  "r": "Author and consultant on trust in organisations",
+  "w": "m",
+  "y": "b. 1962",
+  "names": {},
+  "roles": {
+   "it": "Autore e consulente sulla fiducia nelle organizzazioni",
+   "es": "Autor y consultor sobre la confianza en las organizaciones",
+   "la": "Scriptor de fide in societatibus"
+  }
+ },
+ "mccormack": {
+  "n": "Mark McCormack",
+  "i": "MM",
+  "r": "Founder of IMG, sports agent and author",
+  "w": "m",
+  "y": "1930–2003",
+  "names": {},
+  "roles": {
+   "it": "Fondatore di IMG, agente sportivo e autore",
+   "es": "Fundador de IMG, agente deportivo y autor",
+   "la": "Conditor societatis et scriptor"
+  }
  }
 }

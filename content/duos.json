@@ -2024,5 +2024,58 @@
    "es": "Zeami lee la sala antes de elegir la pieza; Bosworth deja que el comprador describa la solución antes de nombrar el producto. Ambos ganan empezando desde el otro lado de la sala.",
    "la": "Zeami spectatores legit, Bosworth emptorem loqui sinit: uterque ab altera parte incipit."
   }
+ },
+ {
+  "ids": [
+   "v199",
+   "a90"
+  ],
+  "th": "risk",
+  "br": {
+   "en": "Darwin: variation and selection decide what endures. De Geus: companies that last tolerate experiments at the margins and keep reserves. Longevity is bought with variety and slack.",
+   "it": "Darwin: variazione e selezione decidono che cosa dura. De Geus: le aziende che durano tollerano esperimenti ai margini e tengono riserve. La longevità si compra con varietà e margini.",
+   "es": "Darwin: la variación y la selección deciden qué perdura. De Geus: las empresas que duran toleran experimentos en los márgenes y guardan reservas. La longevidad se compra con variedad y holgura.",
+   "la": "Varietas et copia vitam longam emunt."
+  }
+ },
+ {
+  "ids": [
+   "v201",
+   "a166"
+  ],
+  "th": "leadership",
+  "br": {
+   "en": "Nizam al-Mulk warned that a ruler who trusts only official reports learns of trouble last; Townsend gave the modern test: call your own company. Nine centuries apart, the same remedy: see for yourself.",
+   "it": "Nizam al-Mulk avvertiva che il sovrano che si fida solo dei rapporti ufficiali scopre i guai per ultimo; Townsend ne diede la prova moderna: chiama la tua azienda. A nove secoli di distanza, lo stesso rimedio: guarda con i tuoi occhi.",
+   "es": "Nizam al-Mulk advertía que el gobernante que solo confía en los informes oficiales se entera el último de los problemas; Townsend dio la prueba moderna: llama a tu propia empresa. Con nueve siglos de distancia, el mismo remedio: compruébalo tú mismo.",
+   "la": "Ipse vide, nec solis relationibus crede."
+  }
+ },
+ {
+  "ids": [
+   "a167",
+   "m113",
+   "v52"
+  ],
+  "th": "leadership",
+  "br": {
+   "en": "Carlyle: wages alone buy only the minimum. Covey: low trust is a tax on every transaction. Lütke: every working relationship carries a trust balance that rises or drains. What makes people move fast is not written in the contract.",
+   "it": "Carlyle: il solo salario compra soltanto il minimo. Covey: la sfiducia è una tassa su ogni transazione. Lütke: ogni rapporto di lavoro porta un saldo di fiducia che sale o si svuota. Ciò che fa muovere in fretta le persone non è scritto nel contratto.",
+   "es": "Carlyle: el salario por sí solo compra solo el mínimo. Covey: la desconfianza es un impuesto sobre cada transacción. Lütke: toda relación de trabajo lleva un saldo de confianza que sube o se agota. Lo que hace moverse rápido a la gente no está escrito en el contrato.",
+   "la": "Merces sola non ligat; fides opus accelerat."
+  }
+ },
+ {
+  "ids": [
+   "a169",
+   "m115"
+  ],
+  "th": "persuasion",
+  "br": {
+   "en": "Schopenhauer catalogues how people argue to win; McCormack shows how to win by arguing less. Both start from the same point: watch what the other side does, not only what it says.",
+   "it": "Schopenhauer cataloga come si discute per vincere; McCormack mostra come vincere discutendo meno. Entrambi partono dallo stesso punto: osserva che cosa fa l'altra parte, non solo che cosa dice.",
+   "es": "Schopenhauer cataloga cómo se discute para ganar; McCormack muestra cómo ganar discutiendo menos. Ambos parten del mismo punto: observa lo que hace la otra parte, no solo lo que dice.",
+   "la": "Non quid dicat tantum, sed quid faciat adversarius specta."
+  }
  }
 ]
