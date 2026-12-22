@@ -1342,5 +1342,36 @@
    "m115": "https://www.penguinrandomhouse.com/books/110805/what-they-dont-teach-you-at-harvard-business-school-by-mark-h-mccormack/9780553345834"
   },
   "note": "4 Valley, 3 Ancients, 3 Masters; roster exhausted, all new thinkers off-roster; trio Carlyle-Covey-Lutke on trust"
+ },
+ {
+  "at": "2026-12-22T14:50:48Z",
+  "batch": "2026-12-22-01",
+  "by": "lyceum-curator",
+  "ids": [
+   "v203",
+   "v204",
+   "v205",
+   "v206",
+   "a170",
+   "a171",
+   "a172",
+   "m116",
+   "m117",
+   "m118"
+  ],
+  "verified": 10,
+  "sources": {
+   "v203": "https://en.wikipedia.org/wiki/The_Market_for_Lemons",
+   "v204": "https://www.strategy-business.com/article/Why-do-large-projects-go-over-budget",
+   "v205": "https://en.wikipedia.org/wiki/Parkinson%27s_law",
+   "v206": "https://en.wikipedia.org/wiki/Groupthink",
+   "a170": "https://www.laits.utexas.edu/poltheory/beccaria/delitti/delitti.c27.html",
+   "a171": "https://en.wikipedia.org/wiki/Condorcet%27s_jury_theorem",
+   "a172": "https://en.wikisource.org/wiki/The_Kural_or_the_Maxims_of_Tiruvalluvar/Chapter_52",
+   "m116": "https://www.penguinrandomhouse.com/books/315221/rethinking-positive-thinking-by-gabriele-oettingen/9781617230233/",
+   "m117": "https://www.lawgazette.co.uk/commentary-and-opinion/how-to-be-trusted/5124300.article",
+   "m118": "https://openlibrary.org/works/OL2625224W"
+  },
+  "note": "10 cards on hidden quality, group judgment, planning and trust; 4 dialogues, 3 of them trios"
  }
 ]

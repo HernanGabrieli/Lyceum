@@ -5585,5 +5585,135 @@
    "es": "Fundador de IMG, agente deportivo y autor",
    "la": "Conditor societatis et scriptor"
   }
+ },
+ "akerlof": {
+  "n": "George Akerlof",
+  "i": "GA",
+  "r": "Economist, Nobel laureate for work on asymmetric information",
+  "w": "v",
+  "y": "b. 1940",
+  "names": {},
+  "roles": {
+   "it": "Economista, premio Nobel per gli studi sull'informazione asimmetrica",
+   "es": "Economista, premio Nobel por sus estudios sobre la información asimétrica",
+   "la": "Rerum oeconomicarum doctor"
+  }
+ },
+ "flyvbjerg": {
+  "n": "Bent Flyvbjerg",
+  "i": "BF",
+  "r": "Oxford scholar of megaproject management",
+  "w": "v",
+  "y": "b. 1952",
+  "names": {},
+  "roles": {
+   "it": "Studioso di Oxford della gestione dei megaprogetti",
+   "es": "Académico de Oxford especialista en gestión de megaproyectos",
+   "la": "Magnorum operum investigator"
+  }
+ },
+ "parkinson": {
+  "n": "C. Northcote Parkinson",
+  "i": "CP",
+  "r": "Naval historian, satirist of bureaucracy",
+  "w": "v",
+  "y": "1909–1993",
+  "names": {},
+  "roles": {
+   "it": "Storico navale, autore satirico sulla burocrazia",
+   "es": "Historiador naval, satírico de la burocracia",
+   "la": "Rerum navalium historicus"
+  }
+ },
+ "janis": {
+  "n": "Irving Janis",
+  "i": "IJ",
+  "r": "Yale psychologist of group decisions",
+  "w": "v",
+  "y": "1918–1990",
+  "names": {},
+  "roles": {
+   "it": "Psicologo di Yale, studioso delle decisioni di gruppo",
+   "es": "Psicólogo de Yale, estudioso de las decisiones en grupo",
+   "la": "Psychologus, consiliorum investigator"
+  }
+ },
+ "beccaria": {
+  "n": "Cesare Beccaria",
+  "i": "CB",
+  "r": "Milanese jurist and Enlightenment reformer",
+  "w": "a",
+  "y": "1738–1794",
+  "names": {},
+  "roles": {
+   "it": "Giurista milanese e riformatore illuminista",
+   "es": "Jurista milanés y reformador ilustrado",
+   "la": "Iuris consultus Mediolanensis"
+  }
+ },
+ "condorcet": {
+  "n": "Condorcet",
+  "i": "CO",
+  "r": "French mathematician and Enlightenment philosopher",
+  "w": "a",
+  "y": "1743–1794",
+  "names": {},
+  "roles": {
+   "it": "Matematico francese e filosofo illuminista",
+   "es": "Matemático francés y filósofo ilustrado",
+   "la": "Mathematicus et philosophus Gallus"
+  }
+ },
+ "valluvar": {
+  "n": "Thiruvalluvar",
+  "i": "TV",
+  "r": "Tamil poet and moralist, author of the Tirukkural",
+  "w": "a",
+  "y": "c. 500 AD",
+  "names": {},
+  "roles": {
+   "it": "Poeta e moralista tamil, autore del Tirukkural",
+   "es": "Poeta y moralista tamil, autor del Tirukkural",
+   "la": "Poeta Tamulicus et morum magister"
+  }
+ },
+ "oettingen": {
+  "n": "Gabriele Oettingen",
+  "i": "GO",
+  "r": "Psychologist of motivation, New York University",
+  "w": "m",
+  "y": "b. 1953",
+  "names": {},
+  "roles": {
+   "it": "Psicologa della motivazione, New York University",
+   "es": "Psicóloga de la motivación, Universidad de Nueva York",
+   "la": "Psychologa, voluntatis investigatrix"
+  }
+ },
+ "maister": {
+  "n": "David Maister",
+  "i": "DM",
+  "r": "Adviser to professional firms, author on client trust",
+  "w": "m",
+  "y": "b. 1947",
+  "names": {},
+  "roles": {
+   "it": "Consulente di studi professionali, autore sulla fiducia dei clienti",
+   "es": "Asesor de firmas profesionales, autor sobre la confianza del cliente",
+   "la": "Consiliarius et scriptor de fide"
+  }
+ },
+ "eschwartz": {
+  "n": "Eugene Schwartz",
+  "i": "ES",
+  "r": "Direct-mail copywriter and advertising author",
+  "w": "m",
+  "y": "1927–1995",
+  "names": {},
+  "roles": {
+   "it": "Copywriter di vendita per corrispondenza e autore di pubblicità",
+   "es": "Redactor de venta por correo y autor sobre publicidad",
+   "la": "Praeconiorum scriptor"
+  }
  }
 }

@@ -2077,5 +2077,60 @@
    "es": "Schopenhauer cataloga cómo se discute para ganar; McCormack muestra cómo ganar discutiendo menos. Ambos parten del mismo punto: observa lo que hace la otra parte, no solo lo que dice.",
    "la": "Non quid dicat tantum, sed quid faciat adversarius specta."
   }
+ },
+ {
+  "ids": [
+   "a171",
+   "v206",
+   "m106"
+  ],
+  "th": "leadership",
+  "br": {
+   "en": "Condorcet: a group is wise only if its members judge independently. Janis: closeness destroys that independence. De Bono supplies a method: let everyone examine the risks together, so doubt is no longer disloyal.",
+   "it": "Condorcet: un gruppo è saggio solo se i suoi membri giudicano in modo indipendente. Janis: l'affiatamento distrugge quell'indipendenza. De Bono offre un metodo: tutti esaminano insieme i rischi, così il dubbio non è più slealtà.",
+   "es": "Condorcet: un grupo solo es sabio si sus miembros juzgan con independencia. Janis: la cohesión destruye esa independencia. De Bono aporta un método: que todos examinen juntos los riesgos, y así dudar deja de ser desleal.",
+   "la": "Iudicet quisque per se, deinde omnes simul."
+  }
+ },
+ {
+  "ids": [
+   "a170",
+   "v189"
+  ],
+  "th": "leadership",
+  "br": {
+   "en": "Beccaria: people respond to the penalty they expect, not the one on paper. Kerr: they respond to the reward that is paid, not the one that is preached. In both cases, conduct follows what actually happens.",
+   "it": "Beccaria: le persone reagiscono alla pena che si aspettano, non a quella scritta. Kerr: reagiscono al premio pagato, non a quello predicato. In entrambi i casi la condotta segue ciò che accade davvero.",
+   "es": "Beccaria: las personas responden a la pena que esperan, no a la escrita. Kerr: responden a la recompensa que se paga, no a la que se predica. En ambos casos, la conducta sigue lo que ocurre de verdad.",
+   "la": "Homines facta sequuntur, non verba."
+  }
+ },
+ {
+  "ids": [
+   "a02",
+   "v204",
+   "m116"
+  ],
+  "th": "risk",
+  "br": {
+   "en": "Seneca rehearses the loss, Flyvbjerg tests the project on paper, Oettingen names the obstacle inside us. Three scales, one discipline: meet the difficulty in thought, where it is cheap, before meeting it in fact.",
+   "it": "Seneca prova in anticipo la perdita, Flyvbjerg collauda il progetto sulla carta, Oettingen dà un nome all'ostacolo dentro di noi. Tre scale, una disciplina: incontrare la difficoltà nel pensiero, dove costa poco, prima che nei fatti.",
+   "es": "Séneca ensaya la pérdida, Flyvbjerg prueba el proyecto sobre el papel, Oettingen nombra el obstáculo interior. Tres escalas, una disciplina: encontrar la dificultad en el pensamiento, donde es barata, antes que en los hechos.",
+   "la": "Difficultatem prius mente, deinde re vince."
+  }
+ },
+ {
+  "ids": [
+   "a164",
+   "v203",
+   "m117"
+  ],
+  "th": "money",
+  "br": {
+   "en": "Akerlof shows why a market without trust collapses. Defoe builds trust by paying on the promised day; Maister, by keeping self-interest out of the advice. Where quality is hidden, reputation is what the buyer pays for.",
+   "it": "Akerlof mostra perché un mercato senza fiducia crolla. Defoe la costruisce pagando nel giorno promesso; Maister, tenendo l'interesse personale fuori dal consiglio. Dove la qualità è nascosta, il cliente paga la reputazione.",
+   "es": "Akerlof muestra por qué se hunde un mercado sin confianza. Defoe la construye pagando el día prometido; Maister, dejando el interés propio fuera del consejo. Donde la calidad está oculta, el comprador paga la reputación.",
+   "la": "Ubi qualitas latet, fama emitur."
+  }
  }
 ]
