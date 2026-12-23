@@ -2132,5 +2132,59 @@
    "es": "Akerlof muestra por qué se hunde un mercado sin confianza. Defoe la construye pagando el día prometido; Maister, dejando el interés propio fuera del consejo. Donde la calidad está oculta, el comprador paga la reputación.",
    "la": "Ubi qualitas latet, fama emitur."
   }
+ },
+ {
+  "ids": [
+   "a174",
+   "v208",
+   "m119"
+  ],
+  "th": "focus",
+  "br": {
+   "en": "Johnson describes the able mind that stalls among its own options. Weick shrinks the problem until a group can finish something. Maurer shrinks the step until one person no longer fears it. Size, more than will, decides who starts.",
+   "it": "Johnson descrive la mente capace che si blocca tra le proprie opzioni. Weick riduce il problema finché un gruppo può concludere qualcosa. Maurer riduce il passo finché non fa più paura a chi lo compie. È la misura, più della volontà, a decidere chi comincia.",
+   "es": "Johnson describe la mente capaz que se atasca entre sus propias opciones. Weick reduce el problema hasta que un grupo puede terminar algo. Maurer reduce el paso hasta que deja de dar miedo. El tamaño, más que la voluntad, decide quién empieza.",
+   "la": "Incipe a parvo, sed incipe."
+  }
+ },
+ {
+  "ids": [
+   "a173",
+   "v128"
+  ],
+  "th": "strategy",
+  "br": {
+   "en": "Sima Qian: the ruler who trades against his subjects governs worst. Chang: the manufacturer who promises never to compete with customers earns their secrets. Two millennia apart, restraint proves to be a source of strength.",
+   "it": "Sima Qian: governa peggio chi commercia contro i propri sudditi. Chang: il produttore che promette di non competere mai con i clienti ne ottiene i segreti. A due millenni di distanza, la rinuncia si rivela una fonte di forza.",
+   "es": "Sima Qian: gobierna peor quien comercia contra sus súbditos. Chang: el fabricante que promete no competir nunca con sus clientes se gana sus secretos. Con dos milenios de distancia, la renuncia resulta ser una fuente de fuerza.",
+   "la": "Qui non certat, fidem acquirit."
+  }
+ },
+ {
+  "ids": [
+   "a175",
+   "v207"
+  ],
+  "th": "power",
+  "br": {
+   "en": "Shang Yang buys belief by paying an absurd reward in full view. Schelling explains why it matters: a promise or a threat has force only when others are convinced you will carry it out.",
+   "it": "Shang Yang compra la fiducia pagando un premio assurdo sotto gli occhi di tutti. Schelling spiega perché conta: una promessa o una minaccia ha forza solo se gli altri sono convinti che la manterrai.",
+   "es": "Shang Yang compra la confianza pagando una recompensa absurda a la vista de todos. Schelling explica por qué importa: una promesa o una amenaza solo tiene fuerza si los demás están convencidos de que la cumplirás.",
+   "la": "Verba valent, si fides adest."
+  }
+ },
+ {
+  "ids": [
+   "a156",
+   "v40",
+   "m121"
+  ],
+  "th": "leadership",
+  "br": {
+   "en": "Plutarch: value the friend who dares to disagree. Catmull: candour works when it carries no authority. Stone and Heen: even honest words are wasted on someone who cannot take them in. Truth needs a speaker, a setting and a listener.",
+   "it": "Plutarco: apprezza l'amico che osa dissentire. Catmull: la franchezza funziona quando non porta con sé autorità. Stone e Heen: anche le parole oneste vanno sprecate con chi non sa accoglierle. La verità richiede chi parla, un contesto e chi ascolta.",
+   "es": "Plutarco: valora al amigo que se atreve a disentir. Catmull: la franqueza funciona cuando no lleva autoridad. Stone y Heen: hasta las palabras honestas se pierden en quien no sabe recibirlas. La verdad necesita quien hable, un marco y quien escuche.",
+   "la": "Veritas et dicentem et audientem quaerit."
+  }
  }
 ]

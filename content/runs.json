@@ -1373,5 +1373,36 @@
    "m118": "https://openlibrary.org/works/OL2625224W"
   },
   "note": "10 cards on hidden quality, group judgment, planning and trust; 4 dialogues, 3 of them trios"
+ },
+ {
+  "at": "2026-12-23T14:41:34Z",
+  "batch": "2026-12-23-01",
+  "by": "lyceum-curator",
+  "ids": [
+   "v207",
+   "v208",
+   "v209",
+   "v210",
+   "a173",
+   "a174",
+   "a175",
+   "m119",
+   "m120",
+   "m121"
+  ],
+  "verified": 10,
+  "sources": {
+   "v207": "https://en.wikipedia.org/wiki/Thomas_Schelling",
+   "v208": "https://cbsm.com/articles/31789-small-wins-redefining-the-scale-of-social-problems",
+   "v209": "https://en.wikipedia.org/wiki/Conway%27s_law",
+   "v210": "https://en.wikipedia.org/wiki/System_accident",
+   "a173": "https://www.adamsmithworks.org/documents/kwok-ping-tasng-adam-smith-and-sima-qian",
+   "a174": "https://en.wikisource.org/wiki/Page:Johnson_-_Rambler_3.djvu/182",
+   "a175": "https://informahealthcare.com/doi/full/10.1080/10971467.2016.1227133",
+   "m119": "https://www.hachettebookgroup.com/titles/robert-maurer-ph-d/one-small-step-can-change-your-life/9780761180326/",
+   "m120": "https://en.wikipedia.org/wiki/Rosser_Reeves",
+   "m121": "https://www.pon.harvard.edu/shop/thanks-for-the-feedback-the-science-and-art-of-receiving-feedback-well/"
+  },
+  "note": "10 cards, 10 verified; all ten thinkers from outside the roster, which is nearly exhausted; 4 dialogues, 2 of them trios"
  }
 ]

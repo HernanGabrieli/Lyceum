@@ -5715,5 +5715,135 @@
    "es": "Redactor de venta por correo y autor sobre publicidad",
    "la": "Praeconiorum scriptor"
   }
+ },
+ "schelling": {
+  "n": "Thomas Schelling",
+  "i": "TS",
+  "r": "Economist of conflict and bargaining, Nobel laureate",
+  "w": "v",
+  "y": "1921–2016",
+  "names": {},
+  "roles": {
+   "it": "Economista del conflitto e della trattativa, premio Nobel",
+   "es": "Economista del conflicto y la negociación, premio Nobel",
+   "la": "Rerum oeconomicarum doctor"
+  }
+ },
+ "weick": {
+  "n": "Karl Weick",
+  "i": "KW",
+  "r": "Organizational psychologist, University of Michigan",
+  "w": "v",
+  "y": "1936–2026",
+  "names": {},
+  "roles": {
+   "it": "Psicologo delle organizzazioni, Università del Michigan",
+   "es": "Psicólogo de las organizaciones, Universidad de Míchigan",
+   "la": "Psychologus, societatum investigator"
+  }
+ },
+ "conway": {
+  "n": "Melvin Conway",
+  "i": "MC",
+  "r": "Computer scientist and programmer",
+  "w": "v",
+  "y": "fl. 1968",
+  "names": {},
+  "roles": {
+   "it": "Informatico e programmatore",
+   "es": "Informático y programador",
+   "la": "Machinarum computatoriarum peritus"
+  }
+ },
+ "perrow": {
+  "n": "Charles Perrow",
+  "i": "CP",
+  "r": "Yale sociologist of organizations and risk",
+  "w": "v",
+  "y": "1925–2019",
+  "names": {},
+  "roles": {
+   "it": "Sociologo di Yale, studioso di organizzazioni e rischio",
+   "es": "Sociólogo de Yale, estudioso de las organizaciones y el riesgo",
+   "la": "Societatum et periculorum investigator"
+  }
+ },
+ "simaqian": {
+  "n": "Sima Qian",
+  "i": "SQ",
+  "r": "Court historian of Han China",
+  "w": "a",
+  "y": "c. 145–c. 86 BC",
+  "names": {},
+  "roles": {
+   "it": "Storico di corte della Cina Han",
+   "es": "Historiador de la corte de la China Han",
+   "la": "Rerum Sinicarum scriptor"
+  }
+ },
+ "samueljohnson": {
+  "n": "Samuel Johnson",
+  "i": "SJ",
+  "r": "English essayist and lexicographer",
+  "w": "a",
+  "y": "1709–1784",
+  "names": {},
+  "roles": {
+   "it": "Saggista e lessicografo inglese",
+   "es": "Ensayista y lexicógrafo inglés",
+   "la": "Scriptor et lexicographus Anglus"
+  }
+ },
+ "shangyang": {
+  "n": "Shang Yang",
+  "i": "SY",
+  "r": "Reforming minister of the state of Qin",
+  "w": "a",
+  "y": "c. 390–338 BC",
+  "names": {},
+  "roles": {
+   "it": "Ministro riformatore dello stato di Qin",
+   "es": "Ministro reformador del estado de Qin",
+   "la": "Legum lator apud Sinas"
+  }
+ },
+ "maurer": {
+  "n": "Robert Maurer",
+  "i": "RM",
+  "r": "Clinical psychologist and author on small steps",
+  "w": "m",
+  "y": "fl. 2004",
+  "names": {},
+  "roles": {
+   "it": "Psicologo clinico, autore sui piccoli passi",
+   "es": "Psicólogo clínico, autor sobre los pequeños pasos",
+   "la": "Psychologus et scriptor"
+  }
+ },
+ "reeves": {
+  "n": "Rosser Reeves",
+  "i": "RR",
+  "r": "Advertising executive, author of the unique selling proposition",
+  "w": "m",
+  "y": "1910–1984",
+  "names": {},
+  "roles": {
+   "it": "Pubblicitario, padre della proposta unica di vendita",
+   "es": "Publicitario, padre de la propuesta única de venta",
+   "la": "Praeconii mercatorii magister"
+  }
+ },
+ "stoneheen": {
+  "n": "Douglas Stone & Sheila Heen",
+  "i": "SH",
+  "r": "Harvard negotiation teachers and authors on difficult conversations",
+  "w": "m",
+  "y": "fl. 2014",
+  "names": {},
+  "roles": {
+   "it": "Docenti di negoziazione a Harvard, autori sulle conversazioni difficili",
+   "es": "Profesores de negociación en Harvard, autores sobre conversaciones difíciles",
+   "la": "Colloquiorum difficilium magistri"
+  }
  }
 }

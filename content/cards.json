@@ -17027,5 +17027,355 @@
   },
   "added": "2026-12-22T08:00:00Z",
   "batch": "2026-12-22-01"
+ },
+ {
+  "id": "v207",
+  "t": "schelling",
+  "era": "1960",
+  "src": "The Strategy of Conflict, 1960",
+  "h": "In bargaining, the side that can visibly tie its own hands often gains the stronger position.",
+  "b": "Schelling asked why freedom of choice can be a weakness in a negotiation. If the other side knows you can still concede, it waits for the concession. A commitment you cannot easily reverse changes its calculation: the next move, and the cost of failure, now belong to them. The commitment works only if it is visible and believed, and it is dangerous when both sides make one.",
+  "d": "Before your next negotiation, fix one limit you truly cannot cross, have it approved in writing by someone else, and tell the other side early.",
+  "tg": [
+   "strategy",
+   "power"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/Thomas_Schelling",
+  "note": "Second source: Nobel Prize 2005 advanced information (nobelprize.org) and Citation Classic note (garfield.library.upenn.edu); Harvard University Press 1960, chapter 2 on bargaining and the power to bind oneself.",
+  "tr": {
+   "it": [
+    "Nella trattativa, chi sa legarsi le mani in modo visibile ottiene spesso la posizione più forte.",
+    "Schelling si chiese perché la libertà di scelta possa essere una debolezza in una trattativa. Se l'altra parte sa che puoi ancora cedere, aspetta che tu ceda. Un impegno difficile da revocare cambia il suo calcolo: la mossa successiva, e il costo del fallimento, ora toccano a lei. L'impegno funziona solo se è visibile e creduto, ed è pericoloso quando entrambe le parti ne prendono uno.",
+    "Prima della prossima trattativa fissa un limite che davvero non puoi superare, fallo approvare per iscritto da qualcun altro e comunicalo presto alla controparte.",
+    "The Strategy of Conflict, 1960"
+   ],
+   "es": [
+    "Al negociar, quien sabe atarse las manos a la vista de todos suele ganar la posición más fuerte.",
+    "Schelling se preguntó por qué la libertad de elegir puede ser una debilidad en una negociación. Si la otra parte sabe que aún puedes ceder, espera a que cedas. Un compromiso difícil de revertir cambia su cálculo: la jugada siguiente, y el coste del fracaso, pasan a ser suyos. El compromiso solo funciona si es visible y creíble, y resulta peligroso cuando ambas partes adquieren uno.",
+    "Antes de tu próxima negociación, fija un límite que de verdad no puedas cruzar, haz que otra persona lo apruebe por escrito y comunícalo pronto a la otra parte.",
+    "La estrategia del conflicto, 1960"
+   ],
+   "la": [
+    "Qui se ipse obligat, alterum movet."
+   ]
+  },
+  "added": "2026-12-23T08:00:00Z",
+  "batch": "2026-12-23-01"
+ },
+ {
+  "id": "v208",
+  "t": "weick",
+  "era": "1984",
+  "src": "Small Wins: Redefining the Scale of Social Problems, American Psychologist, 1984",
+  "h": "Define a problem too large, and people freeze; recast it as a series of small, finished wins.",
+  "b": "Weick argued that the way a problem is sized decides whether anyone acts on it. Described as a crisis, it exceeds what people can think through and raises their stress until judgment suffers. A small win is concrete, complete and of moderate importance. One alone changes little, but a series forms a pattern that attracts allies, discourages opponents and makes the next step easier to see.",
+  "d": "Take the problem your team calls enormous and name one visible result you can finish within two weeks. Announce it when it is done, then choose the next.",
+  "tg": [
+   "focus",
+   "leadership"
+  ],
+  "v": true,
+  "source_url": "https://cbsm.com/articles/31789-small-wins-redefining-the-scale-of-social-problems",
+  "note": "Second source: letr.org.uk reference record and Springer reprint; American Psychologist 39(1), pp. 40-49, 1984.",
+  "tr": {
+   "it": [
+    "Se definisci un problema troppo in grande, le persone si bloccano; trasformalo in una serie di piccole vittorie concluse.",
+    "Weick sostenne che la dimensione data a un problema decide se qualcuno agirà. Descritto come una crisi, supera ciò che le persone riescono a ragionare e alza lo stress fino a guastare il giudizio. Una piccola vittoria è concreta, completa e di importanza moderata. Da sola cambia poco, ma una serie forma un disegno che attira alleati, scoraggia gli oppositori e rende più visibile il passo successivo.",
+    "Prendi il problema che il tuo team definisce enorme e indica un risultato visibile da concludere entro due settimane. Annuncialo a cose fatte, poi scegli il prossimo.",
+    "Small Wins: Redefining the Scale of Social Problems, American Psychologist, 1984"
+   ],
+   "es": [
+    "Si defines un problema demasiado grande, la gente se paraliza; conviértelo en una serie de pequeñas victorias acabadas.",
+    "Weick sostuvo que el tamaño que se da a un problema decide si alguien actuará. Descrito como una crisis, supera lo que las personas pueden razonar y eleva el estrés hasta dañar el juicio. Una pequeña victoria es concreta, completa y de importancia moderada. Una sola cambia poco, pero una serie forma un patrón que atrae aliados, desanima a los opositores y deja ver mejor el paso siguiente.",
+    "Toma el problema que tu equipo llama enorme y nombra un resultado visible que puedas terminar en dos semanas. Anúncialo cuando esté hecho y elige el siguiente.",
+    "Small Wins: Redefining the Scale of Social Problems, American Psychologist, 1984"
+   ],
+   "la": [
+    "Parvae victoriae magnas res movent."
+   ]
+  },
+  "added": "2026-12-23T08:00:00Z",
+  "batch": "2026-12-23-01"
+ },
+ {
+  "id": "v209",
+  "t": "conway",
+  "era": "1968",
+  "src": "How Do Committees Invent?, Datamation, April 1968",
+  "h": "A product ends up shaped like the organisation that built it.",
+  "b": "Conway, a programmer, observed that every design is divided among teams, and that two parts fit together only as well as their teams talk. The finished system therefore copies the lines of communication behind it, awkward joints included. Later studies of software found supporting evidence. An organisation chart is thus an early design decision, and adding people too soon closes off designs nobody has yet considered.",
+  "d": "Find the point where customers feel your product break between two parts. Check which two teams meet there, and give both one shared owner this month.",
+  "tg": [
+   "building",
+   "leadership"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/Conway%27s_law",
+  "note": "Second source: The Morning Paper review of the original article (blog.acolyer.org, 13 December 2019); Datamation 14(4), pp. 28-31. Supporting studies: MacCormack, Rusnak and Baldwin; Nagappan and others. Birth year not found.",
+  "tr": {
+   "it": [
+    "Un prodotto finisce per avere la forma dell'organizzazione che lo ha costruito.",
+    "Conway, programmatore, osservò che ogni progetto viene diviso tra team, e che due parti si incastrano solo tanto bene quanto i loro team si parlano. Il sistema finito copia quindi le linee di comunicazione che lo hanno prodotto, giunture maldestre comprese. Studi successivi sul software hanno trovato conferme. L'organigramma è dunque una delle prime scelte di progetto, e aggiungere persone troppo presto esclude soluzioni che nessuno ha ancora considerato.",
+    "Trova il punto in cui i clienti sentono il prodotto spezzarsi tra due parti. Verifica quali due team si incontrano lì e assegna a entrambi un unico responsabile entro il mese.",
+    "How Do Committees Invent?, Datamation, aprile 1968"
+   ],
+   "es": [
+    "Un producto acaba teniendo la forma de la organización que lo construyó.",
+    "Conway, programador, observó que todo diseño se reparte entre equipos, y que dos partes encajan solo tan bien como hablan sus equipos. El sistema terminado copia, por tanto, las líneas de comunicación que lo produjeron, incluidas las juntas torpes. Estudios posteriores sobre software hallaron pruebas a favor. El organigrama es así una de las primeras decisiones de diseño, y sumar gente demasiado pronto descarta soluciones que nadie ha considerado aún.",
+    "Localiza el punto donde los clientes notan que tu producto se rompe entre dos partes. Mira qué dos equipos se encuentran ahí y dales un único responsable este mes.",
+    "How Do Committees Invent?, Datamation, abril de 1968"
+   ],
+   "la": [
+    "Opus formam auctorum refert."
+   ]
+  },
+  "added": "2026-12-23T08:00:00Z",
+  "batch": "2026-12-23-01"
+ },
+ {
+  "id": "v210",
+  "t": "perrow",
+  "era": "1984",
+  "src": "Normal Accidents: Living with High-Risk Technologies, 1984",
+  "h": "In a complex, tightly linked system, another safeguard can become another way to fail.",
+  "b": "Perrow, a sociologist, studied the 1979 accident at Three Mile Island and looked past operator error. Where parts interact in ways nobody foresaw, and each step triggers the next without slack, small faults combine faster than people can understand them. Such accidents are rare but built in. Extra alarms and safety devices add interactions of their own, so simplifying and loosening the system may protect more than another layer.",
+  "d": "Map one critical process and mark every step that allows no pause. Add a buffer or a manual stop to one of them before adding any new control.",
+  "tg": [
+   "risk",
+   "building"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/System_accident",
+  "note": "Second source: OSTI bibliographic record 5686791 (1984) and book review at people.ohio.edu/piccard; the closing advice to simplify follows the book's two variables and is the curator's reading.",
+  "tr": {
+   "it": [
+    "In un sistema complesso e strettamente concatenato, una protezione in più può diventare un modo in più di fallire.",
+    "Perrow, sociologo, studiò l'incidente del 1979 a Three Mile Island e guardò oltre l'errore degli operatori. Dove le parti interagiscono in modi imprevisti e ogni passo innesca il successivo senza margine, piccoli guasti si combinano più in fretta di quanto si riesca a capirli. Sono incidenti rari, ma insiti nel sistema. Allarmi e dispositivi aggiuntivi creano nuove interazioni, perciò semplificare e allentare può proteggere più di un altro strato.",
+    "Disegna un processo critico e segna ogni passo che non ammette pause. Aggiungi a uno di essi un margine o un arresto manuale prima di introdurre nuovi controlli.",
+    "Normal Accidents: Living with High-Risk Technologies, 1984"
+   ],
+   "es": [
+    "En un sistema complejo y muy encadenado, una protección más puede ser una forma más de fallar.",
+    "Perrow, sociólogo, estudió el accidente de 1979 en Three Mile Island y miró más allá del error de los operadores. Donde las partes interactúan de modos imprevistos y cada paso dispara el siguiente sin holgura, los fallos pequeños se combinan más rápido de lo que se logra entenderlos. Son accidentes raros, pero inherentes al sistema. Más alarmas y dispositivos añaden interacciones propias, así que simplificar y dar holgura puede proteger más que otra capa.",
+    "Dibuja un proceso crítico y marca cada paso que no admite pausa. Añade a uno de ellos un margen o una parada manual antes de incorporar nuevos controles.",
+    "Normal Accidents: Living with High-Risk Technologies, 1984"
+   ],
+   "la": [
+    "Nimia cautela novum periculum parit."
+   ]
+  },
+  "added": "2026-12-23T08:00:00Z",
+  "batch": "2026-12-23-01"
+ },
+ {
+  "id": "a173",
+  "t": "simaqian",
+  "era": "c. 94 BC",
+  "src": "Records of the Grand Historian, ch. 129 (The Money-Makers), c. 94 BC",
+  "h": "The best ruler works with the people's wish to prosper; the worst competes with them for the profit.",
+  "b": "Sima Qian gave merchants a chapter of their own in his history of China. Goods, he observed, move toward the places that pay more, without anyone ordering them there. He then ranked governments: the best accept this drive, others guide, instruct or force it, and the worst enter the market against their own subjects. Whoever sets the rules and also trades turns the most productive people into opponents.",
+  "d": "List where your company competes with its own partners, distributors or teams for the same revenue. Choose one case and withdraw, or publish the rule that divides it.",
+  "tg": [
+   "money",
+   "strategy"
+  ],
+  "v": true,
+  "source_url": "https://www.adamsmithworks.org/documents/kwok-ping-tasng-adam-smith-and-sima-qian",
+  "note": "Second source for the chapter: Watson translation, table of contents (degruyterbrill.com) and Chinese Text Project; the ranking of rulers was read in the first source only. The last sentence of the body is the curator's inference.",
+  "tr": {
+   "it": [
+    "Il governante migliore asseconda il desiderio di prosperare del popolo; il peggiore gli contende il profitto.",
+    "Sima Qian dedicò ai mercanti un capitolo della sua storia della Cina. Le merci, osservò, si muovono verso i luoghi che pagano di più senza che nessuno lo ordini. Poi classificò i governi: i migliori accettano questa spinta, altri la guidano, la istruiscono o la costringono, e i peggiori entrano nel mercato contro i propri sudditi. Chi fissa le regole e insieme commercia trasforma in avversari le persone più produttive.",
+    "Elenca dove la tua azienda contende gli stessi ricavi ai propri partner, distributori o team. Scegli un caso e ritirati, oppure rendi pubblica la regola che li divide.",
+    "Memorie di uno storico, cap. 129 (I mercanti), c. 94 a.C."
+   ],
+   "es": [
+    "El mejor gobernante acompaña el deseo de prosperar de la gente; el peor le disputa la ganancia.",
+    "Sima Qian dedicó a los mercaderes un capítulo de su historia de China. Las mercancías, observó, van hacia los lugares que pagan más sin que nadie lo ordene. Después clasificó a los gobiernos: los mejores aceptan ese impulso, otros lo guían, lo instruyen o lo fuerzan, y los peores entran en el mercado contra sus propios súbditos. Quien fija las reglas y además comercia convierte en adversarios a los más productivos.",
+    "Enumera dónde compite tu empresa con sus propios socios, distribuidores o equipos por los mismos ingresos. Elige un caso y retírate, o publica la regla que los reparte.",
+    "Memorias históricas, cap. 129 (Los mercaderes), c. 94 a. C."
+   ],
+   "la": [
+    "Princeps optimus cum populo de lucro non certat."
+   ]
+  },
+  "added": "2026-12-23T08:00:00Z",
+  "batch": "2026-12-23-01"
+ },
+ {
+  "id": "a174",
+  "t": "samueljohnson",
+  "era": "1751",
+  "src": "The Rambler, no. 134, 29 June 1751",
+  "h": "Able people often stand still not from laziness, but from weighing too many good options.",
+  "b": "Johnson, who fought idleness all his life, gave it an essay in his periodical The Rambler. Alongside plain sloth he described a subtler delay. An active mind with many aims hesitates between them, or keeps changing course while rivals move ahead. Another sees several routes to one goal and stalls comparing them. Meanwhile the unused hours bring no rest, only regret. The comparison itself becomes the way to avoid the work.",
+  "d": "Pick the decision you have been comparing longest. Cut it to two options, set a time today to choose, and take the first step before evening.",
+  "tg": [
+   "focus",
+   "character"
+  ],
+  "v": true,
+  "source_url": "https://en.wikisource.org/wiki/Page:Johnson_-_Rambler_3.djvu/182",
+  "note": "Second source: samueljohnson.com/idleness.html (no. 134, 29 June 1751) and Project Gutenberg 11397, contents. The last sentence of the body is the curator's inference.",
+  "tr": {
+   "it": [
+    "Le persone capaci spesso restano ferme non per pigrizia, ma perché soppesano troppe buone opzioni.",
+    "Johnson, che combatté l'ozio per tutta la vita, gli dedicò un saggio nel suo periodico The Rambler. Accanto alla semplice pigrizia descrisse un ritardo più sottile. Una mente attiva con molti scopi esita fra l'uno e l'altro, o cambia di continuo rotta mentre i rivali avanzano. Un'altra vede più strade verso la stessa meta e si blocca nel confrontarle. Intanto le ore inutilizzate non portano riposo, solo rimpianto. Il confronto stesso diventa il modo di evitare il lavoro.",
+    "Scegli la decisione che confronti da più tempo. Riducila a due opzioni, fissa oggi un'ora per decidere e compi il primo passo prima di sera.",
+    "The Rambler, n. 134, 29 giugno 1751"
+   ],
+   "es": [
+    "La gente capaz a menudo se queda quieta no por pereza, sino por sopesar demasiadas opciones buenas.",
+    "Johnson, que luchó contra la ociosidad toda su vida, le dedicó un ensayo en su periódico The Rambler. Junto a la simple pereza describió una demora más sutil. Una mente activa con muchos fines duda entre ellos, o cambia sin cesar de rumbo mientras los rivales avanzan. Otra ve varios caminos hacia una misma meta y se atasca comparándolos. Entretanto, las horas sin usar no traen descanso, solo remordimiento. La propia comparación se vuelve la forma de evitar el trabajo.",
+    "Elige la decisión que llevas más tiempo comparando. Redúcela a dos opciones, fija una hora de hoy para decidir y da el primer paso antes de la noche.",
+    "The Rambler, n.º 134, 29 de junio de 1751"
+   ],
+   "la": [
+    "Dum omnia comparas, nihil incipis."
+   ]
+  },
+  "added": "2026-12-23T08:00:00Z",
+  "batch": "2026-12-23-01"
+ },
+ {
+  "id": "a175",
+  "t": "shangyang",
+  "era": "c. 356 BC",
+  "src": "Sima Qian, Records of the Grand Historian, ch. 68 (Lord Shang), on c. 356 BC",
+  "h": "Before asking people to believe a large promise, keep a small and surprising one in public.",
+  "b": "Shang Yang had new laws ready for the state of Qin but doubted that anyone would believe them. As Sima Qian tells it, he set a pole at a market gate and offered ten pieces of gold to whoever moved it to another gate. Nobody trusted the offer, so he raised it to fifty. One man carried the pole and was paid. Only then were the laws announced.",
+  "d": "Before your next big announcement, make one small, checkable promise to the same audience, with a date, and deliver it in front of them.",
+  "tg": [
+   "power",
+   "persuasion"
+  ],
+  "v": true,
+  "source_url": "https://informahealthcare.com/doi/full/10.1080/10971467.2016.1227133",
+  "note": "Second source: thehistorianshut.com (30 January 2018) and Wikipedia, Shang Yang (biography in Shiji 68). The story survives in Sima Qian, about 250 years after the events.",
+  "tr": {
+   "it": [
+    "Prima di chiedere fiducia in una grande promessa, mantienine in pubblico una piccola e sorprendente.",
+    "Shang Yang aveva pronte nuove leggi per lo stato di Qin, ma dubitava che qualcuno vi avrebbe creduto. Come racconta Sima Qian, fece piantare un palo a una porta del mercato e offrì dieci pezzi d'oro a chi lo avesse portato a un'altra porta. Nessuno si fidò, così salì a cinquanta. Un uomo trasportò il palo e fu pagato. Solo allora le leggi furono annunciate.",
+    "Prima del prossimo grande annuncio fai allo stesso pubblico una promessa piccola e verificabile, con una data, e mantienila davanti a tutti.",
+    "Sima Qian, Memorie di uno storico, cap. 68 (Shang Yang), su fatti del c. 356 a.C."
+   ],
+   "es": [
+    "Antes de pedir que crean una gran promesa, cumple en público una pequeña y sorprendente.",
+    "Shang Yang tenía listas nuevas leyes para el estado de Qin, pero dudaba de que alguien las creyera. Según cuenta Sima Qian, hizo colocar un poste en una puerta del mercado y ofreció diez piezas de oro a quien lo llevara a otra puerta. Nadie se fio, así que subió a cincuenta. Un hombre cargó con el poste y cobró. Solo entonces se anunciaron las leyes.",
+    "Antes de tu próximo gran anuncio, haz al mismo público una promesa pequeña y comprobable, con fecha, y cúmplela delante de todos.",
+    "Sima Qian, Memorias históricas, cap. 68 (Shang Yang), sobre hechos de c. 356 a. C."
+   ],
+   "la": [
+    "Fides parva re probata magnis legibus viam aperit."
+   ]
+  },
+  "added": "2026-12-23T08:00:00Z",
+  "batch": "2026-12-23-01"
+ },
+ {
+  "id": "m119",
+  "t": "maurer",
+  "era": "2004",
+  "src": "One Small Step Can Change Your Life: The Kaizen Way, 2004",
+  "h": "Make the first step too small to frighten you, and change stops meeting resistance.",
+  "b": "Maurer, a clinical psychologist, brought the Japanese practice of continuous small improvement into personal habits. A bold change, he argues, sets off the brain's alarm, and fear then shuts down clear thinking. A step that looks almost trivial, such as one minute of exercise a day, passes unnoticed. Repeated daily it becomes familiar, the habit takes hold, and larger steps follow with far less struggle.",
+  "d": "Choose one change you keep abandoning. Shrink it to an action of sixty seconds, attach it to something you already do, and repeat it daily for two weeks.",
+  "tg": [
+   "focus",
+   "character"
+  ],
+  "v": true,
+  "source_url": "https://www.hachettebookgroup.com/titles/robert-maurer-ph-d/one-small-step-can-change-your-life/9780761180326/",
+  "note": "Second source: Open Library OL33989295M (Workman, 1 June 2004) and leanblog.org review of 2012 for the one-minute example. The brain-alarm explanation is the author's simplification. Birth year not found.",
+  "tr": {
+   "it": [
+    "Fai il primo passo così piccolo da non spaventarti, e il cambiamento smette di incontrare resistenza.",
+    "Maurer, psicologo clinico, portò nelle abitudini personali la pratica giapponese del piccolo miglioramento continuo. Un cambiamento audace, sostiene, fa scattare l'allarme del cervello, e la paura blocca il pensiero lucido. Un passo che sembra quasi banale, come un minuto di esercizio al giorno, passa inosservato. Ripetuto ogni giorno diventa familiare, l'abitudine si radica e i passi più grandi seguono con molta meno fatica.",
+    "Scegli un cambiamento che continui ad abbandonare. Riducilo a un'azione di sessanta secondi, aggancialo a qualcosa che fai già e ripetilo ogni giorno per due settimane.",
+    "One Small Step Can Change Your Life: The Kaizen Way, 2004"
+   ],
+   "es": [
+    "Haz el primer paso tan pequeño que no te asuste, y el cambio dejará de encontrar resistencia.",
+    "Maurer, psicólogo clínico, llevó a los hábitos personales la práctica japonesa de la pequeña mejora continua. Un cambio audaz, sostiene, dispara la alarma del cerebro, y el miedo bloquea el pensamiento claro. Un paso que parece casi trivial, como un minuto de ejercicio al día, pasa inadvertido. Repetido a diario se vuelve familiar, el hábito arraiga y los pasos mayores llegan con mucha menos lucha.",
+    "Elige un cambio que siempre abandonas. Redúcelo a una acción de sesenta segundos, únelo a algo que ya haces y repítelo a diario durante dos semanas.",
+    "One Small Step Can Change Your Life: The Kaizen Way, 2004"
+   ],
+   "la": [
+    "Gradus minimus timorem fallit."
+   ]
+  },
+  "added": "2026-12-23T08:00:00Z",
+  "batch": "2026-12-23-01"
+ },
+ {
+  "id": "m120",
+  "t": "reeves",
+  "era": "1961",
+  "src": "Reality in Advertising, 1961",
+  "h": "Give the buyer one specific benefit that no rival offers; cleverness alone does not sell.",
+  "b": "Reeves, a New York advertising man, set three tests for a selling message. It must promise a definite benefit; rivals must be unable or unwilling to promise the same; and the promise must be strong enough to win new customers. Clever campaigns that fail these tests entertain without selling. He added a warning: advertising a difference that buyers cannot find in the product only speeds up its failure.",
+  "d": "Write your offer as one sentence with one benefit. Put a competitor's name in it; if it still reads true, rewrite it until it does not.",
+  "tg": [
+   "persuasion",
+   "strategy"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/Rosser_Reeves",
+  "note": "Second source: bly.com and mequoda.com on the three requirements; excerpt in Advertising & Society Review 15(2), 2014 (Project MUSE). Knopf, 1961.",
+  "tr": {
+   "it": [
+    "Offri al compratore un solo beneficio preciso che nessun rivale propone; l'arguzia da sola non vende.",
+    "Reeves, pubblicitario di New York, fissò tre prove per un messaggio di vendita. Deve promettere un beneficio definito; i rivali non devono potere o volere promettere lo stesso; e la promessa deve essere abbastanza forte da conquistare nuovi clienti. Le campagne brillanti che non le superano intrattengono senza vendere. Aggiunse un avvertimento: pubblicizzare una differenza che i compratori non trovano nel prodotto ne accelera soltanto il fallimento.",
+    "Scrivi la tua offerta in una frase con un solo beneficio. Inserisci il nome di un concorrente; se resta vera, riscrivila finché non lo è più.",
+    "Reality in Advertising, 1961"
+   ],
+   "es": [
+    "Ofrece al comprador un solo beneficio concreto que ningún rival dé; el ingenio por sí solo no vende.",
+    "Reeves, publicitario de Nueva York, fijó tres pruebas para un mensaje de venta. Debe prometer un beneficio definido; los rivales no deben poder o querer prometer lo mismo; y la promesa debe tener fuerza para ganar clientes nuevos. Las campañas ingeniosas que no las superan entretienen sin vender. Añadió una advertencia: anunciar una diferencia que los compradores no encuentran en el producto solo acelera su fracaso.",
+    "Escribe tu oferta en una frase con un solo beneficio. Pon en ella el nombre de un competidor; si sigue siendo cierta, reescríbela hasta que deje de serlo.",
+    "Reality in Advertising, 1961"
+   ],
+   "la": [
+    "Unum promitte, quod nemo alius promittit."
+   ]
+  },
+  "added": "2026-12-23T08:00:00Z",
+  "batch": "2026-12-23-01"
+ },
+ {
+  "id": "m121",
+  "t": "stoneheen",
+  "era": "2014",
+  "src": "Thanks for the Feedback, 2014",
+  "h": "Feedback succeeds or fails with the person receiving it, so learn to receive it well.",
+  "b": "Stone and Heen, who teach negotiation at Harvard, noticed that companies train managers to give feedback and neglect the person who decides whether to use it. They separate three kinds: appreciation, coaching and evaluation. Trouble starts when someone hoping for one gets another, such as a rating in place of thanks. Asking which kind is on offer lets the receiver hear the message before judging the messenger.",
+  "d": "At your next review, say which you need: appreciation, coaching or evaluation. Then ask for one thing you could change, and repeat it back before you answer.",
+  "tg": [
+   "leadership",
+   "character"
+  ],
+  "v": true,
+  "source_url": "https://www.pon.harvard.edu/shop/thanks-for-the-feedback-the-science-and-art-of-receiving-feedback-well/",
+  "note": "Second source: Google Books record (Viking, 2014), Yale School of Medicine note on the three kinds of feedback and fisher.osu.edu review. Two authors under one key.",
+  "tr": {
+   "it": [
+    "Il feedback riesce o fallisce con chi lo riceve: impara a riceverlo bene.",
+    "Stone e Heen, che insegnano negoziazione a Harvard, notarono che le aziende formano i manager a dare feedback e trascurano chi decide se usarlo. Ne distinguono tre tipi: apprezzamento, coaching e valutazione. I problemi nascono quando chi ne spera uno ne riceve un altro, per esempio un voto al posto di un grazie. Chiedere quale tipo viene offerto permette di ascoltare il messaggio prima di giudicare il messaggero.",
+    "Al prossimo colloquio di valutazione di' che cosa ti serve: apprezzamento, coaching o valutazione. Poi chiedi una sola cosa da cambiare e ripetila prima di rispondere.",
+    "Thanks for the Feedback, 2014"
+   ],
+   "es": [
+    "El feedback triunfa o fracasa en quien lo recibe: aprende a recibirlo bien.",
+    "Stone y Heen, que enseñan negociación en Harvard, notaron que las empresas forman a los directivos para dar feedback y descuidan a quien decide si lo usa. Distinguen tres tipos: reconocimiento, coaching y evaluación. El problema surge cuando quien espera uno recibe otro, por ejemplo una nota en lugar de un gracias. Preguntar qué tipo se ofrece permite oír el mensaje antes de juzgar al mensajero.",
+    "En tu próxima evaluación, di qué necesitas: reconocimiento, coaching o evaluación. Después pide una sola cosa que podrías cambiar y repítela antes de responder.",
+    "Thanks for the Feedback, 2014"
+   ],
+   "la": [
+    "Disce monitus bene accipere."
+   ]
+  },
+  "added": "2026-12-23T08:00:00Z",
+  "batch": "2026-12-23-01"
  }
 ]
