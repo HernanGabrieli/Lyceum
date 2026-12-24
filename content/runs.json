@@ -1404,5 +1404,36 @@
    "m121": "https://www.pon.harvard.edu/shop/thanks-for-the-feedback-the-science-and-art-of-receiving-feedback-well/"
   },
   "note": "10 cards, 10 verified; all ten thinkers from outside the roster, which is nearly exhausted; 4 dialogues, 2 of them trios"
+ },
+ {
+  "at": "2026-12-24T14:40:43Z",
+  "batch": "2026-12-24-01",
+  "by": "lyceum-curator",
+  "ids": [
+   "v211",
+   "v212",
+   "v213",
+   "v214",
+   "a176",
+   "a177",
+   "a178",
+   "m122",
+   "m123",
+   "m124"
+  ],
+  "verified": 10,
+  "sources": {
+   "v211": "https://en.wikipedia.org/wiki/Elinor_Ostrom",
+   "v212": "https://www.press.uchicago.edu/ucp/books/book/chicago/C/bo22781921.html",
+   "v213": "https://en.wikipedia.org/wiki/The_Evolution_of_Cooperation",
+   "v214": "https://en.wikipedia.org/wiki/Baumol_effect",
+   "a176": "https://pages.pomona.edu/~cmc24747/sources/cic_web/cic_att_9.htm",
+   "a177": "https://www.yorku.ca/pclassic/Ebbinghaus/memory8.htm",
+   "a178": "https://www.gutenberg.org/cache/epub/3420/pg3420.txt",
+   "m122": "https://www.gutenberg.org/cache/epub/78634/pg78634.txt",
+   "m123": "https://knowledge.wharton.upenn.edu/article/anders-ericsson-book-interview-peak-secrets-from/",
+   "m124": "https://en.wikipedia.org/wiki/Quiet:_The_Power_of_Introverts_in_a_World_That_Can%27t_Stop_Talking"
+  },
+  "note": "Ten new thinkers: commons, normalized risk, cooperation, cost disease, clemency, spacing, dependence, custom, deliberate practice, quiet leadership"
  }
 ]

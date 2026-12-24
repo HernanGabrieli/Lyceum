@@ -2186,5 +2186,60 @@
    "es": "Plutarco: valora al amigo que se atreve a disentir. Catmull: la franqueza funciona cuando no lleva autoridad. Stone y Heen: hasta las palabras honestas se pierden en quien no sabe recibirlas. La verdad necesita quien hable, un marco y quien escuche.",
    "la": "Veritas et dicentem et audientem quaerit."
   }
+ },
+ {
+  "ids": [
+   "a176",
+   "v213",
+   "m67"
+  ],
+  "th": "strategy",
+  "br": {
+   "en": "Caesar: spare the beaten to make victory last. Axelrod: open with cooperation, answer betrayal, then forgive. Cialdini: people feel bound to return what they receive. Generosity can be a strategy, but Caesar's end shows that not everyone repays it.",
+   "it": "Cesare: risparmia i vinti perché la vittoria duri. Axelrod: apri cooperando, rispondi al tradimento, poi perdona. Cialdini: ci si sente tenuti a ricambiare ciò che si riceve. La generosità può essere una strategia, ma la fine di Cesare mostra che non tutti la ricambiano.",
+   "es": "César: perdona a los vencidos para que la victoria dure. Axelrod: empieza cooperando, responde a la traición y luego perdona. Cialdini: nos sentimos obligados a devolver lo que recibimos. La generosidad puede ser una estrategia, pero el final de César muestra que no todos la devuelven.",
+   "la": "Beneficia multos obligant, non omnes."
+  }
+ },
+ {
+  "ids": [
+   "a178",
+   "v172"
+  ],
+  "th": "leadership",
+  "br": {
+   "en": "Wollstonecraft: people kept dependent learn cunning. Semler: people treated as adults need few rules. Two centuries apart, both hold that behaviour follows the responsibility people are given.",
+   "it": "Wollstonecraft: chi è tenuto in dipendenza impara l'astuzia. Semler: chi è trattato da adulto ha bisogno di poche regole. A due secoli di distanza, per entrambi il comportamento segue la responsabilità che si riceve.",
+   "es": "Wollstonecraft: quien vive en dependencia aprende la astucia. Semler: quien es tratado como adulto necesita pocas reglas. Con dos siglos de distancia, para ambos la conducta sigue a la responsabilidad que se recibe.",
+   "la": "Fides data homines meliores facit."
+  }
+ },
+ {
+  "ids": [
+   "a177",
+   "v59",
+   "m123"
+  ],
+  "th": "building",
+  "br": {
+   "en": "Ebbinghaus: spaced repetition does more with less. Jassy: experience cannot be compressed. Ericsson: experience alone does not improve you. Time is necessary for mastery; how you divide it and correct yourself decides what it yields.",
+   "it": "Ebbinghaus: ripetere a intervalli rende di più con meno. Jassy: l'esperienza non si può comprimere. Ericsson: l'esperienza da sola non ti migliora. Per la maestria serve tempo; come lo dividi e come ti correggi decide quanto rende.",
+   "es": "Ebbinghaus: repetir a intervalos rinde más con menos. Jassy: la experiencia no se puede comprimir. Ericsson: la experiencia por sí sola no te mejora. La maestría exige tiempo; cómo lo repartes y cómo te corriges decide lo que rinde.",
+   "la": "Tempus non satis est; ars quoque discendi requiritur."
+  }
+ },
+ {
+  "ids": [
+   "a16",
+   "v109",
+   "m124"
+  ],
+  "th": "leadership",
+  "br": {
+   "en": "Lao Tzu: the best leader is hardly noticed. Collins: lasting companies were led by modest, determined people. Cain: quiet managers bring out the ideas of active teams. Three routes to one warning: do not confuse presence with leadership.",
+   "it": "Laozi: il capo migliore si nota appena. Collins: le aziende durature erano guidate da persone modeste e determinate. Cain: i manager silenziosi fanno emergere le idee dei team attivi. Tre strade per un solo avvertimento: non confondere la presenza con la guida.",
+   "es": "Lao Tse: al mejor líder apenas se le nota. Collins: las empresas duraderas tenían al frente a personas modestas y decididas. Cain: los jefes callados sacan a la luz las ideas de los equipos activos. Tres caminos hacia una advertencia: no confundas presencia con liderazgo.",
+   "la": "Dux optimus minimum strepitum facit."
+  }
  }
 ]

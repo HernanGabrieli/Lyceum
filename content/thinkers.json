@@ -5845,5 +5845,139 @@
    "es": "Profesores de negociación en Harvard, autores sobre conversaciones difíciles",
    "la": "Colloquiorum difficilium magistri"
   }
+ },
+ "ostrom": {
+  "n": "Elinor Ostrom",
+  "i": "EO",
+  "r": "Political economist of shared resources, Nobel laureate",
+  "w": "v",
+  "y": "1933–2012",
+  "names": {},
+  "roles": {
+   "it": "Economista politica dei beni comuni, premio Nobel",
+   "es": "Economista política de los bienes comunes, premio Nobel",
+   "la": "Rerum communium investigatrix"
+  }
+ },
+ "vaughan": {
+  "n": "Diane Vaughan",
+  "i": "DV",
+  "r": "Sociologist of organizations, Columbia University",
+  "w": "v",
+  "y": "20th–21st c.",
+  "names": {},
+  "roles": {
+   "it": "Sociologa delle organizzazioni, Columbia University",
+   "es": "Socióloga de las organizaciones, Universidad de Columbia",
+   "la": "Societatum investigatrix"
+  }
+ },
+ "axelrod": {
+  "n": "Robert Axelrod",
+  "i": "RA",
+  "r": "Political scientist of cooperation, University of Michigan",
+  "w": "v",
+  "y": "b. 1943",
+  "names": {},
+  "roles": {
+   "it": "Politologo della cooperazione, Università del Michigan",
+   "es": "Politólogo de la cooperación, Universidad de Míchigan",
+   "la": "Rerum civilium investigator"
+  }
+ },
+ "baumol": {
+  "n": "William Baumol",
+  "i": "WB",
+  "r": "Economist of productivity and entrepreneurship",
+  "w": "v",
+  "y": "1922–2017",
+  "names": {},
+  "roles": {
+   "it": "Economista della produttività e dell'imprenditorialità",
+   "es": "Economista de la productividad y el emprendimiento",
+   "la": "Rerum oeconomicarum doctor"
+  }
+ },
+ "caesar": {
+  "n": "Julius Caesar",
+  "i": "JC",
+  "r": "Roman general, statesman and author",
+  "w": "a",
+  "y": "100–44 BC",
+  "names": {
+   "it": "Giulio Cesare",
+   "es": "Julio César",
+   "la": "C. Iulius Caesar"
+  },
+  "roles": {
+   "it": "Generale, statista e scrittore romano",
+   "es": "General, estadista y escritor romano",
+   "la": "Imperator et scriptor Romanus"
+  }
+ },
+ "ebbinghaus": {
+  "n": "Hermann Ebbinghaus",
+  "i": "HE",
+  "r": "Psychologist, pioneer of the experimental study of memory",
+  "w": "a",
+  "y": "1850–1909",
+  "names": {},
+  "roles": {
+   "it": "Psicologo, pioniere dello studio sperimentale della memoria",
+   "es": "Psicólogo, pionero del estudio experimental de la memoria",
+   "la": "Psychologus, memoriae investigator"
+  }
+ },
+ "wollstonecraft": {
+  "n": "Mary Wollstonecraft",
+  "i": "MW",
+  "r": "English philosopher and advocate of women's rights",
+  "w": "a",
+  "y": "1759–1797",
+  "names": {},
+  "roles": {
+   "it": "Filosofa inglese, sostenitrice dei diritti delle donne",
+   "es": "Filósofa inglesa, defensora de los derechos de las mujeres",
+   "la": "Philosopha Britannica"
+  }
+ },
+ "bernays": {
+  "n": "Edward Bernays",
+  "i": "EB",
+  "r": "Public relations pioneer and author",
+  "w": "m",
+  "y": "1891–1995",
+  "names": {},
+  "roles": {
+   "it": "Pioniere delle relazioni pubbliche e autore",
+   "es": "Pionero de las relaciones públicas y autor",
+   "la": "Opinionis publicae artifex"
+  }
+ },
+ "ericsson": {
+  "n": "Anders Ericsson",
+  "i": "AE",
+  "r": "Psychologist of expertise and deliberate practice",
+  "w": "m",
+  "y": "1947–2020",
+  "names": {},
+  "roles": {
+   "it": "Psicologo della competenza e della pratica deliberata",
+   "es": "Psicólogo de la pericia y la práctica deliberada",
+   "la": "Psychologus, peritiae investigator"
+  }
+ },
+ "cain": {
+  "n": "Susan Cain",
+  "i": "SC",
+  "r": "Author and speaker on introversion",
+  "w": "m",
+  "y": "b. 1968",
+  "names": {},
+  "roles": {
+   "it": "Autrice e conferenziera sull'introversione",
+   "es": "Autora y conferenciante sobre la introversión",
+   "la": "Scriptrix de ingeniis tacitis"
+  }
  }
 }
