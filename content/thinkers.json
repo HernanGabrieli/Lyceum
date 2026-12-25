@@ -5979,5 +5979,135 @@
    "es": "Autora y conferenciante sobre la introversión",
    "la": "Scriptrix de ingeniis tacitis"
   }
+ },
+ "levie": {
+  "n": "Aaron Levie",
+  "i": "AL",
+  "r": "Co-founder and CEO of Box",
+  "w": "v",
+  "y": "21st c.",
+  "names": {},
+  "roles": {
+   "it": "Cofondatore e CEO di Box",
+   "es": "Cofundador y CEO de Box",
+   "la": "Societatis Box conditor"
+  }
+ },
+ "amabile": {
+  "n": "Teresa Amabile",
+  "i": "TA",
+  "r": "Psychologist of creativity and work, Harvard Business School",
+  "w": "v",
+  "y": "b. 1950",
+  "names": {},
+  "roles": {
+   "it": "Psicologa della creatività e del lavoro, Harvard Business School",
+   "es": "Psicóloga de la creatividad y el trabajo, Harvard Business School",
+   "la": "Ingenii et laboris investigatrix"
+  }
+ },
+ "olson": {
+  "n": "Mancur Olson",
+  "i": "MO",
+  "r": "Economist of groups and institutions, University of Maryland",
+  "w": "v",
+  "y": "1932–1998",
+  "names": {},
+  "roles": {
+   "it": "Economista dei gruppi e delle istituzioni, Università del Maryland",
+   "es": "Economista de los grupos y las instituciones, Universidad de Maryland",
+   "la": "Rerum oeconomicarum doctor"
+  }
+ },
+ "thaler": {
+  "n": "Richard Thaler",
+  "i": "RT",
+  "r": "Behavioural economist, Nobel laureate",
+  "w": "v",
+  "y": "b. 1945",
+  "names": {},
+  "roles": {
+   "it": "Economista comportamentale, premio Nobel",
+   "es": "Economista conductual, premio Nobel",
+   "la": "Rerum oeconomicarum doctor"
+  }
+ },
+ "dogen": {
+  "n": "Dogen",
+  "i": "DG",
+  "r": "Japanese Zen master, founder of the Soto school in Japan",
+  "w": "a",
+  "y": "1200–1253",
+  "names": {},
+  "roles": {
+   "it": "Maestro zen giapponese, fondatore della scuola Soto in Giappone",
+   "es": "Maestro zen japonés, fundador de la escuela Soto en Japón",
+   "la": "Magister Iaponicus"
+  }
+ },
+ "dbernoulli": {
+  "n": "Daniel Bernoulli",
+  "i": "DB",
+  "r": "Swiss mathematician and physicist",
+  "w": "a",
+  "y": "1700–1782",
+  "names": {},
+  "roles": {
+   "it": "Matematico e fisico svizzero",
+   "es": "Matemático y físico suizo",
+   "la": "Mathematicus et physicus Helveticus"
+  }
+ },
+ "clarkson": {
+  "n": "Thomas Clarkson",
+  "i": "TC",
+  "r": "English abolitionist campaigner",
+  "w": "a",
+  "y": "1760–1846",
+  "names": {},
+  "roles": {
+   "it": "Attivista abolizionista inglese",
+   "es": "Activista abolicionista inglés",
+   "la": "Servitutis adversarius Anglus"
+  }
+ },
+ "loehr": {
+  "n": "Jim Loehr",
+  "i": "JL",
+  "r": "Performance psychologist and author",
+  "w": "m",
+  "y": "20th–21st c.",
+  "names": {},
+  "roles": {
+   "it": "Psicologo della prestazione e autore",
+   "es": "Psicólogo del rendimiento y autor",
+   "la": "Psychologus et scriptor"
+  }
+ },
+ "karrass": {
+  "n": "Chester Karrass",
+  "i": "CK",
+  "r": "Negotiation trainer and author",
+  "w": "m",
+  "y": "20th–21st c.",
+  "names": {},
+  "roles": {
+   "it": "Formatore di negoziazione e autore",
+   "es": "Formador en negociación y autor",
+   "la": "Negotiandi magister et scriptor"
+  }
+ },
+ "milkman": {
+  "n": "Katy Milkman",
+  "i": "KM",
+  "r": "Behavioural scientist and author, Wharton School",
+  "w": "m",
+  "y": "21st c.",
+  "names": {},
+  "roles": {
+   "it": "Scienziata del comportamento e autrice, Wharton School",
+   "es": "Científica del comportamiento y autora, Wharton School",
+   "la": "Morum investigatrix et scriptrix"
+  }
  }
 }

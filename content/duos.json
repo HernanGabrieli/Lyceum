@@ -2241,5 +2241,46 @@
    "es": "Lao Tse: al mejor líder apenas se le nota. Collins: las empresas duraderas tenían al frente a personas modestas y decididas. Cain: los jefes callados sacan a la luz las ideas de los equipos activos. Tres caminos hacia una advertencia: no confundas presencia con liderazgo.",
    "la": "Dux optimus minimum strepitum facit."
   }
+ },
+ {
+  "ids": [
+   "a179",
+   "v216",
+   "m125"
+  ],
+  "th": "focus",
+  "br": {
+   "en": "Dogen: bring full care to the humblest task. Amabile: let people see that the task moved forward. Loehr: recover, or the care runs out. Daily work keeps its force through attention, progress and rest, and it weakens when any one is missing.",
+   "it": "Dogen: metti piena cura nel compito più umile. Amabile: fai vedere alle persone che il lavoro è avanzato. Loehr: recupera, o la cura si esaurisce. Il lavoro quotidiano mantiene la sua forza con attenzione, progresso e riposo, e si indebolisce quando uno dei tre manca.",
+   "es": "Dogen: pon todo el cuidado en la tarea más humilde. Amabile: haz que la gente vea que el trabajo avanzó. Loehr: recupérate, o el cuidado se agota. El trabajo diario mantiene su fuerza con atención, avance y descanso, y se debilita cuando falta uno de los tres.",
+   "la": "Cura, progressus, quies: his tribus labor viget."
+  }
+ },
+ {
+  "ids": [
+   "a180",
+   "v218",
+   "m126"
+  ],
+  "th": "money",
+  "br": {
+   "en": "Karrass: aim higher and you tend to settle higher. Thaler: the highest bidder has often paid too much. Bernoulli: what a sum is worth depends on what you already own. Ambition sets the target; your own position should set the limit.",
+   "it": "Karrass: punta più in alto e tenderai a chiudere più in alto. Thaler: chi offre di più ha spesso pagato troppo. Bernoulli: il valore di una somma dipende da ciò che già possiedi. L'ambizione fissa l'obiettivo; la tua posizione dovrebbe fissare il limite.",
+   "es": "Karrass: apunta más alto y tenderás a cerrar más alto. Thaler: quien más puja a menudo ha pagado de más. Bernoulli: lo que vale una suma depende de lo que ya posees. La ambición fija el objetivo; tu propia posición debería fijar el límite.",
+   "la": "Spes metam ponit, res tua modum."
+  }
+ },
+ {
+  "ids": [
+   "a181",
+   "v217"
+  ],
+  "th": "power",
+  "br": {
+   "en": "Olson explains why large groups with a common interest stay still: each member waits for the others. Clarkson shows a way through: divide the cause into local committees small enough for every absence to be noticed.",
+   "it": "Olson spiega perché i grandi gruppi con un interesse comune restano fermi: ciascuno aspetta gli altri. Clarkson mostra una via d'uscita: dividere la causa in comitati locali abbastanza piccoli perché ogni assenza si noti.",
+   "es": "Olson explica por qué los grandes grupos con un interés común se quedan quietos: cada uno espera a los demás. Clarkson muestra una salida: dividir la causa en comités locales lo bastante pequeños para que se note cada ausencia.",
+   "la": "Magna turba cessat, parvus coetus agit."
+  }
  }
 ]

@@ -1435,5 +1435,36 @@
    "m124": "https://en.wikipedia.org/wiki/Quiet:_The_Power_of_Introverts_in_a_World_That_Can%27t_Stop_Talking"
   },
   "note": "Ten new thinkers: commons, normalized risk, cooperation, cost disease, clemency, spacing, dependence, custom, deliberate practice, quiet leadership"
+ },
+ {
+  "at": "2026-12-25T14:33:36Z",
+  "batch": "2026-12-25-01",
+  "by": "lyceum-curator",
+  "ids": [
+   "v215",
+   "v216",
+   "v217",
+   "v218",
+   "a179",
+   "a180",
+   "a181",
+   "m125",
+   "m126",
+   "m127"
+  ],
+  "verified": 10,
+  "sources": {
+   "v215": "https://www.fastcompany.com/1835983/simplicity-thesis",
+   "v216": "https://www.library.hbs.edu/working-knowledge/how-small-wins-unleash-creativity",
+   "v217": "https://en.wikipedia.org/wiki/The_Logic_of_Collective_Action",
+   "v218": "https://www.npr.org/sections/planet-money/2025/11/11/g-s1-96954/how-to-avoid-the-winners-curse",
+   "a179": "https://wwzc.org/tenzo-kyokun-instructions-tenzo/",
+   "a180": "https://cw.fel.cvut.cz/b191/_media/courses/xp36vpd/bernoulli-theorymeasurementofrisk.pdf",
+   "a181": "https://www.gutenberg.org/cache/epub/12507/pg12507.html",
+   "m125": "https://www.simonandschuster.com/books/The-Power-of-Full-Engagement/Jim-Loehr/9780743226745",
+   "m126": "https://libcat.library.tamu.edu/Record/in00001111074/Description",
+   "m127": "https://npr.org/2021/05/14/996939779/a-behavioral-scientists-advice-for-changing-your-life"
+  },
+  "note": "10 cards, 10 verified; trios on focus and money, duo on power; 9 names from outside the roster"
  }
 ]

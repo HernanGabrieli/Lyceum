@@ -17726,5 +17726,354 @@
   },
   "added": "2026-12-24T08:00:00Z",
   "batch": "2026-12-24-01"
+ },
+ {
+  "id": "v215",
+  "t": "levie",
+  "era": "2012",
+  "src": "The Simplicity Thesis, Fast Company, 2012",
+  "h": "If a rival can make your product simpler to use, your lead is on loan.",
+  "b": "Levie argued that markets drift toward whoever delivers the most value with the least complexity. Every extra step, screen or supplier the customer must manage is an opening for a newcomer. Simplicity is also a moving target: companies that once won by being easy added layers over the years and lost ground to lighter rivals. The work of removing therefore never ends, even for the leader.",
+  "d": "Walk through your main product as a first-time customer and count every step. Remove one this month, and name the person who will repeat the count each quarter.",
+  "tg": [
+   "building",
+   "strategy"
+  ],
+  "v": true,
+  "source_url": "https://www.fastcompany.com/1835983/simplicity-thesis",
+  "note": "The original page was found by search but refused automated reading; text and author checked on a repost dated 5 May 2012 (ibusinessreport.blogspot.com) and the m100group.com entry of 3 May 2012.",
+  "tr": {
+   "it": [
+    "Se un rivale può rendere il tuo prodotto più semplice da usare, il tuo vantaggio è in prestito.",
+    "Levie sostenne che i mercati si spostano verso chi offre il massimo valore con la minima complessità. Ogni passaggio, schermata o fornitore in più che il cliente deve gestire è un varco per un nuovo arrivato. La semplicità è anche un bersaglio mobile: aziende che avevano vinto perché facili hanno aggiunto strati negli anni e perso terreno contro rivali più leggeri. Il lavoro di togliere quindi non finisce mai, nemmeno per il leader.",
+    "Percorri il tuo prodotto principale come un cliente alla prima volta e conta ogni passaggio. Eliminane uno questo mese e indica chi ripeterà il conteggio ogni trimestre.",
+    "The Simplicity Thesis, Fast Company, 2012"
+   ],
+   "es": [
+    "Si un rival puede hacer tu producto más fácil de usar, tu ventaja es prestada.",
+    "Levie sostuvo que los mercados se inclinan hacia quien ofrece el máximo valor con la mínima complejidad. Cada paso, pantalla o proveedor de más que el cliente debe gestionar es una puerta abierta para un recién llegado. La simplicidad es además un blanco móvil: empresas que ganaron por ser fáciles añadieron capas con los años y perdieron terreno ante rivales más ligeros. Por eso el trabajo de quitar nunca termina, ni siquiera para el líder.",
+    "Recorre tu producto principal como un cliente primerizo y cuenta cada paso. Elimina uno este mes y nombra a quien repetirá el recuento cada trimestre.",
+    "The Simplicity Thesis, Fast Company, 2012"
+   ],
+   "la": [
+    "Quod simplicius est, id vincit."
+   ]
+  },
+  "added": "2026-12-25T08:00:00Z",
+  "batch": "2026-12-25-01"
+ },
+ {
+  "id": "v216",
+  "t": "amabile",
+  "era": "2011",
+  "src": "The Progress Principle, with Steven Kramer, 2011",
+  "h": "Nothing lifts a working day like visible progress on work that matters.",
+  "b": "Amabile and Kramer analysed nearly 12,000 daily diary entries from more than 200 professionals on project teams. The best days were not marked by praise or bonuses but by a step forward in meaningful work, often a small one. Setbacks had the opposite effect, and a strong one. The manager's daily task follows: clear obstacles, supply what is missing and protect the chance to advance.",
+  "d": "End today by asking each team member what moved forward and what blocked them. Remove one of those blocks before noon tomorrow, and tell them it is gone.",
+  "tg": [
+   "leadership",
+   "focus"
+  ],
+  "v": true,
+  "source_url": "https://www.library.hbs.edu/working-knowledge/how-small-wins-unleash-creativity",
+  "note": "Second source: American Management Association, The Worth of Small Wins (amanet.org). Harvard Business Review Press, 2011.",
+  "tr": {
+   "it": [
+    "Nulla solleva una giornata di lavoro quanto un progresso visibile in un lavoro che conta.",
+    "Amabile e Kramer analizzarono quasi 12.000 pagine di diario quotidiano di oltre 200 professionisti in team di progetto. I giorni migliori non erano segnati da elogi o premi, ma da un passo avanti in un lavoro significativo, spesso piccolo. Le battute d'arresto avevano l'effetto opposto, e forte. Ne deriva il compito quotidiano del manager: togliere ostacoli, fornire ciò che manca e proteggere la possibilità di avanzare.",
+    "Chiudi la giornata chiedendo a ogni membro del team che cosa è andato avanti e che cosa lo ha bloccato. Rimuovi uno di quei blocchi entro domani a mezzogiorno e comunicalo.",
+    "The Progress Principle, con Steven Kramer, 2011"
+   ],
+   "es": [
+    "Nada mejora tanto una jornada como un avance visible en un trabajo que importa.",
+    "Amabile y Kramer analizaron casi 12.000 entradas de diario de más de 200 profesionales en equipos de proyecto. Los mejores días no se distinguían por elogios ni primas, sino por un paso adelante en un trabajo con sentido, a menudo pequeño. Los retrocesos tenían el efecto contrario, y era fuerte. De ahí la tarea diaria del directivo: despejar obstáculos, aportar lo que falta y proteger la posibilidad de avanzar.",
+    "Termina el día preguntando a cada miembro del equipo qué avanzó y qué lo frenó. Elimina uno de esos frenos antes del mediodía de mañana y comunícaselo.",
+    "The Progress Principle, con Steven Kramer, 2011"
+   ],
+   "la": [
+    "Parvi progressus animum cotidie alunt."
+   ]
+  },
+  "added": "2026-12-25T08:00:00Z",
+  "batch": "2026-12-25-01"
+ },
+ {
+  "id": "v217",
+  "t": "olson",
+  "era": "1965",
+  "src": "The Logic of Collective Action, 1965",
+  "h": "A goal that everyone shares is often a goal that nobody works for.",
+  "b": "Olson challenged the belief that people with a common interest will naturally act on it. If the benefit reaches everyone, each member gains by letting others pay the cost, and the larger the group, the less one contribution seems to matter. Small groups, and those that reserve some reward for contributors, organise more easily. That is why a compact minority can prevail over a large, silent majority.",
+  "d": "Take one shared goal that is drifting. Split it among groups of five or fewer, and attach a benefit that only those who contribute will receive.",
+  "tg": [
+   "power",
+   "strategy"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/The_Logic_of_Collective_Action",
+  "note": "Second source: Stanford Encyclopedia of Philosophy, The Free Rider Problem. Harvard University Press, 1965. Later scholars dispute how far concentrated interests dominate policy.",
+  "tr": {
+   "it": [
+    "Un obiettivo che tutti condividono è spesso un obiettivo per cui nessuno lavora.",
+    "Olson contestò l'idea che persone con un interesse comune agiscano spontaneamente per realizzarlo. Se il beneficio arriva a tutti, a ciascuno conviene lasciare il costo agli altri, e più il gruppo è grande, meno sembra contare il singolo contributo. I gruppi piccoli, e quelli che riservano un premio a chi contribuisce, si organizzano più facilmente. Per questo una minoranza compatta può prevalere su una maggioranza ampia e silenziosa.",
+    "Prendi un obiettivo comune che sta andando alla deriva. Dividilo tra gruppi di cinque persone al massimo e collegalo a un beneficio riservato a chi contribuisce.",
+    "La logica dell'azione collettiva, 1965"
+   ],
+   "es": [
+    "Una meta que todos comparten es a menudo una meta por la que nadie trabaja.",
+    "Olson cuestionó la creencia de que quienes tienen un interés común actuarán por él de forma natural. Si el beneficio llega a todos, a cada uno le conviene que otros paguen el coste, y cuanto mayor es el grupo, menos parece importar una aportación. Los grupos pequeños, y los que reservan alguna recompensa a quien contribuye, se organizan con más facilidad. Por eso una minoría compacta puede imponerse a una mayoría amplia y silenciosa.",
+    "Toma una meta compartida que esté a la deriva. Repártela entre grupos de cinco personas como máximo y vincúlala a un beneficio que solo reciban quienes contribuyan.",
+    "La lógica de la acción colectiva, 1965"
+   ],
+   "la": [
+    "Quod omnium interest, saepe nemo curat."
+   ]
+  },
+  "added": "2026-12-25T08:00:00Z",
+  "batch": "2026-12-25-01"
+ },
+ {
+  "id": "v218",
+  "t": "thaler",
+  "era": "1988",
+  "src": "Anomalies: The Winner's Curse, Journal of Economic Perspectives, 1988",
+  "h": "In an auction, the winner is often the bidder who overestimated most.",
+  "b": "Thaler took up a puzzle first described by oil engineers in 1971. When many companies bid for the same field, their estimates scatter around its true worth, and the highest estimate tends to win. Unless bidders correct for this, victory itself suggests that they paid too much. More rivals make the danger greater, so caution should rise with competition, just when the urge to win pushes the other way.",
+  "d": "Before your next competitive bid or hire, write down your walk-away price. Lower it if more rivals join, and let someone outside the deal hold you to it.",
+  "tg": [
+   "money",
+   "risk"
+  ],
+  "v": true,
+  "source_url": "https://www.npr.org/sections/planet-money/2025/11/11/g-s1-96954/how-to-avoid-the-winners-curse",
+  "note": "Second source: the article itself, Journal of Economic Perspectives 2(1), 1988, pp. 191–202 (copy at stafforini.com). The idea was first set out by Capen, Clapp and Campbell, 1971.",
+  "tr": {
+   "it": [
+    "In un'asta vince spesso chi ha sopravvalutato di più.",
+    "Thaler riprese un enigma descritto per la prima volta da ingegneri petroliferi nel 1971. Quando molte aziende fanno offerte per lo stesso giacimento, le stime si distribuiscono attorno al valore reale e tende a vincere la più alta. Se chi offre non corregge questo effetto, la vittoria stessa suggerisce che ha pagato troppo. Più rivali aumentano il pericolo: la cautela dovrebbe crescere con la concorrenza, proprio quando la voglia di vincere spinge in senso opposto.",
+    "Prima della prossima gara o assunzione contesa, scrivi il prezzo oltre il quale rinunci. Abbassalo se arrivano altri rivali e chiedi a una persona esterna di fartelo rispettare.",
+    "Anomalies: The Winner's Curse, Journal of Economic Perspectives, 1988"
+   ],
+   "es": [
+    "En una subasta suele ganar quien más ha sobrestimado.",
+    "Thaler retomó un enigma descrito por primera vez por ingenieros petroleros en 1971. Cuando muchas empresas pujan por el mismo yacimiento, sus estimaciones se dispersan en torno al valor real y tiende a ganar la más alta. Si los postores no corrigen este efecto, la propia victoria sugiere que pagaron de más. Más rivales agravan el peligro: la cautela debería crecer con la competencia, justo cuando las ganas de ganar empujan en sentido contrario.",
+    "Antes de tu próxima puja o contratación disputada, escribe el precio al que te retiras. Bájalo si aparecen más rivales y pide a alguien ajeno que te obligue a cumplirlo.",
+    "Anomalies: The Winner's Curse, Journal of Economic Perspectives, 1988"
+   ],
+   "la": [
+    "Qui plurimum licetur, saepe nimis solvit."
+   ]
+  },
+  "added": "2026-12-25T08:00:00Z",
+  "batch": "2026-12-25-01"
+ },
+ {
+  "id": "a179",
+  "t": "dogen",
+  "era": "1237",
+  "src": "Tenzo Kyokun (Instructions for the Cook), 1237",
+  "h": "Give the plain task the same care as the splendid one.",
+  "b": "Dogen, a Zen abbot, wrote a manual for the monastery cook and treated the kitchen as a place of practice equal to any other. The cook should wash the rice with his own hands, watch it with his own eyes, and handle wild greens as sincerely as rich ingredients. Poor material does not excuse carelessness, and fine material does not replace attention. Quality begins in the person, before the ingredients.",
+  "d": "Choose the dullest task on today's list. Do it yourself, without a second screen, to the standard you would apply to work your most important client will see.",
+  "tg": [
+   "focus",
+   "character"
+  ],
+  "v": true,
+  "source_url": "https://wwzc.org/tenzo-kyokun-instructions-tenzo/",
+  "note": "Full English translation, with the closing date of spring 1237. Second source: Wikipedia, Tenzo Kyōkun.",
+  "tr": {
+   "it": [
+    "Dedica al compito umile la stessa cura che dai a quello splendido.",
+    "Dogen, abate zen, scrisse un manuale per il cuoco del monastero e considerò la cucina un luogo di pratica pari a ogni altro. Il cuoco deve lavare il riso con le proprie mani, sorvegliarlo con i propri occhi e trattare le erbe selvatiche con la stessa sincerità degli ingredienti ricchi. La materia povera non giustifica la trascuratezza, e quella pregiata non sostituisce l'attenzione. La qualità comincia dalla persona, prima che dagli ingredienti.",
+    "Scegli il compito più noioso della lista di oggi. Svolgilo di persona, senza un secondo schermo, con lo standard che useresti per un lavoro destinato al tuo cliente più importante.",
+    "Tenzo Kyokun (Istruzioni per il cuoco), 1237"
+   ],
+   "es": [
+    "Pon en la tarea humilde el mismo cuidado que en la espléndida.",
+    "Dogen, abad zen, escribió un manual para el cocinero del monasterio y trató la cocina como un lugar de práctica igual a cualquier otro. El cocinero debe lavar el arroz con sus propias manos, vigilarlo con sus propios ojos y tratar las hierbas silvestres con la misma sinceridad que los ingredientes ricos. La materia pobre no excusa el descuido, y la buena no sustituye a la atención. La calidad empieza en la persona, antes que en los ingredientes.",
+    "Elige la tarea más aburrida de tu lista de hoy. Hazla tú mismo, sin una segunda pantalla, con el nivel que exigirías a un trabajo para tu cliente más importante.",
+    "Tenzo Kyokun (Instrucciones para el cocinero), 1237"
+   ],
+   "la": [
+    "Vilia et pretiosa pari cura tracta."
+   ]
+  },
+  "added": "2026-12-25T08:00:00Z",
+  "batch": "2026-12-25-01"
+ },
+ {
+  "id": "a180",
+  "t": "dbernoulli",
+  "era": "1738",
+  "src": "Exposition of a New Theory on the Measurement of Risk, 1738",
+  "h": "The same sum is worth more to the person who has less.",
+  "b": "Bernoulli imagined a poor man holding a ticket with even odds of 20,000 ducats or nothing. The average is 10,000, yet he may be wise to sell for 9,000, and a rich man wise to buy. Each extra coin adds less satisfaction as wealth grows, so a risk has no single price. The same reasoning explains why one merchant should insure a cargo and another can afford not to.",
+  "d": "Before accepting a gamble, express the worst loss as a share of what you own, not as an amount. If that share would change how you live or operate, insure it or decline.",
+  "tg": [
+   "money",
+   "risk"
+  ],
+  "v": true,
+  "source_url": "https://cw.fel.cvut.cz/b191/_media/courses/xp36vpd/bernoulli-theorymeasurementofrisk.pdf",
+  "note": "English translation by Louise Sommer, Econometrica, 1954; passages read through search excerpts. Second source for the date, the utility argument and the insurance case: Ben Lynn, Stanford (theory.stanford.edu/~blynn/pr/utility.html).",
+  "tr": {
+   "it": [
+    "La stessa somma vale di più per chi ha di meno.",
+    "Bernoulli immaginò un uomo povero con un biglietto che offre pari probabilità di 20.000 ducati o nulla. La media è 10.000, eppure può essere saggio per lui venderlo a 9.000, e per un ricco comprarlo. Ogni moneta in più aggiunge meno soddisfazione man mano che la ricchezza cresce, quindi un rischio non ha un prezzo unico. Lo stesso ragionamento spiega perché un mercante deve assicurare il carico e un altro può farne a meno.",
+    "Prima di accettare un azzardo, esprimi la perdita peggiore come quota di ciò che possiedi, non come importo. Se quella quota cambierebbe il tuo modo di vivere o di operare, assicurati o rinuncia.",
+    "Specimen theoriae novae de mensura sortis, 1738"
+   ],
+   "es": [
+    "La misma suma vale más para quien tiene menos.",
+    "Bernoulli imaginó a un hombre pobre con un billete que ofrece las mismas probabilidades de ganar 20.000 ducados o nada. La media es 10.000, pero puede ser sensato que lo venda por 9.000, y que un rico lo compre. Cada moneda adicional aporta menos satisfacción a medida que crece la riqueza, así que un riesgo no tiene un precio único. El mismo razonamiento explica por qué un mercader debe asegurar su carga y otro puede prescindir de ello.",
+    "Antes de aceptar una apuesta, expresa la peor pérdida como parte de lo que posees, no como importe. Si esa parte cambiaría tu forma de vivir o de operar, asegúrala o renuncia.",
+    "Specimen theoriae novae de mensura sortis, 1738"
+   ],
+   "la": [
+    "Eadem pecunia non omnibus idem valet."
+   ]
+  },
+  "added": "2026-12-25T08:00:00Z",
+  "batch": "2026-12-25-01"
+ },
+ {
+  "id": "a181",
+  "t": "clarkson",
+  "era": "1808",
+  "src": "The History of the Abolition of the African Slave-Trade, 1808",
+  "h": "Sympathy changes nothing until someone organises it.",
+  "b": "Clarkson helped found the London committee against the slave trade in 1787, then spent years on horseback gathering testimony in the ports. On his journeys he also encouraged local committees, so that people who disapproved in private had neighbours to act with. Parliament rejected the cause repeatedly before it banned the British trade in 1807. His history of the campaign shows conviction turning into structure, town by town.",
+  "d": "For a change you support, list ten people who already agree. Ask three of them to form local groups, each with a date, a task and a name in charge.",
+  "tg": [
+   "power",
+   "persuasion"
+  ],
+  "v": true,
+  "source_url": "https://www.gutenberg.org/cache/epub/12507/pg12507.html",
+  "note": "Primary text, volume II, with the 1788–89 journeys and the forming of committees. Second source: Wikipedia, Thomas Clarkson, for the 1787 committee, the 1807 Act and the 1808 publication.",
+  "tr": {
+   "it": [
+    "La simpatia per una causa non cambia nulla finché qualcuno non la organizza.",
+    "Clarkson contribuì a fondare nel 1787 il comitato di Londra contro la tratta degli schiavi, poi passò anni a cavallo a raccogliere testimonianze nei porti. Nei suoi viaggi incoraggiò anche comitati locali, così che chi disapprovava in privato avesse vicini con cui agire. Il Parlamento respinse più volte la causa prima di vietare la tratta britannica nel 1807. La sua storia della campagna mostra la convinzione che diventa struttura, città dopo città.",
+    "Per un cambiamento che sostieni, elenca dieci persone già d'accordo. Chiedi a tre di loro di formare gruppi locali, ciascuno con una data, un compito e un responsabile.",
+    "The History of the Abolition of the African Slave-Trade, 1808"
+   ],
+   "es": [
+    "La simpatía por una causa no cambia nada hasta que alguien la organiza.",
+    "Clarkson ayudó a fundar en 1787 el comité de Londres contra la trata de esclavos y después pasó años a caballo reuniendo testimonios en los puertos. En sus viajes alentó también comités locales, para que quienes la desaprobaban en privado tuvieran vecinos con los que actuar. El Parlamento rechazó la causa varias veces antes de prohibir la trata británica en 1807. Su historia de la campaña muestra cómo la convicción se vuelve estructura, ciudad a ciudad.",
+    "Para un cambio que apoyas, enumera diez personas que ya estén de acuerdo. Pide a tres que formen grupos locales, cada uno con una fecha, una tarea y un responsable.",
+    "The History of the Abolition of the African Slave-Trade, 1808"
+   ],
+   "la": [
+    "Misericordia sine ordine nihil mutat."
+   ]
+  },
+  "added": "2026-12-25T08:00:00Z",
+  "batch": "2026-12-25-01"
+ },
+ {
+  "id": "m125",
+  "t": "loehr",
+  "era": "2003",
+  "src": "The Power of Full Engagement, with Tony Schwartz, 2003",
+  "h": "Manage your energy, not only your hours.",
+  "b": "Loehr trained elite athletes before he and Schwartz applied the same lesson to executives. Performance depends less on the time given to a task than on the energy brought to it, and energy is physical, emotional, mental and a matter of purpose. Like a muscle, it grows through effort followed by recovery. A day of unbroken strain fills the calendar and empties the person who must work through it.",
+  "d": "Mark the two hours when you are sharpest and book your hardest work there. After each ninety minutes of effort, take ten minutes away from every screen.",
+  "tg": [
+   "focus",
+   "character"
+  ],
+  "v": true,
+  "source_url": "https://www.simonandschuster.com/books/The-Power-of-Full-Engagement/Jim-Loehr/9780743226745",
+  "note": "Second sources: University of North Texas library catalogue (Free Press, 2003); Farnam Street summary (fs.blog). The ninety-minute interval in the action is a practical suggestion of the curator.",
+  "tr": {
+   "it": [
+    "Gestisci la tua energia, non soltanto le tue ore.",
+    "Loehr allenò atleti di alto livello prima di applicare con Schwartz la stessa lezione ai dirigenti. La prestazione dipende meno dal tempo dedicato a un compito che dall'energia che vi si porta, e l'energia è fisica, emotiva, mentale e legata a uno scopo. Come un muscolo, cresce con lo sforzo seguito dal recupero. Una giornata di tensione continua riempie l'agenda e svuota la persona che deve attraversarla.",
+    "Individua le due ore in cui sei più lucido e riservale al lavoro più difficile. Dopo ogni novanta minuti di sforzo, concediti dieci minuti lontano da ogni schermo.",
+    "The Power of Full Engagement, con Tony Schwartz, 2003"
+   ],
+   "es": [
+    "Gestiona tu energía, no solo tus horas.",
+    "Loehr entrenó a deportistas de élite antes de aplicar con Schwartz la misma lección a los directivos. El rendimiento depende menos del tiempo dedicado a una tarea que de la energía que se pone en ella, y la energía es física, emocional, mental y ligada a un propósito. Como un músculo, crece con el esfuerzo seguido de recuperación. Un día de tensión continua llena la agenda y vacía a la persona que debe recorrerlo.",
+    "Identifica las dos horas en que estás más lúcido y reserva para ellas el trabajo más difícil. Tras cada noventa minutos de esfuerzo, pasa diez lejos de toda pantalla.",
+    "The Power of Full Engagement, con Tony Schwartz, 2003"
+   ],
+   "la": [
+    "Vires, non horas, dispensa."
+   ]
+  },
+  "added": "2026-12-25T08:00:00Z",
+  "batch": "2026-12-25-01"
+ },
+ {
+  "id": "m126",
+  "t": "karrass",
+  "era": "1970",
+  "src": "The Negotiating Game, 1970",
+  "h": "Negotiators who expect more tend to settle for more.",
+  "b": "Karrass tested negotiators in a controlled experiment and found that those who came with higher aspirations won better settlements. Expectation works from within: it shapes the opening demand, the size of each concession and the moment one feels satisfied. People who expect little stop early and call it realism. The aim still needs grounds, because an ambition nobody can justify raises the risk of deadlock.",
+  "d": "Before your next negotiation, write three figures: target, opening and limit. Raise the target by a tenth, then find two facts that justify it to the other side.",
+  "tg": [
+   "persuasion",
+   "money"
+  ],
+  "v": true,
+  "source_url": "https://libcat.library.tamu.edu/Record/in00001111074/Description",
+  "note": "The catalogue confirms the 1970 Crowell edition. The finding was confirmed in indexed excerpts of the book and in Karrass's later Give and Take. Later research (Emerald, 2003) finds the advantage is not guaranteed when both sides aim equally high.",
+  "tr": {
+   "it": [
+    "Chi negozia aspettandosi di più tende a ottenere di più.",
+    "Karrass mise alla prova dei negoziatori in un esperimento controllato e trovò che chi arrivava con aspirazioni più alte otteneva accordi migliori. L'aspettativa agisce dall'interno: determina la richiesta iniziale, l'ampiezza di ogni concessione e il momento in cui ci si sente soddisfatti. Chi si aspetta poco si ferma presto e lo chiama realismo. L'obiettivo ha comunque bisogno di basi, perché un'ambizione che nessuno sa giustificare aumenta il rischio di stallo.",
+    "Prima della prossima trattativa scrivi tre cifre: obiettivo, apertura e limite. Alza l'obiettivo di un decimo, poi trova due fatti che lo giustifichino davanti alla controparte.",
+    "The Negotiating Game, 1970"
+   ],
+   "es": [
+    "Quien negocia esperando más tiende a conseguir más.",
+    "Karrass puso a prueba a negociadores en un experimento controlado y halló que quienes llegaban con aspiraciones más altas lograban mejores acuerdos. La expectativa actúa desde dentro: determina la petición inicial, el tamaño de cada concesión y el momento en que uno se siente satisfecho. Quien espera poco se detiene pronto y lo llama realismo. Aun así, la meta necesita fundamento, porque una ambición que nadie puede justificar aumenta el riesgo de bloqueo.",
+    "Antes de tu próxima negociación escribe tres cifras: objetivo, apertura y límite. Sube el objetivo una décima parte y busca dos hechos que lo justifiquen ante la otra parte.",
+    "The Negotiating Game, 1970"
+   ],
+   "la": [
+    "Qui plus sperat, plus saepe aufert."
+   ]
+  },
+  "added": "2026-12-25T08:00:00Z",
+  "batch": "2026-12-25-01"
+ },
+ {
+  "id": "m127",
+  "t": "milkman",
+  "era": "2021",
+  "src": "How to Change, 2021",
+  "h": "Launch a change on a date that feels like a new chapter.",
+  "b": "Milkman and her colleagues found that gym visits and searches about dieting rise at the start of a week, a month or a year; gym visits also rise after a birthday. Such dates let people leave past failures with a former self and look at the larger goal. The lift is real but brief, so it serves to start, not to sustain. A break can also harm a routine that was already working.",
+  "d": "Pick the next natural break in your calendar and start one postponed change on it. Before that day, decide what will carry the habit through its second week.",
+  "tg": [
+   "character"
+  ],
+  "v": true,
+  "source_url": "https://npr.org/2021/05/14/996939779/a-behavioral-scientists-advice-for-changing-your-life",
+  "note": "Second source: Dai, Milkman and Riis, The Fresh Start Effect, Management Science, 2014 (copy at anderson-review.ucla.edu). The limits of the effect come from Milkman's interviews with Wharton and the APA.",
+  "tr": {
+   "it": [
+    "Avvia un cambiamento in una data che sembri un nuovo capitolo.",
+    "Milkman e i suoi colleghi scoprirono che le visite in palestra e le ricerche sulle diete aumentano all'inizio di una settimana, di un mese o di un anno; le visite in palestra crescono anche dopo un compleanno. Queste date permettono di lasciare i fallimenti a un sé precedente e di guardare all'obiettivo più grande. La spinta è reale ma breve: serve a cominciare, non a continuare. Un'interruzione può anche danneggiare una routine che già funzionava.",
+    "Scegli la prossima pausa naturale del calendario e avvia lì un cambiamento rimandato. Prima di quel giorno, decidi che cosa sosterrà l'abitudine nella seconda settimana.",
+    "How to Change, 2021"
+   ],
+   "es": [
+    "Inicia un cambio en una fecha que parezca un capítulo nuevo.",
+    "Milkman y sus colegas descubrieron que las visitas al gimnasio y las búsquedas sobre dietas aumentan al empezar una semana, un mes o un año; las visitas al gimnasio crecen también después de un cumpleaños. Esas fechas permiten dejar los fracasos a un yo anterior y mirar la meta mayor. El impulso es real pero breve: sirve para empezar, no para mantenerse. Una interrupción también puede dañar una rutina que ya funcionaba.",
+    "Elige la próxima pausa natural de tu calendario y empieza en ella un cambio aplazado. Antes de ese día, decide qué sostendrá el hábito en su segunda semana.",
+    "How to Change, 2021"
+   ],
+   "la": [
+    "Novum initium animum renovat."
+   ]
+  },
+  "added": "2026-12-25T08:00:00Z",
+  "batch": "2026-12-25-01"
  }
 ]
