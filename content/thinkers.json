@@ -6109,5 +6109,141 @@
    "es": "Científica del comportamiento y autora, Wharton School",
    "la": "Morum investigatrix et scriptrix"
   }
+ },
+ "staw": {
+  "n": "Barry M. Staw",
+  "i": "BS",
+  "r": "Organisational psychologist, Berkeley Haas",
+  "w": "v",
+  "y": "20th–21st c.",
+  "names": {},
+  "roles": {
+   "it": "Psicologo delle organizzazioni, Berkeley Haas",
+   "es": "Psicólogo de las organizaciones, Berkeley Haas",
+   "la": "Psychologus et professor"
+  }
+ },
+ "stalk": {
+  "n": "George Stalk Jr.",
+  "i": "GS",
+  "r": "Strategy consultant, Boston Consulting Group",
+  "w": "v",
+  "y": "20th–21st c.",
+  "names": {},
+  "roles": {
+   "it": "Consulente di strategia, Boston Consulting Group",
+   "es": "Consultor de estrategia, Boston Consulting Group",
+   "la": "Consiliarius negotiorum"
+  }
+ },
+ "forrester": {
+  "n": "Jay W. Forrester",
+  "i": "JF",
+  "r": "Engineer, founder of system dynamics at MIT",
+  "w": "v",
+  "y": "1918–2016",
+  "names": {},
+  "roles": {
+   "it": "Ingegnere, fondatore della dinamica dei sistemi al MIT",
+   "es": "Ingeniero, fundador de la dinámica de sistemas en el MIT",
+   "la": "Machinator et professor"
+  }
+ },
+ "jensen": {
+  "n": "Michael C. Jensen",
+  "i": "MJ",
+  "r": "Financial economist, Harvard Business School",
+  "w": "v",
+  "y": "1939–2024",
+  "names": {},
+  "roles": {
+   "it": "Economista finanziario, Harvard Business School",
+   "es": "Economista financiero, Harvard Business School",
+   "la": "Oeconomicus et professor"
+  }
+ },
+ "laboetie": {
+  "n": "Étienne de La Boétie",
+  "i": "LB",
+  "r": "French magistrate and writer, friend of Montaigne",
+  "w": "a",
+  "y": "1530–1563",
+  "names": {
+   "la": "Stephanus Boetianus"
+  },
+  "roles": {
+   "it": "Magistrato e scrittore francese, amico di Montaigne",
+   "es": "Magistrado y escritor francés, amigo de Montaigne",
+   "la": "Iudex et scriptor Gallus"
+  }
+ },
+ "comenius": {
+  "n": "John Amos Comenius",
+  "i": "JC",
+  "r": "Moravian educator and bishop",
+  "w": "a",
+  "y": "1592–1670",
+  "names": {
+   "it": "Giovanni Amos Comenio",
+   "es": "Juan Amós Comenio",
+   "la": "Ioannes Amos Comenius"
+  },
+  "roles": {
+   "it": "Pedagogista e vescovo moravo",
+   "es": "Pedagogo y obispo moravo",
+   "la": "Paedagogus et episcopus Moravus"
+  }
+ },
+ "baigan": {
+  "n": "Ishida Baigan",
+  "i": "IB",
+  "r": "Japanese merchant clerk turned moral philosopher",
+  "w": "a",
+  "y": "1685–1744",
+  "names": {},
+  "roles": {
+   "it": "Commesso di bottega giapponese divenuto filosofo morale",
+   "es": "Dependiente de comercio japonés convertido en filósofo moral",
+   "la": "Philosophus Iaponicus"
+  }
+ },
+ "gallwey": {
+  "n": "W. Timothy Gallwey",
+  "i": "TG",
+  "r": "Tennis coach and author on performance",
+  "w": "m",
+  "y": "b. 1938",
+  "names": {},
+  "roles": {
+   "it": "Allenatore di tennis e autore sulla prestazione",
+   "es": "Entrenador de tenis y autor sobre el rendimiento",
+   "la": "Magister ludi et scriptor"
+  }
+ },
+ "jeffers": {
+  "n": "Susan Jeffers",
+  "i": "SJ",
+  "r": "American psychologist and self-help author",
+  "w": "m",
+  "y": "1938–2012",
+  "names": {},
+  "roles": {
+   "it": "Psicologa e autrice americana di crescita personale",
+   "es": "Psicóloga y autora estadounidense de autoayuda",
+   "la": "Psychologa et scriptrix Americana"
+  }
+ },
+ "jimcamp": {
+  "n": "Jim Camp",
+  "i": "JC",
+  "r": "American negotiation coach and author",
+  "w": "m",
+  "y": "20th–21st c.",
+  "names": {},
+  "roles": {
+   "it": "Coach e autore americano di negoziazione",
+   "es": "Entrenador y autor estadounidense de negociación",
+   "la": "Magister negotiandi"
+  }
  }
 }

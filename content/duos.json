@@ -2282,5 +2282,58 @@
    "es": "Olson explica por qué los grandes grupos con un interés común se quedan quietos: cada uno espera a los demás. Clarkson muestra una salida: dividir la causa en comités locales lo bastante pequeños para que se note cada ausencia.",
    "la": "Magna turba cessat, parvus coetus agit."
   }
+ },
+ {
+  "ids": [
+   "a182",
+   "v159",
+   "m130"
+  ],
+  "th": "power",
+  "br": {
+   "en": "La Boétie saw that rulers live on consent, Barnard that orders do, and Camp that agreements do. The right to refuse is where each of them begins.",
+   "it": "La Boétie vide che i sovrani vivono di consenso, Barnard che ne vivono gli ordini, Camp che ne vivono gli accordi. Tutti e tre partono dal diritto di rifiutare.",
+   "es": "La Boétie vio que los gobernantes viven del consentimiento, Barnard que de él viven las órdenes y Camp que de él viven los acuerdos. Los tres parten del derecho a negarse.",
+   "la": "Qui negare potest, is vere consentit."
+  }
+ },
+ {
+  "ids": [
+   "a183",
+   "m128"
+  ],
+  "th": "focus",
+  "br": {
+   "en": "Comenius moves the lesson from the lecture to the workbench. Gallwey goes further and asks the coach at the bench to say less.",
+   "it": "Comenio sposta la lezione dalla cattedra al banco di lavoro. Gallwey va oltre e chiede a chi allena accanto al banco di dire meno.",
+   "es": "Comenio traslada la lección de la tarima al banco de trabajo. Gallwey va más allá y pide a quien entrena junto al banco que diga menos.",
+   "la": "Plus docet usus quam verba."
+  }
+ },
+ {
+  "ids": [
+   "a184",
+   "v222"
+  ],
+  "th": "money",
+  "br": {
+   "en": "Baigan defends profit as payment for a service. Jensen asks what happens to it afterwards, when managers hold more than they can use well.",
+   "it": "Baigan difende il profitto come compenso di un servizio. Jensen chiede che cosa ne accade dopo, quando i manager ne hanno più di quanto sappiano usare bene.",
+   "es": "Baigan defiende el beneficio como pago de un servicio. Jensen pregunta qué ocurre después con él, cuando los directivos tienen más del que saben usar bien.",
+   "la": "Lucrum iuste paratum prudenter impendendum est."
+  }
+ },
+ {
+  "ids": [
+   "m129",
+   "v219"
+  ],
+  "th": "risk",
+  "br": {
+   "en": "Jeffers treats the fear of starting, Staw the inability to stop. Act before you feel ready, but let someone else judge whether to carry on.",
+   "it": "Jeffers cura la paura di cominciare, Staw l'incapacità di fermarsi. Agisci prima di sentirti pronto, ma lascia che sia un altro a giudicare se proseguire.",
+   "es": "Jeffers trata el miedo a empezar; Staw, la incapacidad de parar. Actúa antes de sentirte listo, pero deja que otro juzgue si conviene seguir.",
+   "la": "Audacter incipe, prudenter desine."
+  }
  }
 ]

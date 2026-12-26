@@ -1466,5 +1466,36 @@
    "m127": "https://npr.org/2021/05/14/996939779/a-behavioral-scientists-advice-for-changing-your-life"
   },
   "note": "10 cards, 10 verified; trios on focus and money, duo on power; 9 names from outside the roster"
+ },
+ {
+  "at": "2026-12-26T14:00:08Z",
+  "batch": "2026-12-26-01",
+  "by": "lyceum-curator",
+  "ids": [
+   "v219",
+   "v220",
+   "v221",
+   "v222",
+   "a182",
+   "a183",
+   "a184",
+   "m128",
+   "m129",
+   "m130"
+  ],
+  "verified": 10,
+  "sources": {
+   "v219": "https://en.wikipedia.org/wiki/Escalation_of_commitment",
+   "v220": "https://www.bcg.com/about/overview/our-history/time-based-competition",
+   "v221": "https://sloanreview.mit.edu/?p=5073",
+   "v222": "https://papers.ssrn.com/abstract=99580",
+   "a182": "https://en.wikipedia.org/wiki/Discourse_on_Voluntary_Servitude",
+   "a183": "https://en.wikipedia.org/wiki/Great_Didactic",
+   "a184": "https://ja.wikipedia.org/wiki/都鄙問答",
+   "m128": "https://en.wikipedia.org/wiki/The_Inner_Game_of_Tennis",
+   "m129": "https://susanjeffers.com/2019/05/08/review-of-the-five-truths-about-fear/",
+   "m130": "https://www.penguinrandomhouse.com/books/23435/start-with-no-by-jim-camp/"
+  },
+  "note": "Ten new thinkers; consent trio La Boétie, Barnard, Camp"
  }
 ]
