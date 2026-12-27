@@ -1497,5 +1497,36 @@
    "m130": "https://www.penguinrandomhouse.com/books/23435/start-with-no-by-jim-camp/"
   },
   "note": "Ten new thinkers; consent trio La Boétie, Barnard, Camp"
+ },
+ {
+  "at": "2026-12-27T14:15:27Z",
+  "batch": "2026-12-27-01",
+  "by": "lyceum-curator",
+  "ids": [
+   "v223",
+   "v224",
+   "v225",
+   "v226",
+   "a185",
+   "a186",
+   "a187",
+   "m131",
+   "m132",
+   "m133"
+  ],
+  "verified": 10,
+  "sources": {
+   "v223": "https://knowledge.insead.edu/operations/how-focused-factories-deal-with-disruption-4357",
+   "v224": "https://en.wikipedia.org/wiki/David_Teece",
+   "v225": "https://harrt.ucla.edu/wp-content/uploads/2015/12/why-teams-dont-work.pdf",
+   "v226": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1117770",
+   "a185": "https://ccel.org/ccel/ignatius/exercises/exercises.xix.i.html",
+   "a186": "https://mises.org/online-book/turgot-collection/observations-paperby-saint-peraveyon-subject-indirect-taxation",
+   "a187": "https://en.wikipedia.org/wiki/Ignaz_Semmelweis",
+   "m131": "https://catalogimages.wiley.com/images/db/pdf/9780470051245.toc.pdf",
+   "m132": "https://alumni.umich.edu/michigan-alum/chatter-matters/",
+   "m133": "https://en.wikipedia.org/wiki/Four_Thousand_Weeks:_Time_Management_for_Mortals"
+  },
+  "note": "Skinner, Teece, Hackman, Reason, Loyola, Turgot, Semmelweis, Sugarman, Kross, Burkeman; 2 trios, 1 duo"
  }
 ]

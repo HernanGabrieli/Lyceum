@@ -6245,5 +6245,139 @@
    "es": "Entrenador y autor estadounidense de negociación",
    "la": "Magister negotiandi"
   }
+ },
+ "skinner": {
+  "n": "Wickham Skinner",
+  "i": "WS",
+  "r": "Professor of manufacturing strategy, Harvard Business School",
+  "w": "v",
+  "y": "20th–21st c.",
+  "names": {},
+  "roles": {
+   "it": "Professore di strategia della produzione, Harvard Business School",
+   "es": "Profesor de estrategia de producción, Harvard Business School",
+   "la": "Professor artis fabrilis"
+  }
+ },
+ "teece": {
+  "n": "David J. Teece",
+  "i": "DT",
+  "r": "Economist of innovation, Berkeley Haas",
+  "w": "v",
+  "y": "b. 1948",
+  "names": {},
+  "roles": {
+   "it": "Economista dell'innovazione, Berkeley Haas",
+   "es": "Economista de la innovación, Berkeley Haas",
+   "la": "Oeconomicus et professor"
+  }
+ },
+ "hackman": {
+  "n": "J. Richard Hackman",
+  "i": "RH",
+  "r": "Psychologist of teams, Harvard University",
+  "w": "v",
+  "y": "1940–2013",
+  "names": {},
+  "roles": {
+   "it": "Psicologo dei gruppi di lavoro, Harvard University",
+   "es": "Psicólogo de los equipos de trabajo, Harvard University",
+   "la": "Psychologus et professor"
+  }
+ },
+ "reason": {
+  "n": "James Reason",
+  "i": "JR",
+  "r": "Psychologist of human error, University of Manchester",
+  "w": "v",
+  "y": "20th–21st c.",
+  "names": {},
+  "roles": {
+   "it": "Psicologo dell'errore umano, Università di Manchester",
+   "es": "Psicólogo del error humano, Universidad de Mánchester",
+   "la": "Psychologus et professor"
+  }
+ },
+ "loyola": {
+  "n": "Ignatius of Loyola",
+  "i": "IL",
+  "r": "Founder of the Society of Jesus",
+  "w": "a",
+  "y": "1491–1556",
+  "names": {
+   "it": "Ignazio di Loyola",
+   "es": "Ignacio de Loyola",
+   "la": "Ignatius de Loyola"
+  },
+  "roles": {
+   "it": "Fondatore della Compagnia di Gesù",
+   "es": "Fundador de la Compañía de Jesús",
+   "la": "Conditor Societatis Iesu"
+  }
+ },
+ "turgot": {
+  "n": "Anne Robert Jacques Turgot",
+  "i": "AT",
+  "r": "Economist and minister of Louis XVI",
+  "w": "a",
+  "y": "1727–1781",
+  "names": {},
+  "roles": {
+   "it": "Economista e ministro di Luigi XVI",
+   "es": "Economista y ministro de Luis XVI",
+   "la": "Oeconomicus et minister regius"
+  }
+ },
+ "semmelweis": {
+  "n": "Ignaz Semmelweis",
+  "i": "IS",
+  "r": "Hungarian physician, pioneer of antisepsis",
+  "w": "a",
+  "y": "1818–1865",
+  "names": {},
+  "roles": {
+   "it": "Medico ungherese, pioniere dell'antisepsi",
+   "es": "Médico húngaro, pionero de la antisepsia",
+   "la": "Medicus Hungarus"
+  }
+ },
+ "sugarman": {
+  "n": "Joseph Sugarman",
+  "i": "JS",
+  "r": "Copywriter and mail-order entrepreneur",
+  "w": "m",
+  "y": "20th–21st c.",
+  "names": {},
+  "roles": {
+   "it": "Copywriter e imprenditore della vendita per corrispondenza",
+   "es": "Redactor publicitario y empresario de venta por correo",
+   "la": "Scriptor et mercator"
+  }
+ },
+ "kross": {
+  "n": "Ethan Kross",
+  "i": "EK",
+  "r": "Psychologist and author, University of Michigan",
+  "w": "m",
+  "y": "21st c.",
+  "names": {},
+  "roles": {
+   "it": "Psicologo e autore, Università del Michigan",
+   "es": "Psicólogo y autor, Universidad de Míchigan",
+   "la": "Psychologus et scriptor"
+  }
+ },
+ "burkeman": {
+  "n": "Oliver Burkeman",
+  "i": "OB",
+  "r": "British journalist and author on time",
+  "w": "m",
+  "y": "21st c.",
+  "names": {},
+  "roles": {
+   "it": "Giornalista britannico e autore di libri sul tempo",
+   "es": "Periodista británico y autor de libros sobre el tiempo",
+   "la": "Scriptor Britannicus"
+  }
  }
 }

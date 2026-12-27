@@ -2335,5 +2335,46 @@
    "es": "Jeffers trata el miedo a empezar; Staw, la incapacidad de parar. Actúa antes de sentirte listo, pero deja que otro juzgue si conviene seguir.",
    "la": "Audacter incipe, prudenter desine."
   }
+ },
+ {
+  "ids": [
+   "a187",
+   "m131"
+  ],
+  "th": "persuasion",
+  "br": {
+   "en": "Semmelweis had the evidence and lost his readers. Sugarman knew how to keep readers, whatever the evidence. A result that matters needs both skills.",
+   "it": "Semmelweis aveva le prove e perse i lettori. Sugarman sapeva trattenere i lettori, quali che fossero le prove. Un risultato che conta richiede entrambe le capacità.",
+   "es": "Semmelweis tenía las pruebas y perdió a sus lectores. Sugarman sabía retener a los lectores, fueran cuales fueran las pruebas. Un resultado que importa necesita ambas habilidades.",
+   "la": "Veritas lectorem quaerit."
+  }
+ },
+ {
+  "ids": [
+   "a185",
+   "v177",
+   "m132"
+  ],
+  "th": "risk",
+  "br": {
+   "en": "All three distrust the self that decides under strain. Ignatius makes it wait, Duke binds it to criteria set earlier, and Kross has it listen to a calmer voice.",
+   "it": "Tutti e tre diffidano dell'io che decide sotto sforzo. Ignazio lo fa aspettare, Duke lo vincola a criteri fissati prima, Kross gli fa ascoltare una voce più calma.",
+   "es": "Los tres desconfían del yo que decide bajo tensión. Ignacio lo hace esperar, Duke lo ata a criterios fijados antes y Kross le hace escuchar una voz más serena.",
+   "la": "Animus turbatus male iudicat."
+  }
+ },
+ {
+  "ids": [
+   "v223",
+   "a186",
+   "m133"
+  ],
+  "th": "focus",
+  "br": {
+   "en": "Turgot shows that effort piled on one field pays less and less. Skinner and Burkeman warn against the opposite fault, spreading it over everything. Between the two lies a deliberate choice.",
+   "it": "Turgot mostra che lo sforzo accumulato su un solo campo rende sempre meno. Skinner e Burkeman mettono in guardia dal difetto opposto, spargerlo su tutto. In mezzo c'è una scelta deliberata.",
+   "es": "Turgot muestra que el esfuerzo acumulado en un solo campo rinde cada vez menos. Skinner y Burkeman advierten del defecto contrario, repartirlo entre todo. En medio hay una elección deliberada.",
+   "la": "Nec omnia nec nimium."
+  }
  }
 ]
