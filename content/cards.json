@@ -18771,5 +18771,352 @@
   },
   "added": "2026-12-27T08:00:00Z",
   "batch": "2026-12-27-01"
+ },
+ {
+  "id": "v227",
+  "t": "brandenburgernalebuff",
+  "era": "1996",
+  "src": "Co-opetition, 1996",
+  "h": "Your market has a player most strategies forget: the one whose product makes yours worth more.",
+  "b": "Brandenburger and Nalebuff used game theory to redraw the map of a business. Beside customers, suppliers and competitors they placed the complementor, whose product raises the value of yours, as software does for hardware. The same company can be a rival in one deal and a complementor in the next. Managers who look only for enemies miss the partners who could enlarge the market before anyone divides it.",
+  "d": "Name three products your customers use alongside yours. Call the maker of one this week and propose a single step that would make both offers more useful.",
+  "tg": [
+   "strategy"
+  ],
+  "v": true,
+  "source_url": "https://www.strategy-business.com/article/12669",
+  "note": "Second source for authors, year and the value net: https://en.wikipedia.org/wiki/Coopetition_(book) (seen through search results). The book itself was not read in full.",
+  "tr": {
+   "it": [
+    "Nel tuo mercato c'è un attore che molte strategie dimenticano: chi, con il suo prodotto, dà più valore al tuo.",
+    "Brandenburger e Nalebuff usarono la teoria dei giochi per ridisegnare la mappa di un'impresa. Accanto a clienti, fornitori e concorrenti collocarono il complementore, il cui prodotto accresce il valore del tuo, come fa il software con l'hardware. La stessa azienda può essere rivale in un affare e complementore in quello successivo. Chi cerca solo nemici non vede i partner che potrebbero ampliare il mercato prima che qualcuno lo divida.",
+    "Indica tre prodotti che i tuoi clienti usano insieme al tuo. Chiama questa settimana chi ne produce uno e proponi un solo passo che renda più utili entrambe le offerte.",
+    "Co-opetition, 1996"
+   ],
+   "es": [
+    "En tu mercado hay un jugador que muchas estrategias olvidan: aquel cuyo producto da más valor al tuyo.",
+    "Brandenburger y Nalebuff usaron la teoría de juegos para redibujar el mapa de un negocio. Junto a clientes, proveedores y competidores situaron al complementador, cuyo producto aumenta el valor del tuyo, como hace el software con el hardware. La misma empresa puede ser rival en un trato y complementadora en el siguiente. Quien solo busca enemigos no ve a los socios que podrían ampliar el mercado antes de que alguien lo reparta.",
+    "Nombra tres productos que tus clientes usan junto al tuyo. Llama esta semana al fabricante de uno y propón un solo paso que haga más útiles ambas ofertas.",
+    "Co-opetition, 1996"
+   ],
+   "la": [
+    "Non omnis vicinus hostis est."
+   ]
+  },
+  "added": "2026-12-28T08:00:00Z",
+  "batch": "2026-12-28-01"
+ },
+ {
+  "id": "v228",
+  "t": "burt",
+  "era": "2004",
+  "src": "Structural Holes and Good Ideas, American Journal of Sociology, 2004",
+  "h": "Good ideas gather around the people who stand between groups, not at the centre of one.",
+  "b": "Burt mapped the networks of managers at a large American electronics company. Those whose contacts bridged separate groups were more likely to put forward ideas, and their ideas were more likely to be judged valuable. Pay and promotion leaned the same way. People inside one circle tend to hear the same things; a person between two circles sees what one knows and the other lacks.",
+  "d": "List the last ten colleagues you asked for advice. If most sit in one department, book a half-hour this week with someone whose work you barely understand.",
+  "tg": [
+   "building"
+  ],
+  "v": true,
+  "source_url": "https://www.journals.uchicago.edu/doi/10.1086/421787",
+  "note": "Journal abstract confirmed through search results (the page refuses automated opening): AJS 110(2), 349-399. Second source: https://en.wikipedia.org/wiki/Structural_holes. The study shows an association, not proof of cause.",
+  "tr": {
+   "it": [
+    "Le buone idee si raccolgono attorno a chi sta fra i gruppi, non al centro di uno solo.",
+    "Burt tracciò le reti dei manager di una grande azienda elettronica americana. Quelli i cui contatti collegavano gruppi separati avevano più probabilità di proporre idee, e le loro idee di essere giudicate valide. Retribuzione e promozioni andavano nella stessa direzione. Chi vive in una sola cerchia tende a sentire le stesse cose; chi sta fra due cerchie vede ciò che una sa e all'altra manca.",
+    "Elenca gli ultimi dieci colleghi a cui hai chiesto consiglio. Se quasi tutti stanno in un solo reparto, fissa questa settimana mezz'ora con qualcuno il cui lavoro conosci appena.",
+    "Structural Holes and Good Ideas, American Journal of Sociology, 2004"
+   ],
+   "es": [
+    "Las buenas ideas se reúnen en torno a quienes están entre los grupos, no en el centro de uno.",
+    "Burt trazó las redes de los directivos de una gran empresa electrónica estadounidense. Aquellos cuyos contactos unían grupos separados tenían más probabilidad de proponer ideas, y sus ideas de ser juzgadas valiosas. El sueldo y los ascensos iban en la misma dirección. Quien vive en un solo círculo suele oír lo mismo; quien está entre dos círculos ve lo que uno sabe y al otro le falta.",
+    "Enumera los diez últimos colegas a los que pediste consejo. Si casi todos están en un departamento, reserva esta semana media hora con alguien cuyo trabajo apenas entiendas.",
+    "Structural Holes and Good Ideas, American Journal of Sociology, 2004"
+   ],
+   "la": [
+    "Qui inter duos stat, plura videt."
+   ]
+  },
+  "added": "2026-12-28T08:00:00Z",
+  "batch": "2026-12-28-01"
+ },
+ {
+  "id": "v229",
+  "t": "gawande",
+  "era": "2009",
+  "src": "The Checklist Manifesto, 2009",
+  "h": "Experts fail less from ignorance than from skipping a step they already know.",
+  "b": "Gawande, a surgeon, asked why skilled teams still make avoidable mistakes. His answer was that modern work has outgrown memory. He helped test a short surgical checklist in eight hospitals, rich and poor, and major complications fell by more than a third. The list did not teach surgery. It fixed a moment to pause, confirm the critical steps and make the team speak to one another.",
+  "d": "Choose one recurring task where a slip is costly. Write the five to nine steps most dangerous to miss, set the moment to read them aloud, and test it once.",
+  "tg": [
+   "risk",
+   "focus"
+  ],
+  "v": true,
+  "source_url": "https://www.pbs.org/newshour/health/dr-atul-gawande-surgical-checklist-saves-lives",
+  "note": "Second sources seen through search results: https://en.wikipedia.org/wiki/The_Checklist_Manifesto (December 2009) and the 2009 NEJM study by Haynes and colleagues, a before-and-after comparison.",
+  "tr": {
+   "it": [
+    "Gli esperti sbagliano meno per ignoranza che per aver saltato un passo che già conoscono.",
+    "Gawande, chirurgo, si chiese perché squadre capaci commettano ancora errori evitabili. La sua risposta fu che il lavoro moderno ha superato la memoria. Contribuì a provare una breve checklist chirurgica in otto ospedali, ricchi e poveri, e le complicanze gravi calarono di oltre un terzo. La lista non insegnava la chirurgia. Fissava un momento per fermarsi, confermare i passi critici e far parlare fra loro i membri della squadra.",
+    "Scegli un'attività ricorrente in cui una svista costa cara. Scrivi i cinque-nove passi più pericolosi da saltare, stabilisci quando leggerli ad alta voce e fai una prova.",
+    "The Checklist Manifesto, 2009"
+   ],
+   "es": [
+    "Los expertos fallan menos por ignorancia que por saltarse un paso que ya conocen.",
+    "Gawande, cirujano, se preguntó por qué equipos competentes siguen cometiendo errores evitables. Su respuesta fue que el trabajo moderno ha desbordado la memoria. Ayudó a probar una breve lista de verificación quirúrgica en ocho hospitales, ricos y pobres, y las complicaciones graves bajaron más de un tercio. La lista no enseñaba cirugía. Fijaba un momento para detenerse, confirmar los pasos críticos y hacer que el equipo hablara entre sí.",
+    "Elige una tarea recurrente en la que un descuido salga caro. Escribe los cinco a nueve pasos más peligrosos de omitir, fija cuándo leerlos en voz alta y haz una prueba.",
+    "The Checklist Manifesto, 2009"
+   ],
+   "la": [
+    "Etiam peritus memoria labitur."
+   ]
+  },
+  "added": "2026-12-28T08:00:00Z",
+  "batch": "2026-12-28-01"
+ },
+ {
+  "id": "v230",
+  "t": "spence",
+  "era": "1973",
+  "src": "Job Market Signaling, Quarterly Journal of Economics, 1973",
+  "h": "A claim persuades only when it would be too expensive for the wrong person to make.",
+  "b": "Spence studied how an employer judges a stranger. Words are cheap, so the employer looks at things such as a degree. In his model the degree sorts candidates because earning it costs the able less than it costs the others, even if it teaches nothing useful. The logic reaches far beyond hiring: a signal that anyone can copy at the same price tells the buyer nothing.",
+  "d": "Read the main promise on your sales page. If a weak rival could print the same words, add a guarantee, trial or penalty that only a good supplier could afford.",
+  "tg": [
+   "money",
+   "persuasion"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/Signalling_(economics)",
+  "note": "Second source for work, year and pages (QJE 87(3), 355-374): https://econpapers.repec.org/RePEc:oup:qjecon:v:87:y:1973:i:3:p:355-374. (seen through search results). The step to sales guarantees is the curator's application.",
+  "tr": {
+   "it": [
+    "Un'affermazione convince solo quando farla costerebbe troppo alla persona sbagliata.",
+    "Spence studiò come un datore di lavoro giudica uno sconosciuto. Le parole costano poco, perciò guarda a elementi come un titolo di studio. Nel suo modello il titolo distingue i candidati perché ottenerlo costa meno ai capaci che agli altri, anche se non insegna nulla di utile. La logica va ben oltre le assunzioni: un segnale che chiunque può copiare allo stesso prezzo non dice nulla a chi compra.",
+    "Leggi la promessa principale della tua pagina di vendita. Se un rivale debole potesse scrivere le stesse parole, aggiungi una garanzia, una prova o una penale che solo un buon fornitore può permettersi.",
+    "Job Market Signaling, Quarterly Journal of Economics, 1973"
+   ],
+   "es": [
+    "Una afirmación convence solo cuando a la persona equivocada le saldría demasiado cara.",
+    "Spence estudió cómo juzga un empleador a un desconocido. Las palabras son baratas, así que se fija en cosas como un título. En su modelo el título distingue a los candidatos porque obtenerlo cuesta menos a los capaces que a los demás, aunque no enseñe nada útil. La lógica va mucho más allá de la contratación: una señal que cualquiera puede copiar al mismo precio no le dice nada al comprador.",
+    "Lee la promesa principal de tu página de ventas. Si un rival flojo pudiera escribir las mismas palabras, añade una garantía, una prueba o una penalización que solo un buen proveedor pueda permitirse.",
+    "Job Market Signaling, Quarterly Journal of Economics, 1973"
+   ],
+   "la": [
+    "Verba vilia sunt; sumptus fidem facit."
+   ]
+  },
+  "added": "2026-12-28T08:00:00Z",
+  "batch": "2026-12-28-01"
+ },
+ {
+  "id": "a188",
+  "t": "livy",
+  "era": "c. 27 BC",
+  "src": "Ab urbe condita, book 2, ch. 32-33, c. 27 BC",
+  "h": "A story can reopen the talks, but only a real concession closes them.",
+  "b": "Livy tells how Rome's plebeians walked out of the city and the senate sent Menenius Agrippa, himself of plebeian origin, to their camp. He told them of limbs that starved the belly and wasted away with it. The tale softened the crowd. What settled the dispute came next: the plebs received their own tribunes, inviolable and able to protect them against the consuls.",
+  "d": "Before your next tense meeting, prepare two things: one short story that shows both sides depend on each other, and one concession you are ready to put in writing.",
+  "tg": [
+   "leadership",
+   "persuasion"
+  ],
+  "v": true,
+  "source_url": "https://cts.perseids.org/read/latinLit/phi0914/phi001/perseus-eng3/2.32.7-2.33.3",
+  "note": "Passage read in the Roberts translation. Second source: https://en.wikipedia.org/wiki/Agrippa_Menenius_Lanatus_(consul_503_BC). The episode (traditionally 494 BC) is legend in part; the date of composition of the first books is approximate.",
+  "tr": {
+   "it": [
+    "Un racconto può riaprire le trattative, ma solo una concessione vera le chiude.",
+    "Livio narra che la plebe di Roma abbandonò la città e il senato mandò al suo campo Menenio Agrippa, anch'egli di origine plebea. Raccontò di membra che affamarono il ventre e deperirono con lui. Il racconto ammorbidì la folla. A comporre la lite fu ciò che venne dopo: la plebe ottenne i propri tribuni, inviolabili e in grado di proteggerla dai consoli.",
+    "Prima della prossima riunione tesa, prepara due cose: un breve racconto che mostri quanto le parti dipendano l'una dall'altra e una concessione che sei pronto a mettere per iscritto.",
+    "Ab urbe condita, libro 2, capp. 32-33, c. 27 a.C."
+   ],
+   "es": [
+    "Un relato puede reabrir las conversaciones, pero solo una concesión real las cierra.",
+    "Livio cuenta que la plebe de Roma abandonó la ciudad y el senado envió a su campamento a Menenio Agripa, también de origen plebeyo. Les habló de unos miembros que dejaron sin comer al vientre y se consumieron con él. El relato ablandó a la multitud. Lo que resolvió la disputa vino después: la plebe obtuvo sus propios tribunos, inviolables y capaces de protegerla frente a los cónsules.",
+    "Antes de tu próxima reunión tensa, prepara dos cosas: un relato breve que muestre que ambas partes dependen una de otra y una concesión que estés dispuesto a poner por escrito.",
+    "Ab urbe condita, libro 2, caps. 32-33, c. 27 a. C."
+   ],
+   "la": [
+    "Fabula animos flectit, pactum pacem facit."
+   ]
+  },
+  "added": "2026-12-28T08:00:00Z",
+  "batch": "2026-12-28-01"
+ },
+ {
+  "id": "a189",
+  "t": "diderot",
+  "era": "1772",
+  "src": "Regrets on Parting with My Old Dressing Gown, 1772",
+  "h": "The costliest part of a purchase is everything it makes look shabby.",
+  "b": "Diderot replaced a worn dressing gown with a splendid scarlet one, and his study suddenly looked poor beside it. The straw chair gave way to leather, the plain table to a fine desk, the old prints to better pictures. Each change was reasonable; together they turned a coherent room into a showpiece. He kept one old rug to remind him of where he had started.",
+  "d": "Before approving your next upgrade, list what it will make look outdated. Price the whole chain, not the first item, and decide on that total.",
+  "tg": [
+   "money",
+   "character"
+  ],
+  "v": true,
+  "source_url": "https://www.marxists.org/reference/archive/diderot/1769/regrets.htm",
+  "note": "Text read in translation. Second source for dates: Oxford Art Journal 39(2), 2016, https://academic.oup.com/oaj/article/39/2/185/2223025 (search results): circulated in manuscript from 1769, first printed 1772.",
+  "tr": {
+   "it": [
+    "La parte più cara di un acquisto è tutto ciò che fa sembrare misero.",
+    "Diderot sostituì una vestaglia logora con una splendida, scarlatta, e di colpo il suo studio gli parve povero al confronto. La sedia di paglia cedette il posto al cuoio, il tavolo semplice a una bella scrivania, le vecchie stampe a quadri migliori. Ogni cambiamento era ragionevole; insieme trasformarono una stanza coerente in una vetrina. Tenne un vecchio tappeto per ricordarsi da dove era partito.",
+    "Prima di approvare il prossimo miglioramento, elenca ciò che farà sembrare superato. Calcola il costo di tutta la catena, non del primo oggetto, e decidi su quel totale.",
+    "Regrets sur ma vieille robe de chambre, 1772"
+   ],
+   "es": [
+    "La parte más cara de una compra es todo lo que hace parecer viejo.",
+    "Diderot cambió una bata gastada por otra espléndida, escarlata, y de pronto su estudio le pareció pobre a su lado. La silla de paja cedió ante el cuero, la mesa sencilla ante un buen escritorio, las viejas estampas ante cuadros mejores. Cada cambio era razonable; juntos convirtieron una habitación coherente en un escaparate. Conservó una alfombra vieja para recordar de dónde había partido.",
+    "Antes de aprobar la próxima mejora, enumera lo que hará parecer anticuado. Calcula el coste de toda la cadena, no el del primer objeto, y decide sobre ese total.",
+    "Regrets sur ma vieille robe de chambre, 1772"
+   ],
+   "la": [
+    "Una res nova multas veteres damnat."
+   ]
+  },
+  "added": "2026-12-28T08:00:00Z",
+  "batch": "2026-12-28-01"
+ },
+ {
+  "id": "a190",
+  "t": "bentham",
+  "era": "1824",
+  "src": "The Book of Fallacies, 1824",
+  "h": "When someone says the time is not right, ask what would make it right.",
+  "b": "Bentham catalogued the arguments used in politics to stop a measure without answering it. One is the plea to wait. He saw it as the refuge of opponents ashamed to say no: they praise the aim, regret the timing and hope the reformers tire. He allowed one honest case, a friend of the measure who judges that the public is not yet ready to understand it.",
+  "d": "Next time a proposal is postponed, ask for two things before the meeting ends: the condition that must change and the date on which you will check it.",
+  "tg": [
+   "power",
+   "strategy"
+  ],
+  "v": true,
+  "source_url": "https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=t50g40g0s.txt",
+  "note": "Full text of the 1824 London edition, part 3, ch. 3. Edited by Peregrine Bingham from Bentham's papers; an earlier French version by Dumont appeared in 1816. The test of condition and date is the curator's application.",
+  "tr": {
+   "it": [
+    "Quando qualcuno dice che non è il momento, chiedi che cosa lo renderebbe tale.",
+    "Bentham catalogò gli argomenti usati in politica per fermare una misura senza confutarla. Uno è l'invito ad aspettare. Lo considerava il rifugio degli oppositori che si vergognano di dire no: lodano il fine, deplorano il momento e sperano che i riformatori si stanchino. Ammetteva un caso onesto: l'amico della misura che ritiene il pubblico non ancora pronto a capirla.",
+    "La prossima volta che una proposta viene rinviata, chiedi due cose prima che la riunione finisca: la condizione che deve cambiare e la data in cui la verificherete.",
+    "The Book of Fallacies, 1824"
+   ],
+   "es": [
+    "Cuando alguien diga que no es el momento, pregunta qué haría que lo fuera.",
+    "Bentham catalogó los argumentos usados en política para frenar una medida sin rebatirla. Uno es la petición de esperar. Lo veía como el refugio de los adversarios a quienes les da vergüenza decir que no: elogian el fin, lamentan el momento y esperan que los reformadores se cansen. Admitía un caso honesto: el amigo de la medida que cree que el público aún no está listo para entenderla.",
+    "La próxima vez que se aplace una propuesta, pide dos cosas antes de que acabe la reunión: la condición que debe cambiar y la fecha en que la revisaréis.",
+    "The Book of Fallacies, 1824"
+   ],
+   "la": [
+    "Qui semper moram petit, negat."
+   ]
+  },
+  "added": "2026-12-28T08:00:00Z",
+  "batch": "2026-12-28-01"
+ },
+ {
+  "id": "m134",
+  "t": "simmons",
+  "era": "2001",
+  "src": "The Story Factor, 2001",
+  "h": "Before people weigh your facts, they want to know who you are and why you are there.",
+  "b": "Simmons, who trains leaders in storytelling, starts them with two stories: who I am, and why I am here. Listeners who do not know a speaker's motives supply their own, often suspicious ones. A true, specific story answers the question before it hardens into resistance. Facts then arrive inside a frame of trust. Skip the honest self-examination behind it, and the story sounds false.",
+  "d": "Before your next pitch to strangers, prepare a one-minute true story that shows why this work matters to you, including what you gain. Tell it before the first slide.",
+  "tg": [
+   "persuasion"
+  ],
+  "v": true,
+  "source_url": "https://bobmorris.biz/?p=33047",
+  "note": "Interview with the author on the two stories. Year from a library catalogue (Perseus, [2001]): https://libcat.scu.edu/Record/b1713965/Details (search results); the interview gives 2000 for the first edition. The book was not read in full.",
+  "tr": {
+   "it": [
+    "Prima di pesare i tuoi fatti, le persone vogliono sapere chi sei e perché sei lì.",
+    "Simmons, che insegna ai leader a raccontare, li fa cominciare con due storie: chi sono e perché sono qui. Chi non conosce le ragioni di chi parla le immagina da sé, spesso con sospetto. Una storia vera e precisa risponde alla domanda prima che si indurisca in resistenza. I fatti arrivano allora in una cornice di fiducia. Senza un onesto esame di sé, la storia suona falsa.",
+    "Prima della prossima presentazione a sconosciuti, prepara una storia vera di un minuto che mostri perché questo lavoro conta per te, compreso ciò che ci guadagni. Raccontala prima della prima slide.",
+    "The Story Factor, 2001"
+   ],
+   "es": [
+    "Antes de sopesar tus datos, la gente quiere saber quién eres y por qué estás ahí.",
+    "Simmons, que enseña a los líderes a contar historias, los hace empezar con dos: quién soy y por qué estoy aquí. Quien no conoce los motivos del que habla los imagina, a menudo con sospecha. Una historia verdadera y concreta responde a la pregunta antes de que se endurezca en resistencia. Los datos llegan entonces dentro de un marco de confianza. Sin un examen honesto de uno mismo, la historia suena falsa.",
+    "Antes de tu próxima presentación ante desconocidos, prepara una historia real de un minuto que muestre por qué te importa este trabajo, incluido lo que ganas. Cuéntala antes de la primera diapositiva.",
+    "The Story Factor, 2001"
+   ],
+   "la": [
+    "Prius quis sis ostende, deinde quid velis."
+   ]
+  },
+  "added": "2026-12-28T08:00:00Z",
+  "batch": "2026-12-28-01"
+ },
+ {
+  "id": "m135",
+  "t": "clason",
+  "era": "1926",
+  "src": "The Richest Man in Babylon, 1926",
+  "h": "Save before you spend, because spending expands to claim whatever is left.",
+  "b": "Clason wrote parables set in ancient Babylon, first issued as pamphlets that banks and insurers handed out. Their opening rule is to keep at least a tenth of all you earn. The second explains why the order matters: as income rises, yesterday's luxuries begin to pass for needs, and nothing remains. Taking the tenth first turns saving from a leftover into a fixed cost.",
+  "d": "Set an automatic transfer of a tenth of your next income for the day it arrives. If a tenth is too much now, start lower and fix the date of the first increase.",
+  "tg": [
+   "money",
+   "focus"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/The_Richest_Man_in_Babylon",
+  "note": "Second source for the rule on expenses: Lawrence Journal-World, 21 October 2002, https://www2.ljworld.com/news/2002/oct/21/richest_man_in/ (search results). Sources differ on when the pamphlets began; the 1926 book date is the common one.",
+  "tr": {
+   "it": [
+    "Risparmia prima di spendere, perché la spesa si allarga fino a prendersi ciò che resta.",
+    "Clason scrisse parabole ambientate nell'antica Babilonia, uscite dapprima come opuscoli distribuiti da banche e assicurazioni. La prima regola è conservare almeno un decimo di tutto ciò che si guadagna. La seconda spiega perché l'ordine conta: quando il reddito cresce, i lussi di ieri cominciano a passare per bisogni, e non resta nulla. Togliere subito il decimo trasforma il risparmio da avanzo a costo fisso.",
+    "Imposta un trasferimento automatico di un decimo del prossimo reddito nel giorno in cui arriva. Se ora è troppo, parti da meno e fissa la data del primo aumento.",
+    "The Richest Man in Babylon, 1926"
+   ],
+   "es": [
+    "Ahorra antes de gastar, porque el gasto se ensancha hasta llevarse lo que queda.",
+    "Clason escribió parábolas ambientadas en la antigua Babilonia, publicadas primero como folletos que repartían bancos y aseguradoras. La primera regla es guardar al menos una décima parte de todo lo que se gana. La segunda explica por qué importa el orden: cuando suben los ingresos, los lujos de ayer empiezan a pasar por necesidades y no queda nada. Apartar primero la décima convierte el ahorro de sobra en coste fijo.",
+    "Programa una transferencia automática de la décima parte de tu próximo ingreso para el día en que llegue. Si ahora es demasiado, empieza con menos y fija la fecha del primer aumento.",
+    "The Richest Man in Babylon, 1926"
+   ],
+   "la": [
+    "Prius serva, deinde impende."
+   ]
+  },
+  "added": "2026-12-28T08:00:00Z",
+  "batch": "2026-12-28-01"
+ },
+ {
+  "id": "m136",
+  "t": "jiajiang",
+  "era": "2015",
+  "src": "Rejection Proof, 2015",
+  "h": "A no is the start of useful information, if you stay long enough to ask why.",
+  "b": "Jiang spent a hundred days making odd requests in order to lose his fear of refusal. A homeowner would not let him plant a flower in the yard. Instead of leaving, Jiang asked the reason: a dog would dig it up. The man then sent him to a neighbour who loved flowers. The refusal concerned the dog, not the visitor, and only the question revealed it.",
+  "d": "At your next refusal, do not argue and do not leave. Ask calmly what made it a no, write down the answer, and change one thing before asking elsewhere.",
+  "tg": [
+   "character",
+   "risk"
+  ],
+  "v": true,
+  "source_url": "https://www.penguinrandomhouse.com/books/239453/rejection-proof-by-jia-jiang/9780804141383/",
+  "note": "Publisher page for the work; Kirkus gives Harmony, 14 April 2015. The flower episode and the advice to ask why: https://globalleadership.org/article/the-magic-word-to-use-after-a-rejection (page opened).",
+  "tr": {
+   "it": [
+    "Un no è l'inizio di un'informazione utile, se resti abbastanza da chiedere perché.",
+    "Jiang passò cento giorni a fare richieste strane per perdere la paura del rifiuto. Un padrone di casa non gli permise di piantare un fiore nel giardino. Invece di andarsene, Jiang chiese il motivo: un cane lo avrebbe dissotterrato. L'uomo lo mandò allora da una persona del vicinato che amava i fiori. Il rifiuto riguardava il cane, non il visitatore, e solo la domanda lo rivelò.",
+    "Al prossimo rifiuto, non discutere e non andartene. Chiedi con calma che cosa ha portato al no, annota la risposta e cambia una cosa prima di chiedere altrove.",
+    "Rejection Proof, 2015"
+   ],
+   "es": [
+    "Un no es el comienzo de una información útil, si te quedas lo bastante para preguntar por qué.",
+    "Jiang pasó cien días haciendo peticiones extrañas para perder el miedo a la negativa. El dueño de una casa no le dejó plantar una flor en el jardín. En vez de irse, Jiang preguntó la razón: un perro la desenterraría. El hombre lo envió entonces a casa de alguien del vecindario que amaba las flores. La negativa tenía que ver con el perro, no con el visitante, y solo la pregunta lo reveló.",
+    "Ante la próxima negativa, no discutas ni te vayas. Pregunta con calma qué llevó al no, anota la respuesta y cambia una cosa antes de pedirlo en otro sitio.",
+    "Rejection Proof, 2015"
+   ],
+   "la": [
+    "Repulsus causam quaere."
+   ]
+  },
+  "added": "2026-12-28T08:00:00Z",
+  "batch": "2026-12-28-01"
  }
 ]

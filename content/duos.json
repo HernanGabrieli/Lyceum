@@ -2376,5 +2376,58 @@
    "es": "Turgot muestra que el esfuerzo acumulado en un solo campo rinde cada vez menos. Skinner y Burkeman advierten del defecto contrario, repartirlo entre todo. En medio hay una elección deliberada.",
    "la": "Nec omnia nec nimium."
   }
+ },
+ {
+  "ids": [
+   "a175",
+   "v230"
+  ],
+  "th": "persuasion",
+  "br": {
+   "en": "Shang Yang paid fifty pieces of gold for a trivial errand, and people believed his laws. Spence explains why it could work: a promise gains weight when keeping it visibly costs something.",
+   "it": "Shang Yang pagò cinquanta pezzi d'oro per una commissione da nulla, e la gente credette alle sue leggi. Spence spiega perché poteva funzionare: una promessa acquista peso quando mantenerla costa in modo visibile.",
+   "es": "Shang Yang pagó cincuenta piezas de oro por un encargo trivial, y la gente creyó en sus leyes. Spence explica por qué podía funcionar: una promesa gana peso cuando cumplirla cuesta de forma visible.",
+   "la": "Fides sumptu probatur."
+  }
+ },
+ {
+  "ids": [
+   "a188",
+   "v134",
+   "m134"
+  ],
+  "th": "persuasion",
+  "br": {
+   "en": "Simmons shows how a story earns a hearing. Damodaran asks whether the numbers support it, and Livy's Rome shows that the listeners will also want terms. A story opens the door; it does not finish the work.",
+   "it": "Simmons mostra come una storia ottiene ascolto. Damodaran chiede se i numeri la sostengono, e la Roma di Livio mostra che chi ascolta vorrà anche delle condizioni. Una storia apre la porta; non finisce il lavoro.",
+   "es": "Simmons muestra cómo una historia consigue que nos escuchen. Damodaran pregunta si los números la sostienen, y la Roma de Livio muestra que los oyentes también querrán condiciones. Una historia abre la puerta; no termina el trabajo.",
+   "la": "Fabula ianuam aperit, res fidem servat."
+  }
+ },
+ {
+  "ids": [
+   "a189",
+   "m135"
+  ],
+  "th": "money",
+  "br": {
+   "en": "Diderot watched one new gown refurnish a whole room. Clason offers the defence: put the savings out of reach before the first purchase can call for the second.",
+   "it": "Diderot vide una sola vestaglia nuova riarredare un'intera stanza. Clason offre la difesa: metti il risparmio fuori portata prima che il primo acquisto chiami il secondo.",
+   "es": "Diderot vio cómo una sola bata nueva volvía a amueblar toda una habitación. Clason ofrece la defensa: pon el ahorro fuera de alcance antes de que la primera compra pida la segunda.",
+   "la": "Cupiditas cupiditatem parit; parsimonia finem ponit."
+  }
+ },
+ {
+  "ids": [
+   "a190",
+   "m136"
+  ],
+  "th": "character",
+  "br": {
+   "en": "Bentham suspects that a polite delay hides a no. Jiang finds that a plain no may hide a solvable reason. Both leave you the same task: ask one more question before you go.",
+   "it": "Bentham sospetta che un rinvio cortese nasconda un no. Jiang scopre che un no schietto può nascondere un motivo risolvibile. Entrambi ti lasciano lo stesso compito: fare un'altra domanda prima di andartene.",
+   "es": "Bentham sospecha que un aplazamiento cortés esconde un no. Jiang descubre que un no rotundo puede esconder un motivo con solución. Ambos te dejan la misma tarea: hacer una pregunta más antes de irte.",
+   "la": "Causam quaere, non verba."
+  }
  }
 ]

@@ -6379,5 +6379,147 @@
    "es": "Periodista británico y autor de libros sobre el tiempo",
    "la": "Scriptor Britannicus"
   }
+ },
+ "brandenburgernalebuff": {
+  "n": "Adam Brandenburger & Barry Nalebuff",
+  "i": "BN",
+  "r": "Game theorists of business strategy",
+  "w": "v",
+  "y": "20th–21st c.",
+  "names": {
+   "it": "Adam Brandenburger e Barry Nalebuff",
+   "es": "Adam Brandenburger y Barry Nalebuff",
+   "la": "Adam Brandenburger et Barry Nalebuff"
+  },
+  "roles": {
+   "it": "Teorici dei giochi applicati alla strategia aziendale",
+   "es": "Teóricos de juegos aplicados a la estrategia empresarial",
+   "la": "Ludorum mercatoriorum investigatores"
+  }
+ },
+ "burt": {
+  "n": "Ronald S. Burt",
+  "i": "RB",
+  "r": "Sociologist of networks, University of Chicago",
+  "w": "v",
+  "y": "b. 1949",
+  "names": {},
+  "roles": {
+   "it": "Sociologo delle reti, Università di Chicago",
+   "es": "Sociólogo de las redes, Universidad de Chicago",
+   "la": "Societatis investigator"
+  }
+ },
+ "gawande": {
+  "n": "Atul Gawande",
+  "i": "AG",
+  "r": "Surgeon and writer on how organisations perform",
+  "w": "v",
+  "y": "b. 1965",
+  "names": {},
+  "roles": {
+   "it": "Chirurgo e saggista sul funzionamento delle organizzazioni",
+   "es": "Cirujano y ensayista sobre el funcionamiento de las organizaciones",
+   "la": "Chirurgus et scriptor"
+  }
+ },
+ "spence": {
+  "n": "Michael Spence",
+  "i": "MS",
+  "r": "Economist, Nobel laureate 2001",
+  "w": "v",
+  "y": "b. 1943",
+  "names": {},
+  "roles": {
+   "it": "Economista, premio Nobel 2001",
+   "es": "Economista, premio Nobel 2001",
+   "la": "Oeconomicus"
+  }
+ },
+ "livy": {
+  "n": "Livy",
+  "i": "LV",
+  "r": "Roman historian",
+  "w": "a",
+  "y": "59 BC – AD 17",
+  "names": {
+   "it": "Tito Livio",
+   "es": "Tito Livio",
+   "la": "Titus Livius"
+  },
+  "roles": {
+   "it": "Storico romano",
+   "es": "Historiador romano",
+   "la": "Rerum Romanarum scriptor"
+  }
+ },
+ "diderot": {
+  "n": "Denis Diderot",
+  "i": "DD",
+  "r": "Philosopher and editor of the Encyclopédie",
+  "w": "a",
+  "y": "1713–1784",
+  "names": {
+   "la": "Dionysius Diderot"
+  },
+  "roles": {
+   "it": "Filosofo e curatore dell'Encyclopédie",
+   "es": "Filósofo y editor de la Encyclopédie",
+   "la": "Philosophus et Encyclopaediae editor"
+  }
+ },
+ "bentham": {
+  "n": "Jeremy Bentham",
+  "i": "JB",
+  "r": "English philosopher and legal reformer",
+  "w": "a",
+  "y": "1748–1832",
+  "names": {
+   "la": "Ieremias Bentham"
+  },
+  "roles": {
+   "it": "Filosofo inglese e riformatore del diritto",
+   "es": "Filósofo inglés y reformador del derecho",
+   "la": "Philosophus et legum emendator"
+  }
+ },
+ "simmons": {
+  "n": "Annette Simmons",
+  "i": "AS",
+  "r": "Author and trainer on storytelling at work",
+  "w": "m",
+  "y": "20th–21st c.",
+  "names": {},
+  "roles": {
+   "it": "Autrice e formatrice sulla narrazione nel lavoro",
+   "es": "Autora y formadora en narración para el trabajo",
+   "la": "Scriptrix et narrandi magistra"
+  }
+ },
+ "clason": {
+  "n": "George S. Clason",
+  "i": "GC",
+  "r": "Author of parables on thrift",
+  "w": "m",
+  "y": "1874–1957",
+  "names": {},
+  "roles": {
+   "it": "Autore di parabole sul risparmio",
+   "es": "Autor de parábolas sobre el ahorro",
+   "la": "Parabolarum de parsimonia scriptor"
+  }
+ },
+ "jiajiang": {
+  "n": "Jia Jiang",
+  "i": "JJ",
+  "r": "Author and speaker on overcoming rejection",
+  "w": "m",
+  "y": "21st c.",
+  "names": {},
+  "roles": {
+   "it": "Autore e conferenziere sul superamento del rifiuto",
+   "es": "Autor y conferenciante sobre cómo superar el rechazo",
+   "la": "Scriptor et orator"
+  }
  }
 }

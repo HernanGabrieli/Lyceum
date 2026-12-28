@@ -1528,5 +1528,36 @@
    "m133": "https://en.wikipedia.org/wiki/Four_Thousand_Weeks:_Time_Management_for_Mortals"
   },
   "note": "Skinner, Teece, Hackman, Reason, Loyola, Turgot, Semmelweis, Sugarman, Kross, Burkeman; 2 trios, 1 duo"
+ },
+ {
+  "at": "2026-12-28T17:32:03Z",
+  "batch": "2026-12-28-01",
+  "by": "lyceum-curator",
+  "ids": [
+   "v227",
+   "v228",
+   "v229",
+   "v230",
+   "a188",
+   "a189",
+   "a190",
+   "m134",
+   "m135",
+   "m136"
+  ],
+  "verified": 10,
+  "sources": {
+   "v227": "https://www.strategy-business.com/article/12669",
+   "v228": "https://www.journals.uchicago.edu/doi/10.1086/421787",
+   "v229": "https://www.pbs.org/newshour/health/dr-atul-gawande-surgical-checklist-saves-lives",
+   "v230": "https://en.wikipedia.org/wiki/Signalling_(economics)",
+   "a188": "https://cts.perseids.org/read/latinLit/phi0914/phi001/perseus-eng3/2.32.7-2.33.3",
+   "a189": "https://www.marxists.org/reference/archive/diderot/1769/regrets.htm",
+   "a190": "https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=t50g40g0s.txt",
+   "m134": "https://bobmorris.biz/?p=33047",
+   "m135": "https://en.wikipedia.org/wiki/The_Richest_Man_in_Babylon",
+   "m136": "https://www.penguinrandomhouse.com/books/239453/rejection-proof-by-jia-jiang/9780804141383/"
+  },
+  "note": "4 Valley, 3 Ancients, 3 Masters; all new names chosen outside the exhausted roster; 4 dialogues, one trio"
  }
 ]
