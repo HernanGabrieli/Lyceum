@@ -2429,5 +2429,73 @@
    "es": "Bentham sospecha que un aplazamiento cortés esconde un no. Jiang descubre que un no rotundo puede esconder un motivo con solución. Ambos te dejan la misma tarea: hacer una pregunta más antes de irte.",
    "la": "Causam quaere, non verba."
   }
+ },
+ {
+  "ids": [
+   "v232",
+   "a179",
+   "m40"
+  ],
+  "th": "focus",
+  "br": {
+   "en": "Leroy measures what a hurried switch leaves behind. Newport answers with long protected blocks, and Dogen with full care for the plain task in hand. One thing at a time is a method, not a mood.",
+   "it": "Leroy misura ciò che un passaggio frettoloso lascia dietro di sé. Newport risponde con lunghi blocchi protetti, Dogen con la piena cura del compito semplice che si ha in mano. Una cosa alla volta è un metodo, non uno stato d'animo.",
+   "es": "Leroy mide lo que un cambio apresurado deja atrás. Newport responde con largos bloques protegidos, y Dogen con el cuidado pleno de la tarea sencilla que se tiene entre manos. Una cosa a la vez es un método, no un estado de ánimo.",
+   "la": "Unum age, deinde alterum."
+  }
+ },
+ {
+  "ids": [
+   "v233",
+   "m138"
+  ],
+  "th": "building",
+  "br": {
+   "en": "Young tells one person to stock the mind before asking it for ideas. Cohen and Levinthal find the same rule in firms: what you gathered earlier decides what you can recognise now.",
+   "it": "Young dice al singolo di rifornire la mente prima di chiederle idee. Cohen e Levinthal trovano la stessa regola nelle imprese: ciò che hai raccolto prima decide ciò che sai riconoscere ora.",
+   "es": "Young pide a cada persona que abastezca la mente antes de exigirle ideas. Cohen y Levinthal hallan la misma regla en las empresas: lo que reuniste antes decide lo que hoy sabes reconocer.",
+   "la": "Prius collige, deinde inveni."
+  }
+ },
+ {
+  "ids": [
+   "a191",
+   "v65"
+  ],
+  "th": "risk",
+  "br": {
+   "en": "Faraday saw that desire bends the evidence; Kahneman adds that the mind does not notice what evidence is missing. Together they give two checks: what do I wish, and what have I not seen?",
+   "it": "Faraday vide che il desiderio piega le prove; Kahneman aggiunge che la mente non nota quali prove mancano. Insieme danno due controlli: che cosa desidero, e che cosa non ho visto?",
+   "es": "Faraday vio que el deseo tuerce las pruebas; Kahneman añade que la mente no advierte qué pruebas faltan. Juntos dan dos controles: ¿qué deseo y qué no he visto?",
+   "la": "Quid cupio? Quid non vidi?"
+  }
+ },
+ {
+  "ids": [
+   "a192",
+   "v160",
+   "m137"
+  ],
+  "th": "leadership",
+  "br": {
+   "en": "Lucian warns the listener who hears one side. Schein tells leaders to ask instead of tell, and Kline to let the answer reach its end. Listening is a duty with rules, not a courtesy.",
+   "it": "Luciano mette in guardia chi ascolta una sola parte. Schein invita chi guida a chiedere invece di dire, Kline a lasciare che la risposta arrivi alla fine. Ascoltare è un dovere con le sue regole, non una cortesia.",
+   "es": "Luciano advierte a quien oye a una sola parte. Schein pide a quien dirige que pregunte en vez de afirmar, y Kline que deje llegar la respuesta hasta el final. Escuchar es un deber con reglas, no una cortesía.",
+   "la": "Interroga, tace, audi alteram partem."
+  }
+ },
+ {
+  "ids": [
+   "a193",
+   "v203",
+   "m113"
+  ],
+  "th": "money",
+  "br": {
+   "en": "Oresme condemns the prince who thins the coin. Akerlof shows the market shrinking when nobody can judge quality, and Covey the son counts the checks that follow. Hidden dilution is repaid in lost trust.",
+   "it": "Oresme condanna il principe che impoverisce la moneta. Akerlof mostra il mercato che si restringe quando nessuno sa giudicare la qualità, e Covey figlio conta i controlli che ne seguono. Ciò che si toglie di nascosto si ripaga in fiducia perduta.",
+   "es": "Oresme condena al príncipe que empobrece la moneda. Akerlof muestra cómo el mercado se encoge cuando nadie puede juzgar la calidad, y Covey hijo cuenta los controles que siguen. Lo que se quita a escondidas se paga en confianza perdida.",
+   "la": "Fides, sicut moneta, corrumpi potest."
+  }
  }
 ]

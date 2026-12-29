@@ -6521,5 +6521,149 @@
    "es": "Autor y conferenciante sobre cómo superar el rechazo",
    "la": "Scriptor et orator"
   }
+ },
+ "kremer": {
+  "n": "Michael Kremer",
+  "i": "MK",
+  "r": "Development economist, Nobel laureate 2019",
+  "w": "v",
+  "y": "b. 1964",
+  "names": {},
+  "roles": {
+   "it": "Economista dello sviluppo, premio Nobel 2019",
+   "es": "Economista del desarrollo, premio Nobel 2019",
+   "la": "Oeconomiae investigator"
+  }
+ },
+ "leroy": {
+  "n": "Sophie Leroy",
+  "i": "SL",
+  "r": "Management scholar, University of Washington Bothell",
+  "w": "v",
+  "y": "21st c.",
+  "names": {},
+  "roles": {
+   "it": "Studiosa di management, University of Washington Bothell",
+   "es": "Investigadora en gestión, University of Washington Bothell",
+   "la": "Laboris et attentionis investigatrix"
+  }
+ },
+ "cohenlevinthal": {
+  "n": "Wesley Cohen & Daniel Levinthal",
+  "i": "CL",
+  "r": "Scholars of innovation and organisational learning",
+  "w": "v",
+  "y": "20th–21st c.",
+  "names": {
+   "it": "Wesley Cohen e Daniel Levinthal",
+   "es": "Wesley Cohen y Daniel Levinthal",
+   "la": "Wesley Cohen et Daniel Levinthal"
+  },
+  "roles": {
+   "it": "Studiosi dell'innovazione e dell'apprendimento organizzativo",
+   "es": "Estudiosos de la innovación y del aprendizaje organizativo",
+   "la": "Rerum novarum investigatores"
+  }
+ },
+ "adner": {
+  "n": "Ron Adner",
+  "i": "RA",
+  "r": "Strategy professor, Tuck School of Business at Dartmouth",
+  "w": "v",
+  "y": "21st c.",
+  "names": {},
+  "roles": {
+   "it": "Professore di strategia, Tuck School of Business, Dartmouth",
+   "es": "Profesor de estrategia, Tuck School of Business, Dartmouth",
+   "la": "Consiliorum mercatoriorum magister"
+  }
+ },
+ "faraday": {
+  "n": "Michael Faraday",
+  "i": "MF",
+  "r": "Physicist and chemist, Royal Institution",
+  "w": "a",
+  "y": "1791–1867",
+  "names": {
+   "la": "Michael Faraday"
+  },
+  "roles": {
+   "it": "Fisico e chimico, Royal Institution",
+   "es": "Físico y químico, Royal Institution",
+   "la": "Physicus et chemicus"
+  }
+ },
+ "lucian": {
+  "n": "Lucian of Samosata",
+  "i": "LS",
+  "r": "Greek satirist and essayist",
+  "w": "a",
+  "y": "c. 125 – after 180",
+  "names": {
+   "it": "Luciano di Samosata",
+   "es": "Luciano de Samósata",
+   "la": "Lucianus Samosatensis"
+  },
+  "roles": {
+   "it": "Scrittore satirico e saggista greco",
+   "es": "Escritor satírico y ensayista griego",
+   "la": "Scriptor Graecus satiricus"
+  }
+ },
+ "oresme": {
+  "n": "Nicole Oresme",
+  "i": "NO",
+  "r": "Philosopher, bishop of Lisieux and adviser to Charles V",
+  "w": "a",
+  "y": "c. 1320–1382",
+  "names": {
+   "it": "Nicola Oresme",
+   "es": "Nicolás Oresme",
+   "la": "Nicolaus Oresmius"
+  },
+  "roles": {
+   "it": "Filosofo, vescovo di Lisieux e consigliere di Carlo V",
+   "es": "Filósofo, obispo de Lisieux y consejero de Carlos V",
+   "la": "Philosophus et episcopus Lexoviensis"
+  }
+ },
+ "kline": {
+  "n": "Nancy Kline",
+  "i": "NK",
+  "r": "Teacher and author, founder of Time To Think",
+  "w": "m",
+  "y": "20th–21st c.",
+  "names": {},
+  "roles": {
+   "it": "Formatrice e autrice, fondatrice di Time To Think",
+   "es": "Formadora y autora, fundadora de Time To Think",
+   "la": "Magistra audiendi et scriptrix"
+  }
+ },
+ "jwyoung": {
+  "n": "James Webb Young",
+  "i": "JY",
+  "r": "Advertising executive, first chairman of the Advertising Council",
+  "w": "m",
+  "y": "1886–1973",
+  "names": {},
+  "roles": {
+   "it": "Dirigente pubblicitario, primo presidente dell'Advertising Council",
+   "es": "Directivo publicitario, primer presidente del Advertising Council",
+   "la": "Praeconii mercatorii magister"
+  }
+ },
+ "heinrichs": {
+  "n": "Jay Heinrichs",
+  "i": "JH",
+  "r": "Writer and teacher of rhetoric",
+  "w": "m",
+  "y": "20th–21st c.",
+  "names": {},
+  "roles": {
+   "it": "Scrittore e divulgatore di retorica",
+   "es": "Escritor y divulgador de la retórica",
+   "la": "Scriptor et rhetoricae magister"
+  }
  }
 }

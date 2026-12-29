@@ -1559,5 +1559,36 @@
    "m136": "https://www.penguinrandomhouse.com/books/239453/rejection-proof-by-jia-jiang/9780804141383/"
   },
   "note": "4 Valley, 3 Ancients, 3 Masters; all new names chosen outside the exhausted roster; 4 dialogues, one trio"
+ },
+ {
+  "at": "2026-12-29T15:39:30Z",
+  "batch": "2026-12-29-01",
+  "by": "lyceum-curator",
+  "ids": [
+   "v231",
+   "v232",
+   "v233",
+   "v234",
+   "a191",
+   "a192",
+   "a193",
+   "m137",
+   "m138",
+   "m139"
+  ],
+  "verified": 9,
+  "sources": {
+   "v231": "https://econpapers.repec.org/RePEc:oup:qjecon:v:108:y:1993:i:3:p:551-575.",
+   "v232": "https://ideas.repec.org/a/eee/jobhdp/v109y2009i2p168-181.html",
+   "v233": "https://scholars.duke.edu/publication/1092348",
+   "v234": "https://tuck.dartmouth.edu/news/articles/whats-in-it-for-them",
+   "a191": "https://en.wikisource.org/wiki/Experimental_Researches_in_Chemistry_and_Physics/Lecture_on_mental_education",
+   "a192": "https://cts.perseids.org/read/greekLit/tlg0062/tlg013/perseus-eng2/4-9",
+   "a193": "https://link.springer.com/10.1057/978-1-349-95189-5_1838",
+   "m137": "https://www.timetothink.com/nancy-kline/",
+   "m138": "https://fs.blog/a-technique-for-producing-ideas",
+   "m139": "https://www.litcharts.com/lit/thank-you-for-arguing/chapter-3-control-the-tense-orphan-annie-s-law"
+  },
+  "note": "10 cards, 5 dialogues (3 trios); m138 unverified, first year 1939 or 1940"
  }
 ]
