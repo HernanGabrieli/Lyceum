@@ -1590,5 +1590,36 @@
    "m139": "https://www.litcharts.com/lit/thank-you-for-arguing/chapter-3-control-the-tense-orphan-annie-s-law"
   },
   "note": "10 cards, 5 dialogues (3 trios); m138 unverified, first year 1939 or 1940"
+ },
+ {
+  "at": "2026-12-30T14:55:08Z",
+  "batch": "2026-12-30-01",
+  "by": "lyceum-curator",
+  "ids": [
+   "v235",
+   "v236",
+   "v237",
+   "v238",
+   "a194",
+   "a195",
+   "a196",
+   "m140",
+   "m141",
+   "m142"
+  ],
+  "verified": 10,
+  "sources": {
+   "v235": "https://www.cambridge.org/core/books/abs/strategy-as-practice/making-fast-strategic-decisions-in-highvelocity-environments/4397236CC78572C22EA205AE1E6B7795",
+   "v236": "https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/",
+   "v237": "https://cmr.berkeley.edu/2001/08/43-4-nobody-ever-gets-credit-for-fixing-problems-that-never-happened-creating-and-sustaining-process-improvement",
+   "v238": "https://ideas.repec.org/a/nat/nature/v592y2021i7853d10.1038_s41586-021-03380-y.html",
+   "a194": "https://classics.mit.edu/Hippocrates/prognost.1.1.html",
+   "a195": "https://sites.uwm.edu/carlin/?p=842",
+   "a196": "https://www.yorku.ca/pclassic/Lovelace/lovelace.htm",
+   "m140": "https://www.gutenberg.org/files/2274/2274-h/2274-h.htm",
+   "m141": "https://www.ilr.cornell.edu/news/about-ilr/gauging-influence",
+   "m142": "https://www.getabstract.com/en/summary/leadership-and-management/the-coaching-habit/26647"
+  },
+  "note": "Fast decisions, leverage points, capability trap, subtraction; Hippocrates, Christine de Pizan, Lovelace; Bennett, Bohns, Bungay Stanier"
  }
 ]

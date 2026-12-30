@@ -19464,5 +19464,353 @@
   },
   "added": "2026-12-29T08:00:00Z",
   "batch": "2026-12-29-01"
+ },
+ {
+  "id": "v235",
+  "t": "eisenhardt",
+  "era": "1989",
+  "src": "Making Fast Strategic Decisions in High-Velocity Environments, Academy of Management Journal, 1989",
+  "h": "Teams that decide fast compare more options, not fewer.",
+  "b": "Eisenhardt studied how the top teams of eight microcomputer firms made strategic choices. The quick ones used more information than the slow ones and developed more alternatives, and they tied each big choice to other decisions and to concrete plans. Options are easier to judge side by side than one after another. Speed came from that way of working, and it went with better performance.",
+  "d": "For the decision that has been stuck longest, put three real options on one page today, compare them side by side, and name the date on which you will choose.",
+  "tg": [
+   "strategy",
+   "risk"
+  ],
+  "v": true,
+  "source_url": "https://www.cambridge.org/core/books/abs/strategy-as-practice/making-fast-strategic-decisions-in-highvelocity-environments/4397236CC78572C22EA205AE1E6B7795",
+  "note": "AMJ 32(3), 543-576; abstract and editors' introduction read on the Cambridge reprint page. Second source: https://stafforini.com/works/eisenhardt-1989-making-fast-strategic/ (seen through search results). The side-by-side comparison comes from a secondary summary.",
+  "tr": {
+   "it": [
+    "Chi decide in fretta e bene confronta più opzioni, non meno.",
+    "Eisenhardt studiò come i vertici di otto imprese di microcomputer prendevano le decisioni strategiche. I gruppi rapidi usavano più informazioni di quelli lenti ed elaboravano più alternative, e collegavano ogni grande scelta ad altre decisioni e a piani concreti. Le opzioni si giudicano meglio fianco a fianco che una dopo l'altra. La velocità nasceva da questo modo di lavorare e si accompagnava a risultati migliori.",
+    "Per la decisione ferma da più tempo, metti oggi tre opzioni reali su una pagina, confrontale fianco a fianco e fissa la data in cui sceglierai.",
+    "Making Fast Strategic Decisions in High-Velocity Environments, Academy of Management Journal, 1989"
+   ],
+   "es": [
+    "Los equipos que deciden rápido comparan más opciones, no menos.",
+    "Eisenhardt estudió cómo tomaban sus decisiones estratégicas los equipos directivos de ocho empresas de microordenadores. Los rápidos usaban más información que los lentos y elaboraban más alternativas, y vinculaban cada gran decisión con otras y con planes concretos. Las opciones se juzgan mejor una al lado de otra que una detrás de otra. La rapidez nacía de esa forma de trabajar e iba unida a mejores resultados.",
+    "Para la decisión que lleva más tiempo atascada, pon hoy tres opciones reales en una página, compáralas una al lado de otra y fija la fecha en que elegirás.",
+    "Making Fast Strategic Decisions in High-Velocity Environments, Academy of Management Journal, 1989"
+   ],
+   "la": [
+    "Qui plura comparat, celerius decernit."
+   ]
+  },
+  "added": "2026-12-30T08:00:00Z",
+  "batch": "2026-12-30-01"
+ },
+ {
+  "id": "v236",
+  "t": "meadows",
+  "era": "1999",
+  "src": "Leverage Points: Places to Intervene in a System, 1999",
+  "h": "The numbers everyone argues about are the weakest place to change a system.",
+  "b": "Meadows ranked twelve places to intervene in a system. Last came the parameters: rates, budgets, quotas. They absorb nearly all the attention and rarely alter behaviour. Far higher stood the flow of information, the rules, the goal, and the beliefs from which the goal comes. A company can therefore adjust its targets every quarter and still behave exactly as before.",
+  "d": "Take a problem you have treated twice by changing a number. This time change who sees the information, which rule applies, or what goal the unit serves.",
+  "tg": [
+   "strategy",
+   "power"
+  ],
+  "v": true,
+  "source_url": "https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/",
+  "note": "Full essay consulted on the author's institute site. Year 1999 (Sustainability Institute, Hartland) confirmed through search results: https://www.uvm.edu/~jdericks/IntroEE-S08/Meadows.pdf. A shorter version appeared in Whole Earth, winter 1997.",
+  "tr": {
+   "it": [
+    "I numeri su cui tutti discutono sono il punto più debole da cui cambiare un sistema.",
+    "Meadows ordinò dodici punti in cui intervenire su un sistema. All'ultimo posto mise i parametri: tassi, budget, quote. Assorbono quasi tutta l'attenzione e di rado modificano il comportamento. Molto più in alto stavano il flusso delle informazioni, le regole, lo scopo e le convinzioni da cui lo scopo nasce. Un'azienda può quindi ritoccare gli obiettivi ogni trimestre e comportarsi esattamente come prima.",
+    "Prendi un problema che hai già affrontato due volte cambiando un numero. Stavolta cambia chi vede l'informazione, quale regola vale o quale scopo serve l'unità.",
+    "Leverage Points: Places to Intervene in a System, 1999"
+   ],
+   "es": [
+    "Las cifras que todos discuten son el punto más débil para cambiar un sistema.",
+    "Meadows ordenó doce puntos donde intervenir en un sistema. En el último lugar puso los parámetros: tasas, presupuestos, cuotas. Absorben casi toda la atención y rara vez alteran el comportamiento. Mucho más arriba estaban el flujo de información, las reglas, el propósito y las creencias de las que ese propósito nace. Una empresa puede, por tanto, ajustar sus metas cada trimestre y comportarse exactamente igual que antes.",
+    "Toma un problema que ya hayas tratado dos veces cambiando una cifra. Esta vez cambia quién ve la información, qué regla se aplica o a qué propósito sirve la unidad.",
+    "Leverage Points: Places to Intervene in a System, 1999"
+   ],
+   "la": [
+    "Non numeri sed fines mores mutant."
+   ]
+  },
+  "added": "2026-12-30T08:00:00Z",
+  "batch": "2026-12-30-01"
+ },
+ {
+  "id": "v237",
+  "t": "repenningsterman",
+  "era": "2001",
+  "src": "Nobody Ever Gets Credit for Fixing Problems that Never Happened, California Management Review, 2001",
+  "h": "Pressure lifts output for a while by eating the time that keeps the process healthy.",
+  "b": "Repenning and Sterman asked why sound improvement methods so often fail inside companies. When output falls short, managers tend to blame effort and push harder. People then cut corners and drop the work of fixing causes, so results rise briefly. Defects return later, far from their origin, and seem to prove that more pressure is needed. The firm ends up living on emergencies.",
+  "d": "Block two hours this week for one recurring cause of trouble, protect them from urgent work, and publicly thank someone whose prevention left nothing to see.",
+  "tg": [
+   "building",
+   "leadership"
+  ],
+  "v": true,
+  "source_url": "https://cmr.berkeley.edu/2001/08/43-4-nobody-ever-gets-credit-for-fixing-problems-that-never-happened-creating-and-sustaining-process-improvement",
+  "note": "CMR 43(4), 64-88; journal abstract read. The mechanism was read in Sterman's companion article on the same research: https://thesystemsthinker.com/?p=5191. Full paper not read.",
+  "tr": {
+   "it": [
+    "La pressione alza la resa per un po', consumando il tempo che tiene sano il processo.",
+    "Repenning e Sterman si chiesero perché metodi di miglioramento validi falliscano così spesso nelle aziende. Quando la produzione è insufficiente, i manager tendono a incolpare l'impegno e a premere di più. Le persone allora prendono scorciatoie e smettono di correggere le cause, così i risultati salgono per poco. I difetti tornano più tardi, lontano dall'origine, e sembrano dimostrare che serve altra pressione. L'impresa finisce per vivere di emergenze.",
+    "Blocca due ore questa settimana per una causa ricorrente di guai, difendile dalle urgenze e ringrazia in pubblico chi, prevenendo, non ha lasciato nulla da vedere.",
+    "Nobody Ever Gets Credit for Fixing Problems that Never Happened, California Management Review, 2001"
+   ],
+   "es": [
+    "La presión sube el rendimiento un tiempo a costa de las horas que mantienen sano el proceso.",
+    "Repenning y Sterman se preguntaron por qué métodos de mejora válidos fracasan tan a menudo en las empresas. Cuando la producción no alcanza, los directivos tienden a culpar al esfuerzo y a apretar más. La gente toma entonces atajos y deja de corregir las causas, y los resultados suben por poco tiempo. Los defectos vuelven más tarde, lejos de su origen, y parecen demostrar que hace falta más presión. La empresa acaba viviendo de emergencias.",
+    "Reserva dos horas esta semana para una causa recurrente de problemas, protégelas de lo urgente y agradece en público a quien, al prevenir, no dejó nada que ver.",
+    "Nobody Ever Gets Credit for Fixing Problems that Never Happened, California Management Review, 2001"
+   ],
+   "la": [
+    "Qui semper urget, vires consumit."
+   ]
+  },
+  "added": "2026-12-30T08:00:00Z",
+  "batch": "2026-12-30-01"
+ },
+ {
+  "id": "v238",
+  "t": "klotz",
+  "era": "2021",
+  "src": "People Systematically Overlook Subtractive Changes, Nature, 2021 (with G. Adams, B. Converse and A. Hales)",
+  "h": "Asked to improve something, people add; the option to remove rarely comes to mind.",
+  "b": "Klotz and three colleagues ran eight experiments on how people improve things. Participants looked first for something to add, and often missed a better solution that took something away. They missed it more when nobody mentioned removal, when they had a single try, and when their minds were busy. Crowded calendars and thick rulebooks may grow this way, without anyone choosing them.",
+  "d": "In your next review meeting, ask each person to propose one thing to remove before anyone may propose an addition. Remove at least one the same day.",
+  "tg": [
+   "building",
+   "focus"
+  ],
+  "v": true,
+  "source_url": "https://ideas.repec.org/a/nat/nature/v592y2021i7853d10.1038_s41586-021-03380-y.html",
+  "note": "Nature 592, 258-261; abstract read. Second source: https://www.nature.com/articles/s41586-021-03380-y (seen through search results). First author is Gabrielle Adams; Klotz develops the theme in the book Subtract (2021).",
+  "tr": {
+   "it": [
+    "Quando deve migliorare qualcosa, la gente aggiunge; togliere viene in mente di rado.",
+    "Klotz e tre colleghi condussero otto esperimenti su come le persone migliorano le cose. I partecipanti cercavano prima qualcosa da aggiungere e spesso non vedevano una soluzione migliore che toglieva. Accadeva di più quando nessuno accennava a togliere, quando avevano un solo tentativo e quando la mente era occupata. Agende piene e regolamenti spessi possono crescere così, senza che nessuno li abbia scelti.",
+    "Alla prossima riunione di verifica, chiedi a ciascuno di proporre una cosa da togliere prima che si possa proporre un'aggiunta. Toglietene almeno una il giorno stesso.",
+    "People Systematically Overlook Subtractive Changes, Nature, 2021 (con G. Adams, B. Converse e A. Hales)"
+   ],
+   "es": [
+    "Cuando hay que mejorar algo, la gente añade; quitar rara vez se le ocurre.",
+    "Klotz y tres colegas hicieron ocho experimentos sobre cómo mejoramos las cosas. Los participantes buscaban primero algo que añadir y a menudo no veían una solución mejor que consistía en quitar. Ocurría más cuando nadie mencionaba esa posibilidad, cuando tenían un solo intento y cuando su mente estaba ocupada. Las agendas llenas y los reglamentos gruesos pueden crecer así, sin que nadie los haya elegido.",
+    "En tu próxima reunión de revisión, pide a cada persona que proponga algo que quitar antes de que nadie proponga añadir. Quitad al menos una cosa ese mismo día.",
+    "People Systematically Overlook Subtractive Changes, Nature, 2021 (con G. Adams, B. Converse y A. Hales)"
+   ],
+   "la": [
+    "Addere facile est, demere utilius."
+   ]
+  },
+  "added": "2026-12-30T08:00:00Z",
+  "batch": "2026-12-30-01"
+ },
+ {
+  "id": "a194",
+  "t": "hippocrates",
+  "era": "c. 400 BC",
+  "src": "Prognostic, c. 400 BC",
+  "h": "Describe the client's situation accurately, and they will trust you with the cure.",
+  "b": "The Hippocratic treatise on prognosis opens with a practical claim. A physician who can tell the sick their present state, what came before and what will follow is believed to understand the case, so people dare to place themselves in his hands. Foresight also improves the treatment, and a doctor who said early which cases were beyond help is blamed less when they end badly.",
+  "d": "Open your next client meeting with their present state, how it arose and what follows if nothing changes. Ask them to correct you before you propose anything.",
+  "tg": [
+   "persuasion",
+   "leadership"
+  ],
+  "v": true,
+  "source_url": "https://classics.mit.edu/Hippocrates/prognost.1.1.html",
+  "note": "Opening section read in the Francis Adams translation. Second source: Loeb Hippocrates vol. II, contents in the Wellcome Collection catalogue (seen through search results). The work belongs to the Hippocratic corpus; personal authorship is traditional, not proven.",
+  "tr": {
+   "it": [
+    "Descrivi con esattezza la situazione del cliente, e ti affiderà la cura.",
+    "Il trattato ippocratico sulla prognosi si apre con un'osservazione pratica. Il medico che sa dire ai malati il loro stato presente, ciò che è accaduto prima e ciò che seguirà viene creduto capace di capire il caso, e le persone osano mettersi nelle sue mani. Prevedere migliora anche la cura, e chi ha detto presto quali casi erano senza rimedio riceve meno biasimo quando finiscono male.",
+    "Apri il prossimo incontro con un cliente dal suo stato attuale, da come è nato e da ciò che seguirà se nulla cambia. Chiedigli di correggerti prima di proporre qualcosa.",
+    "Prognostico, 400 a.C. circa"
+   ],
+   "es": [
+    "Describe con exactitud la situación del cliente y te confiará la cura.",
+    "El tratado hipocrático sobre el pronóstico empieza con una observación práctica. El médico que sabe decir a los enfermos su estado presente, lo que ocurrió antes y lo que vendrá pasa por entender el caso, y la gente se atreve a ponerse en sus manos. Prever mejora también el tratamiento, y quien dijo pronto qué casos no tenían remedio recibe menos reproches cuando acaban mal.",
+    "Empieza tu próxima reunión con un cliente por su estado actual, cómo surgió y qué pasará si nada cambia. Pídele que te corrija antes de proponer nada.",
+    "Pronóstico, c. 400 a. C."
+   ],
+   "la": [
+    "Medico praevidenti aeger se credit."
+   ]
+  },
+  "added": "2026-12-30T08:00:00Z",
+  "batch": "2026-12-30-01"
+ },
+ {
+  "id": "a195",
+  "t": "pizan",
+  "era": "c. 1405",
+  "src": "The Treasure of the City of Ladies (Le Livre des trois vertus), c. 1405",
+  "h": "Know exactly what comes in, and feel no shame in living within it.",
+  "b": "Christine de Pizan wrote for women left in charge of an estate while their husbands were at court or at war. She told them to learn the yearly income, the value of the land and the dues attached to it, and to go over the accounts often. Stewards find it hard to deceive someone who knows the figures. Spending within one's means, she added, is nothing to be ashamed of.",
+  "d": "Write from memory your unit's yearly income, its three largest costs and what is left. Check them against the books, and study the figure you missed by most.",
+  "tg": [
+   "money"
+  ],
+  "v": true,
+  "source_url": "https://sites.uwm.edu/carlin/?p=842",
+  "note": "Excerpt read in the Sarah Lawson translation (Penguin, 1985, pp. 130-133), University of Wisconsin-Milwaukee. Date and second source: https://en.wikipedia.org/wiki/The_Treasure_of_the_City_of_Ladies (seen through search results).",
+  "tr": {
+   "it": [
+    "Sappi con esattezza quanto entra, e non vergognarti di vivere entro quella misura.",
+    "Christine de Pizan scrisse per le donne che restavano a capo di una tenuta mentre i mariti erano a corte o in guerra. Consigliò loro di conoscere la rendita annua, il valore delle terre e i diritti collegati, e di rivedere spesso i conti. Gli amministratori ingannano a fatica chi conosce le cifre. Spendere secondo i propri mezzi, aggiunse, non è affatto una vergogna.",
+    "Scrivi a memoria le entrate annue della tua unità, i tre costi maggiori e ciò che resta. Confrontali con i libri e studia la cifra che hai sbagliato di più.",
+    "Le Livre des trois vertus, 1405 circa"
+   ],
+   "es": [
+    "Conoce con exactitud lo que entra y no te avergüences de vivir dentro de ello.",
+    "Cristina de Pizán escribió para las mujeres que quedaban al frente de una hacienda mientras sus maridos estaban en la corte o en la guerra. Les aconsejó conocer la renta anual, el valor de las tierras y los derechos asociados, y repasar a menudo las cuentas. A los administradores les cuesta engañar a quien conoce las cifras. Gastar según los propios medios, añadió, no es ninguna vergüenza.",
+    "Escribe de memoria los ingresos anuales de tu unidad, sus tres mayores costes y lo que queda. Compáralos con los libros y estudia la cifra en que más fallaste.",
+    "Le Livre des trois vertus, c. 1405"
+   ],
+   "la": [
+    "Reditus tuos nosce et intra eos vive."
+   ]
+  },
+  "added": "2026-12-30T08:00:00Z",
+  "batch": "2026-12-30-01"
+ },
+ {
+  "id": "a196",
+  "t": "lovelace",
+  "era": "1843",
+  "src": "Notes on Menabrea's Sketch of the Analytical Engine, Note G, 1843",
+  "h": "We first overrate a new technology, then punish it by underrating it.",
+  "b": "In the last of her notes on Babbage's unbuilt engine, Lovelace warned against exaggerated ideas of its powers. Faced with a new subject, she observed, people first inflate what already looks remarkable. When they discover the excess, they swing the other way and undervalue what is really there. Both errors come from judging the excitement and not the capability, and the second can cost as much as the first.",
+  "d": "Pick one technology your team has either praised or dismissed this year. List what it demonstrably does today in your work, then decide from that list alone.",
+  "tg": [
+   "risk",
+   "strategy"
+  ],
+  "v": true,
+  "source_url": "https://www.yorku.ca/pclassic/Lovelace/lovelace.htm",
+  "note": "Opening of Note G read in the York University edition. Second source for work and year: https://en.wikipedia.org/wiki/Scientific_Memoirs (seen through search results). The closing sentence of the body is the curator's inference.",
+  "tr": {
+   "it": [
+    "Prima sopravvalutiamo una tecnologia nuova, poi la puniamo sottovalutandola.",
+    "Nell'ultima delle sue note sulla macchina mai costruita di Babbage, Lovelace mise in guardia dalle idee esagerate sui suoi poteri. Davanti a un tema nuovo, osservò, le persone prima gonfiano ciò che già appare notevole. Quando scoprono l'eccesso, oscillano dalla parte opposta e sottovalutano ciò che c'è davvero. Entrambi gli errori nascono dal giudicare l'entusiasmo e non la capacità, e il secondo può costare quanto il primo.",
+    "Scegli una tecnologia che il tuo gruppo quest'anno ha lodato o liquidato. Elenca che cosa fa oggi, in modo dimostrabile, nel vostro lavoro e decidi solo da quell'elenco.",
+    "Note allo Sketch of the Analytical Engine di Menabrea, Nota G, 1843"
+   ],
+   "es": [
+    "Primero sobrevaloramos una tecnología nueva; luego la castigamos infravalorándola.",
+    "En la última de sus notas sobre la máquina nunca construida de Babbage, Lovelace advirtió contra las ideas exageradas sobre sus poderes. Ante un tema nuevo, observó, la gente primero infla lo que ya parece notable. Cuando descubre el exceso, oscila hacia el lado contrario e infravalora lo que de verdad hay. Ambos errores nacen de juzgar el entusiasmo y no la capacidad, y el segundo puede costar tanto como el primero.",
+    "Elige una tecnología que tu equipo haya elogiado o descartado este año. Enumera lo que hoy hace de forma demostrable en vuestro trabajo y decide solo a partir de esa lista.",
+    "Notas al Sketch of the Analytical Engine de Menabrea, Nota G, 1843"
+   ],
+   "la": [
+    "Nova primum nimis laudamus, deinde nimis contemnimus."
+   ]
+  },
+  "added": "2026-12-30T08:00:00Z",
+  "batch": "2026-12-30-01"
+ },
+ {
+  "id": "m140",
+  "t": "bennett",
+  "era": "1908",
+  "src": "How to Live on 24 Hours a Day, 1908",
+  "h": "Start a new routine so modestly that it cannot fail in its first weeks.",
+  "b": "Bennett wrote for office workers who felt that life was slipping past outside working hours. He proposed ninety minutes on three evenings a week, with extra time around them for interruptions. His main warning concerned zeal: whoever attempts too much at the start soon fails, and the failure damages confidence in every later attempt. A small success is worth more than a splendid collapse.",
+  "d": "Choose one thing you want to learn this quarter. Put three evening sessions in next week's calendar, leave a margin around each, and add nothing for a month.",
+  "tg": [
+   "focus",
+   "character"
+  ],
+  "v": true,
+  "source_url": "https://www.gutenberg.org/files/2274/2274-h/2274-h.htm",
+  "note": "Full text on Project Gutenberg, chapters III, V, VI and XII consulted. Year confirmed by https://en.wikipedia.org/wiki/How_to_Live_on_24_Hours_a_Day (seen through search results). Not in the roster; clearly a self-help work after 1900.",
+  "tr": {
+   "it": [
+    "Comincia una nuova abitudine in modo così modesto che non possa fallire nelle prime settimane.",
+    "Bennett scrisse per gli impiegati che sentivano la vita sfuggire fuori dall'orario di lavoro. Propose novanta minuti per tre sere alla settimana, con altro tempo intorno per gli imprevisti. L'avvertimento principale riguardava lo zelo: chi tenta troppo all'inizio presto fallisce, e il fallimento mina la fiducia in ogni tentativo successivo. Un piccolo successo vale più di un crollo grandioso.",
+    "Scegli una cosa che vuoi imparare in questo trimestre. Metti tre sessioni serali nel calendario della prossima settimana, lascia un margine a ciascuna e non aggiungere nulla per un mese.",
+    "How to Live on 24 Hours a Day, 1908"
+   ],
+   "es": [
+    "Empieza una rutina nueva con tanta modestia que no pueda fracasar en sus primeras semanas.",
+    "Bennett escribió para los oficinistas que sentían que la vida se les escapaba fuera del horario de trabajo. Propuso noventa minutos tres noches por semana, con tiempo adicional alrededor para los imprevistos. Su principal advertencia era sobre el celo: quien intenta demasiado al principio pronto fracasa, y ese fracaso daña la confianza en cada intento posterior. Un éxito pequeño vale más que un derrumbe espléndido.",
+    "Elige una cosa que quieras aprender este trimestre. Pon tres sesiones de noche en el calendario de la próxima semana, deja un margen en cada una y no añadas nada durante un mes.",
+    "How to Live on 24 Hours a Day, 1908"
+   ],
+   "la": [
+    "Parva incipe, ut perseveres."
+   ]
+  },
+  "added": "2026-12-30T08:00:00Z",
+  "batch": "2026-12-30-01"
+ },
+ {
+  "id": "m141",
+  "t": "bohns",
+  "era": "2021",
+  "src": "You Have More Influence Than You Think, 2021",
+  "h": "People agree to your requests more often than you expect, partly because refusing is awkward.",
+  "b": "Bohns and her colleagues had volunteers make requests of thousands of strangers and guess the result beforehand. The guesses were usually too low, because the person asking thinks about rejection and overlooks how uncomfortable it is to say no. In one study a request made in person worked far better than the same request by email. The lesson cuts both ways: ask more, and press less.",
+  "d": "Make one request you have been postponing, in person and in one clear sentence. Then say explicitly that a no is fine, and mean it.",
+  "tg": [
+   "persuasion",
+   "power"
+  ],
+  "v": true,
+  "source_url": "https://www.ilr.cornell.edu/news/about-ilr/gauging-influence",
+  "note": "Research read on the Cornell ILR page. Book, publisher (Norton) and year confirmed through search results: https://www.ilr.cornell.edu/people/vanessa-bohns. The email comparison is a single study (Roghanizad and Bohns, 2017). Not in the roster; a popular book on persuasion.",
+  "tr": {
+   "it": [
+    "Le persone accolgono le tue richieste più spesso di quanto credi, anche perché rifiutare imbarazza.",
+    "Bohns e i suoi colleghi fecero rivolgere richieste a migliaia di sconosciuti, chiedendo prima ai volontari di prevedere l'esito. Le previsioni erano di solito troppo basse, perché chi chiede pensa al rifiuto e non vede quanto sia scomodo dire no. In uno studio la richiesta fatta di persona funzionò molto meglio della stessa inviata per email. La lezione vale nei due sensi: chiedi di più e insisti di meno.",
+    "Fai di persona, in una frase chiara, una richiesta che stai rimandando. Poi di' esplicitamente che un no va bene, e pensalo davvero.",
+    "You Have More Influence Than You Think, 2021"
+   ],
+   "es": [
+    "La gente acepta tus peticiones más a menudo de lo que esperas, en parte porque negarse incomoda.",
+    "Bohns y sus colegas hicieron que voluntarios pidieran algo a miles de desconocidos y predijeran antes el resultado. Las predicciones solían quedarse cortas, porque quien pide piensa en el rechazo y no ve lo incómodo que es decir que no. En un estudio, la petición hecha en persona funcionó mucho mejor que la misma enviada por correo electrónico. La lección vale en ambos sentidos: pide más e insiste menos.",
+    "Haz en persona, con una frase clara, una petición que llevas tiempo aplazando. Después aclara que la otra persona puede negarse sin problema, y dilo de verdad.",
+    "You Have More Influence Than You Think, 2021"
+   ],
+   "la": [
+    "Saepius impetrat qui coram rogat."
+   ]
+  },
+  "added": "2026-12-30T08:00:00Z",
+  "batch": "2026-12-30-01"
+ },
+ {
+  "id": "m142",
+  "t": "bungaystanier",
+  "era": "2016",
+  "src": "The Coaching Habit, 2016",
+  "h": "The first answer is rarely the whole answer, so ask once more before you advise.",
+  "b": "Bungay Stanier built a coaching method for busy managers around seven questions. The second simply asks what else there is. It works because the first reply is seldom the only one or the best, and because it holds back the manager's urge to advise. Advice given too early often solves the wrong problem, and it teaches the team to bring every difficulty upstairs.",
+  "d": "In your next one-to-one, ask what else is on the person's mind at least twice before offering any view. Count how often you were about to interrupt.",
+  "tg": [
+   "leadership"
+  ],
+  "v": true,
+  "source_url": "https://www.getabstract.com/en/summary/leadership-and-management/the-coaching-habit/26647",
+  "note": "Work, publisher (Box of Crayons Press), year and the seven questions confirmed through search results on getAbstract. Second source, also through search results: https://www.shortform.com/blog/coaching-habit/. Book text not read. Not in the roster; a coaching author, hence Masters.",
+  "tr": {
+   "it": [
+    "La prima risposta è di rado quella completa: chiedi ancora una volta prima di consigliare.",
+    "Bungay Stanier costruì un metodo di coaching per manager occupati intorno a sette domande. La seconda chiede semplicemente che cos'altro c'è. Funziona perché la prima risposta è di rado l'unica o la migliore, e perché frena la voglia del manager di dare consigli. Un consiglio dato troppo presto risolve spesso il problema sbagliato e insegna al gruppo a portare ogni difficoltà al piano di sopra.",
+    "Nel prossimo colloquio individuale, chiedi almeno due volte che cos'altro ha in mente la persona prima di dire la tua. Conta quante volte stavi per interrompere.",
+    "The Coaching Habit, 2016"
+   ],
+   "es": [
+    "La primera respuesta rara vez es la respuesta completa: pregunta otra vez antes de aconsejar.",
+    "Bungay Stanier construyó un método de coaching para directivos ocupados en torno a siete preguntas. La segunda pregunta simplemente qué más hay. Funciona porque la primera respuesta rara vez es la única o la mejor, y porque frena las ganas del directivo de aconsejar. Un consejo dado demasiado pronto suele resolver el problema equivocado y enseña al equipo a llevar cada dificultad al piso de arriba.",
+    "En tu próxima reunión individual, pregunta al menos dos veces qué más tiene en mente la persona antes de opinar. Cuenta cuántas veces estuviste a punto de interrumpir.",
+    "The Coaching Habit, 2016"
+   ],
+   "la": [
+    "Iterum interroga, deinde mone."
+   ]
+  },
+  "added": "2026-12-30T08:00:00Z",
+  "batch": "2026-12-30-01"
  }
 ]

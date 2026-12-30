@@ -2497,5 +2497,59 @@
    "es": "Oresme condena al príncipe que empobrece la moneda. Akerlof muestra cómo el mercado se encoge cuando nadie puede juzgar la calidad, y Covey hijo cuenta los controles que siguen. Lo que se quita a escondidas se paga en confianza perdida.",
    "la": "Fides, sicut moneta, corrumpi potest."
   }
+ },
+ {
+  "ids": [
+   "a04",
+   "v238",
+   "m140"
+  ],
+  "th": "focus",
+  "br": {
+   "en": "Marcus does fewer things, Klotz explains why we forget to remove any, and Bennett warns against filling the freed hour too eagerly.",
+   "it": "Marco Aurelio fa meno cose, Klotz spiega perché dimentichiamo di toglierne e Bennett avverte di non riempire con troppa foga l'ora liberata.",
+   "es": "Marco Aurelio hace menos cosas, Klotz explica por qué olvidamos quitar alguna y Bennett advierte que no llenemos con demasiado afán la hora liberada.",
+   "la": "Deme prius, deinde pauca incipe."
+  }
+ },
+ {
+  "ids": [
+   "a195",
+   "m135"
+  ],
+  "th": "money",
+  "br": {
+   "en": "Clason sets money aside before spending begins; Christine first makes sure you know how much there is.",
+   "it": "Clason mette da parte il denaro prima che cominci la spesa; Christine vuole prima che tu sappia quanto ce n'è.",
+   "es": "Clason aparta el dinero antes de que empiece el gasto; Cristina quiere que antes sepas cuánto hay.",
+   "la": "Primum numera, deinde serva."
+  }
+ },
+ {
+  "ids": [
+   "a196",
+   "v234"
+  ],
+  "th": "risk",
+  "br": {
+   "en": "Lovelace describes the swing from excitement to disdain; Adner shows one cause of the disappointment, a partner nobody had counted.",
+   "it": "Lovelace descrive il passaggio dall'entusiasmo al disprezzo; Adner mostra una causa della delusione, un partner che nessuno aveva contato.",
+   "es": "Lovelace describe el paso del entusiasmo al desdén; Adner muestra una causa de la decepción, un socio con el que nadie había contado.",
+   "la": "Rem ipsam specta, non famam."
+  }
+ },
+ {
+  "ids": [
+   "a194",
+   "v160",
+   "m142"
+  ],
+  "th": "leadership",
+  "br": {
+   "en": "Hippocrates wins trust by telling, Schein warns that telling closes ears, and Bungay Stanier asks again: show that you see the case, then let the other person complete it.",
+   "it": "Ippocrate conquista fiducia dicendo, Schein avverte che dire chiude le orecchie e Bungay Stanier chiede ancora: mostra di vedere il caso, poi lascia che l'altro lo completi.",
+   "es": "Hipócrates gana confianza diciendo, Schein advierte que decir cierra los oídos y Bungay Stanier vuelve a preguntar: muestra que ves el caso y deja que el otro lo complete.",
+   "la": "Dic quod vides, deinde audi."
+  }
  }
 ]

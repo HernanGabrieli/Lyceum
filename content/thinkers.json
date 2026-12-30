@@ -6665,5 +6665,143 @@
    "es": "Escritor y divulgador de la retórica",
    "la": "Scriptor et rhetoricae magister"
   }
+ },
+ "eisenhardt": {
+  "n": "Kathleen Eisenhardt",
+  "i": "KE",
+  "r": "Strategy scholar, Stanford University",
+  "w": "v",
+  "y": "20th–21st c.",
+  "names": {},
+  "roles": {
+   "it": "Studiosa di strategia, Stanford University",
+   "es": "Investigadora en estrategia, Stanford University",
+   "la": "Consiliorum investigatrix"
+  }
+ },
+ "meadows": {
+  "n": "Donella Meadows",
+  "i": "DM",
+  "r": "Systems scientist, lead author of The Limits to Growth",
+  "w": "v",
+  "y": "1941–2001",
+  "names": {},
+  "roles": {
+   "it": "Scienziata dei sistemi, prima autrice di I limiti dello sviluppo",
+   "es": "Científica de sistemas, autora principal de Los límites del crecimiento",
+   "la": "Systematum investigatrix"
+  }
+ },
+ "repenningsterman": {
+  "n": "Repenning & Sterman",
+  "i": "RS",
+  "r": "System dynamics scholars, MIT",
+  "w": "v",
+  "y": "20th–21st c.",
+  "names": {},
+  "roles": {
+   "it": "Studiosi di dinamica dei sistemi, MIT",
+   "es": "Investigadores en dinámica de sistemas, MIT",
+   "la": "Systematum moventium investigatores"
+  }
+ },
+ "klotz": {
+  "n": "Leidy Klotz",
+  "i": "LK",
+  "r": "Engineer and design scholar, University of Virginia",
+  "w": "v",
+  "y": "21st c.",
+  "names": {},
+  "roles": {
+   "it": "Ingegnere e studioso di progettazione, University of Virginia",
+   "es": "Ingeniero e investigador en diseño, University of Virginia",
+   "la": "Machinator et formarum investigator"
+  }
+ },
+ "hippocrates": {
+  "n": "Hippocrates",
+  "i": "HI",
+  "r": "Greek physician, namesake of the Hippocratic corpus",
+  "w": "a",
+  "y": "c. 460–c. 370 BC",
+  "names": {
+   "it": "Ippocrate",
+   "es": "Hipócrates",
+   "la": "Hippocrates"
+  },
+  "roles": {
+   "it": "Medico greco, da cui prende nome il corpus ippocratico",
+   "es": "Médico griego que da nombre al corpus hipocrático",
+   "la": "Medicus Graecus"
+  }
+ },
+ "pizan": {
+  "n": "Christine de Pizan",
+  "i": "CP",
+  "r": "Writer at the French court",
+  "w": "a",
+  "y": "1364–c. 1430",
+  "names": {
+   "it": "Christine de Pizan",
+   "es": "Cristina de Pizán",
+   "la": "Christina Pisana"
+  },
+  "roles": {
+   "it": "Scrittrice alla corte di Francia",
+   "es": "Escritora en la corte de Francia",
+   "la": "Scriptrix in aula Francica"
+  }
+ },
+ "lovelace": {
+  "n": "Ada Lovelace",
+  "i": "AL",
+  "r": "English mathematician, annotator of the Analytical Engine",
+  "w": "a",
+  "y": "1815–1852",
+  "names": {},
+  "roles": {
+   "it": "Matematica inglese, commentatrice della Macchina Analitica",
+   "es": "Matemática inglesa, comentarista de la Máquina Analítica",
+   "la": "Mathematica Anglica"
+  }
+ },
+ "bennett": {
+  "n": "Arnold Bennett",
+  "i": "AB",
+  "r": "English novelist and author of practical self-help",
+  "w": "m",
+  "y": "1867–1931",
+  "names": {},
+  "roles": {
+   "it": "Romanziere inglese e autore di manuali pratici",
+   "es": "Novelista inglés y autor de manuales prácticos",
+   "la": "Fabularum scriptor Anglicus"
+  }
+ },
+ "bohns": {
+  "n": "Vanessa Bohns",
+  "i": "VB",
+  "r": "Social psychologist, Cornell University",
+  "w": "m",
+  "y": "21st c.",
+  "names": {},
+  "roles": {
+   "it": "Psicologa sociale, Cornell University",
+   "es": "Psicóloga social, Cornell University",
+   "la": "Animorum investigatrix"
+  }
+ },
+ "bungaystanier": {
+  "n": "Michael Bungay Stanier",
+  "i": "MB",
+  "r": "Coach and author, founder of Box of Crayons",
+  "w": "m",
+  "y": "21st c.",
+  "names": {},
+  "roles": {
+   "it": "Coach e autore, fondatore di Box of Crayons",
+   "es": "Coach y autor, fundador de Box of Crayons",
+   "la": "Ductorum magister et scriptor"
+  }
  }
 }
