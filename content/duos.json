@@ -2551,5 +2551,58 @@
    "es": "Hipócrates gana confianza diciendo, Schein advierte que decir cierra los oídos y Bungay Stanier vuelve a preguntar: muestra que ves el caso y deja que el otro lo complete.",
    "la": "Dic quod vides, deinde audi."
   }
+ },
+ {
+  "ids": [
+   "a159",
+   "v239"
+  ],
+  "th": "money",
+  "br": {
+   "en": "Owen argued that care for workers repays the mill owner; two centuries later Ton shows the mechanism, and adds that it pays only when the work itself is redesigned.",
+   "it": "Owen sosteneva che la cura dei lavoratori ripaga il padrone della filanda; due secoli dopo Ton mostra il meccanismo e aggiunge che rende solo se si riprogetta anche il lavoro.",
+   "es": "Owen sostenía que cuidar a los trabajadores compensa al dueño de la fábrica; dos siglos después Ton muestra el mecanismo y añade que solo rinde si también se rediseña el trabajo.",
+   "la": "Cura operariorum lucrum parit."
+  }
+ },
+ {
+  "ids": [
+   "a197",
+   "v240"
+  ],
+  "th": "leadership",
+  "br": {
+   "en": "Columella learns what his workers know by asking them; Bernstein shows that watching them teaches a manager less. Ask more, and hover less.",
+   "it": "Columella scopre che cosa sanno i suoi lavoratori chiedendolo; Bernstein mostra che sorvegliarli insegna meno a un capo. Chiedi di più e sorveglia di meno.",
+   "es": "Columela descubre lo que saben sus trabajadores preguntándoles; Bernstein muestra que vigilarlos enseña menos a un jefe. Pregunta más y vigila menos.",
+   "la": "Plus interroga, minus custodi."
+  }
+ },
+ {
+  "ids": [
+   "a198",
+   "v241",
+   "m143"
+  ],
+  "th": "character",
+  "br": {
+   "en": "Sima Guang chooses by character, Groysberg finds that results belong partly to the firm, and Wood that conduct follows its surroundings: select the person with care, then build the place.",
+   "it": "Sima Guang sceglie in base al carattere, Groysberg scopre che i risultati appartengono in parte all'azienda e Wood che la condotta segue l'ambiente: scegli con cura la persona, poi costruisci il luogo.",
+   "es": "Sima Guang elige por el carácter, Groysberg descubre que los resultados pertenecen en parte a la empresa y Wood que la conducta sigue al entorno: elige bien a la persona y después construye el lugar.",
+   "la": "Elige virum, deinde locum para."
+  }
+ },
+ {
+  "ids": [
+   "a199",
+   "m144"
+  ],
+  "th": "persuasion",
+  "br": {
+   "en": "Leonardo opens with the strengths his patron needs, Caponi with the weakness a buyer would find anyway: lead with what matters to the other side, flattering or not.",
+   "it": "Leonardo apre con i punti forti che servono al suo signore, Caponi con il difetto che il compratore scoprirebbe comunque: parti da ciò che conta per l'altro, lusinghiero o no.",
+   "es": "Leonardo empieza por las virtudes que necesita su señor, Caponi por el defecto que el comprador descubriría igualmente: empieza por lo que importa al otro, te favorezca o no.",
+   "la": "Dic quod alterius interest."
+  }
  }
 ]

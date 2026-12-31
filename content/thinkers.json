@@ -6803,5 +6803,143 @@
    "es": "Coach y autor, fundador de Box of Crayons",
    "la": "Ductorum magister et scriptor"
   }
+ },
+ "ton": {
+  "n": "Zeynep Ton",
+  "i": "ZT",
+  "r": "Operations scholar, MIT Sloan",
+  "w": "v",
+  "y": "21st c.",
+  "names": {},
+  "roles": {
+   "it": "Studiosa di operations, MIT Sloan",
+   "es": "Investigadora de operaciones, MIT Sloan",
+   "la": "Operum ordinandorum investigatrix"
+  }
+ },
+ "bernstein": {
+  "n": "Ethan Bernstein",
+  "i": "EB",
+  "r": "Organisation scholar, Harvard Business School",
+  "w": "v",
+  "y": "21st c.",
+  "names": {},
+  "roles": {
+   "it": "Studioso delle organizzazioni, Harvard Business School",
+   "es": "Investigador de las organizaciones, Harvard Business School",
+   "la": "Societatum investigator"
+  }
+ },
+ "groysberg": {
+  "n": "Boris Groysberg",
+  "i": "BG",
+  "r": "Management scholar, Harvard Business School",
+  "w": "v",
+  "y": "21st c.",
+  "names": {},
+  "roles": {
+   "it": "Studioso di management, Harvard Business School",
+   "es": "Investigador de gestión, Harvard Business School",
+   "la": "Artis administrandi investigator"
+  }
+ },
+ "rittelwebber": {
+  "n": "Horst Rittel and Melvin Webber",
+  "i": "RW",
+  "r": "Design and planning theorists, Berkeley",
+  "w": "v",
+  "y": "20th c.",
+  "names": {
+   "it": "Horst Rittel e Melvin Webber",
+   "es": "Horst Rittel y Melvin Webber",
+   "la": "Horst Rittel et Melvin Webber"
+  },
+  "roles": {
+   "it": "Teorici del design e della pianificazione, Berkeley",
+   "es": "Teóricos del diseño y la planificación, Berkeley",
+   "la": "Consiliorum publicorum investigatores"
+  }
+ },
+ "columella": {
+  "n": "Columella",
+  "i": "Co",
+  "r": "Roman writer on agriculture",
+  "w": "a",
+  "y": "1st c. AD",
+  "names": {
+   "es": "Columela"
+  },
+  "roles": {
+   "it": "Scrittore romano di agricoltura",
+   "es": "Escritor romano de agricultura",
+   "la": "Rerum rusticarum scriptor"
+  }
+ },
+ "simaguang": {
+  "n": "Sima Guang",
+  "i": "SG",
+  "r": "Historian and chancellor of Song China",
+  "w": "a",
+  "y": "1019–1086",
+  "names": {},
+  "roles": {
+   "it": "Storico e cancelliere della Cina dei Song",
+   "es": "Historiador y canciller de la China Song",
+   "la": "Rerum Sinicarum scriptor"
+  }
+ },
+ "leonardo": {
+  "n": "Leonardo da Vinci",
+  "i": "LV",
+  "r": "Artist, engineer and investigator of nature",
+  "w": "a",
+  "y": "1452–1519",
+  "names": {
+   "la": "Leonardus Vincius"
+  },
+  "roles": {
+   "it": "Artista, ingegnere e studioso della natura",
+   "es": "Artista, ingeniero e investigador de la naturaleza",
+   "la": "Pictor, machinator, naturae investigator"
+  }
+ },
+ "wendywood": {
+  "n": "Wendy Wood",
+  "i": "WW",
+  "r": "Psychologist of habit, University of Southern California",
+  "w": "m",
+  "y": "21st c.",
+  "names": {},
+  "roles": {
+   "it": "Psicologa delle abitudini, University of Southern California",
+   "es": "Psicóloga de los hábitos, University of Southern California",
+   "la": "Consuetudinum investigatrix"
+  }
+ },
+ "caponi": {
+  "n": "Todd Caponi",
+  "i": "TC",
+  "r": "Sales author and former sales executive",
+  "w": "m",
+  "y": "21st c.",
+  "names": {},
+  "roles": {
+   "it": "Autore di vendita ed ex dirigente commerciale",
+   "es": "Autor de ventas y exdirectivo comercial",
+   "la": "Artis vendendi scriptor"
+  }
+ },
+ "kmcgonigal": {
+  "n": "Kelly McGonigal",
+  "i": "KM",
+  "r": "Health psychologist, Stanford University",
+  "w": "m",
+  "y": "21st c.",
+  "names": {},
+  "roles": {
+   "it": "Psicologa della salute, Stanford University",
+   "es": "Psicóloga de la salud, Stanford University",
+   "la": "Animorum investigatrix"
+  }
  }
 }

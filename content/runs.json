@@ -1621,5 +1621,36 @@
    "m142": "https://www.getabstract.com/en/summary/leadership-and-management/the-coaching-habit/26647"
   },
   "note": "Fast decisions, leverage points, capability trap, subtraction; Hippocrates, Christine de Pizan, Lovelace; Bennett, Bohns, Bungay Stanier"
+ },
+ {
+  "at": "2026-12-31T15:06:14Z",
+  "batch": "2026-12-31-01",
+  "by": "lyceum-curator",
+  "ids": [
+   "v239",
+   "v240",
+   "v241",
+   "v242",
+   "a197",
+   "a198",
+   "a199",
+   "m143",
+   "m144",
+   "m145"
+  ],
+  "verified": 10,
+  "sources": {
+   "v239": "https://mitsloan.mit.edu/ideas-made-to-matter/4-essential-choices-a-good-jobs-system",
+   "v240": "https://www.library.hbs.edu/working-knowledge/hiding-from-managers-can-increase-your-productivity",
+   "v241": "https://ideas.repec.org/b/pup/pbooks/9128.html",
+   "v242": "https://en.wikipedia.org/wiki/Wicked_problem",
+   "a197": "https://topostext.org/work/799",
+   "a198": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
+   "a199": "https://artsandculture.google.com/story/sQVRpZ4EhlnSKg",
+   "m143": "https://dornsife.usc.edu/wendy-wood/good-habits-bad-habits/",
+   "m144": "https://www.destinationcrm.com/Articles/ReadArticle.aspx?ArticleID=131343",
+   "m145": "https://www.ted.com/ideas/how-to-be-good-at-stress/"
+  },
+  "note": "4 Valley, 3 Ancients, 3 Masters; roster exhausted, all ten names from outside it; one trio"
  }
 ]
