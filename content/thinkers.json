@@ -6941,5 +6941,149 @@
    "es": "Psicóloga de la salud, Stanford University",
    "la": "Animorum investigatrix"
   }
+ },
+ "hotelling": {
+  "n": "Harold Hotelling",
+  "i": "HH",
+  "r": "Economist and statistician",
+  "w": "v",
+  "y": "1895–1973",
+  "names": {},
+  "roles": {
+   "it": "Economista e statistico",
+   "es": "Economista y estadístico",
+   "la": "Oeconomiae et numerorum peritus"
+  }
+ },
+ "gneezyrustichini": {
+  "n": "Uri Gneezy & Aldo Rustichini",
+  "i": "GR",
+  "r": "Behavioural economists",
+  "w": "v",
+  "y": "20th–21st c.",
+  "names": {
+   "it": "Uri Gneezy e Aldo Rustichini",
+   "es": "Uri Gneezy y Aldo Rustichini",
+   "la": "Uri Gneezy et Aldo Rustichini"
+  },
+  "roles": {
+   "it": "Economisti comportamentali",
+   "es": "Economistas conductuales",
+   "la": "Morum oeconomicorum investigatores"
+  }
+ },
+ "baldwinclark": {
+  "n": "Carliss Baldwin & Kim Clark",
+  "i": "BC",
+  "r": "Scholars of design and industry, Harvard Business School",
+  "w": "v",
+  "y": "20th–21st c.",
+  "names": {
+   "it": "Carliss Baldwin e Kim Clark",
+   "es": "Carliss Baldwin y Kim Clark",
+   "la": "Carliss Baldwin et Kim Clark"
+  },
+  "roles": {
+   "it": "Studiosi di progettazione e industria, Harvard Business School",
+   "es": "Estudiosos del diseño y la industria, Harvard Business School",
+   "la": "Artis et industriae investigatores"
+  }
+ },
+ "dannymiller": {
+  "n": "Danny Miller",
+  "i": "DM",
+  "r": "Strategy and organisation scholar",
+  "w": "v",
+  "y": "20th–21st c.",
+  "names": {},
+  "roles": {
+   "it": "Studioso di strategia e organizzazione",
+   "es": "Investigador de estrategia y organización",
+   "la": "Consiliorum et societatum investigator"
+  }
+ },
+ "hokusai": {
+  "n": "Katsushika Hokusai",
+  "i": "KH",
+  "r": "Japanese painter and printmaker",
+  "w": "a",
+  "y": "1760–1849",
+  "names": {},
+  "roles": {
+   "it": "Pittore e incisore giapponese",
+   "es": "Pintor y grabador japonés",
+   "la": "Pictor Iaponicus"
+  }
+ },
+ "gregorygreat": {
+  "n": "Gregory the Great",
+  "i": "GG",
+  "r": "Pope and administrator",
+  "w": "a",
+  "y": "c. 540–604",
+  "names": {
+   "it": "Gregorio Magno",
+   "es": "Gregorio Magno",
+   "la": "Gregorius Magnus"
+  },
+  "roles": {
+   "it": "Papa e amministratore",
+   "es": "Papa y administrador",
+   "la": "Pontifex et rector"
+  }
+ },
+ "delavega": {
+  "n": "Joseph de la Vega",
+  "i": "JV",
+  "r": "Merchant and writer in Amsterdam",
+  "w": "a",
+  "y": "c. 1650–1692",
+  "names": {
+   "es": "José de la Vega"
+  },
+  "roles": {
+   "it": "Mercante e scrittore ad Amsterdam",
+   "es": "Comerciante y escritor en Ámsterdam",
+   "la": "Mercator et scriptor Amstelodamensis"
+  }
+ },
+ "tannen": {
+  "n": "Deborah Tannen",
+  "i": "DT",
+  "r": "Linguist and author on everyday conversation",
+  "w": "m",
+  "y": "b. 1945",
+  "names": {},
+  "roles": {
+   "it": "Linguista e autrice sulla conversazione quotidiana",
+   "es": "Lingüista y autora sobre la conversación cotidiana",
+   "la": "Sermonis cotidiani investigatrix"
+  }
+ },
+ "georgeleonard": {
+  "n": "George Leonard",
+  "i": "GL",
+  "r": "Writer and aikido teacher",
+  "w": "m",
+  "y": "1923–2010",
+  "names": {},
+  "roles": {
+   "it": "Scrittore e maestro di aikido",
+   "es": "Escritor y maestro de aikido",
+   "la": "Scriptor et palaestrae magister"
+  }
+ },
+ "thull": {
+  "n": "Jeff Thull",
+  "i": "JT",
+  "r": "Sales strategist and author",
+  "w": "m",
+  "y": "21st c.",
+  "names": {},
+  "roles": {
+   "it": "Stratega e autore di vendita",
+   "es": "Estratega y autor de ventas",
+   "la": "Artis vendendi magister"
+  }
  }
 }

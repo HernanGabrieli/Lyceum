@@ -2604,5 +2604,86 @@
    "es": "Leonardo empieza por las virtudes que necesita su señor, Caponi por el defecto que el comprador descubriría igualmente: empieza por lo que importa al otro, te favorezca o no.",
    "la": "Dic quod alterius interest."
   }
+ },
+ {
+  "ids": [
+   "a170",
+   "v244"
+  ],
+  "th": "power",
+  "br": {
+   "en": "Beccaria trusted the mild penalty that never fails to arrive; Gneezy and Rustichini found one that arrived reliably and was simply paid. Certainty deters only while the penalty still means blame.",
+   "it": "Beccaria confidava nella pena mite che arriva sempre; Gneezy e Rustichini ne trovarono una che arrivava puntuale e veniva semplicemente pagata. La certezza dissuade solo finché la pena significa ancora biasimo.",
+   "es": "Beccaria confiaba en la pena leve que siempre llega; Gneezy y Rustichini hallaron una que llegaba puntual y simplemente se pagaba. La certeza disuade solo mientras la pena siga significando reproche.",
+   "la": "Poena sine pudore pretium fit."
+  }
+ },
+ {
+  "ids": [
+   "a147",
+   "v246",
+   "m101"
+  ],
+  "th": "strategy",
+  "br": {
+   "en": "Success overshoots at three scales: Clausewitz sees it in the army that advances too far, Miller in the company that perfects its formula, Goldsmith in the executive who keeps the habits of the climb.",
+   "it": "Il successo va oltre il segno su tre scale: Clausewitz lo vede nell'esercito che avanza troppo, Miller nell'azienda che perfeziona la sua formula, Goldsmith nel dirigente che conserva le abitudini della scalata.",
+   "es": "El éxito se pasa de largo a tres escalas: Clausewitz lo ve en el ejército que avanza demasiado, Miller en la empresa que perfecciona su fórmula, Goldsmith en el directivo que conserva los hábitos del ascenso.",
+   "la": "Victoria ipsa victorem fallit."
+  }
+ },
+ {
+  "ids": [
+   "a200",
+   "v59",
+   "m147"
+  ],
+  "th": "building",
+  "br": {
+   "en": "Hokusai counts mastery in decades, Jassy says the years cannot be bought, and Leonard explains what they feel like from inside: mostly flat, and worth staying for.",
+   "it": "Hokusai misura la maestria in decenni, Jassy dice che gli anni non si comprano e Leonard spiega come appaiono dall'interno: quasi sempre piatti, e degni di essere vissuti.",
+   "es": "Hokusai mide la maestría en décadas, Jassy dice que los años no se compran y Leonard explica cómo se sienten desde dentro: casi siempre llanos, y dignos de quedarse en ellos.",
+   "la": "Ars tempore crescit, non pretio."
+  }
+ },
+ {
+  "ids": [
+   "a201",
+   "v78",
+   "m146"
+  ],
+  "th": "leadership",
+  "br": {
+   "en": "Scott asks leaders to say the hard thing with care; Gregory warns that the same words heal one person and hurt another, and Tannen shows how often the difference goes unnoticed at work.",
+   "it": "Scott chiede ai leader di dire le cose difficili con cura; Gregorio avverte che le stesse parole guariscono uno e feriscono un altro, e Tannen mostra quanto spesso al lavoro la differenza passi inosservata.",
+   "es": "Scott pide a los líderes decir lo difícil con cuidado; Gregorio advierte que las mismas palabras curan a uno y hieren a otro, y Tannen muestra cuántas veces esa diferencia pasa inadvertida en el trabajo.",
+   "la": "Veritas una est, aures multae."
+  }
+ },
+ {
+  "ids": [
+   "a202",
+   "v144"
+  ],
+  "th": "money",
+  "br": {
+   "en": "De la Vega tells the trader not to mourn a missed gain; three centuries later Kahneman measures why the advice is hard: what feels like a loss weighs about twice as much.",
+   "it": "De la Vega dice allo speculatore di non piangere il guadagno mancato; tre secoli dopo Kahneman misura perché il consiglio è difficile: ciò che sentiamo come perdita pesa circa il doppio.",
+   "es": "De la Vega le dice al especulador que no llore la ganancia perdida; tres siglos después Kahneman mide por qué cuesta tanto: lo que sentimos como pérdida pesa cerca del doble.",
+   "la": "Damnum plus dolet quam lucrum placet."
+  }
+ },
+ {
+  "ids": [
+   "a194",
+   "m148"
+  ],
+  "th": "persuasion",
+  "br": {
+   "en": "The Hippocratic physician earned trust by describing the illness before treating it; Thull carries the same order of work into the sales meeting.",
+   "it": "Il medico ippocratico guadagnava fiducia descrivendo il male prima di curarlo; Thull porta lo stesso ordine di lavoro nell'incontro di vendita.",
+   "es": "El médico hipocrático ganaba confianza describiendo el mal antes de tratarlo; Thull lleva ese mismo orden de trabajo a la reunión de ventas.",
+   "la": "Qui morbum novit, fidem invenit."
+  }
  }
 ]

@@ -1652,5 +1652,36 @@
    "m145": "https://www.ted.com/ideas/how-to-be-good-at-stress/"
   },
   "note": "4 Valley, 3 Ancients, 3 Masters; roster exhausted, all ten names from outside it; one trio"
+ },
+ {
+  "at": "2027-01-01T15:37:48Z",
+  "batch": "2027-01-01-01",
+  "by": "lyceum-curator",
+  "ids": [
+   "v243",
+   "v244",
+   "v245",
+   "v246",
+   "a200",
+   "a201",
+   "a202",
+   "m146",
+   "m147",
+   "m148"
+  ],
+  "verified": 10,
+  "sources": {
+   "v243": "https://en.wikipedia.org/wiki/Hotelling%27s_law",
+   "v244": "https://econpapers.repec.org/RePEc:ucp:jlstud:v:29:y:2000:i:1:p:1-17",
+   "v245": "https://www.library.hbs.edu/working-knowledge/more-than-the-sum-of-its-parts-the-impact-of-modularity-on-the-computer-industry",
+   "v246": "https://en.wikipedia.org/wiki/Icarus_paradox",
+   "a200": "https://en.wikipedia.org/wiki/One_Hundred_Views_of_Mount_Fuji",
+   "a201": "https://www.newadvent.org/fathers/36013.htm",
+   "a202": "https://dbnl.org/tekst/vega002conf01_01/vega002conf01_01_0006.php",
+   "m146": "https://publishersweekly.com/9780688112431",
+   "m147": "https://sive.rs/book/Mastery",
+   "m148": "https://www.socialmediatoday.com/news/if-you-havent-mastered-the-complex-sale-yet-check-this-out/481913/"
+  },
+  "note": "4 Valley, 3 Ancients, 3 Masters; 6 dialogues, 3 of them trios; all thinkers from outside the roster (exhausted)"
  }
 ]
