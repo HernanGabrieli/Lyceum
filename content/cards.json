@@ -20506,5 +20506,351 @@
   },
   "added": "2027-01-01T08:00:00Z",
   "batch": "2027-01-01-01"
+ },
+ {
+  "id": "v247",
+  "t": "buellnorton",
+  "era": "2011",
+  "src": "The Labor Illusion, Management Science, 2011",
+  "h": "Customers value a service more when they can see the work being done for them.",
+  "b": "Buell and Norton built simulated travel and dating websites and varied what users saw while they waited. When the site showed the work in progress, people could prefer it to one that answered at once, even though the results were identical. Visible effort made them feel that something had been done for them, and they returned the goodwill. Speed that hides the labour can make good work look cheap.",
+  "d": "Pick one service your customers receive without seeing how it is done. Add a short, truthful line to the next delivery that names the checks performed and who made them.",
+  "tg": [
+   "persuasion",
+   "building"
+  ],
+  "v": true,
+  "source_url": "https://ideas.repec.org/a/inm/ormnsc/v57y2011i9p1564-1579.html",
+  "note": "Year, journal, five experiments on simulated travel and dating services, identical results and the reciprocity mechanism confirmed by the abstract on the page. Paper text not read (host refused access); the last sentence of the body is the curator's reading. Not in the roster; scholars of service operations, hence Valley.",
+  "tr": {
+   "it": [
+    "I clienti apprezzano di più un servizio quando vedono il lavoro svolto per loro.",
+    "Buell e Norton costruirono siti simulati di viaggi e di incontri e variarono ciò che gli utenti vedevano durante l'attesa. Quando il sito mostrava il lavoro in corso, le persone potevano preferirlo a uno che rispondeva subito, benché i risultati fossero identici. Lo sforzo visibile dava loro la sensazione che qualcosa fosse stato fatto per loro, e ricambiavano con favore. La velocità che nasconde la fatica può far sembrare povero un buon lavoro.",
+    "Scegli un servizio che i clienti ricevono senza vedere come nasce. Aggiungi alla prossima consegna una riga breve e veritiera con i controlli eseguiti e chi li ha fatti.",
+    "The Labor Illusion, Management Science, 2011"
+   ],
+   "es": [
+    "Los clientes valoran más un servicio cuando ven el trabajo que se hace por ellos.",
+    "Buell y Norton construyeron sitios simulados de viajes y de citas y variaron lo que los usuarios veían durante la espera. Cuando el sitio mostraba el trabajo en curso, la gente podía preferirlo a uno que respondía al instante, aunque los resultados fueran idénticos. El esfuerzo visible les hacía sentir que se había hecho algo por ellos, y lo correspondían. La rapidez que oculta el trabajo puede hacer que una buena labor parezca pobre.",
+    "Elige un servicio que tus clientes reciben sin ver cómo se hace. Añade a la próxima entrega una línea breve y veraz con los controles realizados y quién los hizo.",
+    "The Labor Illusion, Management Science, 2011"
+   ],
+   "la": [
+    "Labor visus pretium auget."
+   ]
+  },
+  "added": "2027-01-02T08:00:00Z",
+  "batch": "2027-01-02-01"
+ },
+ {
+  "id": "v248",
+  "t": "alfredkahn",
+  "era": "1966",
+  "src": "The Tyranny of Small Decisions, Kyklos, 1966",
+  "h": "A series of small, sensible choices can add up to a large loss that nobody chose.",
+  "b": "Kahn started from the end of passenger trains in Ithaca, New York. Travellers took the car, bus or plane when the weather was fine and counted on the railway when it was not. Each trip was a reasonable choice, and no single one seemed to threaten the line. Together they starved it, and the town lost its most dependable link. Nobody had ever been asked the large question: is this worth keeping?",
+  "d": "Name one shared service, supplier or skill that your teams use less each year. Put the large question on the next agenda: would we pay to keep it? Decide once, explicitly.",
+  "tg": [
+   "strategy",
+   "risk"
+  ],
+  "v": true,
+  "source_url": "https://en.wikipedia.org/wiki/Tyranny_of_small_decisions",
+  "note": "Ithaca case, mechanism, journal and year (vol. 19, pp. 23-47) read on the page. Second sources, seen through search results: https://www.futilitycloset.com/2016/03/17/a-closed-road/ and https://new.livingeconomics.org/article/140. Original essay not read. Not in the roster; an economist of regulation and markets, hence Valley.",
+  "tr": {
+   "it": [
+    "Una serie di piccole scelte sensate può sommarsi in una grande perdita che nessuno ha scelto.",
+    "Kahn partì dalla fine dei treni passeggeri a Ithaca, nello Stato di New York. I viaggiatori prendevano l'auto, l'autobus o l'aereo con il bel tempo e contavano sulla ferrovia quando il tempo era brutto. Ogni viaggio era una scelta ragionevole, e nessuno sembrava minacciare la linea. Tutti insieme la fecero morire, e la città perse il collegamento più affidabile. Nessuno aveva mai posto la domanda grande: vale la pena conservarla?",
+    "Indica un servizio condiviso, un fornitore o una competenza che i tuoi gruppi usano sempre meno. Metti all'ordine del giorno la domanda grande: pagheremmo per conservarlo? Decidete una volta, in modo esplicito.",
+    "The Tyranny of Small Decisions, Kyklos, 1966"
+   ],
+   "es": [
+    "Una serie de pequeñas decisiones sensatas puede sumar una gran pérdida que nadie eligió.",
+    "Kahn partió del fin de los trenes de pasajeros en Ithaca, Nueva York. Los viajeros tomaban el coche, el autobús o el avión cuando hacía buen tiempo y contaban con el ferrocarril cuando no. Cada viaje era una elección razonable, y ninguno parecía amenazar la línea. Entre todos la dejaron morir, y la ciudad perdió su enlace más fiable. Nadie había planteado nunca la pregunta grande: ¿vale la pena conservarla?",
+    "Nombra un servicio compartido, un proveedor o una competencia que tus equipos usan cada año menos. Lleva a la próxima reunión la pregunta grande: ¿pagaríamos por conservarlo? Decidid una vez, de forma explícita.",
+    "The Tyranny of Small Decisions, Kyklos, 1966"
+   ],
+   "la": [
+    "Parvis consiliis magna amittuntur."
+   ]
+  },
+  "added": "2027-01-02T08:00:00Z",
+  "batch": "2027-01-02-01"
+ },
+ {
+  "id": "v249",
+  "t": "woolley",
+  "era": "2010",
+  "src": "Evidence for a Collective Intelligence Factor, Science, 2010",
+  "h": "A team's intelligence depends less on its brightest member than on whether everyone gets to speak.",
+  "b": "Woolley and her colleagues gave 699 people, in groups of two to five, a range of tasks from puzzles to negotiations. Groups that did well on one tended to do well on others, yet the average or highest individual intelligence predicted this only weakly. Better signs were members' skill at reading each other's feelings and an even share of the conversation. Where one person dominated, the group performed worse.",
+  "d": "In your next team meeting, have someone note how many minutes each person speaks. If one voice takes more than a third, open the following meeting with a round of everyone else.",
+  "tg": [
+   "leadership"
+  ],
+  "v": true,
+  "source_url": "https://news.mit.edu/2010/collective-intel-1001",
+  "note": "Sample, tasks, predictors, effect of a dominant speaker, journal and date read in the university's report. The weak link with average and maximum individual intelligence and the role of turn-taking confirmed by the abstract, seen through search results: https://pubmed.ncbi.nlm.nih.gov/20929725/. The abstract also lists the share of women in the group as a correlate. Co-authors: Chabris, Pentland, Hashmi, Malone. Not in the roster; an organisation scholar, hence Valley.",
+  "tr": {
+   "it": [
+    "L'intelligenza di un gruppo dipende meno dal membro più brillante che dal fatto che tutti possano parlare.",
+    "Woolley e i suoi colleghi affidarono a 699 persone, in gruppi da due a cinque, compiti diversi, dai rompicapi alle trattative. I gruppi che riuscivano bene in uno tendevano a riuscire bene negli altri, ma l'intelligenza individuale media o massima lo prediceva solo debolmente. Segni migliori erano la capacità di leggere le emozioni altrui e una conversazione ben ripartita. Dove una persona dominava, il gruppo rendeva meno.",
+    "Nella prossima riunione fai annotare quanti minuti parla ciascuno. Se una voce occupa più di un terzo del tempo, apri la riunione successiva con un giro di tutti gli altri.",
+    "Evidence for a Collective Intelligence Factor, Science, 2010"
+   ],
+   "es": [
+    "La inteligencia de un equipo depende menos de su miembro más brillante que de que todos puedan hablar.",
+    "Woolley y sus colegas dieron a 699 personas, en grupos de dos a cinco, tareas diversas, desde rompecabezas hasta negociaciones. Los grupos que lo hacían bien en una tendían a hacerlo bien en las demás, pero la inteligencia individual media o máxima lo predecía solo débilmente. Mejores señales eran la habilidad para leer las emociones ajenas y una conversación bien repartida. Donde una persona dominaba, el grupo rendía menos.",
+    "En la próxima reunión, pide que alguien anote cuántos minutos habla cada persona. Si una voz ocupa más de un tercio, abre la reunión siguiente con una ronda de todos los demás.",
+    "Evidence for a Collective Intelligence Factor, Science, 2010"
+   ],
+   "la": [
+    "Coetus sapit ubi omnes loquuntur."
+   ]
+  },
+  "added": "2027-01-02T08:00:00Z",
+  "batch": "2027-01-02-01"
+ },
+ {
+  "id": "v250",
+  "t": "norman",
+  "era": "1988",
+  "src": "The Design of Everyday Things, 1988",
+  "h": "When people keep misusing a product, correct the product before you correct the people.",
+  "b": "Norman, a cognitive scientist, looked at doors, telephones and other ordinary objects that leave capable people feeling stupid. Users blame themselves, he observed, when the fault usually lies in a design that ignores how the mind works. A flat plate says push and a handle says pull; a door that needs a written instruction has already failed. Blaming the user ends the inquiry just where it should begin.",
+  "d": "Take the question your support desk answered most often last month. Change the screen, form or label that provokes it, instead of writing another instruction, and count the calls again.",
+  "tg": [
+   "building"
+  ],
+  "v": true,
+  "source_url": "https://www.nngroup.com/books/the-design-of-everyday-things/",
+  "note": "Self-blame of users, fault in the design, examples (doors, telephones) and the 1988 first publication as The Psychology of Everyday Things read on the page of the author's firm. Plates and handles read at https://en.wikipedia.org/wiki/The_Design_of_Everyday_Things. Book text not read; the last sentence of the body is the curator's reading. Not in the roster; a theorist of product design, hence Valley.",
+  "tr": {
+   "it": [
+    "Quando le persone continuano a usare male un prodotto, correggi il prodotto prima delle persone.",
+    "Norman, scienziato cognitivo, osservò porte, telefoni e altri oggetti comuni che fanno sentire stupide persone capaci. Gli utenti danno la colpa a sé stessi, notò, mentre di solito la colpa è di un progetto che ignora come funziona la mente. Una piastra liscia dice spingi e una maniglia dice tira; una porta che richiede un'istruzione scritta ha già fallito. Incolpare l'utente chiude l'indagine proprio dove dovrebbe cominciare.",
+    "Prendi la domanda a cui la tua assistenza ha risposto più spesso il mese scorso. Cambia la schermata, il modulo o l'etichetta che la provoca, invece di scrivere un'altra istruzione, e riconta le chiamate.",
+    "La caffettiera del masochista (The Design of Everyday Things), 1988"
+   ],
+   "es": [
+    "Cuando la gente usa mal un producto una y otra vez, corrige el producto antes que a la gente.",
+    "Norman, científico cognitivo, observó puertas, teléfonos y otros objetos corrientes que hacen sentir torpes a personas capaces. Los usuarios se culpan a sí mismos, advirtió, cuando la culpa suele estar en un diseño que ignora cómo funciona la mente. Una placa lisa dice empuja y un tirador dice tira; una puerta que necesita una instrucción escrita ya ha fracasado. Culpar al usuario cierra la investigación justo donde debería empezar.",
+    "Toma la pregunta que tu servicio de atención respondió más veces el mes pasado. Cambia la pantalla, el formulario o la etiqueta que la provoca, en vez de escribir otra instrucción, y vuelve a contar las llamadas.",
+    "La psicología de los objetos cotidianos, 1988"
+   ],
+   "la": [
+    "Culpa saepe in re est, non in utente."
+   ]
+  },
+  "added": "2027-01-02T08:00:00Z",
+  "batch": "2027-01-02-01"
+ },
+ {
+  "id": "a203",
+  "t": "cotrugli",
+  "era": "1458",
+  "src": "The Book of the Art of Trade, 1458",
+  "h": "More merchants are ruined by taking on too much than by taking on too little.",
+  "b": "Cotrugli, a merchant from Ragusa who also served the court of Naples, wrote a manual for his trade decades before Pacioli printed his. One warning concerns appetite: do not chase every bird that flies past, and keep both the number and the size of your deals within reach. He had seen many fail by overextending, and none by exposing himself too little. Opportunity is plentiful; the capacity to survive a bad one is not.",
+  "d": "List every commitment your company has open today, with the cash and the people each one needs. Close or postpone the one you could least afford to see go wrong.",
+  "tg": [
+   "money",
+   "risk"
+  ],
+  "v": true,
+  "source_url": "https://www.library.hbs.edu/working-knowledge/how-to-succeed-in-business-according-to-a-15th-century-trade-merchant",
+  "note": "The warning on too many or too large transactions, the bird image, the remark on overextension and the date 1458 (printed in Venice in 1573) read on the page. Life dates, origin and service at Naples read at https://en.wikipedia.org/wiki/Benedetto_Cotrugli. Full treatise not read; the last sentence of the body is the curator's reading. Not in the roster; a fifteenth-century merchant, hence Ancients.",
+  "tr": {
+   "it": [
+    "Si rovinano più mercanti per aver preso troppo che per aver preso troppo poco.",
+    "Cotrugli, mercante di Ragusa che servì anche la corte di Napoli, scrisse un manuale per il suo mestiere decenni prima che Pacioli stampasse il proprio. Un avvertimento riguarda l'appetito: non inseguire ogni uccello che passa, e tieni a misura sia il numero sia la grandezza degli affari. Aveva visto molti fallire per essersi estesi troppo, e nessuno per essersi esposto troppo poco. Le occasioni abbondano; la capacità di sopravvivere a una cattiva, no.",
+    "Elenca tutti gli impegni aperti oggi in azienda, con il denaro e le persone che ciascuno richiede. Chiudi o rinvia quello che meno potresti permetterti di veder andare male.",
+    "Libro de l'arte de la mercatura, 1458"
+   ],
+   "es": [
+    "Se arruinan más comerciantes por abarcar demasiado que por abarcar demasiado poco.",
+    "Cotrugli, comerciante de Ragusa que también sirvió a la corte de Nápoles, escribió un manual para su oficio décadas antes de que Pacioli imprimiera el suyo. Una advertencia trata del apetito: no persigas cada pájaro que pasa, y mantén a tu alcance tanto el número como el tamaño de los negocios. Había visto a muchos fracasar por extenderse demasiado, y a ninguno por exponerse demasiado poco. Las ocasiones abundan; la capacidad de sobrevivir a una mala, no.",
+    "Enumera todos los compromisos que tu empresa tiene abiertos hoy, con el dinero y las personas que exige cada uno. Cierra o aplaza el que menos podrías permitirte ver salir mal.",
+    "Libro del arte de la mercatura, 1458"
+   ],
+   "la": [
+    "Plures nimia audacia quam nimia cautione pereunt."
+   ]
+  },
+  "added": "2027-01-02T08:00:00Z",
+  "batch": "2027-01-02-01"
+ },
+ {
+  "id": "a204",
+  "t": "bernard",
+  "era": "c. 1150",
+  "src": "On Consideration, Book I, c. 1150",
+  "h": "If you belong to everyone who asks for you, keep a share of yourself for yourself.",
+  "b": "When a former monk of his became Pope Eugene III, Bernard sent him not congratulations but a warning. The papal day was crowded with lawsuits and petitions, much of it work that others could do. Endless business, he argued, scatters the mind and slowly hardens the heart, even when the cause is holy. A ruler who never withdraws to think loses the judgment for which people come to him.",
+  "d": "Look at last week's calendar and mark the meetings someone else could have handled. Delegate one of them for good, and keep that hour each week for thinking, with no visitors.",
+  "tg": [
+   "focus",
+   "leadership"
+  ],
+  "v": true,
+  "source_url": "https://www.vatican.va/content/benedict-xvi/en/angelus/2006/documents/hf_ben-xvi_ang_20060820.html",
+  "note": "Addressee, the danger of excessive occupations, scattering of the mind and hardening of the heart read on the page, which cites the treatise (II, 3). Crowded schedule, litigation and the range 1148-1152 read at https://en.wikipedia.org/wiki/De_consideratione; theme of Book One also at https://litpress.org/Products/CF037/Five-Books-on-Consideration-Advice-to-a-Pope. Date of Book I alone not confirmed, hence c. 1150. The last sentence of the body is the curator's reading. Not in the roster; a twelfth-century abbot, hence Ancients.",
+  "tr": {
+   "it": [
+    "Se appartieni a tutti quelli che ti cercano, conserva una parte di te per te stesso.",
+    "Quando un suo ex monaco divenne papa Eugenio III, Bernardo gli mandò non congratulazioni ma un avvertimento. La giornata del papa era piena di cause e suppliche, in gran parte lavoro che altri potevano svolgere. Le occupazioni senza fine, sosteneva, disperdono la mente e a poco a poco induriscono il cuore, anche quando la causa è santa. Chi governa e non si ritira mai a riflettere perde il giudizio per cui gli altri vengono da lui.",
+    "Guarda l'agenda della settimana scorsa e segna le riunioni che un altro avrebbe potuto gestire. Delegane una per sempre e riserva quell'ora, ogni settimana, a pensare, senza visite.",
+    "La considerazione (De consideratione), libro I, 1150 circa"
+   ],
+   "es": [
+    "Si perteneces a todos los que te buscan, guarda una parte de ti para ti.",
+    "Cuando un antiguo monje suyo se convirtió en el papa Eugenio III, Bernardo no le envió felicitaciones, sino una advertencia. La jornada del papa estaba llena de pleitos y súplicas, en gran parte trabajo que otros podían hacer. Las ocupaciones sin fin, sostenía, dispersan la mente y poco a poco endurecen el corazón, aunque la causa sea santa. Quien gobierna y nunca se retira a pensar pierde el juicio por el que los demás acuden a él.",
+    "Mira la agenda de la semana pasada y marca las reuniones que otra persona podría haber llevado. Delega una para siempre y reserva esa hora, cada semana, para pensar, sin visitas.",
+    "Sobre la consideración (De consideratione), libro I, c. 1150"
+   ],
+   "la": [
+    "Qui omnibus servit, sibi quoque serviat."
+   ]
+  },
+  "added": "2027-01-02T08:00:00Z",
+  "batch": "2027-01-02-01"
+ },
+ {
+  "id": "a205",
+  "t": "graunt",
+  "era": "1662",
+  "src": "Natural and Political Observations upon the Bills of Mortality, 1662",
+  "h": "Before you fear a danger, count how often it actually happens.",
+  "b": "Graunt, a London haberdasher, took the weekly lists of burials that others skimmed for gossip and added up twenty years of them. Noticing that many people lived in dread of certain notorious diseases, he set the deaths from each beside the total of 229,250, so that readers could judge their real hazard. Murder, for instance, accounted for 86. A frightening story has no denominator; a decision needs one.",
+  "d": "Take the risk your team discusses most. Find how many times it occurred in the last five years and out of how many cases, then compare it with the risk nobody mentions.",
+  "tg": [
+   "risk"
+  ],
+  "v": true,
+  "source_url": "https://en.wikisource.org/wiki/Natural_and_Political_Observations_Made_upon_the_Bills_of_Mortality_(Graunt_1676)/Chapter_2",
+  "note": "Chapter II, par. 17: fear of notorious diseases, comparison with the total of 229,250 and the 86 murdered read on the page (fifth edition, 1676, in Hull's 1899 text). The twenty years are 1629-1636 and 1647-1658. Trade, life dates and first edition of 1662 read at https://en.wikipedia.org/wiki/John_Graunt. The last sentence of the body is the curator's reading. Not in the roster; a seventeenth-century pioneer of statistics, hence Ancients.",
+  "tr": {
+   "it": [
+    "Prima di temere un pericolo, conta quante volte accade davvero.",
+    "Graunt, merciaio di Londra, prese gli elenchi settimanali delle sepolture, che altri scorrevano per curiosità, e ne sommò vent'anni. Notando che molti vivevano nel terrore di certe malattie famigerate, mise i morti di ciascuna accanto al totale di 229.250, perché i lettori potessero giudicare il rischio reale. Gli omicidi, per esempio, erano 86. Una storia spaventosa non ha denominatore; una decisione ne ha bisogno.",
+    "Prendi il rischio di cui il tuo gruppo parla di più. Scopri quante volte si è verificato negli ultimi cinque anni e su quanti casi, poi confrontalo con il rischio che nessuno nomina.",
+    "Osservazioni naturali e politiche sui bollettini di mortalità, 1662"
+   ],
+   "es": [
+    "Antes de temer un peligro, cuenta cuántas veces ocurre de verdad.",
+    "Graunt, mercero de Londres, tomó las listas semanales de entierros, que otros hojeaban por curiosidad, y sumó veinte años de ellas. Al notar que muchos vivían con terror a ciertas enfermedades célebres, puso los muertos de cada una junto al total de 229.250, para que los lectores pudieran juzgar su riesgo real. Los asesinatos, por ejemplo, eran 86. Una historia aterradora no tiene denominador; una decisión lo necesita.",
+    "Toma el riesgo del que más habla tu equipo. Averigua cuántas veces ocurrió en los últimos cinco años y sobre cuántos casos, y compáralo con el riesgo que nadie menciona.",
+    "Observaciones naturales y políticas sobre los boletines de mortalidad, 1662"
+   ],
+   "la": [
+    "Numera pericula antequam timeas."
+   ]
+  },
+  "added": "2027-01-02T08:00:00Z",
+  "batch": "2027-01-02-01"
+ },
+ {
+  "id": "m149",
+  "t": "iyengar",
+  "era": "2010",
+  "src": "The Art of Choosing, 2010",
+  "h": "A wide range draws people in, but a short list may be what lets them buy.",
+  "b": "Iyengar offered shoppers in a California food store a tasting table with either 24 jams or six. The large display attracted more people, yet about 3 percent of its visitors bought a jar, against 30 percent at the small one. Later studies found no consistent effect across settings, and her book rejects the slogan that less is always better. The lesson is to test: variety attracts attention, and comparison costs effort.",
+  "d": "In your next proposal, offer three options instead of the full range, each with one sentence on whom it suits. Compare the time clients take to decide with your last five offers.",
+  "tg": [
+   "persuasion"
+  ],
+  "v": true,
+  "source_url": "https://www.vpostrel.com/articles/indecision-making",
+  "note": "Jam experiment, 30 against 3 percent and the book's position that neither more nor less is always better read in the review on the page. Publisher and year (Twelve, 2010) read at https://en.wikipedia.org/wiki/The_Art_of_Choosing; the author's own account of the figures at https://www.cbsnews.com/news/how-to-choose-between-too-many-choices. Average effect near zero across studies (Scheibehenne and others, 2010) read at https://www.pbs.org/newshour/economy/is-the-famous-paradox-of-choic. Book text not read. Not in the roster; a popular author on choice, hence Masters.",
+  "tr": {
+   "it": [
+    "Un'offerta ampia attira le persone, ma può essere un elenco breve a farle comprare.",
+    "Iyengar offrì ai clienti di un negozio alimentare californiano un tavolo d'assaggio con 24 marmellate oppure con sei. L'esposizione grande attirava più persone, ma comprava un vasetto circa il 3 per cento dei visitatori, contro il 30 per cento di quella piccola. Studi successivi non hanno trovato un effetto costante in ogni contesto, e il suo libro rifiuta lo slogan che meno sia sempre meglio. La lezione è provare: la varietà attira, il confronto costa fatica.",
+    "Nella prossima proposta offri tre opzioni invece dell'intera gamma, ciascuna con una frase su chi ne trae vantaggio. Confronta il tempo di decisione dei clienti con le ultime cinque offerte.",
+    "The Art of Choosing, 2010"
+   ],
+   "es": [
+    "Una gama amplia atrae a la gente, pero quizá sea una lista corta lo que le permite comprar.",
+    "Iyengar ofreció a los clientes de una tienda de alimentación californiana una mesa de degustación con 24 mermeladas o con seis. La exposición grande atraía a más personas, pero compraba un frasco cerca del 3 por ciento de sus visitantes, frente al 30 por ciento en la pequeña. Estudios posteriores no hallaron un efecto constante en todos los contextos, y su libro rechaza el lema de que menos siempre es mejor. La lección es probar: la variedad atrae, comparar cuesta esfuerzo.",
+    "En tu próxima propuesta ofrece tres opciones en lugar de toda la gama, cada una con una frase sobre a quién le conviene. Compara lo que tardan en decidir los clientes con tus últimas cinco ofertas.",
+    "The Art of Choosing, 2010"
+   ],
+   "la": [
+    "Copia allicit, paucitas vendit."
+   ]
+  },
+  "added": "2027-01-02T08:00:00Z",
+  "batch": "2027-01-02-01"
+ },
+ {
+  "id": "m150",
+  "t": "wbridges",
+  "era": "1991",
+  "src": "Managing Transitions, 1991",
+  "h": "Before you announce the new beginning, help people finish with what is ending.",
+  "b": "Bridges, a literature teacher turned consultant, separated two things that managers confuse. Change is an external event: a merger, a move, a new system. Transition is what people go through inside, and it starts with letting go. Then comes an uncomfortable middle stretch, when the old is gone and the new does not yet work; only after it does a real beginning take hold. Leaders who skip the ending meet it later as resistance.",
+  "d": "For the change you are leading, write down what each affected group loses, not what it gains. Say those losses aloud at the next meeting before presenting any benefit.",
+  "tg": [
+   "leadership",
+   "character"
+  ],
+  "v": true,
+  "source_url": "https://wmbridges.com/?p=29",
+  "note": "Change against transition, the three phases and the year 1991 read on the page of the author's firm; phases, loss and resistance also at https://www.ebsco.com/research-starters/business-and-management/bridges-transition-model. Life dates and teaching career read at https://en.wikipedia.org/wiki/William_Bridges_(author). Book text not read; the last sentence of the body is the curator's reading. Not in the roster; a popular author on personal and working transitions, hence Masters.",
+  "tr": {
+   "it": [
+    "Prima di annunciare il nuovo inizio, aiuta le persone a chiudere con ciò che finisce.",
+    "Bridges, insegnante di letteratura diventato consulente, separò due cose che i dirigenti confondono. Il cambiamento è un fatto esterno: una fusione, un trasloco, un nuovo sistema. La transizione è ciò che le persone attraversano dentro, e comincia con il lasciare andare. Segue un tratto scomodo, in cui il vecchio non c'è più e il nuovo non funziona ancora; solo dopo prende forma un vero inizio. Chi salta la fine la ritrova più tardi come resistenza.",
+    "Per il cambiamento che stai guidando, scrivi che cosa perde ogni gruppo coinvolto, non che cosa guadagna. Nomina quelle perdite ad alta voce alla prossima riunione, prima di presentare qualsiasi vantaggio.",
+    "Managing Transitions, 1991"
+   ],
+   "es": [
+    "Antes de anunciar el nuevo comienzo, ayuda a la gente a cerrar lo que termina.",
+    "Bridges, profesor de literatura convertido en consultor, separó dos cosas que los directivos confunden. El cambio es un hecho externo: una fusión, un traslado, un sistema nuevo. La transición es lo que las personas atraviesan por dentro, y empieza por soltar. Viene después un tramo incómodo, cuando lo viejo ya no está y lo nuevo aún no funciona; solo tras él arraiga un verdadero comienzo. Quien se salta el final lo encuentra más tarde en forma de resistencia.",
+    "Para el cambio que diriges, escribe qué pierde cada grupo afectado, no qué gana. Nombra esas pérdidas en voz alta en la próxima reunión, antes de presentar cualquier ventaja.",
+    "Managing Transitions, 1991"
+   ],
+   "la": [
+    "Vetera dimitte antequam nova incipias."
+   ]
+  },
+  "added": "2027-01-02T08:00:00Z",
+  "batch": "2027-01-02-01"
+ },
+ {
+  "id": "m151",
+  "t": "pang",
+  "era": "2016",
+  "src": "Rest: Why You Get More Done When You Work Less, 2016",
+  "h": "Treat rest as part of the work, and plan it with the same care.",
+  "b": "Pang studied the routines of productive scientists and writers and found short days. Darwin worked in three sessions of about ninety minutes, with walks, letters and a nap between them. The pattern recurs at roughly four hours of concentrated effort a day. Pang argues that the pauses were not time lost: a mind released from a problem goes on working at it. Rest is a skill, and it improves with practice.",
+  "d": "Tomorrow, plan two ninety-minute sessions on your hardest task and a walk without your phone between them. Write down the first idea that comes to you on the way back.",
+  "tg": [
+   "focus",
+   "character"
+  ],
+  "v": true,
+  "source_url": "https://nautil.us/darwin-was-a-slacker-and-you-should-be-too-236532/",
+  "note": "Darwin's day, the three ninety-minute periods and the four-hour pattern read in the excerpt from the book on the page. Publisher and year (Basic Books, December 2016) and the argument on mind-wandering read at https://www.kirkusreviews.com/book-reviews/alex-soojung-kim-pang/rest-get-more-done. Rest as a skill seen only in search results (reader review). Full book not read. Not in the roster; a popular author on work habits, hence Masters.",
+  "tr": {
+   "it": [
+    "Considera il riposo parte del lavoro, e pianificalo con la stessa cura.",
+    "Pang studiò le abitudini di scienziati e scrittori produttivi e trovò giornate brevi. Darwin lavorava in tre sessioni di circa novanta minuti, con passeggiate, lettere e un sonnellino in mezzo. Lo schema si ripete intorno alle quattro ore di sforzo concentrato al giorno. Secondo Pang le pause non erano tempo perso: una mente liberata da un problema continua a lavorarci. Il riposo è un'abilità, e migliora con la pratica.",
+    "Domani pianifica due sessioni di novanta minuti sul compito più difficile e, in mezzo, una passeggiata senza telefono. Annota la prima idea che ti viene sulla via del ritorno.",
+    "Rest: Why You Get More Done When You Work Less, 2016"
+   ],
+   "es": [
+    "Trata el descanso como parte del trabajo y planifícalo con el mismo cuidado.",
+    "Pang estudió las rutinas de científicos y escritores productivos y encontró jornadas cortas. Darwin trabajaba en tres sesiones de unos noventa minutos, con paseos, cartas y una siesta entre ellas. El patrón se repite en torno a cuatro horas diarias de esfuerzo concentrado. Según Pang, las pausas no eran tiempo perdido: una mente liberada de un problema sigue trabajando en él. El descanso es una habilidad, y mejora con la práctica.",
+    "Mañana planifica dos sesiones de noventa minutos en tu tarea más difícil y, entre ellas, un paseo sin teléfono. Anota la primera idea que te venga en el camino de vuelta.",
+    "Rest: Why You Get More Done When You Work Less, 2016"
+   ],
+   "la": [
+    "Quies laboris pars est."
+   ]
+  },
+  "added": "2027-01-02T08:00:00Z",
+  "batch": "2027-01-02-01"
  }
 ]

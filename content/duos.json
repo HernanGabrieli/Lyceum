@@ -2685,5 +2685,72 @@
    "es": "El médico hipocrático ganaba confianza describiendo el mal antes de tratarlo; Thull lleva ese mismo orden de trabajo a la reunión de ventas.",
    "la": "Qui morbum novit, fidem invenit."
   }
+ },
+ {
+  "ids": [
+   "a138",
+   "v249",
+   "m137"
+  ],
+  "th": "leadership",
+  "br": {
+   "en": "Benedict made the abbot hear the whole house before deciding, Kline gives each speaker a turn without interruption, and Woolley measured the result: groups that share the floor solve more.",
+   "it": "Benedetto voleva che l'abate ascoltasse tutta la casa prima di decidere, Kline dà a ciascuno un turno senza interruzioni, e Woolley ha misurato il risultato: i gruppi che si dividono la parola risolvono di più.",
+   "es": "Benito quería que el abad escuchara a toda la casa antes de decidir, Kline da a cada uno un turno sin interrupciones, y Woolley midió el resultado: los grupos que reparten la palabra resuelven más.",
+   "la": "Audi omnes, ut melius iudices."
+  }
+ },
+ {
+  "ids": [
+   "a203",
+   "v91"
+  ],
+  "th": "money",
+  "br": {
+   "en": "Cotrugli warned merchants in 1458 that they fail by reaching too far; Knight names the mechanism five centuries later: growth uses up cash before it returns any.",
+   "it": "Cotrugli avvertiva i mercanti nel 1458 che si fallisce per essersi spinti troppo in là; Knight nomina il meccanismo cinque secoli dopo: la crescita consuma cassa prima di restituirne.",
+   "es": "Cotrugli advertía a los comerciantes en 1458 que se fracasa por querer llegar demasiado lejos; Knight nombra el mecanismo cinco siglos después: el crecimiento consume caja antes de devolverla.",
+   "la": "Qui nimis crescit, nummis caret."
+  }
+ },
+ {
+  "ids": [
+   "a204",
+   "v129",
+   "m151"
+  ],
+  "th": "focus",
+  "br": {
+   "en": "Mintzberg shows that a manager's day breaks into fragments by nature; Bernard warns what that does to judgment, and Pang answers with a remedy: put the pause in the schedule as part of the work.",
+   "it": "Mintzberg mostra che la giornata di chi dirige si frammenta per natura; Bernardo avverte che cosa ne soffre, il giudizio, e Pang risponde con un rimedio: mettere la pausa in agenda come parte del lavoro.",
+   "es": "Mintzberg muestra que la jornada de quien dirige se fragmenta por naturaleza; Bernardo advierte lo que eso le hace al juicio, y Pang responde con un remedio: poner la pausa en la agenda como parte del trabajo.",
+   "la": "Otium prudens negotium iuvat."
+  }
+ },
+ {
+  "ids": [
+   "a205",
+   "v193"
+  ],
+  "th": "risk",
+  "br": {
+   "en": "Graunt set each feared disease beside the total number of deaths; Tetlock finds that good forecasters still begin there, with how often a thing happens, before they look at the case in hand.",
+   "it": "Graunt mise ogni malattia temuta accanto al totale dei morti; Tetlock trova che i buoni previsori cominciano ancora da lì, da quante volte una cosa accade, prima di guardare il caso concreto.",
+   "es": "Graunt puso cada enfermedad temida junto al total de muertes; Tetlock encuentra que los buenos pronosticadores aún empiezan por ahí, por cuántas veces ocurre algo, antes de mirar el caso concreto.",
+   "la": "Numerus timorem corrigit."
+  }
+ },
+ {
+  "ids": [
+   "v113",
+   "m150"
+  ],
+  "th": "leadership",
+  "br": {
+   "en": "Kotter begins with urgency, so that people leave the old state; Bridges answers that they will not truly leave until someone has acknowledged what they lose. One pushes, the other lets go.",
+   "it": "Kotter comincia dall'urgenza, perché le persone lascino lo stato di prima; Bridges risponde che non lo lasceranno davvero finché qualcuno non riconosce ciò che perdono. Uno spinge, l'altro scioglie.",
+   "es": "Kotter empieza por la urgencia, para que la gente deje el estado anterior; Bridges responde que no lo dejará de verdad hasta que alguien reconozca lo que pierde. Uno empuja, el otro suelta.",
+   "la": "Alter impellit, alter solvit."
+  }
  }
 ]

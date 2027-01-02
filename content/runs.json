@@ -1683,5 +1683,36 @@
    "m148": "https://www.socialmediatoday.com/news/if-you-havent-mastered-the-complex-sale-yet-check-this-out/481913/"
   },
   "note": "4 Valley, 3 Ancients, 3 Masters; 6 dialogues, 3 of them trios; all thinkers from outside the roster (exhausted)"
+ },
+ {
+  "at": "2027-01-02T14:19:50Z",
+  "batch": "2027-01-02-01",
+  "by": "lyceum-curator",
+  "ids": [
+   "v247",
+   "v248",
+   "v249",
+   "v250",
+   "a203",
+   "a204",
+   "a205",
+   "m149",
+   "m150",
+   "m151"
+  ],
+  "verified": 10,
+  "sources": {
+   "v247": "https://ideas.repec.org/a/inm/ormnsc/v57y2011i9p1564-1579.html",
+   "v248": "https://en.wikipedia.org/wiki/Tyranny_of_small_decisions",
+   "v249": "https://news.mit.edu/2010/collective-intel-1001",
+   "v250": "https://www.nngroup.com/books/the-design-of-everyday-things/",
+   "a203": "https://www.library.hbs.edu/working-knowledge/how-to-succeed-in-business-according-to-a-15th-century-trade-merchant",
+   "a204": "https://www.vatican.va/content/benedict-xvi/en/angelus/2006/documents/hf_ben-xvi_ang_20060820.html",
+   "a205": "https://en.wikisource.org/wiki/Natural_and_Political_Observations_Made_upon_the_Bills_of_Mortality_(Graunt_1676)/Chapter_2",
+   "m149": "https://www.vpostrel.com/articles/indecision-making",
+   "m150": "https://wmbridges.com/?p=29",
+   "m151": "https://nautil.us/darwin-was-a-slacker-and-you-should-be-too-236532/"
+  },
+  "note": "10 new thinkers, none from the roster; 5 dialogues, 2 trios with all three wings"
  }
 ]

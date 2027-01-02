@@ -7085,5 +7085,147 @@
    "es": "Estratega y autor de ventas",
    "la": "Artis vendendi magister"
   }
+ },
+ "buellnorton": {
+  "n": "Ryan Buell & Michael Norton",
+  "i": "BN",
+  "r": "Scholars of service and behaviour, Harvard Business School",
+  "w": "v",
+  "y": "21st c.",
+  "names": {
+   "it": "Ryan Buell e Michael Norton",
+   "es": "Ryan Buell y Michael Norton",
+   "la": "Ryan Buell et Michael Norton"
+  },
+  "roles": {
+   "it": "Studiosi di servizi e comportamento, Harvard Business School",
+   "es": "Estudiosos de los servicios y la conducta, Harvard Business School",
+   "la": "Ministeriorum et morum investigatores"
+  }
+ },
+ "alfredkahn": {
+  "n": "Alfred E. Kahn",
+  "i": "AK",
+  "r": "Economist of regulation and markets",
+  "w": "v",
+  "y": "1917–2010",
+  "names": {},
+  "roles": {
+   "it": "Economista della regolazione e dei mercati",
+   "es": "Economista de la regulación y los mercados",
+   "la": "Oeconomiae et mercatuum peritus"
+  }
+ },
+ "woolley": {
+  "n": "Anita Woolley",
+  "i": "AW",
+  "r": "Organisation scholar, Carnegie Mellon University",
+  "w": "v",
+  "y": "21st c.",
+  "names": {},
+  "roles": {
+   "it": "Studiosa di organizzazione, Carnegie Mellon University",
+   "es": "Investigadora de organizaciones, Carnegie Mellon University",
+   "la": "Societatum investigatrix"
+  }
+ },
+ "norman": {
+  "n": "Don Norman",
+  "i": "DN",
+  "r": "Cognitive scientist and design theorist",
+  "w": "v",
+  "y": "b. 1935",
+  "names": {},
+  "roles": {
+   "it": "Scienziato cognitivo e teorico del design",
+   "es": "Científico cognitivo y teórico del diseño",
+   "la": "Mentis et artificiorum investigator"
+  }
+ },
+ "cotrugli": {
+  "n": "Benedetto Cotrugli",
+  "i": "BC",
+  "r": "Merchant and diplomat from Ragusa",
+  "w": "a",
+  "y": "1416–1469",
+  "names": {
+   "la": "Benedictus Cotrullius"
+  },
+  "roles": {
+   "it": "Mercante e diplomatico di Ragusa",
+   "es": "Comerciante y diplomático de Ragusa",
+   "la": "Mercator et legatus Ragusinus"
+  }
+ },
+ "bernard": {
+  "n": "Bernard of Clairvaux",
+  "i": "BC",
+  "r": "Abbot and adviser to popes",
+  "w": "a",
+  "y": "1090–1153",
+  "names": {
+   "it": "Bernardo di Chiaravalle",
+   "es": "Bernardo de Claraval",
+   "la": "Bernardus Claraevallensis"
+  },
+  "roles": {
+   "it": "Abate e consigliere di papi",
+   "es": "Abad y consejero de papas",
+   "la": "Abbas et pontificum consiliarius"
+  }
+ },
+ "graunt": {
+  "n": "John Graunt",
+  "i": "JG",
+  "r": "London haberdasher and pioneer of statistics",
+  "w": "a",
+  "y": "1620–1674",
+  "names": {
+   "la": "Ioannes Graunt"
+  },
+  "roles": {
+   "it": "Merciaio londinese e pioniere della statistica",
+   "es": "Mercero londinense y pionero de la estadística",
+   "la": "Mercator Londiniensis et numerorum peritus"
+  }
+ },
+ "iyengar": {
+  "n": "Sheena Iyengar",
+  "i": "SI",
+  "r": "Psychologist and author on choice",
+  "w": "m",
+  "y": "b. 1969",
+  "names": {},
+  "roles": {
+   "it": "Psicologa e autrice sulla scelta",
+   "es": "Psicóloga y autora sobre la elección",
+   "la": "Electionis humanae investigatrix"
+  }
+ },
+ "wbridges": {
+  "n": "William Bridges",
+  "i": "WB",
+  "r": "Author and consultant on transitions",
+  "w": "m",
+  "y": "1933–2013",
+  "names": {},
+  "roles": {
+   "it": "Autore e consulente sulle transizioni",
+   "es": "Autor y consultor sobre las transiciones",
+   "la": "De vitae mutationibus scriptor"
+  }
+ },
+ "pang": {
+  "n": "Alex Soojung-Kim Pang",
+  "i": "AP",
+  "r": "Author on work and rest",
+  "w": "m",
+  "y": "21st c.",
+  "names": {},
+  "roles": {
+   "it": "Autore su lavoro e riposo",
+   "es": "Autor sobre trabajo y descanso",
+   "la": "De labore et quiete scriptor"
+  }
  }
 }
